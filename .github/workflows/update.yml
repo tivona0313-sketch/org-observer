@@ -7,12 +7,13 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'Choose whether to fetch RSS only or run translations'
+        description: 'Choose RSS fetch, free translation, or paid-quality translation'
         required: false
         default: 'fetch'
         type: choice
         options:
           - fetch
+          - free-translate
           - translate
       retranslate:
         description: 'Rebuild non-official translations when task is translate'
@@ -73,24 +74,24 @@ jobs:
         with:
           python-version: '3.12'
       - uses: actions/setup-node@v4
-        if: ${{ inputs.task == 'translate' }}
+        if: ${{ inputs.task == 'translate' || inputs.task == 'free-translate' || github.event_name == 'schedule' }}
         with:
           node-version: '22'
           cache: 'npm'
           cache-dependency-path: scripts/package-lock.json
       - name: Install article extraction dependencies
-        if: ${{ inputs.task == 'translate' }}
+        if: ${{ inputs.task == 'translate' || inputs.task == 'free-translate' || github.event_name == 'schedule' }}
         run: npm ci --prefix scripts --no-audit --no-fund
       - name: Install offline translation runtime
-        if: ${{ inputs.task == 'translate' }}
+        if: ${{ inputs.task == 'translate' || inputs.task == 'free-translate' || github.event_name == 'schedule' }}
         run: python -m pip install -r scripts/requirements-content.txt
       - uses: actions/cache@v4
-        if: ${{ inputs.task == 'translate' }}
+        if: ${{ inputs.task == 'translate' || inputs.task == 'free-translate' || github.event_name == 'schedule' }}
         with:
           path: .cache/translation-models
           key: argos-models-1.9-en-zh-fr-v1
       - name: Prepare offline translation models
-        if: ${{ inputs.task == 'translate' }}
+        if: ${{ inputs.task == 'translate' || inputs.task == 'free-translate' || github.event_name == 'schedule' }}
         run: python scripts/offline_translate.py
       - name: Fetch RSS feeds or update translations
         run: |
@@ -98,6 +99,9 @@ jobs:
             python scripts/update_translations.py --retranslate --retranslate-provider "${{ inputs.retranslate_provider }}"
           elif [ "${{ inputs.task }}" = "translate" ]; then
             python scripts/update_translations.py ${{ inputs.retranslate && '--retranslate' || '' }}
+          elif [ "${{ inputs.task }}" = "free-translate" ] || [ "${{ github.event_name }}" = "schedule" ]; then
+            python scripts/update_feed.py
+            ORG_TRANSLATION_PROVIDER=offline python scripts/update_translations.py
           else
             python scripts/update_feed.py
           fi
@@ -112,6 +116,8 @@ jobs:
           if ! git diff --cached --quiet; then
             if [ "${{ inputs.task }}" = "translate" ]; then
               message="Update translation and article snapshot"
+            elif [ "${{ inputs.task }}" = "free-translate" ] || [ "${{ github.event_name }}" = "schedule" ]; then
+              message="Update RSS and offline translation snapshot"
             else
               message="Update official RSS snapshot"
             fi

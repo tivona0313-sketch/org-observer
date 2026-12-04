@@ -363,12 +363,19 @@
         fetch("./feed.json",{cache:"no-store",signal:AbortSignal.timeout(10000)}),
         fetch("./bilingual.json",{cache:"no-store",signal:AbortSignal.timeout(10000)})
       ]);
-      if(!response.ok||!translated.ok)throw new Error("static");
-      const [payload,bundle]=await Promise.all([response.json(),translated.json()]);
-      if(bundle.schemaVersion!==1||bundle.revision!==payload.bilingualRevision||!Array.isArray(payload.articles))throw new Error("translation snapshot mismatch");
-      if([...data.articles,...payload.articles].some(a=>!matchingTranslation(a,bundle)))throw new Error("incomplete translation");
-      translations=bundle;
-      try{localStorage.setItem("org-observer-bilingual-v1",JSON.stringify(bundle));}catch{}
+      if(!response.ok)throw new Error("static");
+      const payload=await response.json();
+      if(!Array.isArray(payload.articles))throw new Error("invalid feed");
+      // RSS collection and model translation are independent. A fresh feed
+      // must remain readable when its new entries have no translation yet.
+      // matchingTranslation() still verifies each cached entry before using it.
+      if(translated.ok){
+        const bundle=await translated.json();
+        if(bundle.schemaVersion===1&&bundle.articles){
+          translations=bundle;
+          try{localStorage.setItem("org-observer-bilingual-v1",JSON.stringify(bundle));}catch{}
+        }
+      }
       const applied=applyFeed(payload,true);
       loadContentIndex();
       return applied;

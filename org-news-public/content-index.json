@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T11:11:58.489998+00:00",
+  "updatedAt": "2026-12-04T17:17:27.808576+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,20 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-7dd96501f27b5a89d487": {
+      "status": "ready",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "sourceTitle": "Expanding AI access for California’s public servants",
+      "contentHash": "975ab7400625ae440af6121584f4db89a67f9b145f9a3c3727838fa1cd008033",
+      "fetchedAt": "2026-12-04T17:17:18.354304+00:00"
+    },
+    "rss-acbcfa53dacf7db8054f": {
+      "status": "ready",
+      "url": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/",
+      "sourceTitle": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
+      "contentHash": "ce992898708bc41e3747994ab79198aaeed0a2376c25c86131b41728b2fec1cf",
+      "fetchedAt": "2026-12-04T17:17:21.611879+00:00"
     },
     "rss-4346a676d698d15a2edc": {
       "status": "ready",

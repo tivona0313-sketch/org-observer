@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "rss-7dd96501f27b5a89d487",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "date": "2026-12-04",
+      "categories": [
+        "运营模式",
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Expanding AI access for California’s public servants",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-acbcfa53dacf7db8054f",
+      "title": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
+      "summary": "Meta worked with law enforcement to remove over 1.8 million suspected sextortion accounts from our platforms in the last three months. The post Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration appeared first on Meta Newsroom .",
+      "company": "Meta",
+      "source": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/",
+      "date": "2026-12-04",
+      "categories": [
+        "组织文化"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
+      "sourceId": "meta"
+    },
+    {
       "id": "rss-4346a676d698d15a2edc",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
@@ -3776,35 +3809,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-04T11:11:50.443223+00:00",
-      "lastSuccess": "2026-12-04T11:11:50.590145+00:00",
+      "attemptedAt": "2026-12-04T17:17:13.555230+00:00",
+      "lastSuccess": "2026-12-04T17:17:13.613240+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-04T11:11:50.443695+00:00",
-      "lastSuccess": "2026-12-04T11:11:50.653109+00:00",
+      "attemptedAt": "2026-12-04T17:17:13.555827+00:00",
+      "lastSuccess": "2026-12-04T17:17:13.773542+00:00",
       "count": 10
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-04T11:11:50.444016+00:00",
-      "lastSuccess": "2026-12-04T11:11:50.559041+00:00",
+      "attemptedAt": "2026-12-04T17:17:13.556231+00:00",
+      "lastSuccess": "2026-12-04T17:17:13.669148+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-04T11:11:50.444320+00:00",
-      "lastSuccess": "2026-12-04T11:11:51.609848+00:00",
+      "attemptedAt": "2026-12-04T17:17:13.556696+00:00",
+      "lastSuccess": "2026-12-04T17:17:14.619172+00:00",
       "count": 4
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-04T11:11:51.610681+00:00",
-  "nextRefresh": "2026-12-04T16:17:00+00:00",
+  "lastRefresh": "2026-12-04T17:17:14.620146+00:00",
+  "nextRefresh": "2026-12-04T22:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "1593084d21f8fe6d30b5a3316a3c7c71b4d6374e2d008051e8e49d9cd365c64c"
+  "bilingualRevision": "cd9a58e51fbfe15fb486a177e39c69c8d5b383264f527afc7c51c1d56b76eb9c"
 }

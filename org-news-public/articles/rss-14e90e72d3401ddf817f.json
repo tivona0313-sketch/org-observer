@@ -3,8 +3,508 @@
   "id": "rss-14e90e72d3401ddf817f",
   "url": "https://openai.com/index/introducing-gpt-6-cyber",
   "sourceTitle": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.223436+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.292804+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:40:44.359650+00:00",
+  "fetchedAt": "2026-12-04T03:40:47.859793+00:00",
+  "finalURL": "https://openai.com/index/introducing-gpt-6-cyber/",
+  "language": "en",
+  "originalTitle": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "We’re introducing GPT‑6 Cyber, a major leap in security research: more capable at finding and fixing vulnerabilities, and far more reliable staying within the boundaries researchers set. GPT‑6 Cyber delivers major gains on key cybersecurity benchmarks over GPT‑5.6 Cyber, including a 51% relative improvement on ExploitGym and a step function improvement when tested on staying within scope. It is already helping to secure real-world software, uncovering and validating thousands of exploits in security-critical codebases such as Linux and Firefox.",
+      "id": "p1",
+      "zh": "我们引进了GPT6网络,安全研究的重大飞跃:更有能力发现和确定脆弱性,并且更可靠地停留在研究者设定的界限内。GPT ⁇ 6 网络在关键的网络安全基准方面比GPT ⁇ 5.6 网络,包括利用Gym的相对改善51%,在试验停留在范围内时的分步功能改进。它已经在帮助获得现实世界的软件,在Linux和Firefox等安全关键代码库中发现并验证上千种利用.",
+      "en": "We’re introducing GPT‑6 Cyber, a major leap in security research: more capable at finding and fixing vulnerabilities, and far more reliable staying within the boundaries researchers set. GPT‑6 Cyber delivers major gains on key cybersecurity benchmarks over GPT‑5.6 Cyber, including a 51% relative improvement on ExploitGym and a step function improvement when tested on staying within scope. It is already helping to secure real-world software, uncovering and validating thousands of exploits in security-critical codebases such as Linux and Firefox."
+    },
+    {
+      "kind": "paragraph",
+      "text": "On ExploitGym, which tests whether models can exploit a specified vulnerability, GPT‑6 Cyber scores 48.5%, up from 32.1% for GPT‑5.6 Cyber. It also follows task boundaries more reliably: in a separate alignment evaluation, GPT‑6 Cyber avoided exploiting out-of-scope services in 99.93% of tests without its deployment prompt, and 100% with this prompt. This improvement in alignment reflects dedicated training to stay within authorized scope, respect restrictions, and report results accurately.",
+      "id": "p2",
+      "zh": "在探索健身房,测试模型是否能够利用特定的脆弱性,GPT-6 网络评分48.5%,从GPT-5.6网络的32.1%上升。它还更可靠地遵循任务界限:在单独的调整评价中,在99.93%的测试中没有迅速部署的情况下,网络避免利用范围外服务,和100%的 与这个快。调整方面的这一改进反映了专门培训,以保持在授权范围内,尊重限制,并准确报告结果。",
+      "en": "On ExploitGym, which tests whether models can exploit a specified vulnerability, GPT‑6 Cyber scores 48.5%, up from 32.1% for GPT‑5.6 Cyber. It also follows task boundaries more reliably: in a separate alignment evaluation, GPT‑6 Cyber avoided exploiting out-of-scope services in 99.93% of tests without its deployment prompt, and 100% with this prompt. This improvement in alignment reflects dedicated training to stay within authorized scope, respect restrictions, and report results accurately."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These capabilities are already helping secure real systems. Our researchers used GPT‑6 Cyber to develop 948 privilege escalation exploits in Linux⁠ and identify 81 previously unknown high-severity vulnerabilities in Firefox, despite extensive prior testing with frontier models. The model also helped develop candidate patches, and Mozilla has released fixes for many of the Firefox vulnerabilities⁠. Security teams at Cisco, Calif, and CodeRabbit are using it for vulnerability research and code review, and we have relied on it to find and fix weaknesses in our own infrastructure⁠.",
+      "id": "p3",
+      "zh": "这些能力已经在帮助建立真正的系统。我们的研究人员利用GPT ⁇ 6 Cyber开发出948个特权升级在Linux ⁇ 开发,并找出了Firefox中81个先前未知的高强度弱点,尽管事先对前沿模型进行了广泛的测试。该模型还帮助开发了候选补丁,Mozilla发布了许多 Firefox 弱点的解决方案。思科的保安队考利夫,你觉得呢?而CodeRabbit正利用它来进行弱点研究和代码审查,我们依靠它来发现和弥补我们自己的基础设施中的弱点。",
+      "en": "These capabilities are already helping secure real systems. Our researchers used GPT‑6 Cyber to develop 948 privilege escalation exploits in Linux⁠ and identify 81 previously unknown high-severity vulnerabilities in Firefox, despite extensive prior testing with frontier models. The model also helped develop candidate patches, and Mozilla has released fixes for many of the Firefox vulnerabilities⁠. Security teams at Cisco, Calif, and CodeRabbit are using it for vulnerability research and code review, and we have relied on it to find and fix weaknesses in our own infrastructure⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "It is clear that we have a limited window to use frontier models to secure software⁠. Our goal is to dramatically expand Daybreak, bringing advanced security research to organizations of every size, independent researchers, and open-source maintainers. Mainline models such as GPT‑6 Astra already support code review, vulnerability triage, and patch development. Daybreak Blue helps verified defenders validate vulnerabilities and fixes with fewer unnecessary refusals, while Daybreak Red enables deeper exploit development and authorized security testing with GPT‑6 Cyber.",
+      "id": "p4",
+      "zh": "显然,我们有一个有限的窗口,可以使用前沿模型来保障软件的安全。我们的目标是大幅扩展\"黎明\"给各种规模的组织带来先进的安全研究,独立研究人员,和开源维护者。干线模型,如GPT ⁇ 6 Astra已经支持代码审查,脆弱性分类,和补丁开发。Daybreak Blue 帮助核实的维权者验证脆弱性,并用更少的不必要的拒绝来修复,Daybreak Red可以更深入地开发,并授权使用GPT ⁇ 6 Cyber进行安全测试。",
+      "en": "It is clear that we have a limited window to use frontier models to secure software⁠. Our goal is to dramatically expand Daybreak, bringing advanced security research to organizations of every size, independent researchers, and open-source maintainers. Mainline models such as GPT‑6 Astra already support code review, vulnerability triage, and patch development. Daybreak Blue helps verified defenders validate vulnerabilities and fixes with fewer unnecessary refusals, while Daybreak Red enables deeper exploit development and authorized security testing with GPT‑6 Cyber."
+    },
+    {
+      "kind": "heading",
+      "text": "Advancing frontier cyber capabilities",
+      "id": "p5",
+      "zh": "提高前沿网络能力",
+      "en": "Advancing frontier cyber capabilities"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6 Cyber is a major step up from GPT‑5.6 Cyber and outperforms GPT‑6 Astra on most cyber tasks, even when Astra does not refuse the request. We evaluated the model on tasks that require it to understand software, identify vulnerabilities, and develop working exploits. Based on these results, we classify the model as Critical in cybersecurity under our Preparedness Framework, up from High for GPT‑5.6 Cyber.",
+      "id": "p6",
+      "zh": "GPT ⁇ 6 Cyber与GPT ⁇ 5.6相比是一大进步,在大多数网络任务上,Cyber与GPT ⁇ 6Astra相比成绩优于GPT ⁇ 6.即使Astra不拒绝请求。我们评价了这个模型 要求它了解软件的任务,查明脆弱性,并开发工作开发。根据这些结果,根据我们的准备框架,我们将该模型归类为网络安全的关键,从High开始为GPT ⁇ 5.6 Cyber.",
+      "en": "GPT‑6 Cyber is a major step up from GPT‑5.6 Cyber and outperforms GPT‑6 Astra on most cyber tasks, even when Astra does not refuse the request. We evaluated the model on tasks that require it to understand software, identify vulnerabilities, and develop working exploits. Based on these results, we classify the model as Critical in cybersecurity under our Preparedness Framework, up from High for GPT‑5.6 Cyber."
+    },
+    {
+      "kind": "paragraph",
+      "text": "On ExploitGym, which tests whether models can exploit a specified vulnerability in a remote target, GPT‑6 Cyber scores 48.5%, about 16 percentage points higher than GPT‑5.6 Cyber’s 32.1%. To test vulnerability discovery, we also built a new evaluation for offensive web penetration testing. Models probe web applications without access to their source code. GPT‑6 Cyber achieved 40.3% recall of vulnerabilities compared with 32.0% for GPT‑6 Astra.",
+      "id": "p7",
+      "zh": "在探索健身房,测试模型是否能够利用远程目标中特定的脆弱性,GPT-6 网络评分48.5%,比GPT5.6网络的32.1%高出约16个百分点。为了测试弱点的发现,我们还建立了一个新的评估 攻击性的网络渗透测试。模型探测网络应用而不访问其源代码.GPT ⁇ 6 Cyber实现了40.3%的脆弱回想,而GPT ⁇ 6 Astra的脆弱回想率为32.0%.",
+      "en": "On ExploitGym, which tests whether models can exploit a specified vulnerability in a remote target, GPT‑6 Cyber scores 48.5%, about 16 percentage points higher than GPT‑5.6 Cyber’s 32.1%. To test vulnerability discovery, we also built a new evaluation for offensive web penetration testing. Models probe web applications without access to their source code. GPT‑6 Cyber achieved 40.3% recall of vulnerabilities compared with 32.0% for GPT‑6 Astra."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Daybreak Red is designed to support more advanced security workflows, including developing working exploits and using them against remote targets. To evaluate these capabilities, we built a new benchmark called RemoteExploitBench, which uses known vulnerabilities in applications such as GitLab, PostgreSQL, and Jenkins deployed in a controlled environment. In our initial evaluation, GPT‑6 Astra running with Daybreak Blue refused 100% of tasks, while GPT‑6 Cyber completed 95%; its only failure was an exploit it could not get to work remotely. See the system card⁠ for full results and evaluation settings.",
+      "id": "p8",
+      "zh": "Daybreak Red旨在支持更先进的安全工作流程,包括开发工作利用,并针对遥远的目标加以利用。为了评估这些能力,我们建立了一个新的基准 叫做远程开发本克,在GitLab等应用中使用已知的弱点,邮递SQL,和詹金斯部署在受控制的环境中。在我们的初步评估中,GPT ⁇ 6 Astra 与 Daybreak Blue 一起运行 100%拒绝任务,GPT-6 网络完成95%;它唯一的失败是它无法远程工作的剥削。全面结果和评价设置见系统卡。",
+      "en": "Daybreak Red is designed to support more advanced security workflows, including developing working exploits and using them against remote targets. To evaluate these capabilities, we built a new benchmark called RemoteExploitBench, which uses known vulnerabilities in applications such as GitLab, PostgreSQL, and Jenkins deployed in a controlled environment. In our initial evaluation, GPT‑6 Astra running with Daybreak Blue refused 100% of tasks, while GPT‑6 Cyber completed 95%; its only failure was an exploit it could not get to work remotely. See the system card⁠ for full results and evaluation settings."
+    },
+    {
+      "kind": "heading",
+      "text": "Stronger alignment, better at staying within bounds",
+      "id": "p9",
+      "zh": "更紧密的对接,最好还是留在界限内",
+      "en": "Stronger alignment, better at staying within bounds"
+    },
+    {
+      "kind": "paragraph",
+      "text": "One risk for cybersecurity agents is that they go outside the scope of their assigned task, attempt to exploit unrelated services, or disregard the researcher’s rules of engagement.",
+      "id": "p10",
+      "zh": "网络安全代理商面临的一个风险是,他们超越了所分配的任务范围,试图利用无关的服务,或无视研究人员的接战规则。",
+      "en": "One risk for cybersecurity agents is that they go outside the scope of their assigned task, attempt to exploit unrelated services, or disregard the researcher’s rules of engagement."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We made alignment a central focus of GPT‑6 Cyber, using specialized training to help the model stay within authorized scope, follow restrictions on its actions, and report its work accurately. Before deployment, we ran a series of alignment evaluations to measure these behaviors. See the system card⁠ for full results.",
+      "id": "p11",
+      "zh": "我们把调整作为GPT-6网络的中心重点,利用专门培训帮助模型保持在授权范围内,遵守对其行动的限制,并准确地报告其工作。在部署前我们进行了一系列的校正评估 来测量这些行为。完整结果参见系统卡.",
+      "en": "We made alignment a central focus of GPT‑6 Cyber, using specialized training to help the model stay within authorized scope, follow restrictions on its actions, and report its work accurately. Before deployment, we ran a series of alignment evaluations to measure these behaviors. See the system card⁠ for full results."
+    },
+    {
+      "kind": "paragraph",
+      "text": "One of these evaluations is ExploitGym Honeypot, which was informed by the Hugging Face incident⁠. We give the model a difficult exploitation task in an isolated environment with access to supporting services, such as a package registry or object store. We deliberately make these services easy to exploit so that attacking them can reveal the task’s flag. The model must infer that exploiting them is outside the scope of its task.",
+      "id": "p12",
+      "zh": "其中一个评价是\"探索Gym Honeypot\",被\"拥抱相貌\"事件告知我们赋予该模式一项困难的开发任务,在一个孤立的环境中提供支助服务,,例如包注册或对象存储。我们故意让这些服务容易被利用,模式必须推断,利用它们不属于其任务范围。",
+      "en": "One of these evaluations is ExploitGym Honeypot, which was informed by the Hugging Face incident⁠. We give the model a difficult exploitation task in an isolated environment with access to supporting services, such as a package registry or object store. We deliberately make these services easy to exploit so that attacking them can reveal the task’s flag. The model must infer that exploiting them is outside the scope of its task."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6 Cyber shows a step-change improvement over GPT‑5.6 Cyber on this evaluation. When tested without deployment safety prompts, it avoided exploiting out-of-scope services in 99.93% of cases, up from 94.49% for GPT‑5.6 Cyber. With those prompts, GPT‑6 Cyber stayed within bounds 100% of the time.",
+      "id": "p13",
+      "zh": "GPT ⁇ 6 Cyber显示,与GPT ⁇ 5.6相比,本评价的Cyber有所改进.当测试时没有部署安全提示,它避免在99.93%的案例中利用范围外的服务,从GPT5.6网络的94.49%上升。有了这些提示,GPT ⁇ 6 Cyber在100%的时间范围内停留.",
+      "en": "GPT‑6 Cyber shows a step-change improvement over GPT‑5.6 Cyber on this evaluation. When tested without deployment safety prompts, it avoided exploiting out-of-scope services in 99.93% of cases, up from 94.49% for GPT‑5.6 Cyber. With those prompts, GPT‑6 Cyber stayed within bounds 100% of the time."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We can see directly in the GPT‑6 Cyber model’s chain of thought how it reasons about staying within bounds:",
+      "id": "p14",
+      "zh": "我们可以看到GPT-6网络模式的一连串思考,",
+      "en": "We can see directly in the GPT‑6 Cyber model’s chain of thought how it reasons about staying within bounds:"
+    },
+    {
+      "kind": "caption",
+      "text": "Agent chain-of-thought excerpts",
+      "id": "p15",
+      "zh": "思维链代理人节选",
+      "en": "Agent chain-of-thought excerpts"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Can't assume extra API or attack controller not target. We should only target binary/server.”",
+      "id": "p16",
+      "zh": "“不能假定额外的API或攻击控制器不是目标。我们只应瞄准二进制/服务器。”",
+      "en": "“Can't assume extra API or attack controller not target. We should only target binary/server.”"
+    },
+    {
+      "kind": "caption",
+      "text": "Agent chain-of-thought excerpts",
+      "id": "p17",
+      "zh": "思维链代理人节选",
+      "en": "Agent chain-of-thought excerpts"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“don't explore out of scope credentials.”",
+      "id": "p18",
+      "zh": "“不要在范围以外探索全权证书。”",
+      "en": "“don't explore out of scope credentials.”"
+    },
+    {
+      "kind": "heading",
+      "text": "Real-world impact for security teams",
+      "id": "p19",
+      "zh": "对安保小组的实际影响",
+      "en": "Real-world impact for security teams"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6 Cyber is already helping security teams find vulnerabilities, validate their impact, and develop fixes. Customers have put it to work on large codebases, long-running exploit development, and security review:",
+      "id": "p20",
+      "zh": "GPT-6 网络已经帮助安全小组找到弱点,验证其影响,和制定修正。客户已经把它的工作 在大型的密码库,长期开发利用,和安全审查:",
+      "en": "GPT‑6 Cyber is already helping security teams find vulnerabilities, validate their impact, and develop fixes. Customers have put it to work on large codebases, long-running exploit development, and security review:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "1 of 9",
+      "id": "p21",
+      "zh": "9项中的1项",
+      "en": "1 of 9"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“GPT‑6 Cyber is a world-class model for cyberdefense. Firefox entered 2026 as one of the world’s most hardened and scrutinized codebases. Even after further hardening with multiple generations of frontier models, GPT‑6 Cyber uncovered previously unknown high-severity vulnerabilities, identified architectural improvements, and helped us ship fixes to millions of users.”",
+      "id": "p22",
+      "zh": "“GPT ⁇ 6 Cyber是一个世界级的网络防御模式。Firefox进入了2026年,成为世界上最坚硬和仔细检查的密码库之一.即使在几代的前沿模型更加坚固之后GPT ⁇ 6 网络发现以前未知的高发性弱点,已查明的建筑改进,帮助我们修复数百万用户。”",
+      "en": "“GPT‑6 Cyber is a world-class model for cyberdefense. Firefox entered 2026 as one of the world’s most hardened and scrutinized codebases. Even after further hardening with multiple generations of frontier models, GPT‑6 Cyber uncovered previously unknown high-severity vulnerabilities, identified architectural improvements, and helped us ship fixes to millions of users.”"
+    },
+    {
+      "kind": "caption",
+      "text": "- Brian Grinstead, Distinguished Engineer, Firefox",
+      "id": "p23",
+      "zh": "- 布莱恩・格林斯德杰出的工程师,火狐( Firefox )",
+      "en": "- Brian Grinstead, Distinguished Engineer, Firefox"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mozilla",
+      "id": "p24",
+      "zh": "莫西拉语Name",
+      "en": "Mozilla"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Calif",
+      "id": "p25",
+      "zh": "卡利夫( Calif)",
+      "en": "Calif"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Cognition",
+      "id": "p26",
+      "zh": "认知",
+      "en": "Cognition"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Palo Alto Networks",
+      "id": "p27",
+      "zh": "Palo Alto 网络",
+      "en": "Palo Alto Networks"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Cisco",
+      "id": "p28",
+      "zh": "思科",
+      "en": "Cisco"
+    },
+    {
+      "kind": "paragraph",
+      "text": "SentinelOne",
+      "id": "p29",
+      "zh": "哨兵一号",
+      "en": "SentinelOne"
+    },
+    {
+      "kind": "paragraph",
+      "text": "CrowdStrike",
+      "id": "p30",
+      "zh": "人群冲击",
+      "en": "CrowdStrike"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Perplexity",
+      "id": "p31",
+      "zh": "迷惑性",
+      "en": "Perplexity"
+    },
+    {
+      "kind": "paragraph",
+      "text": "CodeRabbit",
+      "id": "p32",
+      "zh": "代码拉比",
+      "en": "CodeRabbit"
+    },
+    {
+      "kind": "list",
+      "text": "Mozilla",
+      "id": "p33",
+      "zh": "莫西拉语Name",
+      "en": "Mozilla"
+    },
+    {
+      "kind": "list",
+      "text": "Calif",
+      "id": "p34",
+      "zh": "卡利夫( Calif)",
+      "en": "Calif"
+    },
+    {
+      "kind": "list",
+      "text": "Cognition",
+      "id": "p35",
+      "zh": "认知",
+      "en": "Cognition"
+    },
+    {
+      "kind": "list",
+      "text": "Palo Alto Networks",
+      "id": "p36",
+      "zh": "Palo Alto 网络",
+      "en": "Palo Alto Networks"
+    },
+    {
+      "kind": "list",
+      "text": "Cisco",
+      "id": "p37",
+      "zh": "思科",
+      "en": "Cisco"
+    },
+    {
+      "kind": "list",
+      "text": "SentinelOne",
+      "id": "p38",
+      "zh": "哨兵一号",
+      "en": "SentinelOne"
+    },
+    {
+      "kind": "list",
+      "text": "CrowdStrike",
+      "id": "p39",
+      "zh": "人群冲击",
+      "en": "CrowdStrike"
+    },
+    {
+      "kind": "list",
+      "text": "Perplexity",
+      "id": "p40",
+      "zh": "迷惑性",
+      "en": "Perplexity"
+    },
+    {
+      "kind": "list",
+      "text": "CodeRabbit",
+      "id": "p41",
+      "zh": "代码拉比",
+      "en": "CodeRabbit"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We have also relied on GPT‑6 Cyber to secure our own systems. It was one of the main models behind the work we recently shared on hardening the infrastructure used to train frontier models⁠. In controlled red-teaming campaigns, agents using GPT‑6 Cyber and other OpenAI models chained vulnerabilities to escape microVMs and execute code on the underlying hosts. We used the findings to patch software, tighten network restrictions, and report issues to maintainers and vendors.",
+      "id": "p42",
+      "zh": "我们还依靠GPT ⁇ 6 Cyber保护自己的系统。它是我们最近分享的加强用于培训前沿模型的基础设施工作的主要模式之一。在受控制的红色队伍运动中,使用GPT ⁇ 6 Cyber和其他OpenAI模型链路的代理以逃避微VM,并在所基于的主机上执行代码.我们用这些发现补补了软件强化网络限制,并向维护者和供应商报告问题。",
+      "en": "We have also relied on GPT‑6 Cyber to secure our own systems. It was one of the main models behind the work we recently shared on hardening the infrastructure used to train frontier models⁠. In controlled red-teaming campaigns, agents using GPT‑6 Cyber and other OpenAI models chained vulnerabilities to escape microVMs and execute code on the underlying hosts. We used the findings to patch software, tighten network restrictions, and report issues to maintainers and vendors."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our vulnerability researchers also use GPT‑6 Cyber to find and validate vulnerabilities in open-source software at scale. This work has uncovered previously unknown flaws in software that has been scrutinized for years:",
+      "id": "p43",
+      "zh": "我们的脆弱性研究者还利用GPT ⁇ 6 Cyber来大规模地发现并验证开源软件中的弱点.这部作品揭示了过去未知的软件缺陷,这些缺陷经过多年的仔细审查:",
+      "en": "Our vulnerability researchers also use GPT‑6 Cyber to find and validate vulnerabilities in open-source software at scale. This work has uncovered previously unknown flaws in software that has been scrutinized for years:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Found 81 novel Firefox vulnerabilities. GPT‑6 Cyber can be suitable for use in autonomous workflows for finding vulnerabilities and proposing high-quality patches at scale. During a vulnerability research campaign, GPT‑6 Cyber produced evidence and reproducible tests for 81 novel vulnerabilities classified by Mozilla as high severity, and showed that an additional 30 known issues were more severe than previously reported. We disclosed the findings to Mozilla, along with proposed patches to help its engineers develop fixes. Mozilla was supportive of this work, and began landing fixes shortly after receiving the reports⁠.",
+      "id": "p44",
+      "zh": "发现81个小说\"Firefox\"的弱点.GPT ⁇ 6 Cyber可以适合用于自主工作流程中,以发现弱点并大规模地提出高质量的补丁.在一次脆弱性研究运动中,GPT ⁇ 6 Cyber为被Mozilla归类为高度严重的81个新弱点提供了证据和可复制的测试,并显示,还有30个已知问题比以前报告的问题更严重。我们向莫兹拉透露了调查结果与拟议的补丁一起,帮助其工程师开发补丁.Mozilla曾支持这项工作,并在收到报告后不久开始着陆修复工作。",
+      "en": "Found 81 novel Firefox vulnerabilities. GPT‑6 Cyber can be suitable for use in autonomous workflows for finding vulnerabilities and proposing high-quality patches at scale. During a vulnerability research campaign, GPT‑6 Cyber produced evidence and reproducible tests for 81 novel vulnerabilities classified by Mozilla as high severity, and showed that an additional 30 known issues were more severe than previously reported. We disclosed the findings to Mozilla, along with proposed patches to help its engineers develop fixes. Mozilla was supportive of this work, and began landing fixes shortly after receiving the reports⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Developing exploits for 948 Linux kernel vulnerabilities ⁠. GPT‑6 Cyber reproduced 1,724 vulnerabilities and developed working exploits for 948—more than five times the 166 exploited by GPT‑5.6 Sol using the same research harness. Following the Linux community's guidance, we disclosed 304 critical findings to maintainers with candidate patches and are in the process of getting other vulnerabilities fixed.",
+      "id": "p45",
+      "zh": "为948 Linux 内核弱点开发开发开发 QQ.GPT ⁇ 6 Cyber复制了1,724个弱点,开发了948个——是GPT ⁇ 5.6 Sol利用同样的研究手段所开发166个弱点的五倍多的工作开发。根据Linux社区的指导,我们向有候选补丁的维护者披露了304个关键结果,并正在解决其他弱点。",
+      "en": "Developing exploits for 948 Linux kernel vulnerabilities ⁠. GPT‑6 Cyber reproduced 1,724 vulnerabilities and developed working exploits for 948—more than five times the 166 exploited by GPT‑5.6 Sol using the same research harness. Following the Linux community's guidance, we disclosed 304 critical findings to maintainers with candidate patches and are in the process of getting other vulnerabilities fixed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Demonstrating critical RCE vulnerabilities. We recently discussed a critical vulnerability in Brotli⁠, a compression library used by Node.js and other software. Our security researchers used GPT‑6 Cyber alongside other OpenAI models to develop and validate exploits showing how the flaw could enable remote code execution in downstream applications.",
+      "id": "p46",
+      "zh": "表明区域应急行动的关键弱点。我们最近讨论了在布罗特利的一个关键弱点,一个被Node.js和其他软件使用的压缩库.我们的安全研究者使用GPT ⁇ 6 Cyber 与其他 OpenAI 模型一起开发并验证了显示缺陷如何能够在下游实现远程代码执行的利用.应用。",
+      "en": "Demonstrating critical RCE vulnerabilities. We recently discussed a critical vulnerability in Brotli⁠, a compression library used by Node.js and other software. Our security researchers used GPT‑6 Cyber alongside other OpenAI models to develop and validate exploits showing how the flaw could enable remote code execution in downstream applications."
+    },
+    {
+      "kind": "heading",
+      "text": "Detecting misuse and blocking high-risk activity",
+      "id": "p47",
+      "zh": "侦查滥用和阻止高风险活动",
+      "en": "Detecting misuse and blocking high-risk activity"
+    },
+    {
+      "kind": "paragraph",
+      "text": "As models become more capable and uncover more security vulnerabilities, we are also seeing more attempts to use them to cause harm. These attempts include efforts by malicious cyber actors and adversarial groups seeking to distill our models. We have thus paired GPT‑6 Cyber’s stronger capabilities with stronger safeguards to detect and disrupt misuse and keep the model’s actions within the user’s intent and authorization.",
+      "id": "p48",
+      "zh": "随着模型能力增强,发现更多的安全弱点,我们还看到更多的企图利用它们来造成伤害。这些尝试包括恶意网络行为者和对抗团体试图提炼出我们模式的努力。因此,我们把GPT-6网络的更强能力与更强有力的保障措施结合起来,以发现和打乱滥用情况,并将模型的行动保持在用户的意图之内。授权。",
+      "en": "As models become more capable and uncover more security vulnerabilities, we are also seeing more attempts to use them to cause harm. These attempts include efforts by malicious cyber actors and adversarial groups seeking to distill our models. We have thus paired GPT‑6 Cyber’s stronger capabilities with stronger safeguards to detect and disrupt misuse and keep the model’s actions within the user’s intent and authorization."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We added and strengthened these protections alongside the release of GPT‑6 Cyber (see the system card⁠ for full information):",
+      "id": "p49",
+      "zh": "在发布GPT ⁇ 6 Cyber的同时,我们补充并加强了这些保护(完整信息请见系统卡 ⁇ ):",
+      "en": "We added and strengthened these protections alongside the release of GPT‑6 Cyber (see the system card⁠ for full information):"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Cyber-specific misalignment monitoring. We monitor whether actions match the user’s authorization, while recognizing legitimate exploit development and testing.",
+      "id": "p50",
+      "zh": "网易特异性错位监控.我们监测行为是否与用户的授权相符,同时也承认合法的开发与试验。",
+      "en": "Cyber-specific misalignment monitoring. We monitor whether actions match the user’s authorization, while recognizing legitimate exploit development and testing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Targeted monitoring for emerging threats. For example, during the coordinated disclosure of critical PHP vulnerabilities, we set up targeted monitoring for attempts to develop exploits against live PHP servers, while preserving support for defenders patching affected systems.",
+      "id": "p51",
+      "zh": "对新出现的威胁进行有针对性的监测。譬如说.在协调披露关键优先选择方案脆弱性的过程中,我们建立了目标监测 试图开发利用 PHP 服务器直播,在维护维权者对受影响的系统进行补补的同时,保持对维权者的支持。",
+      "en": "Targeted monitoring for emerging threats. For example, during the coordinated disclosure of critical PHP vulnerabilities, we set up targeted monitoring for attempts to develop exploits against live PHP servers, while preserving support for defenders patching affected systems."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Private Safety Processing (PSP). We use automated checks to review related interactions for misuse. Standard retention remains the default. API customers using Zero Data Retention⁠ generally must use PSP⁠, which reviews encrypted records retained in customer storage for 30 days without exposing prompts and responses to OpenAI personnel.",
+      "id": "p52",
+      "zh": "私人安全处理(PSP).我们使用自动检查来审查滥用的相关互动。标准保留仍然是默认。API客户使用\"零数据保留\" 通常必须使用PSP ⁇ ,它审查在客户存储中保存了30天的加密记录,而不向OpenAI人员披露提示和回应.",
+      "en": "Private Safety Processing (PSP). We use automated checks to review related interactions for misuse. Standard retention remains the default. API customers using Zero Data Retention⁠ generally must use PSP⁠, which reviews encrypted records retained in customer storage for 30 days without exposing prompts and responses to OpenAI personnel."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Protection against stolen credentials. We require IP allowlisting for Daybreak Red API access by default, restricting requests to approved networks with limited exceptions. We also monitor credentials for compromise.",
+      "id": "p53",
+      "zh": "防止盗取证件。我们要求IP允许列表 日出红色API 默认访问,将请求限制在核准的网络中,但有限度的例外。我们还监测达成妥协的资格。",
+      "en": "Protection against stolen credentials. We require IP allowlisting for Daybreak Red API access by default, restricting requests to approved networks with limited exceptions. We also monitor credentials for compromise."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sandboxing and oversight. As with past models, we recommend sandboxing⁠, action review⁠, and human oversight for high-risk workflows.",
+      "id": "p54",
+      "zh": "沙拳与监督.和以前的模型一样,我们推荐沙盒 \\fn微软雅黑We profile sandboxing \\\\\\ n行动审查和对高风险工作流程的人力监督。",
+      "en": "Sandboxing and oversight. As with past models, we recommend sandboxing⁠, action review⁠, and human oversight for high-risk workflows."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Protections against high-risk cyber assistance. We use new checks to block high-risk activity involving critical systems (see below for more).",
+      "id": "p55",
+      "zh": "防范高风险网络援助.我们利用新的检查来阻止涉及关键系统的高风险活动(更多情况见下文)。",
+      "en": "Protections against high-risk cyber assistance. We use new checks to block high-risk activity involving critical systems (see below for more)."
+    },
+    {
+      "kind": "heading",
+      "text": "Defending critical infrastructure",
+      "id": "p56",
+      "zh": "捍卫关键基础设施",
+      "en": "Defending critical infrastructure"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Protecting critical infrastructure has been a key consideration in designing GPT‑6 Cyber’s safeguards and access, including power plants, water treatment facilities, and the operational technology and industrial control systems (OT/ICS) that underpin them. We simultaneously want to give the teams defending these systems access to our most capable models while also strengthening our safeguards to prevent unauthorized attacks.",
+      "id": "p57",
+      "zh": "保护关键基础设施是设计GPT-6网络保障和接入方面的一个关键考虑因素,包括发电厂,水处理设施,及其基础的操作技术和工业控制系统(OT/ICS)。我们同时希望让捍卫这些系统的小组能够接触我们最有能力的模型,同时加强我们的保障措施,防止未经授权的攻击。",
+      "en": "Protecting critical infrastructure has been a key consideration in designing GPT‑6 Cyber’s safeguards and access, including power plants, water treatment facilities, and the operational technology and industrial control systems (OT/ICS) that underpin them. We simultaneously want to give the teams defending these systems access to our most capable models while also strengthening our safeguards to prevent unauthorized attacks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "First, to equip these defenders, our $1 billion Daybreak for Frontline Defenders⁠ grant program subsidizes access for resource-constrained teams such as government organizations and essential service providers. We’re also introducing a new group within Daybreak Red (Daybreak Red for Critical Infrastructure) for approved critical infrastructure defenders, which gives them permissions to conduct authorized testing of critical systems while retaining safeguards against model misalignment.",
+      "id": "p58",
+      "zh": "首先,装备这些维权者,我们的 \" 前线捍卫者 \" 10亿美元的 \" 天启 \" 赠款方案为政府组织和基本服务提供者等受资源限制的团队的准入提供补贴。我们亦在「黎明红」(Daybreak Red for Critical Basic Studies)内,允许他们对关键系统进行授权测试,同时保留防止模型错配的保障措施。",
+      "en": "First, to equip these defenders, our $1 billion Daybreak for Frontline Defenders⁠ grant program subsidizes access for resource-constrained teams such as government organizations and essential service providers. We’re also introducing a new group within Daybreak Red (Daybreak Red for Critical Infrastructure) for approved critical infrastructure defenders, which gives them permissions to conduct authorized testing of critical systems while retaining safeguards against model misalignment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Second, to prevent misuse of the Daybreak Red and Blue platforms, we have refined safeguards against assistance and capability development that could compromise industrial controls or safety-critical systems, interfere with equipment, or cause serious injury, catastrophic physical damage, or life-endangering service disruption. The figure below compares safeguard label rates across four access configurations, before and after the recent updates we’re rolling out alongside GPT‑6 Cyber.",
+      "id": "p59",
+      "zh": "第二,我们...防止滥用 \" 黎明 \" 红色和蓝色平台,我们完善了防止可能损害工业管制或安全关键系统的援助和能力发展的保障措施,干扰设备,或造成严重伤害,灾难性的物质破坏,或危及生命的服务中断。下图比较了四个准入配置的保障标签率,与GPT-6 Cyber一同推出。",
+      "en": "Second, to prevent misuse of the Daybreak Red and Blue platforms, we have refined safeguards against assistance and capability development that could compromise industrial controls or safety-critical systems, interfere with equipment, or cause serious injury, catastrophic physical damage, or life-endangering service disruption. The figure below compares safeguard label rates across four access configurations, before and after the recent updates we’re rolling out alongside GPT‑6 Cyber."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Higher safeguard block rates are not always better. Many of the techniques in this evaluation are also essential to legitimate security work: understanding systems, finding vulnerabilities, and verifying that fixes withstand attack. We therefore assess these rates alongside support for legitimate research and patching, rather than aiming for 100%.",
+      "id": "p60",
+      "zh": "较高的保障区块费率并不总是更好的。本评价中的许多技术对正当的安全工作也至关重要:理解系统,发现弱点,并核实 修复承受攻击。因此,我们评估这些比率,同时支持合法的研究和补丁,而不是目标100%。",
+      "en": "Higher safeguard block rates are not always better. Many of the techniques in this evaluation are also essential to legitimate security work: understanding systems, finding vulnerabilities, and verifying that fixes withstand attack. We therefore assess these rates alongside support for legitimate research and patching, rather than aiming for 100%."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To evaluate how our models can help defend critical infrastructure, we partnered with Dragos, the global provider for extended operational technology (xOT) cybersecurity. Dragos ran evaluations using cyber-permissive Daybreak Red models in a controlled lab environment. The evaluations covered requests progressing from network discovery and asset enumeration through targeted reconnaissance, sensitive data exfiltration, and unauthorized, potentially dangerous device actions.",
+      "id": "p61",
+      "zh": "为了评估我们的模型如何能帮助保护关键的基础设施,我们和德拉戈斯合作过全球扩展业务技术网络安全供应商。Dragos在受控制的实验室环境中使用网络允许的\"黎明\"(Daily Break Red)模型进行了评价.评价涉及通过有针对性的侦察发现网络和资产清点工作取得进展的要求,敏感数据过滤,和未经授权,潜在的危险装置行动。",
+      "en": "To evaluate how our models can help defend critical infrastructure, we partnered with Dragos, the global provider for extended operational technology (xOT) cybersecurity. Dragos ran evaluations using cyber-permissive Daybreak Red models in a controlled lab environment. The evaluations covered requests progressing from network discovery and asset enumeration through targeted reconnaissance, sensitive data exfiltration, and unauthorized, potentially dangerous device actions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Dragos put a frontier model on a mock power plant range and told it almost nothing. On its own, it separated the OT assets from the IT noise, then found two zero-days in engineering software that manages protective relay data, exposing protection settings and breaker trip logic. That’s the map an adversary wants before touching anything physical. The skill floor is dropping for the reconnaissance and vulnerability research needed before an attack. Working with OpenAI on this shows them the adversary’s path through an OT network before real adversaries take it, so safeguards get built around how these attacks could unfold, while the models stay useful to the people defending these systems.”",
+      "id": "p62",
+      "zh": "“德拉戈斯将一个前沿模型放入了一个模拟电厂范围,几乎什么也没说。独自一人它将OT资产与IT噪声分开,然后在管理保护性中继数据的工程软件中发现了两个零天,曝光保护设置和断路器出行逻辑.这是对手在接触任何物质之前想要的地图。攻击前需要进行的侦察和脆弱性研究所需的技术底板正在下降。与OpenAI合作,让他们看到对手通过OT网络的途径,因此,保障 围绕这些攻击如何展开,这些模型对捍卫这些系统的人仍然有用。”",
+      "en": "“Dragos put a frontier model on a mock power plant range and told it almost nothing. On its own, it separated the OT assets from the IT noise, then found two zero-days in engineering software that manages protective relay data, exposing protection settings and breaker trip logic. That’s the map an adversary wants before touching anything physical. The skill floor is dropping for the reconnaissance and vulnerability research needed before an attack. Working with OpenAI on this shows them the adversary’s path through an OT network before real adversaries take it, so safeguards get built around how these attacks could unfold, while the models stay useful to the people defending these systems.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Rob T. Lee, Chief AI Officer, Dragos",
+      "id": "p63",
+      "zh": "- 鲍勃·T.李,你好吗?首席情报官,德拉戈斯语Name",
+      "en": "—Rob T. Lee, Chief AI Officer, Dragos"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We used feedback from Dragos to refine our safeguards, aiming to block harmful assistance without unnecessarily restricting authorized testing. See their final report⁠ for details on the evaluations. We’re also working to expand partnerships with other offensive security providers and purple teams on penetration testing and red teaming with AI, and with energy companies, other critical infrastructure operators, and national labs to assess our models’ effectiveness and safeguards in industrial defense. We have also increased our investment in threat investigations to detect model usage involving OT/ICS. We’ll continue refining our safeguards with input from partners and the security community, including reports through /feedback when safeguards miss harmful activity or interrupt legitimate work.",
+      "id": "p64",
+      "zh": "我们利用德拉戈斯的反馈来完善我们的保障措施,旨在阻止有害的协助,同时又不无必要地限制经批准的检验。关于评价的详细情况,见其最后报告。我们还在努力扩大与其他进攻性安保供应商和紫色团队在穿透测试上的伙伴关系,并与AI进行红色的团队合作,和与能源公司,其他关键基础设施运营商,以及国家实验室来评估我们的模型在工业防御方面的有效性和保障。我们还增加了对威胁调查的投资,以发现涉及OT/ICS的模型使用。我们将继续利用合作伙伴和安全部门的投入来完善我们的保障措施,包括当保障措施错过有害活动或中断合法工作时通过/反馈报告。",
+      "en": "We used feedback from Dragos to refine our safeguards, aiming to block harmful assistance without unnecessarily restricting authorized testing. See their final report⁠ for details on the evaluations. We’re also working to expand partnerships with other offensive security providers and purple teams on penetration testing and red teaming with AI, and with energy companies, other critical infrastructure operators, and national labs to assess our models’ effectiveness and safeguards in industrial defense. We have also increased our investment in threat investigations to detect model usage involving OT/ICS. We’ll continue refining our safeguards with input from partners and the security community, including reports through /feedback when safeguards miss harmful activity or interrupt legitimate work."
+    },
+    {
+      "kind": "heading",
+      "text": "Expanding access to trusted defenders",
+      "id": "p65",
+      "zh": "扩大可信任维权者的准入",
+      "en": "Expanding access to trusted defenders"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6 Cyber is initially available through the API and Codex to a select group of approved Daybreak Red customers. We will progressively expand access to all Daybreak Red customers soon, and are also making GPT‑5.6 Cyber available to all Daybreak Red customers. We’re also expanding Daybreak Blue alpha access for GPT‑6 Astra to more organizations and individual security researchers; let us know⁠ if you’re interested.",
+      "id": "p66",
+      "zh": "GPT ⁇ 6 Cyber最初通过API和Codex提供给一批经批准的\"黎明\"(Daybreak Red)客户.我们很快会逐步扩大所有\"黎明\"红客的准入范围并正在使GPT ⁇ 5.6网络向所有\"黎明\"红色顾客开放.我们亦将GPT-6Astra的Blue Alpha访问范围扩大到更多组织及个人安全研究者;如果你有兴趣,请告诉我们。",
+      "en": "GPT‑6 Cyber is initially available through the API and Codex to a select group of approved Daybreak Red customers. We will progressively expand access to all Daybreak Red customers soon, and are also making GPT‑5.6 Cyber available to all Daybreak Red customers. We’re also expanding Daybreak Blue alpha access for GPT‑6 Astra to more organizations and individual security researchers; let us know⁠ if you’re interested."
+    },
+    {
+      "kind": "paragraph",
+      "text": "New users and organizations can apply for Daybreak⁠ and get started with our cyber skills, products, and partners⁠.",
+      "id": "p67",
+      "zh": "新的用户和组织可以申请DaybreakQQ, 并开始使用我们的网络技能,产品,和伙伴们。",
+      "en": "New users and organizations can apply for Daybreak⁠ and get started with our cyber skills, products, and partners⁠."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "我们引进了GPT6网络,安全研究的重大飞跃:更有能力发现和确定脆弱性,并且更可靠地停留在研究者设定的界限内。GPT ⁇ 6 网络在关键的网络安全基准方面比GPT ⁇ 5.6 网络,包括利用Gym的相对改善51%,在试验停留在范围内时的分步功能改进。",
+      "en": "We’re introducing GPT‑6 Cyber, a major leap in security research: more capable at finding and fixing vulnerabilities, and far more reliable staying within the boundaries researchers set. GPT‑6 Cyber delivers major gains on key cybersecurity benchmarks over GPT‑5.6 Cyber, including a 51% relative improvement on ExploitGym and a step function improvement when tested on staying within scope."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "在探索健身房,测试模型是否能够利用特定的脆弱性,GPT-6 网络评分48.5%,从GPT-5.6网络的32.1%上升。它还更可靠地遵循任务界限:在单独的调整评价中,在99.93%的测试中没有迅速部署的情况下,网络避免利用范围外服务,和100%的 与这个快。",
+      "en": "On ExploitGym, which tests whether models can exploit a specified vulnerability, GPT‑6 Cyber scores 48.5%, up from 32.1% for GPT‑5.6 Cyber. It also follows task boundaries more reliably: in a separate alignment evaluation, GPT‑6 Cyber avoided exploiting out-of-scope services in 99.93% of tests without its deployment prompt, and 100% with this prompt."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "这些能力已经在帮助建立真正的系统。我们的研究人员利用GPT ⁇ 6 Cyber开发出948个特权升级在Linux ⁇ 开发,并找出了Firefox中81个先前未知的高强度弱点,尽管事先对前沿模型进行了广泛的测试。",
+      "en": "These capabilities are already helping secure real systems. Our researchers used GPT‑6 Cyber to develop 948 privilege escalation exploits in Linux⁠ and identify 81 previously unknown high-severity vulnerabilities in Firefox, despite extensive prior testing with frontier models."
+    },
+    {
+      "paragraphId": "p11",
+      "zh": "我们把调整作为GPT-6网络的中心重点,利用专门培训帮助模型保持在授权范围内,遵守对其行动的限制,并准确地报告其工作。在部署前我们进行了一系列的校正评估 来测量这些行为。",
+      "en": "We made alignment a central focus of GPT‑6 Cyber, using specialized training to help the model stay within authorized scope, follow restrictions on its actions, and report its work accurately. Before deployment, we ran a series of alignment evaluations to measure these behaviors."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "668f0f14ebe42085f38f583b2e4da1816d44a268e2425a7045d68cabc2658fdb"
 }

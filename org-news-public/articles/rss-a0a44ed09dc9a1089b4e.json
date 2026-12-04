@@ -3,8 +3,88 @@
   "id": "rss-a0a44ed09dc9a1089b4e",
   "url": "https://openai.com/index/partnering-with-hacktron",
   "sourceTitle": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.213650+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.244882+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:40:35.293060+00:00",
+  "fetchedAt": "2026-12-04T03:40:37.631712+00:00",
+  "finalURL": "https://openai.com/index/partnering-with-hacktron/",
+  "language": "en",
+  "originalTitle": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Today we’re announcing a partnership with Hacktron to find vulnerabilities in OpenAI’s systems. Our engineers and Hacktron’s security researchers will choose high-priority areas to test together, with a focus on how our systems interact with third-party services. As part of the partnership, we’re expanding Hacktron’s access to our frontier models through Daybreak Red.",
+      "id": "p1",
+      "zh": "今天我们宣布与Hacktron合作,我们的工程师和哈克特隆的安全研究者 会选择高度优先的地区 一起测试,重点是我们的系统如何与第三方服务互动。作为伙伴关系的一部分,我们正通过\"黎明红\"来扩大Hacktron进入我们的前沿模型的范围。",
+      "en": "Today we’re announcing a partnership with Hacktron to find vulnerabilities in OpenAI’s systems. Our engineers and Hacktron’s security researchers will choose high-priority areas to test together, with a focus on how our systems interact with third-party services. As part of the partnership, we’re expanding Hacktron’s access to our frontier models through Daybreak Red."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As we work to accelerate cyber defense with frontier AI, we’re applying the same urgency to finding and fixing vulnerabilities in our own systems. Earlier this week, we announced that Cathedral’s researchers will work alongside our teams in our next security sprint. We also raised our bug bounty rewards to give independent researchers more reason to pursue vulnerabilities our own testing may have missed.",
+      "id": "p2",
+      "zh": "在我们与前沿AI合作 加速网络防御时我们同样迫切地寻找和解决我们系统中的弱点。这周早些时候,我们宣布大教堂的研究人员 将和我们的团队一起工作 在我们的下一次安全短跑。我们还提高了我们的bug赏金奖励, 给独立研究者更多的理由 追求我们自己的测试可能错过的弱点。",
+      "en": "As we work to accelerate cyber defense with frontier AI, we’re applying the same urgency to finding and fixing vulnerabilities in our own systems. Earlier this week, we announced that Cathedral’s researchers will work alongside our teams in our next security sprint. We also raised our bug bounty rewards to give independent researchers more reason to pursue vulnerabilities our own testing may have missed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We became familiar with Hacktron through our Security Bug Bounty program and were impressed by the impact of the vulnerabilities its researchers have discovered and disclosed to us. The team builds AI agents for code review, penetration testing, and red teaming. Their research ⁠ has uncovered vulnerabilities in how applications, cloud infrastructure, and identity systems interact. Their work shows what’s possible when security engineers build around AI to move faster and take on more ambitious research.",
+      "id": "p3",
+      "zh": "我们熟悉Hacktron 通过我们的安全臭虫邦蒂计划, 并对它的研究人员发现和披露的弱点的影响印象深刻。我们。团队建立AI代理 代码审查,渗透测试,和红色的队伍。他们的研究发现了应用方式的弱点,云基础设施,与身份系统相互作用。他们的工作显示,当安全工程师在AI周围建设起来,以更快的速度前进,并进行更雄心勃勃的研究时,有什么可能呢?",
+      "en": "We became familiar with Hacktron through our Security Bug Bounty program and were impressed by the impact of the vulnerabilities its researchers have discovered and disclosed to us. The team builds AI agents for code review, penetration testing, and red teaming. Their research ⁠ has uncovered vulnerabilities in how applications, cloud infrastructure, and identity systems interact. Their work shows what’s possible when security engineers build around AI to move faster and take on more ambitious research."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As AI agents connect services in new ways, that combination of skills becomes even more valuable. Working alongside Hacktron will help us test those connections more deeply and use what we learn to strengthen our defenses.",
+      "id": "p4",
+      "zh": "由于AI代理以新的方式连接服务,技能的组合变得更加有价值。与哈克特隆合作将帮助我们更深入地测试这些联系,并利用我们学到的知识加强我们的防御.",
+      "en": "As AI agents connect services in new ways, that combination of skills becomes even more valuable. Working alongside Hacktron will help us test those connections more deeply and use what we learn to strengthen our defenses."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The future of cybersecurity won’t be defined by who has the largest security team, but by who can best combine human creativity with AI-driven capabilities. OpenAI is setting a strong example by putting frontier cyber models in the hands of security researchers, enabling them to uncover complex vulnerabilities at the boundaries between interconnected systems. We’re excited to deepen our partnership with OpenAI, combining our offensive security expertise with their frontier models to help secure OpenAI and the broader software ecosystem.”",
+      "id": "p5",
+      "zh": "\" 网络安全的未来不会由谁拥有最大的安全团队来决定,但由谁能最好地将人类的创造力和AI驱动的能力结合起来.OpenAI正在树立一个强有力的榜样,将前沿网络模型置于安全研究者手中,使它们能够在相互连接的系统之间的界限上发现复杂的弱点。我们很兴奋能加深与OpenAI的合作关系,将我们的进攻性安全专门知识与他们的前沿模型结合起来,以帮助确保OpenAI和更广泛的软件生态系统的安全。”",
+      "en": "“The future of cybersecurity won’t be defined by who has the largest security team, but by who can best combine human creativity with AI-driven capabilities. OpenAI is setting a strong example by putting frontier cyber models in the hands of security researchers, enabling them to uncover complex vulnerabilities at the boundaries between interconnected systems. We’re excited to deepen our partnership with OpenAI, combining our offensive security expertise with their frontier models to help secure OpenAI and the broader software ecosystem.”"
+    },
+    {
+      "kind": "caption",
+      "text": "Zayne Zhang, CEO, Hacktron",
+      "id": "p6",
+      "zh": "张泽恩首席执行官,哈克特龙",
+      "en": "Zayne Zhang, CEO, Hacktron"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re grateful to Hacktron and other independent researchers who put time into finding and reporting weaknesses to help strengthen the security that protects all our users. To see which systems are in scope or submit a finding, visit our Security Bug Bounty program ⁠.",
+      "id": "p7",
+      "zh": "我们感谢哈克特龙和其他独立研究者,他们花时间寻找和报告弱点,帮助加强保护我们所有用户的安全。要了解哪些系统在范围或提交调查结果,参观我们的安全虫邦蒂程序。",
+      "en": "We’re grateful to Hacktron and other independent researchers who put time into finding and reporting weaknesses to help strengthen the security that protects all our users. To see which systems are in scope or submit a finding, visit our Security Bug Bounty program ⁠."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "今天我们宣布与Hacktron合作,我们的工程师和哈克特隆的安全研究者 会选择高度优先的地区 一起测试,重点是我们的系统如何与第三方服务互动。作为伙伴关系的一部分,我们正通过\"黎明红\"来扩大Hacktron进入我们的前沿模型的范围。",
+      "en": "Today we’re announcing a partnership with Hacktron to find vulnerabilities in OpenAI’s systems. Our engineers and Hacktron’s security researchers will choose high-priority areas to test together, with a focus on how our systems interact with third-party services."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "在我们与前沿AI合作 加速网络防御时我们同样迫切地寻找和解决我们系统中的弱点。这周早些时候,我们宣布大教堂的研究人员 将和我们的团队一起工作 在我们的下一次安全短跑。",
+      "en": "As we work to accelerate cyber defense with frontier AI, we’re applying the same urgency to finding and fixing vulnerabilities in our own systems. Earlier this week, we announced that Cathedral’s researchers will work alongside our teams in our next security sprint."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "我们熟悉Hacktron 通过我们的安全臭虫邦蒂计划, 并对它的研究人员发现和披露的弱点的影响印象深刻。我们。",
+      "en": "We became familiar with Hacktron through our Security Bug Bounty program and were impressed by the impact of the vulnerabilities its researchers have discovered and disclosed to us. The team builds AI agents for code review, penetration testing, and red teaming."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "由于AI代理以新的方式连接服务,技能的组合变得更加有价值。与哈克特隆合作将帮助我们更深入地测试这些联系,并利用我们学到的知识加强我们的防御.",
+      "en": "As AI agents connect services in new ways, that combination of skills becomes even more valuable. Working alongside Hacktron will help us test those connections more deeply and use what we learn to strengthen our defenses."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "9b3069cd2a428daa18e8e220210876808d4aaa47ae6d7446676b8f0c0e0e2eac"
 }

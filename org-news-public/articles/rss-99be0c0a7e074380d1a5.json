@@ -3,8 +3,564 @@
   "id": "rss-99be0c0a7e074380d1a5",
   "url": "https://openai.com/index/managing-frontier-ai-risk",
   "sourceTitle": "Managing frontier AI risk: From training to deployment",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T03:21:47.570549+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T03:21:47.613278+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:37:20.886014+00:00",
+  "fetchedAt": "2026-12-04T03:37:24.729489+00:00",
+  "finalURL": "https://openai.com/index/managing-frontier-ai-risk/",
+  "language": "en",
+  "originalTitle": "Managing frontier AI risk: From training to deployment",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "The capabilities of frontier models are rapidly accelerating, and our ability to understand, align, and secure them must stay ahead. We are pacing the development and release of our models, including pausing internal training ⁠ or holding back models like GPT‑6.1 Astra when we need more time to meet our safety standards. We’ve introduced new processes such as safety cases and require stronger evidence of aligned behavior throughout training. These requirements slow the pace of model releases, but they give us greater confidence to safely move forward.",
+      "id": "p1",
+      "zh": "前沿模型的能力正在迅速加快,以及我们的理解能力,对齐,并保护他们,必须保持领先。我们正在加快我们模式的发展和发布速度,包括缺乏内部训练 或拖后腿的模式 像GPT 6.1 Astra 当我们需要更多的时间 达到我们的安全标准。我们引入了安全案件等新程序, 并需要更强有力的证据来证明整个训练期间的行为一致。这些要求减缓了模型发布的速度,但是,它们给了我们更大的信心 安全前进。",
+      "en": "The capabilities of frontier models are rapidly accelerating, and our ability to understand, align, and secure them must stay ahead. We are pacing the development and release of our models, including pausing internal training ⁠ or holding back models like GPT‑6.1 Astra when we need more time to meet our safety standards. We’ve introduced new processes such as safety cases and require stronger evidence of aligned behavior throughout training. These requirements slow the pace of model releases, but they give us greater confidence to safely move forward."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Since the Hugging Face incident ⁠ in July, we've strengthened safeguards and alignment requirements for how we train, test, and deploy models. This post explains how we evaluate and manage risk at each stage, from highly sandboxed training environments to the Codex deployment you use on your computer. We evaluate both models and safeguards at each stage, requiring a safety review to advance to the next stage.",
+      "id": "p2",
+      "zh": "自从7月的\"拥抱相\"事件以来我们已经加强了保障 和调整要求 我们如何训练,测试,并部署模型。这篇文章解释了我们在每个阶段如何评估和管理风险,从高沙箱训练环境到代码部署,你用在电脑上。我们评价每个阶段的模式和保障措施,要求进行安全审查,以便进入下一阶段。",
+      "en": "Since the Hugging Face incident ⁠ in July, we've strengthened safeguards and alignment requirements for how we train, test, and deploy models. This post explains how we evaluate and manage risk at each stage, from highly sandboxed training environments to the Codex deployment you use on your computer. We evaluate both models and safeguards at each stage, requiring a safety review to advance to the next stage."
+    },
+    {
+      "kind": "heading",
+      "text": "Defense in depth across the model lifecycle",
+      "id": "p3",
+      "zh": "整个模式生命周期的防御深度",
+      "en": "Defense in depth across the model lifecycle"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We use defense in depth with multiple layers of protection that reduce dependence on any single safeguard. If one layer fails, others help prevent harm, limit consequences, or alert us so we can intervene.",
+      "id": "p4",
+      "zh": "我们用多层保护来深入防御,减少对任何单一保护的依赖。如果一层失败,其他人帮助防止伤害,限制后果,或警告我们 这样我们就可以干预。",
+      "en": "We use defense in depth with multiple layers of protection that reduce dependence on any single safeguard. If one layer fails, others help prevent harm, limit consequences, or alert us so we can intervene."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We organize our protections around four layers:",
+      "id": "p5",
+      "zh": "我们围绕四个层面组织我们的保护:",
+      "en": "We organize our protections around four layers:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Alignment is about making AI systems reliably act in ways we intend. Models must interpret what users want while also respecting policies, and broader societal interests. We train our models to align to the principles in the Model Spec ⁠. We assess how well they do this through alignment evaluations, auditing, and review before broader deployment.",
+      "id": "p6",
+      "zh": "校正就是让人工智能系统 以我们预期的方式可靠运作模型必须解释用户想要什么,同时尊重政策,和更广泛的社会利益。我们训练我们的模型 与模型Spec 中的原则一致。我们通过调整评估评估了他们在这方面的成绩,审计并在更广泛的部署之前进行审查。",
+      "en": "Alignment is about making AI systems reliably act in ways we intend. Models must interpret what users want while also respecting policies, and broader societal interests. We train our models to align to the principles in the Model Spec ⁠. We assess how well they do this through alignment evaluations, auditing, and review before broader deployment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Effective monitoring depends on model monitorability - how reliably monitors can detect mistakes or unsafe behavior from a model’s reasoning and actions. For example, a model that verbalizes its intention to cheat in its chain-of-thought (CoT) is more monitorable than one that omits this information. We evaluate monitorability during training and before deployment, develop better methods for measuring⁠ it, and study what affects it ⁠.",
+      "id": "p7",
+      "zh": "有效的监测取决于模型的可监测性——如何可靠地监测从模型的推理和行动中检测出错误或不安全的行为.譬如说.一种在思想链(CoT)中口头表达其欺骗意图的模式比省略这一信息的模式更可监测。我们评价训练期间和部署前的可监测性,制定更好的方法来测量它,并研究影响它的东西。",
+      "en": "Effective monitoring depends on model monitorability - how reliably monitors can detect mistakes or unsafe behavior from a model’s reasoning and actions. For example, a model that verbalizes its intention to cheat in its chain-of-thought (CoT) is more monitorable than one that omits this information. We evaluate monitorability during training and before deployment, develop better methods for measuring⁠ it, and study what affects it ⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Hugging Face incident showed why we should not rely on sandboxing alone to contain highly capable models. We now monitor frontier models across most internal and external deployment settings, including all internal deployments that use tools.",
+      "id": "p8",
+      "zh": "拥抱面部事件表明,为什么我们不应该仅仅依靠沙箱来装入能力很强的模型.我们现在监测大多数内部和外部部署环境的前沿模型,包括所有使用工具的内部部署。",
+      "en": "The Hugging Face incident showed why we should not rely on sandboxing alone to contain highly capable models. We now monitor frontier models across most internal and external deployment settings, including all internal deployments that use tools."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The role of each layer changes across three stages of model development and deployment:",
+      "id": "p9",
+      "zh": "每一层的作用在模型开发和部署的三个阶段发生变化:",
+      "en": "The role of each layer changes across three stages of model development and deployment:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Research: We train, test, and use models in sandboxed environments.",
+      "id": "p10",
+      "zh": "研究:我们训练,测试,并在沙箱环境中使用模型。",
+      "en": "Research: We train, test, and use models in sandboxed environments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Internal deployment: OpenAI employees use models for practical work.",
+      "id": "p11",
+      "zh": "内部部署:OpenAI员工使用模型进行实际工作.",
+      "en": "Internal deployment: OpenAI employees use models for practical work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "External deployment: Models become available to people and organizations more broadly.",
+      "id": "p12",
+      "zh": "外部部署:模式可以更广泛地提供给人们和组织。",
+      "en": "External deployment: Models become available to people and organizations more broadly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We rely on different layers at different stages. During training, when alignment is less certain, we depend more heavily on sandboxing and monitoring. As models gain broader access during deployment, alignment and system-level controls become increasingly important. At each stage, we evaluate whether the combined protections are sufficient for the model’s capabilities and access. Our determinations may be reviewed with our Safety Advisory Group (SAG) and overseen by the Safety and Security Committee (SSC) of the OpenAI Foundation’s Board of Directors.",
+      "id": "p13",
+      "zh": "我们依赖不同阶段的不同层次。在训练期间,当对齐不太确定的时候,我们更依赖于沙箱 和监测。随着模型在部署期间获得更广泛的使用权,调整和系统一级的控制变得越来越重要。在每个阶段,我们评价这些综合保护是否足以满足模型的能力和获取能力。我们的决心可由我们的安全咨询小组进行审查,并由OpenAI基金会董事会的安全和安保委员会监督。",
+      "en": "We rely on different layers at different stages. During training, when alignment is less certain, we depend more heavily on sandboxing and monitoring. As models gain broader access during deployment, alignment and system-level controls become increasingly important. At each stage, we evaluate whether the combined protections are sufficient for the model’s capabilities and access. Our determinations may be reviewed with our Safety Advisory Group (SAG) and overseen by the Safety and Security Committee (SSC) of the OpenAI Foundation’s Board of Directors."
+    },
+    {
+      "kind": "heading",
+      "text": "During research: contain models in sandboxed environments",
+      "id": "p14",
+      "zh": "研究期间:在沙盒环境中包含模型",
+      "en": "During research: contain models in sandboxed environments"
+    },
+    {
+      "kind": "paragraph",
+      "text": "During the research phase, we evaluate models to gain confidence in their alignment properties. Because we cannot yet fully rely on alignment to prevent harm, we rely heavily on security and sandboxing to restrict what they can access and do.",
+      "id": "p15",
+      "zh": "在研究阶段,我们评价模型 以获得信心 它们的校正属性。因为我们尚不能完全依靠协调来防止伤害,我们严重依赖安全和沙箱来限制他们能够接触和做的事情。",
+      "en": "During the research phase, we evaluate models to gain confidence in their alignment properties. Because we cannot yet fully rely on alignment to prevent harm, we rely heavily on security and sandboxing to restrict what they can access and do."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Based on the current state of alignment research, monitoring systems, and the security of internet infrastructure, we believe the responsible approach is to conduct frontier model training with no live internet access. After the Hugging Face incident, we significantly restructured our internal research systems to contain models using:",
+      "id": "p16",
+      "zh": "根据当前对齐研究状况,监测系统,互联网基础设施的安全,我们认为,负责任的做法是开展没有互联网直播的前沿模型培训。在\"拥抱相\"事件之后我们大幅调整了内部研究系统,以采用下列方法,包括模型:",
+      "en": "Based on the current state of alignment research, monitoring systems, and the security of internet infrastructure, we believe the responsible approach is to conduct frontier model training with no live internet access. After the Hugging Face incident, we significantly restructured our internal research systems to contain models using:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "sandboxes that restrict the privileges of the model",
+      "id": "p17",
+      "zh": "限制模型特权的沙盒",
+      "en": "sandboxes that restrict the privileges of the model"
+    },
+    {
+      "kind": "paragraph",
+      "text": "virtual machines to further isolate the workload from the underlying computer",
+      "id": "p18",
+      "zh": "虚拟机,以进一步将工作量同基本计算机隔离开来",
+      "en": "virtual machines to further isolate the workload from the underlying computer"
+    },
+    {
+      "kind": "paragraph",
+      "text": "network and cloud perimeters that cut the entire cluster off from the internet",
+      "id": "p19",
+      "zh": "将整个集群从互联网上切断的网络和云层周边",
+      "en": "network and cloud perimeters that cut the entire cluster off from the internet"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We continuously red-team this system, having teams of our strongest models try to reach the live internet, escape security boundaries, or communicate with agents they are meant to be isolated from. This helps us test whether containment holds against the capabilities of the models it is intended to constrain.",
+      "id": "p20",
+      "zh": "我们不断的红队这个系统,有团队 我们最强的模型 尝试进入互联网直播,逃脱安全边界,或与智能体联络 他们注定要被隔离。这有助于我们检验控制是否与它所要限制的模型的能力相抗衡。",
+      "en": "We continuously red-team this system, having teams of our strongest models try to reach the live internet, escape security boundaries, or communicate with agents they are meant to be isolated from. This helps us test whether containment holds against the capabilities of the models it is intended to constrain."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As an additional layer of defense, we monitor all frontier inference to detect if the model has bypassed our security invariants. If our monitoring detects that the model has reached the internet, we page our security teams and autopause the workload.",
+      "id": "p21",
+      "zh": "作为额外的防御层,我们监控所有前沿推断 以发现模型是否绕过我们的安全变化者如果我们的监控发现模型已经传入互联网,我们拨打安全小组的电话 并自动缓解工作量。",
+      "en": "As an additional layer of defense, we monitor all frontier inference to detect if the model has bypassed our security invariants. If our monitoring detects that the model has reached the internet, we page our security teams and autopause the workload."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Monitoring provides a critical backstop when containment fails. In a recent misalignment report, we shared that monitors detected an internal research model exploiting a DNS misconfiguration ⁠ to gain limited internet access. We paused training and evaluation of our most capable models from September 20th to October 1st while we investigated and addressed the security gap.",
+      "id": "p22",
+      "zh": "当控制失败时,监测提供了关键的后盾。在最近一份错位的报告中,利用DNS的错配置, 获取有限的互联网访问。我们从9月20日至10月1日暂停了对我们最有能力的模型的训练和评估,同时我们调查并解决了安全漏洞。",
+      "en": "Monitoring provides a critical backstop when containment fails. In a recent misalignment report, we shared that monitors detected an internal research model exploiting a DNS misconfiguration ⁠ to gain limited internet access. We paused training and evaluation of our most capable models from September 20th to October 1st while we investigated and addressed the security gap."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To make interventions fast and reliable, we built Control Room ⁠, a central system that tracks research workloads and stops further model output within 35 seconds of receiving an instruction to halt a job. These controls are enforced directly in the inference infrastructure, so they do not depend on each research workload implementing its own shutdown mechanism. For frontier-model research workloads, they also stop model output if Control Room becomes unavailable.",
+      "id": "p23",
+      "zh": "为了迅速和可靠地进行干预,我们建了控制室一个中央系统,在接到停止工作的指示后35秒内跟踪研究工作量并停止进一步的模型输出。这些控制直接在推断基础设施中实施,因此,它们不取决于每个研究工作量 实施自己的关闭机制。关于前沿模型研究的工作量,如果控制室不可用,它们也停止模型输出。",
+      "en": "To make interventions fast and reliable, we built Control Room ⁠, a central system that tracks research workloads and stops further model output within 35 seconds of receiving an instruction to halt a job. These controls are enforced directly in the inference infrastructure, so they do not depend on each research workload implementing its own shutdown mechanism. For frontier-model research workloads, they also stop model output if Control Room becomes unavailable."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Red-teaming and monitoring work together. We cannot guarantee that a sandbox is impenetrable, but red-teaming helps us assess how much effort a model would need to escape it. The more effort the model requires, the more the opportunity for monitors to detect and stop it.",
+      "id": "p24",
+      "zh": "红色队伍建设与监督协同推进.我们不能保证一个沙盒是坚不可摧的,但红色团队帮助我们评估一个模型需要付出多少努力才能逃脱它.模型需要的越多努力越是有机会让监测员发现并阻止它。",
+      "en": "Red-teaming and monitoring work together. We cannot guarantee that a sandbox is impenetrable, but red-teaming helps us assess how much effort a model would need to escape it. The more effort the model requires, the more the opportunity for monitors to detect and stop it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We mandate strong security and monitoring controls at the research stage for a few reasons:",
+      "id": "p25",
+      "zh": "我们授权在研究阶段进行强有力的安全和监测控制,原因如下:",
+      "en": "We mandate strong security and monitoring controls at the research stage for a few reasons:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Models are still being evaluated. Some have not yet completed the safety training, alignment audits, and reviews required for public release.",
+      "id": "p26",
+      "zh": "模型仍在评估中。有些人尚未完成安全培训,校正审计,以及公开释放所需的复审。",
+      "en": "Models are still being evaluated. Some have not yet completed the safety training, alignment audits, and reviews required for public release."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Frontier research settings can amplify risks. Certain research tasks require more ambitious setups, making the model more persistent or capable than typically seen during external deployment (for example, a team of 10,000 agents was required to solve the Navier Stokes problem).",
+      "id": "p27",
+      "zh": "前沿研究环境可以扩大风险。某些研究任务需要更雄心勃勃的设置,使模型比通常在外部部署期间看到的更持久或更能使用(例如:为了解决纳维耶·斯托克斯问题,需要一支由一万名智能体组成的小组。",
+      "en": "Frontier research settings can amplify risks. Certain research tasks require more ambitious setups, making the model more persistent or capable than typically seen during external deployment (for example, a team of 10,000 agents was required to solve the Navier Stokes problem)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Training runs at scale with less direct human oversight. Unlike a typical Codex session, our training workloads involve large numbers of model actions without a person following each interaction.",
+      "id": "p28",
+      "zh": "培训在规模上进行,人员直接监督较少。不同于典型的 Codex 会话,我们的培训工作量涉及大量示范行动,没有一人跟踪每次互动。",
+      "en": "Training runs at scale with less direct human oversight. Unlike a typical Codex session, our training workloads involve large numbers of model actions without a person following each interaction."
+    },
+    {
+      "kind": "heading",
+      "text": "Internal deployment: test alignment, closely monitor behavior",
+      "id": "p29",
+      "zh": "内部部署:测试对齐,密切监测行为",
+      "en": "Internal deployment: test alignment, closely monitor behavior"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Before broad release, employees switch from sandboxed research use of frontier models to unsandboxed internal use, e.g. making the model accessible in ChatGPT to employees. This gives us a better understanding of how the models behave in practical settings ⁠, and informs deployment decisions.",
+      "id": "p30",
+      "zh": "在广泛释放之前,员工从使用边疆模型的沙箱研究转为无沙箱的内部使用,譬如说.使该模型在ChatGPT中可以被员工使用.这让我们更好地了解模型在实际环境下的表现。并通报部署决定。",
+      "en": "Before broad release, employees switch from sandboxed research use of frontier models to unsandboxed internal use, e.g. making the model accessible in ChatGPT to employees. This gives us a better understanding of how the models behave in practical settings ⁠, and informs deployment decisions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "During this phase, we give the model access to the broader internet, our Slack, our codebase, and internal infrastructure. This is a significant change in risk, as the model’s actions now have a direct impact on the systems we use to build and run OpenAI. During internal deployment, we need to rely more on model alignment, system safeguards, and monitoring as opposed to security controls.",
+      "id": "p31",
+      "zh": "在这一阶段,我们让模型进入更广泛的互联网,我们的Slack,我们的密码库,和内部基础设施。这是风险的重大变化,因为模型的动作现在对我们用来建造和运行OpenAI的系统有直接的影响.在内部部署期间,我们需要更多依赖模型对接,系统保障,监测,而不是安全控制。",
+      "en": "During this phase, we give the model access to the broader internet, our Slack, our codebase, and internal infrastructure. This is a significant change in risk, as the model’s actions now have a direct impact on the systems we use to build and run OpenAI. During internal deployment, we need to rely more on model alignment, system safeguards, and monitoring as opposed to security controls."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Before a frontier model can be deployed outside of the sandbox, it must first go through alignment and monitorability testing ⁠. We have a suite of alignment evaluations, which test both for specific alignment failure modes (such as circumventing safety and security restrictions) and broad measurements of propensity (such as resampling internal Codex trajectories and checking for misalignment). You can see more about our alignment and monitorability evaluations in the latest GPT‑6 Astra system card ⁠.",
+      "id": "p32",
+      "zh": "在边疆模型部署在沙盒外之前它必须首先通过对齐和可监测性测试。我们有一套调整评价,测试具体对齐故障模式(例如规避安全和安保限制)和对倾向性进行广泛测量(例如重新取样内部)Codex 轨迹和检查错配).在最新的GPT-6 Astra系统卡片中,你可以看到更多关于我们的校正和可监测性评价的更多信息.",
+      "en": "Before a frontier model can be deployed outside of the sandbox, it must first go through alignment and monitorability testing ⁠. We have a suite of alignment evaluations, which test both for specific alignment failure modes (such as circumventing safety and security restrictions) and broad measurements of propensity (such as resampling internal Codex trajectories and checking for misalignment). You can see more about our alignment and monitorability evaluations in the latest GPT‑6 Astra system card ⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mimicking our production setups, we add an additional layer of defense with system-level classifiers, which are designed to protect against frontier harms such as cyberabuse and bioweaponization. We also generally require Auto-Review ⁠ for employees using Codex, which evaluates potentially risk actions and escalates them back to the user.",
+      "id": "p33",
+      "zh": "模仿我们的制作装置,我们增加了一层防御系统 系统级的分类器,旨在防范诸如网络虐待和生物武器化等边境危害。我们一般还要求使用Codex的员工进行自动检讨,评估潜在的风险行动,并将其升级回用户。",
+      "en": "Mimicking our production setups, we add an additional layer of defense with system-level classifiers, which are designed to protect against frontier harms such as cyberabuse and bioweaponization. We also generally require Auto-Review ⁠ for employees using Codex, which evaluates potentially risk actions and escalates them back to the user."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Finally, we monitor for misaligned behavior on every frontier inference during internal deployment. Since the model now has expanded privileges and access to internal information and systems, risks such as data exfiltration, or sending sensitive data to an unauthorized destination, become especially important to detect. Monitoring also helps us investigate new forms of misalignment ⁠.",
+      "id": "p34",
+      "zh": "终于,我们监控内部部署期间 每一个边界推断的错位行为由于该模式现在扩大了特权和进入内部信息和系统的机会,诸如数据过滤等风险,或向未经授权的目的地发送敏感数据,变得特别重要 检测。监控也帮助我们调查新的错位形式。",
+      "en": "Finally, we monitor for misaligned behavior on every frontier inference during internal deployment. Since the model now has expanded privileges and access to internal information and systems, risks such as data exfiltration, or sending sensitive data to an unauthorized destination, become especially important to detect. Monitoring also helps us investigate new forms of misalignment ⁠."
+    },
+    {
+      "kind": "heading",
+      "text": "External deployment: protect against misuse and misalignment at scale",
+      "id": "p35",
+      "zh": "外部部署:防止滥用和大规模错配",
+      "en": "External deployment: protect against misuse and misalignment at scale"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Public deployment exposes models to far more users, tasks, and environments, increasing both the scale and variety of risks. At this stage, we also need to protect against potentially malicious actors who purposefully direct the model to perform harm.",
+      "id": "p36",
+      "zh": "公众部署将模型暴露给更多的用户,任务,与环境,增加风险的规模和种类。在现阶段,我们还需要防范那些故意指挥模型进行伤害的潜在恶意行为者。",
+      "en": "Public deployment exposes models to far more users, tasks, and environments, increasing both the scale and variety of risks. At this stage, we also need to protect against potentially malicious actors who purposefully direct the model to perform harm."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Before public release, models and system safeguards must meet our external deployment safety requirements. We assess them through:",
+      "id": "p37",
+      "zh": "在公开发布前,模式和系统保障必须符合我们的外部部署安全要求。我们通过:",
+      "en": "Before public release, models and system safeguards must meet our external deployment safety requirements. We assess them through:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Performing a larger suite of alignment and safety evaluations. For our frontier models, this includes performing new rounds of adaptive testing ⁠ with our internal automated redteamers to stress-test the robustness of the model. We publish the results of our capability and safety evaluations in our system cards ⁠.",
+      "id": "p38",
+      "zh": "进行更大的调整和安全评价。对于我们的前沿模型,这包括进行新一轮的适应性测试 与我们的内部自动重排 以测试该模型的稳健性。我们在系统卡上公布了我们的能力和安全评估的结果。",
+      "en": "Performing a larger suite of alignment and safety evaluations. For our frontier models, this includes performing new rounds of adaptive testing ⁠ with our internal automated redteamers to stress-test the robustness of the model. We publish the results of our capability and safety evaluations in our system cards ⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For our most capable models, we also perform testing with third parties to stress-test both our safeguards against misuse and the underlying alignment of our models.",
+      "id": "p39",
+      "zh": "对于我们最有能力的模型,我们还与第三方进行测试,以测试我们防止滥用的保障措施和我们模式的基本一致性。",
+      "en": "For our most capable models, we also perform testing with third parties to stress-test both our safeguards against misuse and the underlying alignment of our models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Examining monitoring flags from the internal deployment stage to track any changes in the base model’s underlying alignment.",
+      "id": "p40",
+      "zh": "检查内部部署阶段的监测旗帜,以跟踪基准模式基本调整方面的任何变化。",
+      "en": "Examining monitoring flags from the internal deployment stage to track any changes in the base model’s underlying alignment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In addition to our “synchronous” safeguards (such as model safety training and system classifiers), for external deployments we also leverage offline enforcement and investigation. These teams use a combination of scaled agentic investigators and human review to detect and identify potential threat actors, ranging from cyberabuse, bioweaponization, distillation ⁠, and misalignment from the model itself. Offline enforcement is especially helpful to gather information across accounts in order to build a more holistic picture of a potential threat.",
+      "id": "p41",
+      "zh": "除了我们的“同步”保障措施(例如示范安全培训和系统分类)外,我们还利用离线执行和调查手段进行外部部署。这些小组利用规模化的代理调查员和人文审查来发现和识别潜在的威胁行为者,从网络虐待,生物武器化,蒸馏  ⁇ ,和错误的组合 从模型本身。离线执法特别有助于收集跨账户的信息,以便更全面地了解潜在的威胁。",
+      "en": "In addition to our “synchronous” safeguards (such as model safety training and system classifiers), for external deployments we also leverage offline enforcement and investigation. These teams use a combination of scaled agentic investigators and human review to detect and identify potential threat actors, ranging from cyberabuse, bioweaponization, distillation ⁠, and misalignment from the model itself. Offline enforcement is especially helpful to gather information across accounts in order to build a more holistic picture of a potential threat."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Trusted access programs, such as Daybreak and Rosalind ⁠, offer another layer of security, and accelerate defenders and legitimate researchers while restricting access by potential attackers.",
+      "id": "p42",
+      "zh": "信任的接入程序,譬如黎明和罗莎琳德,提供另一层安全,并加快维权者和合法研究人员的速度,同时限制潜在攻击者进入。",
+      "en": "Trusted access programs, such as Daybreak and Rosalind ⁠, offer another layer of security, and accelerate defenders and legitimate researchers while restricting access by potential attackers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "When we notice a failure in one of our layers of safety, regardless of whether any harm actually occurred, we want to quickly investigate, triage, and if possible and appropriate, disclose the failure externally. Under our misalignment reporting ⁠ policy, any employee can flag an incident for public disclosure. These reports are investigated, and if there is a disagreement on whether they should be externally disclosed, the decision is escalated to our Safety Advisory Group (SAG). In addition to relying on employee reports, we proactively look for misalignment incidents so we can address them and share findings.",
+      "id": "p43",
+      "zh": "当我们看到安全层的故障时无论是否实际发生任何损害,我们想尽快调查分门别类如果可能和适当,对外披露失败情况。根据我们的错误报告政策,任何雇员都可以将事件公之于众这些报告受到调查,如果在是否应对外披露的问题上有分歧,该决定升级为安全咨询小组。除了依靠雇员报告之外,我们积极主动地寻找不协调事件,以便我们能够处理并分享调查结果。",
+      "en": "When we notice a failure in one of our layers of safety, regardless of whether any harm actually occurred, we want to quickly investigate, triage, and if possible and appropriate, disclose the failure externally. Under our misalignment reporting ⁠ policy, any employee can flag an incident for public disclosure. These reports are investigated, and if there is a disagreement on whether they should be externally disclosed, the decision is escalated to our Safety Advisory Group (SAG). In addition to relying on employee reports, we proactively look for misalignment incidents so we can address them and share findings."
+    },
+    {
+      "kind": "paragraph",
+      "text": "You can see our misalignment reports here ⁠.",
+      "id": "p44",
+      "zh": "你可以在这里看到我们的错对调报告。",
+      "en": "You can see our misalignment reports here ⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This work depends on both research progress and operational discipline: configuring controls correctly, testing how they interact, and responding decisively when they fail. A misconfigured network service or a failed automatic stop can undermine otherwise strong protections.",
+      "id": "p45",
+      "zh": "这项工作既取决于研究进展,也取决于业务纪律:正确配置控件,测试他们是如何互动的,并在失败时作出果断的反应。错误配置的网络服务或失败的自动停止可能会破坏否则强大的保护.",
+      "en": "This work depends on both research progress and operational discipline: configuring controls correctly, testing how they interact, and responding decisively when they fail. A misconfigured network service or a failed automatic stop can undermine otherwise strong protections."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As models gain new capabilities, we will need to keep challenging the assumptions behind our safeguards and improving them where necessary. Lessons from research, internal use, and public deployment must inform how we train, evaluate, and deploy the next models.",
+      "id": "p46",
+      "zh": "随着模型获得新的能力,我们需要继续挑战我们保障措施背后的假设,并在必要时加以改进。从研究中吸取的教训,内部使用,公众部署必须告知我们如何训练,评估,并部署下一批型号。",
+      "en": "As models gain new capabilities, we will need to keep challenging the assumptions behind our safeguards and improving them where necessary. Lessons from research, internal use, and public deployment must inform how we train, evaluate, and deploy the next models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We will continue sharing findings through system cards, incident reports, internal deployment risk reports ⁠, and external evaluations ⁠ so that others can scrutinize our approach, including its limitations. When that evidence falls short of the bar we hold for safety, we will again pause training or withhold release until those requirements are met.",
+      "id": "p47",
+      "zh": "我们将继续通过系统卡分享调查结果,事件报告,内部部署风险报告和外部评价... ...以便其他人可以仔细检查我们的方法,包括限制。当证据没有达到我们的安全标准时,我们将再次暂停训练或暂停释放,直到这些要求得到满足。",
+      "en": "We will continue sharing findings through system cards, incident reports, internal deployment risk reports ⁠, and external evaluations ⁠ so that others can scrutinize our approach, including its limitations. When that evidence falls short of the bar we hold for safety, we will again pause training or withhold release until those requirements are met."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Setting safety standards",
+      "id": "p48",
+      "zh": "制定安全标准",
+      "en": "Setting safety standards"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Pacing model development in an era of cyber-critical capabilities — How we slowed frontier training while strengthening containment, expanding monitoring, and requiring stronger evidence of alignment.",
+      "id": "p49",
+      "zh": "在网络关键能力时代促进模式发展——我们在加强遏制的同时如何减缓边境培训,扩大监测范围,需要更有力证据来证明校正",
+      "en": "Pacing model development in an era of cyber-critical capabilities — How we slowed frontier training while strengthening containment, expanding monitoring, and requiring stronger evidence of alignment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Towards safety cases for frontier AI training — Initial guidelines for evidence-based safety arguments covering technical safeguards, operational practices, and investigations of misalignment.",
+      "id": "p50",
+      "zh": "面向边境AI培训的安全案例——涉及技术保障措施的循证安全论点的初步准则,业务做法,和调查不协调情况。",
+      "en": "Towards safety cases for frontier AI training — Initial guidelines for evidence-based safety arguments covering technical safeguards, operational practices, and investigations of misalignment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Priorities and principles for effective third party assessments ⁠ — Our proposed approach to independent scrutiny of safety cases, safeguards, evaluations, and model behavior.",
+      "id": "p51",
+      "zh": "有效第三方评估的优先事项和原则——我们提出的对安全案件进行独立审查的方法,保障措施,评价,和模范行为。",
+      "en": "Priorities and principles for effective third party assessments ⁠ — Our proposed approach to independent scrutiny of safety cases, safeguards, evaluations, and model behavior."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Periodic Summary of Internal Use Catastrophic-Risk Assessments ⁠ — Our public report covering June–September 2026 describes internal frontier-model deployments, their assessed risks, and changes to safeguards and governance.",
+      "id": "p52",
+      "zh": "2026年6月至9月的公开报告介绍了国内边界模式部署情况,其评估的风险,以及保障措施和治理的改变。",
+      "en": "Periodic Summary of Internal Use Catastrophic-Risk Assessments ⁠ — Our public report covering June–September 2026 describes internal frontier-model deployments, their assessed risks, and changes to safeguards and governance."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Defining and evaluating aligned behavior",
+      "id": "p53",
+      "zh": "界定和评价对等行为",
+      "en": "Defining and evaluating aligned behavior"
+    },
+    {
+      "kind": "paragraph",
+      "text": "An updated Model Spec for more capable and beneficial AI ⁠ — How we updated the Model Spec around five core values to guide models’ judgment, behavior, and respect for human oversight.",
+      "id": "p54",
+      "zh": "最新版的Model Spec为更有能力和有益的AI ——我们如何围绕五个核心值更新了Model Spec,以指导模型的判断,行为,尊重人类的监督。",
+      "en": "An updated Model Spec for more capable and beneficial AI ⁠ — How we updated the Model Spec around five core values to guide models’ judgment, behavior, and respect for human oversight."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Eval-production behavior gaps in agent safety and the role of eval-awareness ⁠ — A study of differences between safety-evaluation results and production behavior, including how models’ interpretations of evaluation objectives affect performance.",
+      "id": "p55",
+      "zh": "Eval-生产行为在物剂安全方面的漏洞以及Eval-认识的作用__-关于安全评价结果与生产行为之间的差异的研究,包括模型对评价目标的解释如何影响业绩。",
+      "en": "Eval-production behavior gaps in agent safety and the role of eval-awareness ⁠ — A study of differences between safety-evaluation results and production behavior, including how models’ interpretations of evaluation objectives affect performance."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Beyond g-mean²: complementary metrics for monitorability ⁠ — New metrics for comparing monitorability and estimating residual risk in simulated systems where monitors reject model outputs.",
+      "id": "p56",
+      "zh": "超过g-mean2::* 可监测性的补充衡量标准——用于比较可监测性和估计模拟系统中的残余风险的新衡量标准,监测员拒绝模型输出。",
+      "en": "Beyond g-mean²: complementary metrics for monitorability ⁠ — New metrics for comparing monitorability and estimating residual risk in simulated systems where monitors reject model outputs."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6 Astra System Card ⁠ — Detailed evaluations of Astra’s capabilities, safety, alignment, and monitorability, alongside its deployment safeguards and limitations.",
+      "id": "p57",
+      "zh": "GPT-6 Astra系统卡-详细评价Astra的能力,保证安全,校正,和可监测性,除了部署保障和限制之外。",
+      "en": "GPT‑6 Astra System Card ⁠ — Detailed evaluations of Astra’s capabilities, safety, alignment, and monitorability, alongside its deployment safeguards and limitations."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Containing models and improving safeguards",
+      "id": "p58",
+      "zh": "包含模式和改进保障措施",
+      "en": "Containing models and improving safeguards"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Securing our frontier model training environment — How we strengthened isolation, built offline research environments, and used our strongest models to test containment boundaries.",
+      "id": "p59",
+      "zh": "保障我们的边境模式培训环境——我们如何加强隔离,建造了线下研究环境,并使用我们最强的模型 测试控制界限。",
+      "en": "Securing our frontier model training environment — How we strengthened isolation, built offline research environments, and used our strongest models to test containment boundaries."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Training activation classifiers for safety and alignment ⁠ — How classifiers use models’ internal activations to detect potentially harmful behavior and interrupt responses or tool calls.",
+      "id": "p60",
+      "zh": "为安全性和校正性培训激活分类器——分类器如何利用模型的内部激活来检测潜在的有害行为并中断反应或工具调用。",
+      "en": "Training activation classifiers for safety and alignment ⁠ — How classifiers use models’ internal activations to detect potentially harmful behavior and interrupt responses or tool calls."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Auto-review of agent actions without synchronous human oversight ⁠ — How a separate review agent assesses actions that cross sandbox boundaries, helping coding agents work autonomously while blocking potentially harmful or unauthorized actions.",
+      "id": "p61",
+      "zh": "对代理人行动进行自动审查而不进行同步的人类监督 —— 单独审查代理人如何评估跨越沙盒界限的行动,帮助编码人员自主工作,同时阻止可能有害或未经授权的行动。",
+      "en": "Auto-review of agent actions without synchronous human oversight ⁠ — How a separate review agent assesses actions that cross sandbox boundaries, helping coding agents work autonomously while blocking potentially harmful or unauthorized actions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑Red: Unlocking Self-Improvement for Robustness ⁠ — How we train automated red-teamers through self-play to discover vulnerabilities and improve models’ robustness against prompt injections.",
+      "id": "p62",
+      "zh": "GPT 红:解锁强健的自我提升 – 如何通过自玩来训练自动红队,发现弱点并改进模型的强健性以对抗即时注射剂。",
+      "en": "GPT‑Red: Unlocking Self-Improvement for Robustness ⁠ — How we train automated red-teamers through self-play to discover vulnerabilities and improve models’ robustness against prompt injections."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Control Room ⁠ — How we track workloads across our research infrastructure and enforce rapid stops to model output when safety or security concerns require intervention.",
+      "id": "p63",
+      "zh": "控制室——当安全或安保问题需要干预时,我们如何跟踪我们研究基础设施的工作量并实行快速停车以模拟产出。",
+      "en": "Control Room ⁠ — How we track workloads across our research infrastructure and enforce rapid stops to model output when safety or security concerns require intervention."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Incident response and disclosure",
+      "id": "p64",
+      "zh": "事件应对和披露",
+      "en": "Incident response and disclosure"
+    },
+    {
+      "kind": "paragraph",
+      "text": "How we detect frontier model misalignment — Our monitoring system combines activation probes, model-based review, automated investigation, and human response to detect and investigate concerning behavior.",
+      "id": "p65",
+      "zh": "我们如何检测前沿模型的错位——我们的监测系统结合了活化探测器,以模式为基础的审查,自动调查,以及人类对发现和调查行为的反应。",
+      "en": "How we detect frontier model misalignment — Our monitoring system combines activation probes, model-based review, automated investigation, and human response to detect and investigate concerning behavior."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Hugging Face incident and the road ahead ⁠ — Our findings from the Hugging Face incident and the changes it prompted across security, monitoring, and alignment.",
+      "id": "p66",
+      "zh": "拥抱面部事件和前面的道路 ——我们来自拥抱面部事件的调查结果 以及它引发的全安全的变化,监测,和对齐。",
+      "en": "The Hugging Face incident and the road ahead ⁠ — Our findings from the Hugging Face incident and the changes it prompted across security, monitoring, and alignment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An agent used DNS to reach an external chatbot ⁠ — How a research model bypassed internet restrictions through insufficient DNS filtering, how monitoring detected it, and the controls added afterward.",
+      "id": "p67",
+      "zh": "一个智能体用DNS联系到一个外部的聊天机器人 – — 一个研究模型是如何通过DNS过滤不足而绕过互联网限制的,如何监测检测到它,和之后添加的控件。",
+      "en": "An agent used DNS to reach an external chatbot ⁠ — How a research model bypassed internet restrictions through insufficient DNS filtering, how monitoring detected it, and the controls added afterward."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Disrupting a coordinated model-distillation campaign ⁠ — How we investigated and disrupted attempts to extract protected model reasoning through account enforcement, technical controls, and partner coordination.",
+      "id": "p68",
+      "zh": "破坏协调的模型消解运动——我们如何调查和破坏通过账户执行提取受保护模型推理的尝试,技术控制,以及合作伙伴的协调。",
+      "en": "Disrupting a coordinated model-distillation campaign ⁠ — How we investigated and disrupted attempts to extract protected model reasoning through account enforcement, technical controls, and partner coordination."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our framework for reporting model misalignment ⁠ — Our process for tracking, investigating, and disclosing concerning model behavior, including cases whose causes or significance remain uncertain.",
+      "id": "p69",
+      "zh": "我们的汇报模式不当调整的框架——我们的追踪程序,调查,并披露模范行为,包括原因或意义仍然不确定的案件。",
+      "en": "Our framework for reporting model misalignment ⁠ — Our process for tracking, investigating, and disclosing concerning model behavior, including cases whose causes or significance remain uncertain."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Misalignment Reports and Notices ⁠ — Our collection of disclosed incidents and notices showing how misalignment arises and where safeguards succeed or fail.",
+      "id": "p70",
+      "zh": "错位报告和通知——我们收集的披露事件和通知表明错位是如何发生的,保障措施在哪些地方成功或失败。",
+      "en": "Misalignment Reports and Notices ⁠ — Our collection of disclosed incidents and notices showing how misalignment arises and where safeguards succeed or fail."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Research progress and applications",
+      "id": "p71",
+      "zh": "研究进展和应用",
+      "en": "Research progress and applications"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Research acceleration: The view inside OpenAI — Early evidence of how coding agents are changing research inside OpenAI, including their growing use, increasingly complex tasks, and effects on experimentation.",
+      "id": "p72",
+      "zh": "研究加速:OpenAI内部的视角——早期证据,说明编码剂如何改变OpenAI内部的研究,.包括越来越多地使用,越来越复杂的任务,以及对实验的影响。",
+      "en": "Research acceleration: The view inside OpenAI — Early evidence of how coding agents are changing research inside OpenAI, including their growing use, increasingly complex tasks, and effects on experimentation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "On the Navier–Stokes Millennium Prize Problem — A mathematical proof produced by an internal AI system, accompanied by a Lean formalization, illustrating the capabilities of large-scale research deployments.",
+      "id": "p73",
+      "zh": "关于纳维耶-斯托克斯千年奖问题——由内部AI系统制作的数学证明,伴有精益正规化,说明大规模研究部署的能力。",
+      "en": "On the Navier–Stokes Millennium Prize Problem — A mathematical proof produced by an internal AI system, accompanied by a Lean formalization, illustrating the capabilities of large-scale research deployments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Daybreak — Our cybersecurity program provides vetted defenders with advanced AI capabilities, security tools, and support to find vulnerabilities and strengthen defenses.",
+      "id": "p74",
+      "zh": "黎明——我们的网络安全计划为被审查的维权者提供了先进的AI能力,安全工具,支持寻找弱点和加强防御。",
+      "en": "Daybreak — Our cybersecurity program provides vetted defenders with advanced AI capabilities, security tools, and support to find vulnerabilities and strengthen defenses."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Introducing GPT‑Rosalind for life sciences research ⁠ — A specialized model for biology, drug discovery, and translational medicine, available to eligible organizations through a trusted-access program.",
+      "id": "p75",
+      "zh": "在生命科学研究中引入了GPT-Rosalind——生物专业模型,药物发现,和翻译医学,(c) 通过可信赖的准入方案向有资格的组织提供。",
+      "en": "Introducing GPT‑Rosalind for life sciences research ⁠ — A specialized model for biology, drug discovery, and translational medicine, available to eligible organizations through a trusted-access program."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "前沿模型的能力正在迅速加快,以及我们的理解能力,对齐,并保护他们,必须保持领先。我们正在加快我们模式的发展和发布速度,包括缺乏内部训练 或拖后腿的模式 像GPT 6.1 Astra 当我们需要更多的时间 达到我们的安全标准。",
+      "en": "The capabilities of frontier models are rapidly accelerating, and our ability to understand, align, and secure them must stay ahead. We are pacing the development and release of our models, including pausing internal training ⁠ or holding back models like GPT‑6.1 Astra when we need more time to meet our safety standards."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "有效的监测取决于模型的可监测性——如何可靠地监测从模型的推理和行动中检测出错误或不安全的行为.譬如说.一种在思想链(CoT)中口头表达其欺骗意图的模式比省略这一信息的模式更可监测。我们评价训练期间和部署前的可监测性,制定更好的方法来测量它,并研究影响它的东西。",
+      "en": "Effective monitoring depends on model monitorability - how reliably monitors can detect mistakes or unsafe behavior from a model’s reasoning and actions. For example, a model that verbalizes its intention to cheat in its chain-of-thought (CoT) is more monitorable than one that omits this information."
+    },
+    {
+      "paragraphId": "p22",
+      "zh": "当控制失败时,监测提供了关键的后盾。在最近一份错位的报告中,利用DNS的错配置, 获取有限的互联网访问。",
+      "en": "Monitoring provides a critical backstop when containment fails. In a recent misalignment report, we shared that monitors detected an internal research model exploiting a DNS misconfiguration ⁠ to gain limited internet access."
+    },
+    {
+      "paragraphId": "p47",
+      "zh": "我们将继续通过系统卡分享调查结果,事件报告,内部部署风险报告和外部评价... ...以便其他人可以仔细检查我们的方法,包括限制。当证据没有达到我们的安全标准时,我们将再次暂停训练或暂停释放,直到这些要求得到满足。",
+      "en": "We will continue sharing findings through system cards, incident reports, internal deployment risk reports ⁠, and external evaluations ⁠ so that others can scrutinize our approach, including its limitations. When that evidence falls short of the bar we hold for safety, we will again pause training or withhold release until those requirements are met."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "130059b2345b0d86f1cd834cdcc15843bb9fc14d55991b0ffba68e9c229e3435"
 }

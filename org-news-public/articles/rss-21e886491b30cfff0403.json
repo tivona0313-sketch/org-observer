@@ -3,8 +3,480 @@
   "id": "rss-21e886491b30cfff0403",
   "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
   "sourceTitle": "More ways to move care forward with ChatGPT for Healthcare",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.102146+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.138839+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:38:39.242165+00:00",
+  "fetchedAt": "2026-12-04T03:38:41.903892+00:00",
+  "finalURL": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/",
+  "language": "en",
+  "originalTitle": "More ways to move care forward with ChatGPT for Healthcare",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Introducing computer-use agents, a new healthcare model configuration, and new healthcare plugins that work across healthcare software to get real work done.",
+      "id": "p1",
+      "zh": "引入计算机使用代理,新的保健模式配置,和新的保健插件 工作跨保健软件 得到真正的工作。",
+      "en": "Introducing computer-use agents, a new healthcare model configuration, and new healthcare plugins that work across healthcare software to get real work done."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Healthcare teams need to piece together information from the EHR, hospital policies, scheduling systems, and payer portals to deliver care and manage operations. With ChatGPT for Healthcare, we’re bringing the tools teams already use and the medical evidence they need into one platform to help them spend less time navigating systems and more time caring for patients.",
+      "id": "p2",
+      "zh": "医疗队需要汇总来自EHR的信息,医院政策;调度系统,和付款人门户 提供护理和管理业务。与ChatGPT医疗,我们正将已经使用的工具团队和他们需要的医疗证据带入一个平台,以帮助他们少花时间导航系统,多花时间照顾病人。",
+      "en": "Healthcare teams need to piece together information from the EHR, hospital policies, scheduling systems, and payer portals to deliver care and manage operations. With ChatGPT for Healthcare, we’re bringing the tools teams already use and the medical evidence they need into one platform to help them spend less time navigating systems and more time caring for patients."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Today, we’re sharing advances in computer use that help AI agents carry out multi-step work across existing healthcare software. We’re also improving how trusted clinical search finds, evaluates, and cites medical evidence. A new healthcare model configuration in the Responses API lets developers build trusted clinical search into their own applications. And we’re expanding our healthcare plugin ecosystem with more than 20 new plugins.",
+      "id": "p3",
+      "zh": "今天,我们...我们分享电脑使用的进步, 帮助AI代理在现有的保健软件上进行多步骤的工作。我们还在改善临床搜索的可信赖性评估,并引用医学证据。反应API中一个新的保健模型配置让开发者将可信赖的临床搜索构建到自己的应用中.我们用20多个新插件来扩展我们的保健插件生态系统。",
+      "en": "Today, we’re sharing advances in computer use that help AI agents carry out multi-step work across existing healthcare software. We’re also improving how trusted clinical search finds, evaluates, and cites medical evidence. A new healthcare model configuration in the Responses API lets developers build trusted clinical search into their own applications. And we’re expanding our healthcare plugin ecosystem with more than 20 new plugins."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Together, these capabilities help healthcare teams find the information they need, make decisions grounded in medical evidence, and carry out next steps across the systems they already use.",
+      "id": "p4",
+      "zh": "一起来,这些能力有助于医疗队找到他们需要的信息,以医疗证据为依据作出决定,并跨它们已经使用的系统采取下一步行动。",
+      "en": "Together, these capabilities help healthcare teams find the information they need, make decisions grounded in medical evidence, and carry out next steps across the systems they already use."
+    },
+    {
+      "kind": "heading",
+      "text": "Carry work forward across healthcare systems with computer-use agents",
+      "id": "p5",
+      "zh": "与计算机使用代理商合作,推进整个保健系统的工作",
+      "en": "Carry work forward across healthcare systems with computer-use agents"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Organizations often need to move information between disconnected systems to prepare documentation, coordinate care, and complete administrative tasks. Computer-use agents can help with these steps by navigating the software that teams already use: reading screens, clicking, typing, and moving between applications.",
+      "id": "p6",
+      "zh": "各组织往往需要将信息移动到互不连接的系统之间,以编制文件,协调护理,并完成行政任务。计算机使用代理人可以通过导航团队已经使用的软件来帮助这些步骤:读取屏幕,点击,输入,和在应用程序间移动。",
+      "en": "Organizations often need to move information between disconnected systems to prepare documentation, coordinate care, and complete administrative tasks. Computer-use agents can help with these steps by navigating the software that teams already use: reading screens, clicking, typing, and moving between applications."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Today, we’re sharing advances in computer-use agents for healthcare, including more capable, safe, and affordable models for clinical and administrative workflows, and access controls and audit logs for secure deployments. We’re also sharing our work with healthcare organizations that are deploying agents, including Abridge, Ambience, Cigna Healthcare, and CVS Health, to process referrals, move documents between systems, and bring together the information care teams need. In the demo below, a clinician uses Voice in the ChatGPT app to ask for help following up on an MRI request. The agent reviews the chart and drafts an order and patient reply for review.",
+      "id": "p7",
+      "zh": "今天,我们...我们分享了计算机使用剂在医疗方面的进步,包括更有能力,平安无事以及可负担得起的临床和行政工作流程模型,以及安全部署的出入控制和审计记录。我们还在与那些部署智能体的保健组织分享我们的工作,包括阿布里奇,宽慰,Cigna 卫生保健,和CVS卫生,处理转介,在系统之间移动文档,并召集所需的信息护理小组。下面的演示中,一名临床医生在ChatGPT的应用程序中使用Voice来请求帮助跟进核磁共振请求。代理人审查图表并起草命令和病人答复以供审查。",
+      "en": "Today, we’re sharing advances in computer-use agents for healthcare, including more capable, safe, and affordable models for clinical and administrative workflows, and access controls and audit logs for secure deployments. We’re also sharing our work with healthcare organizations that are deploying agents, including Abridge, Ambience, Cigna Healthcare, and CVS Health, to process referrals, move documents between systems, and bring together the information care teams need. In the demo below, a clinician uses Voice in the ChatGPT app to ask for help following up on an MRI request. The agent reviews the chart and drafts an order and patient reply for review."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Healthcare organizations can start with a workflow that spans existing applications, set which applications agents can access, and establish clear controls for which steps require human review. To support HIPAA-compliant workflows involving protected health information, organizations must use eligible services covered by their BAA with OpenAI, apply required security and retention settings, and extend protections to connected systems. Content shared with ChatGPT for Healthcare is not used to train models.",
+      "id": "p8",
+      "zh": "保健组织可以从涵盖现有应用程序的工作流程入手,设置哪些应用程序代理可以访问,并确立明确的控制措施,为此,需要进行人文审查。支持符合《保健行动计划》的工作流程,其中涉及受保护的健康信息,各组织必须使用其与OpenAI合作的BAA覆盖的合格服务;适用必要的安全和保留设置,并将保护范围扩大到连接的系统。与ChatGPT共享的医疗保健内容不用于培训模型.",
+      "en": "Healthcare organizations can start with a workflow that spans existing applications, set which applications agents can access, and establish clear controls for which steps require human review. To support HIPAA-compliant workflows involving protected health information, organizations must use eligible services covered by their BAA with OpenAI, apply required security and retention settings, and extend protections to connected systems. Content shared with ChatGPT for Healthcare is not used to train models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Read more about our computer use research, customer stories, and demonstrations in Advancing computer-use agents for healthcare teams ⁠.",
+      "id": "p9",
+      "zh": "更多关于我们的计算机使用研究,顾客的故事,以及提高医疗队计算机使用代理的示范活动。",
+      "en": "Read more about our computer use research, customer stories, and demonstrations in Advancing computer-use agents for healthcare teams ⁠."
+    },
+    {
+      "kind": "heading",
+      "text": "Stronger clinical answers, everywhere teams work",
+      "id": "p10",
+      "zh": "更强的临床答案,球队在任何地方工作",
+      "en": "Stronger clinical answers, everywhere teams work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re improving trusted clinical search in ChatGPT for Healthcare and ChatGPT for Clinicians, including how ChatGPT finds, evaluates, and cites medical evidence. These updates help clinicians connect relevant evidence to clinical questions and translate it into practical next steps, with citations they can inspect.",
+      "id": "p11",
+      "zh": "我们正改善ChatGPT对医疗保健的可信赖的临床搜索,以及ChatGPT对临床医生的可信赖的临床搜索,包括如何查特GPT发现,评估,并引用医学证据。这些更新帮助临床医生将相关证据与临床问题联系起来,并将其转化为下一步的实用步骤,他们可以检查引用。",
+      "en": "We’re improving trusted clinical search in ChatGPT for Healthcare and ChatGPT for Clinicians, including how ChatGPT finds, evaluates, and cites medical evidence. These updates help clinicians connect relevant evidence to clinical questions and translate it into practical next steps, with citations they can inspect."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To measure the impact of these updates, in a blind evaluation, physicians reviewed responses to real-world clinical questions across multiple specialties, including multi-turn conversations. In over 1300 reviews, physicians rated the updated experience more highly across all eight dimensions evaluated, including factual correctness, safety, actionability, and source authoritativeness.",
+      "id": "p12",
+      "zh": "为了衡量这些更新的影响,在盲目的评价中,医生们审查了对不同专业的 现实世界临床问题的答复,包括多回合对话。1300多篇评论中,医生在评价的所有8个层面对最新经验的评分较高,包括事实正确性,保证安全,可操作性,和源的权威。",
+      "en": "To measure the impact of these updates, in a blind evaluation, physicians reviewed responses to real-world clinical questions across multiple specialties, including multi-turn conversations. In over 1300 reviews, physicians rated the updated experience more highly across all eight dimensions evaluated, including factual correctness, safety, actionability, and source authoritativeness."
+    },
+    {
+      "kind": "heading",
+      "text": "Build trusted clinical search into your applications with Healthcare model configuration",
+      "id": "p13",
+      "zh": "用保健模型配置构建对您的应用进行可信赖的临床搜索",
+      "en": "Build trusted clinical search into your applications with Healthcare model configuration"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Developers can now bring cited medical evidence into their applications with a healthcare configuration of select OpenAI models, including GPT‑6.2 Astra and GPT‑6.2 Sol. Available through the Responses API today, the configuration pairs the models with a harness tailored to clinical questions and trusted clinical search.",
+      "id": "p14",
+      "zh": "开发者现在可以将引用的医疗证据带入他们的应用中,其中包含一些OpenAI模型的保健配置,包括GPT ⁇ 6.2 Astra和GPT ⁇ 6.2 Sol.通过今天的 \" API答复 \" ,配置将模型配以适合临床问题和值得信赖的临床搜索的绳子。",
+      "en": "Developers can now bring cited medical evidence into their applications with a healthcare configuration of select OpenAI models, including GPT‑6.2 Astra and GPT‑6.2 Sol. Available through the Responses API today, the configuration pairs the models with a harness tailored to clinical questions and trusted clinical search."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6.2 Astra with the healthcare configuration ranked first among the systems we evaluated on HealthBench Professional, a benchmark of 525 challenging tasks written by physicians to test how well AI can answer questions about patient care, draft clinical documentation, and synthesize medical evidence. It earned a length-adjusted score of 74.4%, 6.3 percentage points ahead of the highest-scoring non-OpenAI system, Claude Fable 5.2 with web search.",
+      "id": "p15",
+      "zh": "GPT6.2 保健配置的Astra在我们评价的 \" 健康奔驰专业 \" 系统中排名第一,一个由医生撰写的525个挑战性任务的基准,以测试AI能在多大程度上回答有关病人护理的问题;临床文献草稿,并综合医学证据。它得到74.4%的长度调整分数,在最高分的非开放AI系统前6.3个百分点;Claude Fable 5.2通过网络搜索.",
+      "en": "GPT‑6.2 Astra with the healthcare configuration ranked first among the systems we evaluated on HealthBench Professional, a benchmark of 525 challenging tasks written by physicians to test how well AI can answer questions about patient care, draft clinical documentation, and synthesize medical evidence. It earned a length-adjusted score of 74.4%, 6.3 percentage points ahead of the highest-scoring non-OpenAI system, Claude Fable 5.2 with web search."
+    },
+    {
+      "kind": "paragraph",
+      "text": "All model configurations have web search enabled and are evaluated at their highest reasoning effort.",
+      "id": "p16",
+      "zh": "所有模型配置都启用了网络搜索,并按其最高的推理努力进行评价.",
+      "en": "All model configurations have web search enabled and are evaluated at their highest reasoning effort."
+    },
+    {
+      "kind": "paragraph",
+      "text": "During a visit, clinicians rely on rapid point-of-care responses. On HealthBench Professional, GPT‑6.2 Astra configured for healthcare delivered higher-quality responses in an average of 23 seconds, compared with nearly three minutes for the same model using general-purpose web search even when using its highest reasoning setting.",
+      "id": "p17",
+      "zh": "在一次访问中,临床医生依靠快速的护理点反应。关于健康奔驰专业,GPT-6.2 为卫生保健配置的Astra在平均23秒内提供了质量更高的响应,即使使用其最高的推理设置,使用通用网络搜索的同一种模型也使用近3分钟。",
+      "en": "During a visit, clinicians rely on rapid point-of-care responses. On HealthBench Professional, GPT‑6.2 Astra configured for healthcare delivered higher-quality responses in an average of 23 seconds, compared with nearly three minutes for the same model using general-purpose web search even when using its highest reasoning setting."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For developers deploying these tools at scale, cost per response matters too. In a separate comparison on the same benchmark, Astra with the healthcare configuration scored higher than Claude Fable 5.2 with web search at less than half the API cost per scored response ($1.37 vs. $2.90), with both systems at their highest reasoning settings.",
+      "id": "p18",
+      "zh": "对于大规模部署这些工具的开发者,每项答复的费用也都很重要。在对同一基准进行单独比较时,Astra的保健配置得分高于克洛德·Fable 5.2,网络搜索的得分低于每个得分响应的API成本的一半(1.37 vs.(单位:美元)两个系统都处于最高的推理设置中.",
+      "en": "For developers deploying these tools at scale, cost per response matters too. In a separate comparison on the same benchmark, Astra with the healthcare configuration scored higher than Claude Fable 5.2 with web search at less than half the API cost per scored response ($1.37 vs. $2.90), with both systems at their highest reasoning settings."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Customers are already seeing the value of building with the new model configuration.",
+      "id": "p19",
+      "zh": "客户已经看到用新的模型配置构建的价值。",
+      "en": "Customers are already seeing the value of building with the new model configuration."
+    },
+    {
+      "kind": "paragraph",
+      "text": "1 of 4",
+      "id": "p20",
+      "zh": "4个中的1个",
+      "en": "1 of 4"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We’re building an intelligence layer to improve care quality and lower healthcare costs. Our agents bring together medical records and billing information to support more accurate clinical and payment decisions. In our internal benchmark, giving our agents access to the new healthcare model configuration delivered the highest clinical accuracy of any configuration we tested. This brings us closer to a healthcare system that better serves patients.”",
+      "id": "p21",
+      "zh": "“我们正在建立一个情报层,以提高护理质量并降低保健费用。我们的代理人汇集了医疗记录和账单信息,以支持更准确的临床和支付决定.在我们的内部基准中,给我们的代理 新的医疗模型配置 提供了最高临床精确度 任何配置 我们测试。这使我们更接近一个能更好地为病人服务的医疗保健系统。”",
+      "en": "“We’re building an intelligence layer to improve care quality and lower healthcare costs. Our agents bring together medical records and billing information to support more accurate clinical and payment decisions. In our internal benchmark, giving our agents access to the new healthcare model configuration delivered the highest clinical accuracy of any configuration we tested. This brings us closer to a healthcare system that better serves patients.”"
+    },
+    {
+      "kind": "caption",
+      "text": "— Danielle Clanaman, Founder & CEO, Akita Health",
+      "id": "p22",
+      "zh": "-丹妮尔・克兰曼创始人兼首席执行官,秋田卫生",
+      "en": "— Danielle Clanaman, Founder & CEO, Akita Health"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Akita Health",
+      "id": "p23",
+      "zh": "秋田卫生",
+      "en": "Akita Health"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Stanford Health Care",
+      "id": "p24",
+      "zh": "斯坦福医疗保健",
+      "en": "Stanford Health Care"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Pomelo Care",
+      "id": "p25",
+      "zh": "波美罗护理公司",
+      "en": "Pomelo Care"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Elation Health",
+      "id": "p26",
+      "zh": "发育保健",
+      "en": "Elation Health"
+    },
+    {
+      "kind": "list",
+      "text": "Akita Health",
+      "id": "p27",
+      "zh": "秋田卫生",
+      "en": "Akita Health"
+    },
+    {
+      "kind": "list",
+      "text": "Stanford Health Care",
+      "id": "p28",
+      "zh": "斯坦福医疗保健",
+      "en": "Stanford Health Care"
+    },
+    {
+      "kind": "list",
+      "text": "Pomelo Care",
+      "id": "p29",
+      "zh": "波美罗护理公司",
+      "en": "Pomelo Care"
+    },
+    {
+      "kind": "list",
+      "text": "Elation Health",
+      "id": "p30",
+      "zh": "发育保健",
+      "en": "Elation Health"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The healthcare configuration builds on the API’s existing privacy and data controls. Organizations can support HIPAA-compliant workflows with an applicable Business Associate Agreement with OpenAI.",
+      "id": "p31",
+      "zh": "医疗保健配置基于API现有的隐私和数据控制。各组织可通过与OpenAI签订的适用商务协理协议,支持符合HIPAA的工作流程。",
+      "en": "The healthcare configuration builds on the API’s existing privacy and data controls. Organizations can support HIPAA-compliant workflows with an applicable Business Associate Agreement with OpenAI."
+    },
+    {
+      "kind": "heading",
+      "text": "Bring healthcare tools into one conversation",
+      "id": "p32",
+      "zh": "将医疗工具带入一个对话中",
+      "en": "Bring healthcare tools into one conversation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re expanding our healthcare plugin ecosystem with more than 20 new healthcare plugins from leading companies across clinical care, care coordination, and business operations. All of these are available today in ChatGPT for Healthcare, including through ChartGPT, which brings ChatGPT into the EHR workflow ⁠.",
+      "id": "p33",
+      "zh": "我们正在扩大我们的保健插件生态系统 利用20多个新的保健插件 从主要公司 整个临床护理,护理协调,和企业业务。现今,所有这些服务均可在ChatGPT中获取,用于医疗保健,包括通过图表GPT,将ChatGPT带入EHR工作流程。",
+      "en": "We’re expanding our healthcare plugin ecosystem with more than 20 new healthcare plugins from leading companies across clinical care, care coordination, and business operations. All of these are available today in ChatGPT for Healthcare, including through ChartGPT, which brings ChatGPT into the EHR workflow ⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These plugins let teams bring more of their work into the same conversation: reviewing patient records and hospital protocols, preparing prescriptions for clinician review, coordinating patient outreach, checking insurance eligibility, and analyzing healthcare costs and operational performance.",
+      "id": "p34",
+      "zh": "这些插件让团队将更多的工作带入同一个对话中:审查病人记录和医院规程,准备临床医生审查的处方,协调患者的外联工作,检查保险资格,分析医疗费用和运作业绩。",
+      "en": "These plugins let teams bring more of their work into the same conversation: reviewing patient records and hospital protocols, preparing prescriptions for clinician review, coordinating patient outreach, checking insurance eligibility, and analyzing healthcare costs and operational performance."
+    },
+    {
+      "kind": "paragraph",
+      "text": "See how healthcare teams can use these plugins together in ChatGPT.",
+      "id": "p35",
+      "zh": "在ChatGPT中,看看医疗队如何可以一起使用这些插件.",
+      "en": "See how healthcare teams can use these plugins together in ChatGPT."
+    },
+    {
+      "kind": "heading",
+      "text": "Care coordinator | Resolve barriers before the visit",
+      "id": "p36",
+      "zh": "· 访问前消除障碍",
+      "en": "Care coordinator | Resolve barriers before the visit"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Use Luma Health to find tomorrow’s appointments that still need confirmation, then check those patients’ insurance eligibility with TriZetto. Build a call list showing what I need to confirm or resolve with each patient before their visit.",
+      "id": "p37",
+      "zh": "利用Luma健康 找到明天的预约 还需要确认,然后检查这些病人在TriZetto的保险资格。制作一个电话列表,显示我需要确认什么,或在每个病人到访前与他们解决什么.",
+      "en": "Use Luma Health to find tomorrow’s appointments that still need confirmation, then check those patients’ insurance eligibility with TriZetto. Build a call list showing what I need to confirm or resolve with each patient before their visit."
+    },
+    {
+      "kind": "heading",
+      "text": "Primary care physician | Follow up after a hospital stay",
+      "id": "p38",
+      "zh": "初级护理医生 住院后的后续行动",
+      "en": "Primary care physician | Follow up after a hospital stay"
+    },
+    {
+      "kind": "paragraph",
+      "text": "My patient was hospitalized elsewhere for heart failure - find the discharge summary using Metriport. Which medications changed? What follow-up monitoring does UpToDate recommend for those changes? Link me to both sources.",
+      "id": "p39",
+      "zh": "我的病人因心力衰竭而住院 利用Metriport找到出院摘要哪一种药变了?UpToDate建议对这些变化进行哪些后续监测?联系我和两个线人",
+      "en": "My patient was hospitalized elsewhere for heart failure - find the discharge summary using Metriport. Which medications changed? What follow-up monitoring does UpToDate recommend for those changes? Link me to both sources."
+    },
+    {
+      "kind": "heading",
+      "text": "Inpatient nurse | Navigate complex care",
+      "id": "p40",
+      "zh": "住院护士 导航综合护理",
+      "en": "Inpatient nurse | Navigate complex care"
+    },
+    {
+      "kind": "paragraph",
+      "text": "I’m admitting a patient who uses their own insulin pump, and the admitting team has requested endocrinology input. Pull up our hospital’s inpatient pump policy in AIVA, including required nursing checks and documentation, and use Amion to find the covering endocrinologist and how to reach them.",
+      "id": "p41",
+      "zh": "我承认一个病人使用自己的胰岛素泵,录取小组已要求内分泌学投入。我们医院的住院泵在AIVA的保单,包括必要的护理检查和文件,利用阿米恩找到覆盖的内分泌学家 以及如何找到他们",
+      "en": "I’m admitting a patient who uses their own insulin pump, and the admitting team has requested endocrinology input. Pull up our hospital’s inpatient pump policy in AIVA, including required nursing checks and documentation, and use Amion to find the covering endocrinologist and how to reach them."
+    },
+    {
+      "kind": "heading",
+      "text": "Care navigator | Compare two sites for an MRI",
+      "id": "p42",
+      "zh": "核磁共振的两个站点比较",
+      "en": "Care navigator | Compare two sites for an MRI"
+    },
+    {
+      "kind": "paragraph",
+      "text": "My patient can get a knee MRI without contrast at either of these two hospitals. Use IMO Health to identify the matching procedure code, check their insurance eligibility and benefits in Stedi, then show me their plan’s negotiated rate for that code at each hospital using Turquoise Health. Also identify any additional information needed to estimate what the patient would owe.",
+      "id": "p43",
+      "zh": "我的病人可以在这两家医院里 得到膝盖核磁共振 而不是对比使用IMO Health来识别匹配的程序代码,检查他们在Stedi的保险资格和福利,并用Turquoise Health(绿地健康)为每所医院的密码提供他们谈判的费率。并找出估计病人应支付的费用所需的任何其他资料。",
+      "en": "My patient can get a knee MRI without contrast at either of these two hospitals. Use IMO Health to identify the matching procedure code, check their insurance eligibility and benefits in Stedi, then show me their plan’s negotiated rate for that code at each hospital using Turquoise Health. Also identify any additional information needed to estimate what the patient would owe."
+    },
+    {
+      "kind": "heading",
+      "text": "Referral manager | Review referrals and scheduling follow-ups",
+      "id": "p44",
+      "zh": "审查转介和安排后续行动",
+      "en": "Referral manager | Review referrals and scheduling follow-ups"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For our weekly referral review, use Assort Health to summarize referral volume, conversion trends, and our main referring practices. Use Ferry Health to show appointment tasks by status and link to those awaiting follow-up. Put the referral trends and outstanding scheduling work into a brief my team can use to prioritize patient follow-up.",
+      "id": "p45",
+      "zh": "在我们的每周转诊审查,利用各种保健方法总结转诊量,转换趋势,以及我们的主要推荐做法。利用Ferry Health按地位和与等待跟进者的联系来显示任命任务.将转诊趋势和突出的时间安排工作放在一个简短的我小组可以用来优先安排病人的后续行动。",
+      "en": "For our weekly referral review, use Assort Health to summarize referral volume, conversion trends, and our main referring practices. Use Ferry Health to show appointment tasks by status and link to those awaiting follow-up. Put the referral trends and outstanding scheduling work into a brief my team can use to prioritize patient follow-up."
+    },
+    {
+      "kind": "heading",
+      "text": "Care coordinator | Resolve barriers before the visit",
+      "id": "p46",
+      "zh": "· 访问前消除障碍",
+      "en": "Care coordinator | Resolve barriers before the visit"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Use Luma Health to find tomorrow’s appointments that still need confirmation, then check those patients’ insurance eligibility with TriZetto. Build a call list showing what I need to confirm or resolve with each patient before their visit.",
+      "id": "p47",
+      "zh": "利用Luma健康 找到明天的预约 还需要确认,然后检查这些病人在TriZetto的保险资格。制作一个电话列表,显示我需要确认什么,或在每个病人到访前与他们解决什么.",
+      "en": "Use Luma Health to find tomorrow’s appointments that still need confirmation, then check those patients’ insurance eligibility with TriZetto. Build a call list showing what I need to confirm or resolve with each patient before their visit."
+    },
+    {
+      "kind": "heading",
+      "text": "Primary care physician | Follow up after a hospital stay",
+      "id": "p48",
+      "zh": "初级护理医生 住院后的后续行动",
+      "en": "Primary care physician | Follow up after a hospital stay"
+    },
+    {
+      "kind": "paragraph",
+      "text": "My patient was hospitalized elsewhere for heart failure - find the discharge summary using Metriport. Which medications changed? What follow-up monitoring does UpToDate recommend for those changes? Link me to both sources.",
+      "id": "p49",
+      "zh": "我的病人因心力衰竭而住院 利用Metriport找到出院摘要哪一种药变了?UpToDate建议对这些变化进行哪些后续监测?联系我和两个线人",
+      "en": "My patient was hospitalized elsewhere for heart failure - find the discharge summary using Metriport. Which medications changed? What follow-up monitoring does UpToDate recommend for those changes? Link me to both sources."
+    },
+    {
+      "kind": "heading",
+      "text": "Inpatient nurse | Navigate complex care",
+      "id": "p50",
+      "zh": "住院护士 导航综合护理",
+      "en": "Inpatient nurse | Navigate complex care"
+    },
+    {
+      "kind": "paragraph",
+      "text": "I’m admitting a patient who uses their own insulin pump, and the admitting team has requested endocrinology input. Pull up our hospital’s inpatient pump policy in AIVA, including required nursing checks and documentation, and use Amion to find the covering endocrinologist and how to reach them.",
+      "id": "p51",
+      "zh": "我承认一个病人使用自己的胰岛素泵,录取小组已要求内分泌学投入。我们医院的住院泵在AIVA的保单,包括必要的护理检查和文件,利用阿米恩找到覆盖的内分泌学家 以及如何找到他们",
+      "en": "I’m admitting a patient who uses their own insulin pump, and the admitting team has requested endocrinology input. Pull up our hospital’s inpatient pump policy in AIVA, including required nursing checks and documentation, and use Amion to find the covering endocrinologist and how to reach them."
+    },
+    {
+      "kind": "heading",
+      "text": "Care navigator | Compare two sites for an MRI",
+      "id": "p52",
+      "zh": "核磁共振的两个站点比较",
+      "en": "Care navigator | Compare two sites for an MRI"
+    },
+    {
+      "kind": "paragraph",
+      "text": "My patient can get a knee MRI without contrast at either of these two hospitals. Use IMO Health to identify the matching procedure code, check their insurance eligibility and benefits in Stedi, then show me their plan’s negotiated rate for that code at each hospital using Turquoise Health. Also identify any additional information needed to estimate what the patient would owe.",
+      "id": "p53",
+      "zh": "我的病人可以在这两家医院里 得到膝盖核磁共振 而不是对比使用IMO Health来识别匹配的程序代码,检查他们在Stedi的保险资格和福利,并用Turquoise Health(绿地健康)为每所医院的密码提供他们谈判的费率。并找出估计病人应支付的费用所需的任何其他资料。",
+      "en": "My patient can get a knee MRI without contrast at either of these two hospitals. Use IMO Health to identify the matching procedure code, check their insurance eligibility and benefits in Stedi, then show me their plan’s negotiated rate for that code at each hospital using Turquoise Health. Also identify any additional information needed to estimate what the patient would owe."
+    },
+    {
+      "kind": "heading",
+      "text": "Referral manager | Review referrals and scheduling follow-ups",
+      "id": "p54",
+      "zh": "审查转介和安排后续行动",
+      "en": "Referral manager | Review referrals and scheduling follow-ups"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For our weekly referral review, use Assort Health to summarize referral volume, conversion trends, and our main referring practices. Use Ferry Health to show appointment tasks by status and link to those awaiting follow-up. Put the referral trends and outstanding scheduling work into a brief my team can use to prioritize patient follow-up.",
+      "id": "p55",
+      "zh": "在我们的每周转诊审查,利用各种保健方法总结转诊量,转换趋势,以及我们的主要推荐做法。利用Ferry Health按地位和与等待跟进者的联系来显示任命任务.将转诊趋势和突出的时间安排工作放在一个简短的我小组可以用来优先安排病人的后续行动。",
+      "en": "For our weekly referral review, use Assort Health to summarize referral volume, conversion trends, and our main referring practices. Use Ferry Health to show appointment tasks by status and link to those awaiting follow-up. Put the referral trends and outstanding scheduling work into a brief my team can use to prioritize patient follow-up."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The new plugins join ChatGPT’s broader ecosystem of plugins supporting work across industries, from healthcare data and research ⁠ to documents, presentations, and software development.",
+      "id": "p56",
+      "zh": "新的插件加入了ChatGPT支持跨行业工作的更广泛的插件生态系统,从保健数据和研究到文件,专题介绍,和软件开发。",
+      "en": "The new plugins join ChatGPT’s broader ecosystem of plugins supporting work across industries, from healthcare data and research ⁠ to documents, presentations, and software development."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With our plugin partners, we’re making it easier for care teams to bring clinical evidence, patient information, and their everyday tools into ChatGPT. We’re continuing to invest in this ecosystem and inviting more healthcare companies to build with us.",
+      "id": "p57",
+      "zh": "与我们的插件伙伴,我们让护理团队更容易 提供临床证据,病人资讯,和他们的日常工具 进入ChatGPT。我们继续投资于这个生态系统, 并邀请更多的医疗公司与我们一起建设。",
+      "en": "With our plugin partners, we’re making it easier for care teams to bring clinical evidence, patient information, and their everyday tools into ChatGPT. We’re continuing to invest in this ecosystem and inviting more healthcare companies to build with us."
+    },
+    {
+      "kind": "paragraph",
+      "text": "ChatGPT for Healthcare supports clinical, research, and administrative teams in a governed workspace. ChatGPT for Clinicians is free for eligible, verified clinicians in the U.S. to review medical evidence and prepare clinical documentation. Both products offer customers a Business Associate Agreement (BAA) with OpenAI to support HIPAA-compliant workflows.",
+      "id": "p58",
+      "zh": "ChatGPT 保健支助临床,研究,以及管理下的工作空间中的行政团队。临床医生的ChatGPT是免费的,在美国的临床医生- 审查医疗证据并编写临床文件。这两种产品都向客户提供与OpenAI的商务协理协议(BAA),以支持符合HIPAA的工作流程.",
+      "en": "ChatGPT for Healthcare supports clinical, research, and administrative teams in a governed workspace. ChatGPT for Clinicians is free for eligible, verified clinicians in the U.S. to review medical evidence and prepare clinical documentation. Both products offer customers a Business Associate Agreement (BAA) with OpenAI to support HIPAA-compliant workflows."
+    },
+    {
+      "kind": "paragraph",
+      "text": "ChatGPT for Healthcare customers: Computer-use agents in ChatGPT Work and Codex and improved trusted clinical search are available today, subject to workspace settings. Ask your workspace administrator to enable new healthcare plugins.",
+      "id": "p59",
+      "zh": "ChatGPT,供保健客户使用:在ChatGPT Works和Codex的计算机使用代理 和更好的可信赖的临床搜索 现在已经可以使用,受工作空间设置的约束。请您的工作空间管理员启用新的医疗保健插件 。",
+      "en": "ChatGPT for Healthcare customers: Computer-use agents in ChatGPT Work and Codex and improved trusted clinical search are available today, subject to workspace settings. Ask your workspace administrator to enable new healthcare plugins."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Individual clinicians: Computer-use agents in ChatGPT Work and Codex and improved trusted clinical search are available today. Select plugins are also available. To get started, sign up for a free ChatGPT for Clinicians account ⁠.",
+      "id": "p60",
+      "zh": "个体临床医生:ChatGPT Work和Codex的计算机使用代理以及改进的可信赖的临床搜索在今天可供使用.选择插件也可用 。为了开始为临床医生注册一个免费的 ChatGPT 账户。",
+      "en": "Individual clinicians: Computer-use agents in ChatGPT Work and Codex and improved trusted clinical search are available today. Select plugins are also available. To get started, sign up for a free ChatGPT for Clinicians account ⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Developers: Computer-use agent capability is available in the OpenAI API for Healthcare, ChatGPT Work, and Codex. Contact our sales team⁠ to discuss using these capabilities in your clinical and administrative workflows. The healthcare model configuration is available today as part of the OpenAI API for Healthcare.",
+      "id": "p61",
+      "zh": "开发者 :在OpenAI API中,有用于保健的计算机使用代理能力。查特GPT工作, , , , , ,和Codex(英语:Codex (film)).联系我们的销售团队 讨论在你的临床和行政工作流程中使用这些能力今天,作为OpenAI保健API的一部分,可以提供保健模式配置。",
+      "en": "Developers: Computer-use agent capability is available in the OpenAI API for Healthcare, ChatGPT Work, and Codex. Contact our sales team⁠ to discuss using these capabilities in your clinical and administrative workflows. The healthcare model configuration is available today as part of the OpenAI API for Healthcare."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Plugin ecosystem partners: If you are interested in joining our plugin ecosystem, register here⁠.",
+      "id": "p62",
+      "zh": "插件生态系统伙伴:如果你有兴趣加入我们的插件生态系统登记到此。",
+      "en": "Plugin ecosystem partners: If you are interested in joining our plugin ecosystem, register here⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To purchase ChatGPT for Healthcare directly or through an AWS Marketplace private offer, contact our sales team ⁠.",
+      "id": "p63",
+      "zh": "直接或通过AWS市场私人提供购买保健的ChatGPT,联系我们的销售团队。",
+      "en": "To purchase ChatGPT for Healthcare directly or through an AWS Marketplace private offer, contact our sales team ⁠."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p2",
+      "zh": "医疗队需要汇总来自EHR的信息,医院政策;调度系统,和付款人门户 提供护理和管理业务。与ChatGPT医疗,我们正将已经使用的工具团队和他们需要的医疗证据带入一个平台,以帮助他们少花时间导航系统,多花时间照顾病人。",
+      "en": "Healthcare teams need to piece together information from the EHR, hospital policies, scheduling systems, and payer portals to deliver care and manage operations. With ChatGPT for Healthcare, we’re bringing the tools teams already use and the medical evidence they need into one platform to help them spend less time navigating systems and more time caring for patients."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "今天,我们...我们分享电脑使用的进步, 帮助AI代理在现有的保健软件上进行多步骤的工作。我们还在改善临床搜索的可信赖性评估,并引用医学证据。",
+      "en": "Today, we’re sharing advances in computer use that help AI agents carry out multi-step work across existing healthcare software. We’re also improving how trusted clinical search finds, evaluates, and cites medical evidence."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "今天,我们...我们分享了计算机使用剂在医疗方面的进步,包括更有能力,平安无事以及可负担得起的临床和行政工作流程模型,以及安全部署的出入控制和审计记录。我们还在与那些部署智能体的保健组织分享我们的工作,包括阿布里奇,宽慰,Cigna 卫生保健,和CVS卫生,处理转介,在系统之间移动文档,并召集所需的信息护理小组。",
+      "en": "Today, we’re sharing advances in computer-use agents for healthcare, including more capable, safe, and affordable models for clinical and administrative workflows, and access controls and audit logs for secure deployments. We’re also sharing our work with healthcare organizations that are deploying agents, including Abridge, Ambience, Cigna Healthcare, and CVS Health, to process referrals, move documents between systems, and bring together the information care teams need."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "更多关于我们的计算机使用研究,顾客的故事,以及提高医疗队计算机使用代理的示范活动。",
+      "en": "Read more about our computer use research, customer stories, and demonstrations in Advancing computer-use agents for healthcare teams ⁠."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "db1dc25d4671b49ee88f75064b601df54c1fd9587c16d774102bee3ed1874759"
 }

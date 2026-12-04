@@ -3,8 +3,501 @@
   "id": "rss-b82b64ef90f76e66fb00",
   "url": "https://openai.com/business/customer-stories/revolut",
   "sourceTitle": "How Revolut raises ambition without lowering the bar",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-19T17:16:49.210822+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-20T17:16:49.266996+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:38:55.209322+00:00",
+  "fetchedAt": "2026-12-04T03:38:57.432749+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/revolut/",
+  "language": "en",
+  "originalTitle": "How Revolut raises ambition without lowering the bar",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "With OpenAI models and Codex, Revolut is giving its teams more room to solve complex problems—from software engineering to financial crime.",
+      "id": "p1",
+      "zh": "有了OpenAI模型和Codex,Revolut正在给团队更多的空间来解决复杂的问题——从软件工程到金融犯罪.",
+      "en": "With OpenAI models and Codex, Revolut is giving its teams more room to solve complex problems—from software engineering to financial crime."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Enterprise",
+      "id": "p2",
+      "zh": "公司规模 :企业",
+      "en": "Company size: Enterprise"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: Global",
+      "id": "p3",
+      "zh": "地区 :全球",
+      "en": "Region: Global"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Technology, Finance",
+      "id": "p4",
+      "zh": "工业:技术,财务",
+      "en": "Industry: Technology, Finance"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: ChatGPT, API, Codex",
+      "id": "p5",
+      "zh": "产品:查格普特,你觉得呢?API, (英语).代码",
+      "en": "Products: ChatGPT, API, Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "30–60%",
+      "id": "p6",
+      "zh": "30%-60%",
+      "en": "30–60%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Reduction in coding time from task start to feature merge",
+      "id": "p7",
+      "zh": "从任务开始到功能合并的编码时间缩短",
+      "en": "Reduction in coding time from task start to feature merge"
+    },
+    {
+      "kind": "paragraph",
+      "text": "One day",
+      "id": "p8",
+      "zh": "总有一天",
+      "en": "One day"
+    },
+    {
+      "kind": "paragraph",
+      "text": "To turn seven years of design documentation into AI-readable context",
+      "id": "p9",
+      "zh": "将七年的设计文件变成AI可读的背景",
+      "en": "To turn seven years of design documentation into AI-readable context"
+    },
+    {
+      "kind": "paragraph",
+      "text": "1–2 days",
+      "id": "p10",
+      "zh": "1至2天时间",
+      "en": "1–2 days"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Saved on security code review with Codex",
+      "id": "p11",
+      "zh": "与 Codex 一起保存在安全代码审查中",
+      "en": "Saved on security code review with Codex"
+    },
+    {
+      "kind": "heading",
+      "text": "Moving faster on the everyday",
+      "id": "p12",
+      "zh": "一天比一天快一点",
+      "en": "Moving faster on the everyday"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Revolut ⁠ was built to challenge the way people interact with money. That ambition now stretches across more than 40 markets, 800,000 businesses and a consumer base that’s grown by 23% in the last 12 months.",
+      "id": "p13",
+      "zh": "以挑战人们与金钱互动的方式。这种野心现在跨越了40多家市场,在过去12个月里,80万家企业和消费基础增长了23%。",
+      "en": "Revolut ⁠ was built to challenge the way people interact with money. That ambition now stretches across more than 40 markets, 800,000 businesses and a consumer base that’s grown by 23% in the last 12 months."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Add to that a company culture that expects small, lean teams to move quickly and it’s no surprise that ChatGPT and Codex have proven a natural fit.",
+      "id": "p14",
+      "zh": "除此之外,还有一种公司文化 期望小,ChatGPT和Codex证明这很自然,",
+      "en": "Add to that a company culture that expects small, lean teams to move quickly and it’s no surprise that ChatGPT and Codex have proven a natural fit."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The perfect description for a high-caliber Revolut person is someone who can identify a problem really quickly, deduce the solution, design four scenarios, identify the best one of those four then take it to market,” says Kim Maniovich, Revolut’s Global Head of Business Marketing.",
+      "id": "p15",
+      "zh": "“对高口径革命者的完美描述是,能够非常迅速地发现问题的人,推导出一个解决方案,设计四种设想方案,Kim Maniovich说,Revolut的\"全球商业营销负责人\".",
+      "en": "“The perfect description for a high-caliber Revolut person is someone who can identify a problem really quickly, deduce the solution, design four scenarios, identify the best one of those four then take it to market,” says Kim Maniovich, Revolut’s Global Head of Business Marketing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Partnering with OpenAI enables us to build a lot of these solutions in a way that’s incredibly lean, cost-efficient and really tailored to the unique way that we work.”",
+      "id": "p16",
+      "zh": "“与OpenAI合作,使我们能够以令人难以置信的精益求精的方式建立许多这些解决方案,具有成本效益,并真正适合我们独特的工作方式。”",
+      "en": "“Partnering with OpenAI enables us to build a lot of these solutions in a way that’s incredibly lean, cost-efficient and really tailored to the unique way that we work.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "But moving faster is only part of the opportunity. For Revolut, the bigger question is what becomes possible when talented people spend less time on the mechanics of getting things done—and more time tackling problems that could fundamentally change financial services.",
+      "id": "p17",
+      "zh": "但是,加快速度只是机会的一部分。对于革命,更大的问题是,如果有才华的人花更少的时间去研究 如何解决那些根本上可以解决的问题改变金融服务。",
+      "en": "But moving faster is only part of the opportunity. For Revolut, the bigger question is what becomes possible when talented people spend less time on the mechanics of getting things done—and more time tackling problems that could fundamentally change financial services."
+    },
+    {
+      "kind": "heading",
+      "text": "Starting where scale meets impact",
+      "id": "p18",
+      "zh": "从规模与影响相会之处开始",
+      "en": "Starting where scale meets impact"
+    },
+    {
+      "kind": "paragraph",
+      "text": "As Revolut grows, so does the complexity of protecting its customers. According to one report ⁠, over half of adults worldwide reported a scam encounter in 2025.",
+      "id": "p19",
+      "zh": "随着Revolut的增长,保护客户的复杂性也是如此。根据一份报告,全世界一半以上的成年人报告说,2025年发生了一场骗局。",
+      "en": "As Revolut grows, so does the complexity of protecting its customers. According to one report ⁠, over half of adults worldwide reported a scam encounter in 2025."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For Revolut, every transaction creates another opportunity to identify suspicious activity, investigate potential risks and implement robust and tailored protections for its customers. But the sheer volume of those transactions far outstrips the human resources available to any bank.",
+      "id": "p20",
+      "zh": "对于革命,每一笔交易都为查明可疑活动创造了另一个机会,调查潜在风险,并对其客户实施有力和有针对性的保护。但是,这些交易的数量远远超过任何银行的人力资源。",
+      "en": "For Revolut, every transaction creates another opportunity to identify suspicious activity, investigate potential risks and implement robust and tailored protections for its customers. But the sheer volume of those transactions far outstrips the human resources available to any bank."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The biggest problem we can tackle with AI today is the scaling of humans versus the demand that we get,” says AI Lead David Abitbol. That’s why one of Revolut’s largest AI applications is a FinCrime agent powered by OpenAI models.",
+      "id": "p21",
+      "zh": "“我们今天可以用AI解决的最大问题是人类的规模和我们得到的需求,”AI Lead David Abitbol说。因此Revolut最大的AI应用程序之一是由OpenAI模型驱动的FinCrime代理。",
+      "en": "“The biggest problem we can tackle with AI today is the scaling of humans versus the demand that we get,” says AI Lead David Abitbol. That’s why one of Revolut’s largest AI applications is a FinCrime agent powered by OpenAI models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Rather than requiring investigators to work through every eligible case manually, the agent can examine information, apply Revolut’s rules and complete the defined process automatically.",
+      "id": "p22",
+      "zh": "而不是要求调查人员手动处理每个符合条件的案件,代理人可以检查信息,应用 Revolut 的规则并自动完成定义的进程。",
+      "en": "Rather than requiring investigators to work through every eligible case manually, the agent can examine information, apply Revolut’s rules and complete the defined process automatically."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The release of GPT‑5.5 was a turning point. It was then, says Abitbol, that the models had become capable and cost-effective enough for Revolut to delegate screening and investigation workflows entirely to the agent. The result is greater capacity to monitor transactions without increasing investigator headcount at the same rate as demand.",
+      "id": "p23",
+      "zh": "GPT 5.5的发布是一个转折点.那时,阿比特尔说,这些模型已经足够有能力和成本效益,使Revolut可以将筛选和调查工作流程完全委托给代理商。其结果是,监测交易的能力增强,而调查员人数不以与需求相同的速度增加。",
+      "en": "The release of GPT‑5.5 was a turning point. It was then, says Abitbol, that the models had become capable and cost-effective enough for Revolut to delegate screening and investigation workflows entirely to the agent. The result is greater capacity to monitor transactions without increasing investigator headcount at the same rate as demand."
+    },
+    {
+      "kind": "paragraph",
+      "text": "That, adds Information Security Engineer Mo Amiri, “translates directly into stronger protection and a more resilient system our customers can trust.”",
+      "id": "p24",
+      "zh": "那个...增加信息安全工程师Mo Amiri,“把我们的客户可以信任的更强有力的保护和更具有复原力的系统直接转化为更强大的保护。”",
+      "en": "That, adds Information Security Engineer Mo Amiri, “translates directly into stronger protection and a more resilient system our customers can trust.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "‘Move fast but build trust’ could easily be Revolut’s internal engineering slogan. While Abitbol points out that Codex has delivered a 30-60% reduction in coding time, he’s also clear that certain guardrails are non-negotiable.",
+      "id": "p25",
+      "zh": "‘动作快但建立信任'可能很容易成为Revolut的内部工程口号.虽然Abitbol指出Codex提供了30-60%的编码时间减少,也明白某些护栏是不可谈判的。",
+      "en": "‘Move fast but build trust’ could easily be Revolut’s internal engineering slogan. While Abitbol points out that Codex has delivered a 30-60% reduction in coding time, he’s also clear that certain guardrails are non-negotiable."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We have a systematic framework where anyone in the company who’s building anything with AI has the same set of standards across development, A/B testing, and business metric prediction,” he says. “So every engineer is held to the same standard of quality across the company. We started to get enough intelligence for reasonable costs where we could increasingly delegate initial investigations and screenings to the agent.”",
+      "id": "p26",
+      "zh": "“我们有一个系统框架,公司内任何人凡与大赦国际建立任何关系者,在发展过程中都有一套相同的标准,A/B测试,他说,“因此,在全公司,每个工程师的质量都达到同样的标准。我们开始获得足够的情报,以支付合理的费用,从而可以越来越多地将初步调查和筛选委托给代理人。”",
+      "en": "“We have a systematic framework where anyone in the company who’s building anything with AI has the same set of standards across development, A/B testing, and business metric prediction,” he says. “So every engineer is held to the same standard of quality across the company. We started to get enough intelligence for reasonable costs where we could increasingly delegate initial investigations and screenings to the agent.”"
+    },
+    {
+      "kind": "heading",
+      "text": "Delegating implementation, not accountability",
+      "id": "p27",
+      "zh": "授权执行,不实行问责制",
+      "en": "Delegating implementation, not accountability"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For Senior Platform Engineer Dmitry Pitik, that 30-60% reduction in coding time became tangible while he was building an internal code-review service. He designed the system, broke it into features and initially assumed he’d need a development team to implement it.",
+      "id": "p28",
+      "zh": "对于高级平台工程师德米特里·皮蒂克,在他建立内部代码审查服务时, 30-60%的编码时间 变得明显。他设计了这个系统,最初认为他需要一个开发团队来实施。",
+      "en": "For Senior Platform Engineer Dmitry Pitik, that 30-60% reduction in coding time became tangible while he was building an internal code-review service. He designed the system, broke it into features and initially assumed he’d need a development team to implement it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“I realised I don’t need a whole team of developers to implement this,” he recalls. “I can just launch different agents and assign each of them a particular task.” Codex became his implementation team, while Dmitry spent more time designing the system, planning the work and reviewing what came back.",
+      "id": "p29",
+      "zh": "“我意识到我不需要一整队开发人员来执行这个计划,”他回顾道,“我只能推出不同的代理,并给每个代理指定一个特定的任务。”而德米特里花更多的时间设计系统,计划工作 并审查回来的东西。",
+      "en": "“I realised I don’t need a whole team of developers to implement this,” he recalls. “I can just launch different agents and assign each of them a particular task.” Codex became his implementation team, while Dmitry spent more time designing the system, planning the work and reviewing what came back."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This is a pattern that Abitbol has seen across Revolut. As Codex returns capacity to engineers they’re using that reclaimed time “to spend more time discussing design and the best solution. So we spend more time designing instead of implementing.”",
+      "id": "p30",
+      "zh": "这是Abitbol在整个Revolut所看到的图案.随着Codex将能力还给工程师,他们正在利用那段时间“花更多的时间讨论设计和最佳解决方案。因此,我们花更多的时间来设计而不是执行。”",
+      "en": "This is a pattern that Abitbol has seen across Revolut. As Codex returns capacity to engineers they’re using that reclaimed time “to spend more time discussing design and the best solution. So we spend more time designing instead of implementing.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "That doesn’t remove the need for engineering expertise, it just changes where that expertise is applied. “Every developer is responsible for the code they produce, and we don’t blindly trust AI,” Pitik says. The result is a different division of work: AI can help with implementation, while engineers devote more attention to the decisions that determine whether the software is useful, reliable and worth building.",
+      "id": "p31",
+      "zh": "这并不能消除对工程专业知识的需求,它只是改变 在应用该专门知识的地方。“每个开发者都对其制作的代码负责,我们并不盲目相信AI,结果是工作分工不同:大赦国际可以帮助执行,工程师们更加关注决定软件是否有用的决定,可靠和值得建造。",
+      "en": "That doesn’t remove the need for engineering expertise, it just changes where that expertise is applied. “Every developer is responsible for the code they produce, and we don’t blindly trust AI,” Pitik says. The result is a different division of work: AI can help with implementation, while engineers devote more attention to the decisions that determine whether the software is useful, reliable and worth building."
+    },
+    {
+      "kind": "paragraph",
+      "text": "That overhead is worth it. As Codex works on one task, Pitik can work in parallel on another. That kind of multitasking is essential in a company where, as Kim Maniovich explains, the average employee has “three different jobs.” Using Codex creates a virtuous (if challenging) flywheel where “month on month the targets we’re setting get more aggressive, but also more attainable. And so the bar keeps moving up. AI is making that possible.”",
+      "id": "p32",
+      "zh": "这笔费用值得。由于 Codex 正在完成一项任务,皮蒂克可以同时在另一个方面工作.这种多重任务在一家公司中至关重要,因为,正如金·马尼奥维奇所解释的那样,普通员工有“三种不同的工作 ” 。 使用 Codex 创造了一种良性(如果有挑战性的话)飞轮, 即“每月我们设定的目标更具有攻击性,但也更可以实现。于是酒吧不断向上移动.大赦国际正在使这一点成为可能。”",
+      "en": "That overhead is worth it. As Codex works on one task, Pitik can work in parallel on another. That kind of multitasking is essential in a company where, as Kim Maniovich explains, the average employee has “three different jobs.” Using Codex creates a virtuous (if challenging) flywheel where “month on month the targets we’re setting get more aggressive, but also more attainable. And so the bar keeps moving up. AI is making that possible.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Examples of what Revolut has been able to do with this new-found capacity include developing a tool to build web UIs for internal apps and external-facing products.",
+      "id": "p33",
+      "zh": "Revolut能够与这一新建立的能力有关的例子包括开发一个工具,为内部应用程序和外部产品建立网络用户界面。",
+      "en": "Examples of what Revolut has been able to do with this new-found capacity include developing a tool to build web UIs for internal apps and external-facing products."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Or turning seven years of design documentation into AI-readable context in a single day, creating a foundation for tools intended to help designers work more effectively. The exercise illustrates how AI can make accumulated organisational knowledge more accessible, reducing the effort required to work with complex systems. “We can shift focus from the things which are important but hard to do without AI to the things which matter for customers,” says Senior Designer Dmytro Pavlov.",
+      "id": "p34",
+      "zh": "或者在一天之内把七年的设计文件变成AI可读的背景,为旨在帮助设计者更有效地工作的工具奠定基础。这项工作说明大赦国际如何能够使积累的组织知识更容易获得,减少与复杂系统合作所需的努力。资深设计师Dmytro Pavlov说, “我们可以把注意力从那些重要但没有AI就很难做到的事情转移到那些对顾客很重要的事情上。”",
+      "en": "Or turning seven years of design documentation into AI-readable context in a single day, creating a foundation for tools intended to help designers work more effectively. The exercise illustrates how AI can make accumulated organisational knowledge more accessible, reducing the effort required to work with complex systems. “We can shift focus from the things which are important but hard to do without AI to the things which matter for customers,” says Senior Designer Dmytro Pavlov."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“I realised I don’t need a whole team of developers. I can just launch different agents and assign them a task.”",
+      "id": "p35",
+      "zh": "“我意识到我不需要一个完整的开发团队。我可以发射不同的智能体,并给他们分配任务。”",
+      "en": "“I realised I don’t need a whole team of developers. I can just launch different agents and assign them a task.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Dmitry Pitik, Senior Platform Engineer, Revolut",
+      "id": "p36",
+      "zh": "- 德米特里・皮蒂克,高级平台工程师,Revolut",
+      "en": "—Dmitry Pitik, Senior Platform Engineer, Revolut"
+    },
+    {
+      "kind": "heading",
+      "text": "Building trust into the system",
+      "id": "p37",
+      "zh": "建立对系统的信任",
+      "en": "Building trust into the system"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mo Amiri’s job is to make sure all of this speed is matched by security—not just for customers but for Revolut’s own employees. That gives him two views of AI at once: how it can help Revolut investigate a problem, and what teams need before they can deploy it safely.",
+      "id": "p38",
+      "zh": "Mo Amiri的工作是确保所有的速度都与安全相匹配——不仅是为顾客,也是为Revolut自己的雇员。这使他同时对大赦国际有两种看法:如何帮助Revolut调查一个问题,以及他们安全部署之前需要什么",
+      "en": "Mo Amiri’s job is to make sure all of this speed is matched by security—not just for customers but for Revolut’s own employees. That gives him two views of AI at once: how it can help Revolut investigate a problem, and what teams need before they can deploy it safely."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In a phishing investigation, for example, an analyst once had to gather an email, inspect its links and attachments, trace the sender and assemble the evidence manually. “With stronger AI tools, we can uncover those connections instantly, and dig deeper into the questions that really matter,” he says.",
+      "id": "p39",
+      "zh": "在一次钓鱼调查中,例如,一个分析师曾经不得不收集一个电子邮件,* 检查其链接和附件,追踪发件人并手动收集证据。“有了更强大的人工智能工具,我们可以立即发现这些联系,更深入地探讨真正重要的问题,",
+      "en": "In a phishing investigation, for example, an analyst once had to gather an email, inspect its links and attachments, trace the sender and assemble the evidence manually. “With stronger AI tools, we can uncover those connections instantly, and dig deeper into the questions that really matter,” he says."
+    },
+    {
+      "kind": "paragraph",
+      "text": "While AI does the legwork and presents an investigator with a structured case, it’s still down to the individual to review the original records, decide whether the explanation makes sense and approve any action.",
+      "id": "p40",
+      "zh": "虽然大赦国际在做腿部工作,并向调查员提出一个结构化的案件,仍由个人审查原始记录,决定解释是否合理,并批准任何行动。",
+      "en": "While AI does the legwork and presents an investigator with a structured case, it’s still down to the individual to review the original records, decide whether the explanation makes sense and approve any action."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Amiri applies the same thinking when teams bring new AI applications into Revolut. He follows the complete chain: what information the system sees, where that information goes, which tools it can reach, what it can do with that access and what happens when something fails. He also tests whether apparently convincing conclusions are actually supported by the evidence.",
+      "id": "p41",
+      "zh": "Amiri在团队将新的AI应用带入Revolut时应用同样的思维.他跟随整条链条:系统所看到的信息,信息流向何处,什么样的工具,它可以达到,它能做什么 与访问 和发生什么失败。他还检验证据是否实际支持显然令人信服的结论。",
+      "en": "Amiri applies the same thinking when teams bring new AI applications into Revolut. He follows the complete chain: what information the system sees, where that information goes, which tools it can reach, what it can do with that access and what happens when something fails. He also tests whether apparently convincing conclusions are actually supported by the evidence."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The most critical decision is always about accountability,” he says. “If an AI tool suggests a code change, a human engineer needs to understand that change well enough to stand by it. That directly drives how we design the review process, giving developers the context they need without cluttering their everyday workflow.”",
+      "id": "p42",
+      "zh": "他说,“最关键的决定总是关于问责制。”“如果AI工具建议修改代码,人类工程师需要明白 改变足以支持它。这直接推动我们如何设计审查程序,给开发者提供他们所需要的环境,而不干扰他们的日常工作流程。”",
+      "en": "“The most critical decision is always about accountability,” he says. “If an AI tool suggests a code change, a human engineer needs to understand that change well enough to stand by it. That directly drives how we design the review process, giving developers the context they need without cluttering their everyday workflow.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For Revolut, safeguards aren’t separate from innovation. They help establish the conditions under which teams can confidently adopt more capable technology. “That’s how you earn real confidence in AI,” he explains, “by making thoughtful decisions upfront and testing as you go.”",
+      "id": "p43",
+      "zh": "对于革命,保障并非与创新相分离。它们有助于建立各种条件,使各小组能够有信心地采用更能胜任的技术。“这就是你如何获得对AI的真正信任,”他解释说:“通过预先作出深思熟虑的决定,并在你走的时候进行试验。”",
+      "en": "For Revolut, safeguards aren’t separate from innovation. They help establish the conditions under which teams can confidently adopt more capable technology. “That’s how you earn real confidence in AI,” he explains, “by making thoughtful decisions upfront and testing as you go.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“You earn real confidence in AI by making thoughtful decisions upfront and testing as you go.”",
+      "id": "p44",
+      "zh": "“你通过事先作出深思熟虑的决定,并在你走的时候进行测试,从而获得对大赦国际的真正信任。”",
+      "en": "“You earn real confidence in AI by making thoughtful decisions upfront and testing as you go.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Mo Amiri, Information Security Engineer, Revolut",
+      "id": "p45",
+      "zh": "-莫·阿米里, -莫·阿米里,信息安全工程师,Revolut",
+      "en": "—Mo Amiri, Information Security Engineer, Revolut"
+    },
+    {
+      "kind": "heading",
+      "text": "Results at a glance",
+      "id": "p46",
+      "zh": "A. 概观结果",
+      "en": "Results at a glance"
+    },
+    {
+      "kind": "paragraph",
+      "text": "30–60% reduction in coding time from task start to feature merge",
+      "id": "p47",
+      "zh": "从任务开始到特性合并的编码时间减少30-60%",
+      "en": "30–60% reduction in coding time from task start to feature merge"
+    },
+    {
+      "kind": "paragraph",
+      "text": "One engineer built an internal code-review service by delegating implementation tasks to multiple Codex agents",
+      "id": "p48",
+      "zh": "一名工程师通过将执行任务下放给多个Codex代理商,构建了内部代码审查服务",
+      "en": "One engineer built an internal code-review service by delegating implementation tasks to multiple Codex agents"
+    },
+    {
+      "kind": "paragraph",
+      "text": "One day to transform existing design-system documentation developed over roughly seven years into AI-readable context",
+      "id": "p49",
+      "zh": "将大约7年时间里开发的现有设计系统文件转换成AI可读背景的一天",
+      "en": "One day to transform existing design-system documentation developed over roughly seven years into AI-readable context"
+    },
+    {
+      "kind": "paragraph",
+      "text": "One to two days saved on one substantial security code-review task",
+      "id": "p50",
+      "zh": "节省了一至两天时间,完成一项重大的安全代码审查任务",
+      "en": "One to two days saved on one substantial security code-review task"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More transactions screened through the FinCrime agent without scaling investigators one for one",
+      "id": "p51",
+      "zh": "通过FinCrime代理机构筛选更多的交易,但没有将调查员人数逐一放大",
+      "en": "More transactions screened through the FinCrime agent without scaling investigators one for one"
+    },
+    {
+      "kind": "heading",
+      "text": "Leadership lessons",
+      "id": "p52",
+      "zh": "领导才能课程",
+      "en": "Leadership lessons"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Start with a problem worth solving. Revolut has put AI to work where demand is growing fastest and the stakes for customers are highest.",
+      "id": "p53",
+      "zh": "从一个值得解决的问题开始。Revolut将AI投入到需求增长最快,对客户的利害关系也最高的地方.",
+      "en": "Start with a problem worth solving. Revolut has put AI to work where demand is growing fastest and the stakes for customers are highest."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Use speed to raise ambition, not lower standards. Time saved on coding and investigation creates room for better design, harder questions and more consequential work.",
+      "id": "p54",
+      "zh": "利用速度提高雄心不降低标准。在编码和调查中节省的时间为更好的设计创造了空间,更困难的问题和更多的工作。",
+      "en": "Use speed to raise ambition, not lower standards. Time saved on coding and investigation creates room for better design, harder questions and more consequential work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Keep people on the hook. AI can gather evidence, write code and recommend action. A person still needs to understand the work well enough to stand behind it.",
+      "id": "p55",
+      "zh": "使众生入钩.AI可以收集证据,写出代码并推荐动作。一个人仍然需要很好地理解这项工作,以便支持这项工作。",
+      "en": "Keep people on the hook. AI can gather evidence, write code and recommend action. A person still needs to understand the work well enough to stand behind it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Build trust before you scale. Be clear about what a system can see, what it can do and what happens when it fails—then test those decisions as you go.",
+      "id": "p56",
+      "zh": "在缩放之前建立信任。要清楚一个系统能看到什么,它能做什么,它失败后会怎样,那就随你去吧。",
+      "en": "Build trust before you scale. Be clear about what a system can see, what it can do and what happens when it fails—then test those decisions as you go."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Make your knowledge usable. AI works better when it can reach clear, well-organised context. The same exercise often shows where the organisation itself needs to be clearer.",
+      "id": "p57",
+      "zh": "让你的知识可以使用。人工智能在它能达到清晰时效果更好,组织良好的环境。同一活动往往表明组织本身需要更明确的地方。",
+      "en": "Make your knowledge usable. AI works better when it can reach clear, well-organised context. The same exercise often shows where the organisation itself needs to be clearer."
+    },
+    {
+      "kind": "heading",
+      "text": "What’s next",
+      "id": "p58",
+      "zh": "接下来是什么?",
+      "en": "What’s next"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Revolut has already shown how AI can increase the amount and complexity of work its teams can attempt. Its next opportunity is to carry that combination of capability, judgment and design into the way customers interact with their money.",
+      "id": "p59",
+      "zh": "Revolut已经表明AI可以如何增加其团队所能尝试的工作量和复杂性.它的下一次机会是 承担这种综合能力,判断和设计客户与钱互动的方式。",
+      "en": "Revolut has already shown how AI can increase the amount and complexity of work its teams can attempt. Its next opportunity is to carry that combination of capability, judgment and design into the way customers interact with their money."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Abitbol imagines a more conversational interface in which customers can ask Revolut to help with everyday financial tasks: blocking a card, managing a subscription or finding ways to save for a trip. Pavlov sees the design challenge underneath that experience—turning complexity into something consistent, familiar and easy to use.",
+      "id": "p60",
+      "zh": "Abitbol 设想一个更能对话的界面, 客户可以在其中要求Revolut帮助日常财务任务:挡住卡片管理订阅或寻找保存出行的方法。帕夫洛夫在这种经历之下看到了设计方面的挑战——将复杂性转化为一致的东西,熟而易用.",
+      "en": "Abitbol imagines a more conversational interface in which customers can ask Revolut to help with everyday financial tasks: blocking a card, managing a subscription or finding ways to save for a trip. Pavlov sees the design challenge underneath that experience—turning complexity into something consistent, familiar and easy to use."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Kim Maniovich connects that future to the culture driving the work. “I hope that we can take the values that we operate by every day—this unapologetic ambition, the desire to never settle—and enable people to apply that to their own lives through the products that we build for them.”",
+      "id": "p61",
+      "zh": "金·马尼奥维奇将那个未来与推动作品的文化联系起来.\" 我希望我们能够把每天运作的价值——这种不光彩的野心,永远不要安顿下来——并且通过我们为他们所建造的产品使人民能够将这一点运用到自己的生活中去。”",
+      "en": "Kim Maniovich connects that future to the culture driving the work. “I hope that we can take the values that we operate by every day—this unapologetic ambition, the desire to never settle—and enable people to apply that to their own lives through the products that we build for them.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "As AI makes it easier to build, the differentiator becomes knowing what to build—and maintaining the judgment, standards and customer understanding to do it well. For Revolut, that’s the bigger promise of intelligence at work: less time spent on the mechanics of getting things done, and more capacity to make financial services safer, simpler and more useful for everyone. Banking services provided by licensed Revolut Group entities. Visit Revolut.com ⁠.",
+      "id": "p62",
+      "zh": "由于AI使得建设更加容易,分歧者知道要建立什么——并维持判断,标准和客户理解 做得很好。对于革命,这才是工作上对情报的更大承诺:少花时间 机械 事情的完成,以及提高金融服务安全性的能力,更简单,对每个人都有用。由持有执照的Revolut Group实体提供银行服务。访问Revolut.com_QQ.",
+      "en": "As AI makes it easier to build, the differentiator becomes knowing what to build—and maintaining the judgment, standards and customer understanding to do it well. For Revolut, that’s the bigger promise of intelligence at work: less time spent on the mechanics of getting things done, and more capacity to make financial services safer, simpler and more useful for everyone. Banking services provided by licensed Revolut Group entities. Visit Revolut.com ⁠."
+    },
+    {
+      "kind": "heading",
+      "text": "Join the new era of work",
+      "id": "p63",
+      "zh": "加入新的工作时代",
+      "en": "Join the new era of work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More than 1 million businesses around the world are achieving meaningful results with OpenAI.",
+      "id": "p64",
+      "zh": "世界各地有100多万家企业在OpenAI公司取得了有意义的成果.",
+      "en": "More than 1 million businesses around the world are achieving meaningful results with OpenAI."
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p65",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p66",
+      "zh": "产品更新,实用指南,即将到来的事件,还有更多。",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p13",
+      "zh": "以挑战人们与金钱互动的方式。这种野心现在跨越了40多家市场,在过去12个月里,80万家企业和消费基础增长了23%。",
+      "en": "Revolut ⁠ was built to challenge the way people interact with money. That ambition now stretches across more than 40 markets, 800,000 businesses and a consumer base that’s grown by 23% in the last 12 months."
+    },
+    {
+      "paragraphId": "p19",
+      "zh": "随着Revolut的增长,保护客户的复杂性也是如此。根据一份报告,全世界一半以上的成年人报告说,2025年发生了一场骗局。",
+      "en": "As Revolut grows, so does the complexity of protecting its customers. According to one report ⁠, over half of adults worldwide reported a scam encounter in 2025."
+    },
+    {
+      "paragraphId": "p23",
+      "zh": "GPT 5.5的发布是一个转折点.那时,阿比特尔说,这些模型已经足够有能力和成本效益,使Revolut可以将筛选和调查工作流程完全委托给代理商。其结果是,监测交易的能力增强,而调查员人数不以与需求相同的速度增加。",
+      "en": "The release of GPT‑5.5 was a turning point. It was then, says Abitbol, that the models had become capable and cost-effective enough for Revolut to delegate screening and investigation workflows entirely to the agent."
+    },
+    {
+      "paragraphId": "p38",
+      "zh": "Mo Amiri的工作是确保所有的速度都与安全相匹配——不仅是为顾客,也是为Revolut自己的雇员。这使他同时对大赦国际有两种看法:如何帮助Revolut调查一个问题,以及他们安全部署之前需要什么",
+      "en": "Mo Amiri’s job is to make sure all of this speed is matched by security—not just for customers but for Revolut’s own employees. That gives him two views of AI at once: how it can help Revolut investigate a problem, and what teams need before they can deploy it safely."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "b01b1c4b920f4e1079899bd7e94d0a7070d2d17aea119f69d44b6a0f80b98dc2"
 }

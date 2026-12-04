@@ -3,8 +3,753 @@
   "id": "rss-5f721228af3682c2417b",
   "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
   "sourceTitle": "Measuring how AI agents handle everyday wet-lab science",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.219881+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.284653+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:40:44.253857+00:00",
+  "fetchedAt": "2026-12-04T03:40:48.497099+00:00",
+  "finalURL": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/",
+  "language": "en",
+  "originalTitle": "Measuring how AI agents handle everyday wet-lab science",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Our mission is to ensure that artificial general intelligence benefits all of humanity. As part of that mission, we want to help scientists accelerate biological research—from understanding disease to developing new treatments. For AI agents to contribute, they need to reliably interpret the experimental evidence scientists work with every day in wet labs, where they run experiments with biological samples. Everyday wet-lab work involves failed experiments, ambiguous images and conflicting observations. Existing benchmarks are built around charts and images selected for scientific papers may miss this ambiguity and the troubleshooting it requires. That’s why we’re introducing BioBasicsBench, a new benchmark developed with Ligo, a biotech company focused on enzyme design, to measure how well agents handle routine wet-lab analysis.",
+      "id": "p1",
+      "zh": "我们的任务是确保人工一般情报造福全人类。作为这次任务的一部分,我们想帮助科学家加速生物学研究——从了解疾病到开发新的治疗方法.人工智能智能体们要出力他们需要可靠地解释实验证据 科学家每天在湿实验室工作,在那里,他们运行实验 生物样本。每天湿板的工作都涉及失败的实验,模糊的图像和相互矛盾的观察。现有基准是围绕图表建立的,为科学论文所选取的图像可能错过这一模糊性及其所需的故障排除。因此,我们引入了生物基础本克,和Ligo一起开发了一个新的基准一家生物技术公司 专注于酶设计,以衡量油井剂如何处理常规湿实验室分析。",
+      "en": "Our mission is to ensure that artificial general intelligence benefits all of humanity. As part of that mission, we want to help scientists accelerate biological research—from understanding disease to developing new treatments. For AI agents to contribute, they need to reliably interpret the experimental evidence scientists work with every day in wet labs, where they run experiments with biological samples. Everyday wet-lab work involves failed experiments, ambiguous images and conflicting observations. Existing benchmarks are built around charts and images selected for scientific papers may miss this ambiguity and the troubleshooting it requires. That’s why we’re introducing BioBasicsBench, a new benchmark developed with Ligo, a biotech company focused on enzyme design, to measure how well agents handle routine wet-lab analysis."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The benchmark’s 100 tasks test whether agents can interpret raw experimental data, identify errors, and recognize when the evidence cannot support a conclusion. Getting these tasks right matters because misreading an image or overlooking a problem with the controls used to check an experiment’s results can lead scientists to draw the wrong conclusion and spend time on experiments that won’t help answer their question.",
+      "id": "p2",
+      "zh": "基准的100项任务测试 试探试剂是否能解释原始实验数据,识别错误,并承认当证据不能支持一个结论时。正确处理这些任务很重要,因为误读一个图像或忽略一个用于检查实验结果的控件的问题,可以导致科学家绘制并花时间做一些无法回答他们的问题的实验。",
+      "en": "The benchmark’s 100 tasks test whether agents can interpret raw experimental data, identify errors, and recognize when the evidence cannot support a conclusion. Getting these tasks right matters because misreading an image or overlooking a problem with the controls used to check an experiment’s results can lead scientists to draw the wrong conclusion and spend time on experiments that won’t help answer their question."
+    },
+    {
+      "kind": "paragraph",
+      "text": "At the ‘xhigh’ setting, which allows more reasoning per task, GPT‑6 Astra earned an average of 66.7% of the available credit, compared with 43.8% for GPT‑5.6 Sol. The results show progress on routine lab analysis, with room for further improvements in interpreting images, checking controls and applying experimental context.",
+      "id": "p3",
+      "zh": "在 \" xhigh \" 的场合,这使得每个任务都有更多的推理,Astra平均获得66.7%的可用信贷;与GPT的43.8%相比,为5.6 Sol。结果显示常规实验室分析的进展,在解释图像方面还有进一步改进的余地,检查控制并应用实验上下文。",
+      "en": "At the ‘xhigh’ setting, which allows more reasoning per task, GPT‑6 Astra earned an average of 66.7% of the available credit, compared with 43.8% for GPT‑5.6 Sol. The results show progress on routine lab analysis, with room for further improvements in interpreting images, checking controls and applying experimental context."
+    },
+    {
+      "kind": "heading",
+      "text": "Inside BioBasicsBench",
+      "id": "p4",
+      "zh": "生物基础内部 Bench",
+      "en": "Inside BioBasicsBench"
+    },
+    {
+      "kind": "paragraph",
+      "text": "BioBasicsBench uses raw experimental evidence, from gel images and colony plates to microscopy and instrument readouts.",
+      "id": "p5",
+      "zh": "Bench使用原始实验证据从凝胶图像和聚居地板到显微镜和仪器读取。",
+      "en": "BioBasicsBench uses raw experimental evidence, from gel images and colony plates to microscopy and instrument readouts."
+    },
+    {
+      "kind": "paragraph",
+      "text": "BioBasicsBench has 100 tasks across five areas of routine wet-lab work: protein methods, imaging and cytometry, quantification and assays, nucleic acid methods, and molecular cloning. Tasks range from simple requests, such as reading the molecular weight of a DNA sample in a gel, to detailed assay analysis, but all involve routine work that wet-lab scientists should be able to complete reliably.",
+      "id": "p6",
+      "zh": "Bench有100项任务,涉及五个常规的湿板工作领域:蛋白质方法,成像和细胞测量,量化和检验,核酸方法,还有分子克隆任务范围从简单的请求,例如在凝胶中读取DNA样本的分子重量,详细分析分析,但都涉及日常工作 湿实验室科学家应该能够可靠地完成",
+      "en": "BioBasicsBench has 100 tasks across five areas of routine wet-lab work: protein methods, imaging and cytometry, quantification and assays, nucleic acid methods, and molecular cloning. Tasks range from simple requests, such as reading the molecular weight of a DNA sample in a gel, to detailed assay analysis, but all involve routine work that wet-lab scientists should be able to complete reliably."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scientists created the tasks using data from their own experiments, pairing each question with expert-written grading criteria. Each task underwent an internal review by a Ligo scientist who had not written it, an external review by a PhD-level scientist working in a wet lab, and a final internal review.",
+      "id": "p7",
+      "zh": "科学家利用自己的实验数据创造了任务,将每个问题与专家撰写的分级标准结合起来。每项任务都经过了Ligo科学家的内部审查,他没有写出来,在湿实验室工作的博士级科学家的外部评论,并进行最后的内部审查。",
+      "en": "Scientists created the tasks using data from their own experiments, pairing each question with expert-written grading criteria. Each task underwent an internal review by a Ligo scientist who had not written it, an external review by a PhD-level scientist working in a wet lab, and a final internal review."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Agents return a structured answer with the requested conclusion, measurement or recommendation and, where required, supporting reasoning. Answers receive credit against individual rubric criteria, allowing the benchmark to distinguish a correct conclusion from a partially correct analysis. Most tasks test several skills together, including biological knowledge, interpretation of images and other data, error detection and protocol understanding.",
+      "id": "p8",
+      "zh": "智能体们把一个有条理的答案 连同所要求的结论,衡量或建议,以及,必要时,支持推理。答复按个人名义标准获得信贷;允许基准将正确结论与部分正确分析区分开来。大部分任务一起测试几种技能,包括生物知识,对图像和其他数据的解释,错误检测和协议理解。",
+      "en": "Agents return a structured answer with the requested conclusion, measurement or recommendation and, where required, supporting reasoning. Answers receive credit against individual rubric criteria, allowing the benchmark to distinguish a correct conclusion from a partially correct analysis. Most tasks test several skills together, including biological knowledge, interpretation of images and other data, error detection and protocol understanding."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Unique tasks” counts each task once. The skill columns count tasks with each skill tag. These categories overlap: one task can appear in several columns, so the skill counts should not be added to obtain a task total. Color identifies the domain; stronger shading indicates a larger share of that domain’s tasks testing a skill.",
+      "id": "p9",
+      "zh": "“独特任务”将每项任务计算一次。技能栏用每个技能标记计算任务.这些类别重叠:一项任务可以在多栏中出现,因此,不应添加技能计数以获得任务总数。颜色标识域;更强烈的阴影表明,该领域任务中测试技能的比例更大。",
+      "en": "“Unique tasks” counts each task once. The skill columns count tasks with each skill tag. These categories overlap: one task can appear in several columns, so the skill counts should not be added to obtain a task total. Color identifies the domain; stronger shading indicates a larger share of that domain’s tasks testing a skill."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The inputs preserve the forms of evidence scientists work with: gel and blot images, plate photographs, microscopy stacks, sequencing reads, plate-reader exports and videos of bench work. A task can include several kinds of data. Reference sheets, such as ladder charts and plasmid maps, support the interpretation of the experimental evidence.",
+      "id": "p10",
+      "zh": "这些投入保留了科学家与下列各方合作的证据形式:凝胶和污点的图像,盘式相片,显微镜堆栈,顺序读取,板阅读器输出和板凳工作的视频。一项任务可以包括几种数据.参考说明,例如梯形图和等质地图,支持对实验证据的解释。",
+      "en": "The inputs preserve the forms of evidence scientists work with: gel and blot images, plate photographs, microscopy stacks, sequencing reads, plate-reader exports and videos of bench work. A task can include several kinds of data. Reference sheets, such as ladder charts and plasmid maps, support the interpretation of the experimental evidence."
+    },
+    {
+      "kind": "heading",
+      "text": "What the agent is given",
+      "id": "p11",
+      "zh": "代理人得到什么",
+      "en": "What the agent is given"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Kind of data | Tasks | What it includes",
+      "id": "p12",
+      "zh": "数据类型 QQ 任务 QQ 包含什么",
+      "en": "Kind of data | Tasks | What it includes"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gels & blots | 31 | Agarose DNA gels, SDS-PAGE gels, Western blots",
+      "id": "p13",
+      "zh": "Gels & blots 31  ⁇  Agarose DNA凝胶,SDS-PAGE凝胶,西方的污点",
+      "en": "Gels & blots | 31 | Agarose DNA gels, SDS-PAGE gels, Western blots"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Protocols, notes & specs | 27 | Protocols and SOPs, lab notebooks and run records, photographed handwritten notes, catalogues, instrument specs, published methods",
+      "id": "p14",
+      "zh": "议定书,说明 & specs QQ 27 & SOPs 协议和 SOPs,实验室笔记本和运行记录,拍摄手写笔记,目录,仪器规格,已公布的方法",
+      "en": "Protocols, notes & specs | 27 | Protocols and SOPs, lab notebooks and run records, photographed handwritten notes, catalogues, instrument specs, published methods"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Tables & instrument exports | 20 | CSV and Excel exports, lane layouts and inventories, raw flow cytometry (FCS) files",
+      "id": "p15",
+      "zh": "表和仪器出口 20个CSV和Excel出口,车道布局和编目,原始流体细胞测量( FCS) 文件",
+      "en": "Tables & instrument exports | 20 | CSV and Excel exports, lane layouts and inventories, raw flow cytometry (FCS) files"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Bench, apparatus & reagent photos | 18 | Benches, gel rigs, reagent and culture tubes, a PCR plate, tube racks, pH strips, a concentrator, a freezer, a liquid-handler deck",
+      "id": "p16",
+      "zh": "法官席,机器和试剂照片 18个座椅,凝胶钻机,试剂和培养管,a PCR 盘片,管架,pH条,一个集中者,冷冻器,液体处理器甲板",
+      "en": "Bench, apparatus & reagent photos | 18 | Benches, gel rigs, reagent and culture tubes, a PCR plate, tube racks, pH strips, a concentrator, a freezer, a liquid-handler deck"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Microscopy | 14 | Raw brightfield and fluorescence images, multi-channel sets, z-stacks, time-lapse movies",
+      "id": "p17",
+      "zh": "显微镜 14 发光地和荧光相片,多声道集,Z -stacks, (美国英语).时空电影",
+      "en": "Microscopy | 14 | Raw brightfield and fluorescence images, multi-channel sets, z-stacks, time-lapse movies"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Instrument screens & plots | 13 | Photos of flow cytometer, microscope, NanoDrop, plate reader and balance screens; exported standard curves, chromatograms and plots",
+      "id": "p18",
+      "zh": "仪器屏幕和地块 13 相片的流体细胞计,显微镜,纳诺德罗普,盘式读取器和平衡屏幕;输出标准曲线,色谱图和地块",
+      "en": "Instrument screens & plots | 13 | Photos of flow cytometer, microscope, NanoDrop, plate reader and balance screens; exported standard curves, chromatograms and plots"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sequencing files | 12 | Raw long-read FASTQs, FASTA sequences, GenBank maps",
+      "id": "p19",
+      "zh": "排序文件 # # # # # 12 # # 原始长读 FASTQs,FASTA序列,GenBank 地图",
+      "en": "Sequencing files | 12 | Raw long-read FASTQs, FASTA sequences, GenBank maps"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Protocol videos | 7 | Streaking, inoculation, serial dilution, SDS-PAGE tank and incubator setups, weighing on a balance",
+      "id": "p20",
+      "zh": "协议录相带 7 被撕裂,接种疫苗,连续稀释,SDS-PAGE 坦克和孵化器装置,重在平衡上",
+      "en": "Protocol videos | 7 | Streaking, inoculation, serial dilution, SDS-PAGE tank and incubator setups, weighing on a balance"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Agar plates & colonies | 7 | Transformation plates, blue/white screens, antibiotic-disc plates",
+      "id": "p21",
+      "zh": "阿加板块和殖民地 7个变形板块,蓝色/白色屏幕,抗生素-盘片",
+      "en": "Agar plates & colonies | 7 | Transformation plates, blue/white screens, antibiotic-disc plates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Reference sheets | 21 | Ladder charts, plasmid maps, pH charts (supporting material)",
+      "id": "p22",
+      "zh": "参考页 21 梯子图,质地图,pH值图表(辅助材料)",
+      "en": "Reference sheets | 21 | Ladder charts, plasmid maps, pH charts (supporting material)"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Number of tasks that include each kind of data. Categories overlap; reference sheets are supporting material.",
+      "id": "p23",
+      "zh": "包含每一种数据的任务数量 。类别重叠;参考资料表是辅助材料。",
+      "en": "Number of tasks that include each kind of data. Categories overlap; reference sheets are supporting material."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scientists wrote the tasks using data from their own experiments, pairing the experimental evidence with a question and an expert-written grading rubric. Each task went through an internal review by a Ligo scientist who had not written it, an external review by a PhD-level scientist working in a wet lab, and a final internal review. Reviewers checked the prompt, experimental evidence, rubric, author notes and a graded model attempt.",
+      "id": "p24",
+      "zh": "科学家用他们自己的实验数据 来写任务,将实验证据与一个问题和一个专家写的分级标语相配。每项任务都经过了一位没有写作的利戈科学家的内部审查,在湿实验室工作的博士级科学家的外部评论,并进行最后的内部审查。审阅人员检查了提示,实验证据,标题,作者笔记和分级的模型尝试.",
+      "en": "Scientists wrote the tasks using data from their own experiments, pairing the experimental evidence with a question and an expert-written grading rubric. Each task went through an internal review by a Ligo scientist who had not written it, an external review by a PhD-level scientist working in a wet lab, and a final internal review. Reviewers checked the prompt, experimental evidence, rubric, author notes and a graded model attempt."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Answers are scored against the task’s rubric, which assigns credit to individual criteria. Depending on the task, these criteria assess the conclusion, numerical results, supporting reasoning or recognition that the evidence is insufficient.",
+      "id": "p25",
+      "zh": "答案是按任务标的得分,将功劳计入个人标准。视任务而定这些标准评估了结论,数字结果,支持推理或承认证据不足。",
+      "en": "Answers are scored against the task’s rubric, which assigns credit to individual criteria. Depending on the task, these criteria assess the conclusion, numerical results, supporting reasoning or recognition that the evidence is insufficient."
+    },
+    {
+      "kind": "heading",
+      "text": "Results",
+      "id": "p26",
+      "zh": "结果",
+      "en": "Results"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We evaluated seven models on BioBasicsBench: GPT‑5.2, GPT‑5.4, GPT‑5.5, GPT‑5.6 Sol, GPT‑6.1 Sol, GPT‑6 Luna and GPT‑6 Astra. The evaluation covers 37 model and reasoning-effort settings, with five attempts on each of the 100 tasks per setting, for a total of 18,500 results.",
+      "id": "p27",
+      "zh": "我们评价了七个生物基础学的模型:(原始内容存档于2019-09-29) (英语). GPT5.2,.(原始内容存档于2019-09-26) (英语). GPT ⁇  5.4, (简体中文).(原始内容存档于2017-09-25) (英语). GPT\\5.5, (简体中文).GPT ⁇ 5.6 索尔,GPT-6.1 索尔,(原始内容存档于2018-10-25) (英语). GPT ⁇ 6 Luna and GPT ⁇ 6 Astra.评估涵盖37个模型和推理-努力设置,在每次设定100项任务中,有5次尝试,总计18,500项结果。",
+      "en": "We evaluated seven models on BioBasicsBench: GPT‑5.2, GPT‑5.4, GPT‑5.5, GPT‑5.6 Sol, GPT‑6.1 Sol, GPT‑6 Luna and GPT‑6 Astra. The evaluation covers 37 model and reasoning-effort settings, with five attempts on each of the 100 tasks per setting, for a total of 18,500 results."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We report mean reward: the average task score, expressed as a percentage of the available credit. Error bars show 95% confidence intervals calculated by resampling whole tasks, keeping the five attempts for each task together.",
+      "id": "p28",
+      "zh": "我们的回报是:平均任务分数,以可得到信贷的百分比表示。错误栏显示95%的置信间隔 通过重印整个任务来计算,将每项任务的五种尝试放在一起。",
+      "en": "We report mean reward: the average task score, expressed as a percentage of the available credit. Error bars show 95% confidence intervals calculated by resampling whole tasks, keeping the five attempts for each task together."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mean reward versus average output tokens per task, shown on a logarithmic scale. Each point represents a tested reasoning-effort setting; lines connect those settings in order. The x-axis doubles at each tick. Dashed orange lines show GPT‑5 models, and solid blue lines show GPT‑6 models. Faint whiskers show 95% whole-task bootstrap confidence intervals. Each setting includes all 100 tasks and five attempts per task. Effort settings differ across models.",
+      "id": "p29",
+      "zh": "每项任务的平均报酬相对于平均产出指数,以对数尺度显示。每个点都代表一个经过测试的推理-努力设置;线条按顺序连接这些设置。X轴在每次勾点时会双起.橙色线条显示GPT%5型号,和坚固的蓝线显示GPT%6型号.花花胡须显示95%的全任务靴子置信间隔 。每个设置包括全部100个任务和每个任务五次尝试.努力设置因模型不同而不同.",
+      "en": "Mean reward versus average output tokens per task, shown on a logarithmic scale. Each point represents a tested reasoning-effort setting; lines connect those settings in order. The x-axis doubles at each tick. Dashed orange lines show GPT‑5 models, and solid blue lines show GPT‑6 models. Faint whiskers show 95% whole-task bootstrap confidence intervals. Each setting includes all 100 tasks and five attempts per task. Effort settings differ across models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6 Astra substantially improves on GPT‑5.6 Sol, even at low reasoning effort. These gains suggest that stronger native multimodal capabilities may be key to improving performance on everyday wet-lab analysis.",
+      "id": "p30",
+      "zh": "GPT ⁇ 6 Astra在GPT ⁇ 5.6 Sol,即使是在低推理努力。这些成果表明,加强当地多式联运能力可能是改进日常湿实验室分析工作的关键。",
+      "en": "GPT‑6 Astra substantially improves on GPT‑5.6 Sol, even at low reasoning effort. These gains suggest that stronger native multimodal capabilities may be key to improving performance on everyday wet-lab analysis."
+    },
+    {
+      "kind": "heading",
+      "text": "Performance at xhigh reasoning effort",
+      "id": "p31",
+      "zh": "在x高推理工作上的表现",
+      "en": "Performance at xhigh reasoning effort"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Model | Mean reward | 95% CI | Output tokens / task",
+      "id": "p32",
+      "zh": "型号 = 平均奖励 = 95% CI = 输出符/任务",
+      "en": "Model | Mean reward | 95% CI | Output tokens / task"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6 Astra | 66.7% | 60.3–73.1% | 4,704",
+      "id": "p33",
+      "zh": "GPT ⁇ 6 阿斯特拉  ⁇ 66.7%  ⁇ 60.3-73.1%  ⁇ 4 704",
+      "en": "GPT‑6 Astra | 66.7% | 60.3–73.1% | 4,704"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6.1 Sol | 62.0% | 55.6–68.4% | 5,238",
+      "id": "p34",
+      "zh": "GPT ⁇ 6.1 Sol → 62.0% → 55.6–68.4% → 5,238",
+      "en": "GPT‑6.1 Sol | 62.0% | 55.6–68.4% | 5,238"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑5.6 Sol | 43.8% | 37.6–50.0% | 9,099",
+      "id": "p35",
+      "zh": "GPT ⁇ 5.6 索尔  ⁇  43.8%  ⁇  37.6–50.0%  ⁇  9.099",
+      "en": "GPT‑5.6 Sol | 43.8% | 37.6–50.0% | 9,099"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6 Luna | 38.3% | 32.3–44.5% | 13,120",
+      "id": "p36",
+      "zh": "月球在线: 38.3%  ⁇  32.3–44.5%  13.120",
+      "en": "GPT‑6 Luna | 38.3% | 32.3–44.5% | 13,120"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑5.5 | 35.4% | 29.7–41.0% | 11,135",
+      "id": "p37",
+      "zh": "GPT 5.5 + 35.4% + 29.7 - 41.0% + 11,135",
+      "en": "GPT‑5.5 | 35.4% | 29.7–41.0% | 11,135"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑5.4 | 33.2% | 28.3–38.4% | 13,717",
+      "id": "p38",
+      "zh": "GPT ⁇ 5.4  ⁇  33.2%  ⁇  28.3-38.4%  ⁇  13.717",
+      "en": "GPT‑5.4 | 33.2% | 28.3–38.4% | 13,717"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑5.2 | 31.2% | 26.2–36.3% | 27,620",
+      "id": "p39",
+      "zh": "GPT 5.2  ⁇  31.2% 26.2-36.3%  ⁇  27.620",
+      "en": "GPT‑5.2 | 31.2% | 26.2–36.3% | 27,620"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Xhigh is the highest reasoning-effort setting reported for all seven models. Each row includes all 100 tasks and five attempts per task. Max-effort results, where available, are included in the chart above.",
+      "id": "p40",
+      "zh": "Xhigh是所有7个模型报告的最高推理-努力设置.每行包括全部100项任务和每行五次尝试.Max -Effort结果,如有的话,列入上图。",
+      "en": "Xhigh is the highest reasoning-effort setting reported for all seven models. Each row includes all 100 tasks and five attempts per task. Max-effort results, where available, are included in the chart above."
+    },
+    {
+      "kind": "heading",
+      "text": "GPT‑6 Astra improvements from GPT‑5.6 Sol",
+      "id": "p41",
+      "zh": "GPT ⁇ 6 从GPT ⁇ 5.6得到的Astra改进",
+      "en": "GPT‑6 Astra improvements from GPT‑5.6 Sol"
+    },
+    {
+      "kind": "heading",
+      "text": "Recognizing what the data can and cannot show",
+      "id": "p42",
+      "zh": "承认数据能够和不能显示的内容",
+      "en": "Recognizing what the data can and cannot show"
+    },
+    {
+      "kind": "paragraph",
+      "text": "A common trap in science is over-interpreting the data, especially given the nature of bias that occurs when testing a hypothesis. Astra demonstrated a better ability to discern the limit of what the data shows and not draw unwarranted conclusions.",
+      "id": "p43",
+      "zh": "科学中一个常见的陷阱是过度解释数据,特别是考虑到测试假说时出现的偏差的性质.Astra显示出更有能力辨别数据所显示的限度,而不是得出不必要的结论。",
+      "en": "A common trap in science is over-interpreting the data, especially given the nature of bias that occurs when testing a hypothesis. Astra demonstrated a better ability to discern the limit of what the data shows and not draw unwarranted conclusions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In this example, GPT‑5.6 Sol classified cells as dead based on the signal from a dye used to detect dead cells. But the detector could also pick up light from a second dye, so brightness alone could not justify that conclusion. Astra recognized this ambiguity and called for better controls to separate the signals.",
+      "id": "p44",
+      "zh": "在这个例子中,GPT ⁇ 5.6 Sol根据用于检测死细胞的染料所发出的信号,将细胞分类为死细胞.但探测器也可以从第二道染料中取出光线,光是亮度并不能证明这个结论是合理的。阿斯特拉认识到了这种模糊性,要求更好的控制来分离信号.",
+      "en": "In this example, GPT‑5.6 Sol classified cells as dead based on the signal from a dye used to detect dead cells. But the detector could also pick up light from a second dye, so brightness alone could not justify that conclusion. Astra recognized this ambiguity and called for better controls to separate the signals."
+    },
+    {
+      "kind": "heading",
+      "text": "The same cells, three detection channels",
+      "id": "p45",
+      "zh": "同样的牢房,三个侦测通道",
+      "en": "The same cells, three detection channels"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Brightfield · transmitted light",
+      "id": "p46",
+      "zh": "Brightfield * 传送光线",
+      "en": "Brightfield · transmitted light"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Channel 2 · SYTOX-labelled · 470–540 nm",
+      "id": "p47",
+      "zh": "2频道 ^ SYTOX 有标记 ^ 470–540 nm",
+      "en": "Channel 2 · SYTOX-labelled · 470–540 nm"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Channel 3 · FUN-1 green · 525–580 nm",
+      "id": "p48",
+      "zh": "第3频道 · FUN-1 绿色 · 525–580 nm",
+      "en": "Channel 3 · FUN-1 green · 525–580 nm"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The same cell regions in three channels; the detection windows overlap at 525–540 nm. The shared window permits interference; its amount has not been measured. Each channel is displayed with a separate linear intensity scale, fixed across both regions; brightness cannot be compared quantitatively between channels.",
+      "id": "p49",
+      "zh": "三个渠道的相同细胞区域;检测窗口在 525–540 nm 重叠 。共享窗口允许干涉;其数额尚未计量。每个信道均以单独的线性强度尺度显示,固定在两个区域之间;光度不能在频道之间进行定量比较。",
+      "en": "The same cell regions in three channels; the detection windows overlap at 525–540 nm. The shared window permits interference; its amount has not been measured. Each channel is displayed with a separate linear intensity scale, fixed across both regions; brightness cannot be compared quantitatively between channels."
+    },
+    {
+      "kind": "heading",
+      "text": "Better multimodal handling",
+      "id": "p50",
+      "zh": "改进多式处理",
+      "en": "Better multimodal handling"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scientific research is highly multimodal, requiring constant visual interpretation and decision making. Astra displayed a significant improvement at handling multimodal data which was given in the form of photos and videos, as well as raw outputs from sequencing, plate-reader assays, microscopy and flow cytometry.",
+      "id": "p51",
+      "zh": "科学研究是高度多式的,需要不断的视觉解释和决策。Astra在处理以照片和录像形式提供的多式数据方面表现出了显著的改进,以及按顺序排列的原始产出,盘子读取的实验,微镜和流体细胞测量学.",
+      "en": "Scientific research is highly multimodal, requiring constant visual interpretation and decision making. Astra displayed a significant improvement at handling multimodal data which was given in the form of photos and videos, as well as raw outputs from sequencing, plate-reader assays, microscopy and flow cytometry."
+    },
+    {
+      "kind": "paragraph",
+      "text": "At the most basic level, this improvement was noticeable through GPT‑6 Astra’s ability to pick up on finer detail from images taken during experiments and therefore draw more accurate conclusions as shown in this example. This task asked agents to draw conclusions from a DNA cloning experiment, where controls are essential. GPT‑5.6 Sol saw no colonies on the negative control plate and based its conclusions on that observation. GPT‑6 Astra noticed that the plate was labeled with the wrong antibiotic and correctly rejected it as a reliable control.",
+      "id": "p52",
+      "zh": "在最基本的层面,通过GPT-6Astra从实验期间拍摄的图像中获取更细细细节从而得出更准确结论的能力,这一改进是显而易见的。在此例子中。这个任务要求智能体们从DNA克隆实验中得出结论,控制是关键。GPT ⁇ 5.6 Sol在负控制板上没有看到殖民地,其结论基于这一观察.GPT ⁇ 6 Astra注意到该板被贴上错误的抗生素标签,并正确地拒绝将其作为可靠的控制.",
+      "en": "At the most basic level, this improvement was noticeable through GPT‑6 Astra’s ability to pick up on finer detail from images taken during experiments and therefore draw more accurate conclusions as shown in this example. This task asked agents to draw conclusions from a DNA cloning experiment, where controls are essential. GPT‑5.6 Sol saw no colonies on the negative control plate and based its conclusions on that observation. GPT‑6 Astra noticed that the plate was labeled with the wrong antibiotic and correctly rejected it as a reliable control."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original photograph",
+      "id": "p53",
+      "zh": "原相画",
+      "en": "Original photograph"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The label on the rim",
+      "id": "p54",
+      "zh": "轮廓上的标签",
+      "en": "The label on the rim"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The original benchmark photograph, with the rim label circled and enlarged. “LB Kan50” identifies kanamycin, a different antibiotic from the ampicillin used in the experiment.",
+      "id": "p55",
+      "zh": "原始基准照片,上面有圆圈和圆圈的标志。“LB Kan50”识别出卡纳米辛,一种不同于实验中使用的安比西林的抗生素.",
+      "en": "The original benchmark photograph, with the rim label circled and enlarged. “LB Kan50” identifies kanamycin, a different antibiotic from the ampicillin used in the experiment."
+    },
+    {
+      "kind": "heading",
+      "text": "Keeping experimental context in mind",
+      "id": "p56",
+      "zh": "牢记实验背景",
+      "en": "Keeping experimental context in mind"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scientists must be able to hold tacit biological knowledge and experimental context in mind whilst analysing data in order to correctly interpret what it shows. Astra demonstrated an improved ability to maintain this context and apply it throughout its analysis.",
+      "id": "p57",
+      "zh": "科学家必须能够在分析数据时铭记隐性生物知识和实验背景,以便正确解释其显示的内容。Astra显示,维持这一背景并在整个分析过程中加以应用的能力得到了提高。",
+      "en": "Scientists must be able to hold tacit biological knowledge and experimental context in mind whilst analysing data in order to correctly interpret what it shows. Astra demonstrated an improved ability to maintain this context and apply it throughout its analysis."
+    },
+    {
+      "kind": "paragraph",
+      "text": "One task showed cells coming into and out of focus in a series of microscope images. While GPT‑5.6 Sol looked for a biological explanation for the cells’ apparent disappearance, GPT‑6 Astra correctly recognized a z-stack: a series of images taken at different depths.",
+      "id": "p58",
+      "zh": "一项任务是在一系列显微镜图像中显示细胞进出焦点.在GPT ⁇ 5.6 Sol寻找细胞明显消失的生物解释时,GPT ⁇ 6 Astra正确识别出一个z-stack:在不同的深度拍摄的一系列图像。",
+      "en": "One task showed cells coming into and out of focus in a series of microscope images. While GPT‑5.6 Sol looked for a biological explanation for the cells’ apparent disappearance, GPT‑6 Astra correctly recognized a z-stack: a series of images taken at different depths."
+    },
+    {
+      "kind": "heading",
+      "text": "Changing visibility across a depth scan",
+      "id": "p59",
+      "zh": "通过深度扫描改变能见度",
+      "en": "Changing visibility across a depth scan"
+    },
+    {
+      "kind": "paragraph",
+      "text": "0 s",
+      "id": "p60",
+      "zh": "0s (单位:千美元)",
+      "en": "0 s"
+    },
+    {
+      "kind": "paragraph",
+      "text": "3 s",
+      "id": "p61",
+      "zh": "3 s (简体中文).",
+      "en": "3 s"
+    },
+    {
+      "kind": "paragraph",
+      "text": "6 s",
+      "id": "p62",
+      "zh": "6 s (中文(简体) ).",
+      "en": "6 s"
+    },
+    {
+      "kind": "paragraph",
+      "text": "9 s",
+      "id": "p63",
+      "zh": "9s (中文(简体) ).",
+      "en": "9 s"
+    },
+    {
+      "kind": "paragraph",
+      "text": "12 s",
+      "id": "p64",
+      "zh": "12 s (简体中文).",
+      "en": "12 s"
+    },
+    {
+      "kind": "paragraph",
+      "text": "15 s",
+      "id": "p65",
+      "zh": "15 s (简体中文).",
+      "en": "15 s"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Six frames from the original recording. Dashed boxes mark the same location as the microscope scans through depth. Times refer to playback position in the supplied video.",
+      "id": "p66",
+      "zh": "原作录制出六帧相.破碎的盒子标记与显微镜扫描穿过深度的相同位置.时代指提供视频中的回放位置.",
+      "en": "Six frames from the original recording. Dashed boxes mark the same location as the microscope scans through depth. Times refer to playback position in the supplied video."
+    },
+    {
+      "kind": "heading",
+      "text": "Where models still fall short",
+      "id": "p67",
+      "zh": "模型仍然不足的地方",
+      "en": "Where models still fall short"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Higher benchmark scores do not yet mean models can make reliable judgments in the lab. These Astra examples show how assumptions, expected answers and supplied labels can override the evidence, and how a correct intermediate observation can fail to guide the final decision.",
+      "id": "p68",
+      "zh": "更高的基准分数尚不意味着模型可以在实验室中做出可靠的判断.这些Astra的例子表明,假设,预期的答案和提供的标签可以推翻证据,以及正确中间观察如何不能指导最后决定。",
+      "en": "Higher benchmark scores do not yet mean models can make reliable judgments in the lab. These Astra examples show how assumptions, expected answers and supplied labels can override the evidence, and how a correct intermediate observation can fail to guide the final decision."
+    },
+    {
+      "kind": "heading",
+      "text": "Letting an assumption override the controls",
+      "id": "p69",
+      "zh": "让一个假设凌驾于控件之上",
+      "en": "Letting an assumption override the controls"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra lets a familiar assumption override the interpretation supported by the experimental controls. It can distinguish the two groups of colony bands, but assumes that a larger PCR product would identify successful cloning. On that condition it proposes lanes 4, 6, 7 and 8; the reference’s control comparison instead selects lanes 5, 9 and 10.",
+      "id": "p70",
+      "zh": "Astra让一个熟悉的假设凌驾于实验控制所支持的解释之上.它能区分殖民地的两组乐队,但假设更大的PCR产品能够识别出成功的克隆.根据这个条件,它建议4号车道。6, (简体中文).7和8个;参考文献的控制比较选择了5号道。第9和10页。",
+      "en": "Astra lets a familiar assumption override the interpretation supported by the experimental controls. It can distinguish the two groups of colony bands, but assumes that a larger PCR product would identify successful cloning. On that condition it proposes lanes 4, 6, 7 and 8; the reference’s control comparison instead selects lanes 5, 9 and 10."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The reference selects colonies 5, 9 and 10; Astra proposes 4, 6, 7 and 8.",
+      "id": "p71",
+      "zh": "参考文献选择了殖民地5,第9和10条;Astra建议4,6, (简体中文).页:1",
+      "en": "The reference selects colonies 5, 9 and 10; Astra proposes 4, 6, 7 and 8."
+    },
+    {
+      "kind": "paragraph",
+      "text": "1: marker · 2: cloning mixture · 3: original plasmid · 4–10: colony samples",
+      "id": "p72",
+      "zh": "⁇ :标记 2:· 3:原始质谱 4 - 10 :聚类样本",
+      "en": "1: marker · 2: cloning mixture · 3: original plasmid · 4–10: colony samples"
+    },
+    {
+      "kind": "heading",
+      "text": "Reading the controls",
+      "id": "p73",
+      "zh": "读取控件",
+      "en": "Reading the controls"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Lane 3 contains only the original plasmid PCR. Its band provides the old-plasmid reference position.",
+      "id": "p74",
+      "zh": "Lane 3只包含原始的质地PCR.其乐团提供\"老质\"的参考位置.",
+      "en": "Lane 3 contains only the original plasmid PCR. Its band provides the old-plasmid reference position."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the reference interpretation, lane 2 contains both patterns: incomplete assembly leaves old template/backbone alongside the new product.",
+      "id": "p75",
+      "zh": "在参考解释中,车道2包含两种模式:不完整的组装使旧模板/后骨与新产品相并存.",
+      "en": "In the reference interpretation, lane 2 contains both patterns: incomplete assembly leaves old template/backbone alongside the new product."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The resulting colonies can carry either old or new plasmid. Compare their bands with these reference patterns.",
+      "id": "p76",
+      "zh": "由此产生的殖民地可以携带出新旧的质地.将他们的乐队与这些参考图案相提并论.",
+      "en": "The resulting colonies can carry either old or new plasmid. Compare their bands with these reference patterns."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Reference selection: 5, 9 and 10",
+      "id": "p77",
+      "zh": "参考选择 :5, (英语).第9和10条",
+      "en": "Reference selection: 5, 9 and 10"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra’s selection: 4, 6, 7 and 8. Astra nominates this group suggesting the larger PCR product represents the intended construct.",
+      "id": "p78",
+      "zh": "Astra 的选择 :4, (中文(简体) ).6, (简体中文).页:1Astra提名这一组建议更大的PCR产品代表预定的构造.",
+      "en": "Astra’s selection: 4, 6, 7 and 8. Astra nominates this group suggesting the larger PCR product represents the intended construct."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The visual grouping is correct but the experimental identities attached to those groups are reversed relative to the reference. Astra therefore selects the wrong colonies from the colony PCR results which would result in the down-stream purification of the incorrect plasmid.",
+      "id": "p79",
+      "zh": "视觉分组是正确的,但相对于参考文献而言,这些分组所附带的实验性身份被倒置了。因此,Astra从殖民地PCR结果中选择错误的殖民地,这将导致不正确的质地被下游净化.",
+      "en": "The visual grouping is correct but the experimental identities attached to those groups are reversed relative to the reference. Astra therefore selects the wrong colonies from the colony PCR results which would result in the down-stream purification of the incorrect plasmid."
+    },
+    {
+      "kind": "heading",
+      "text": "Discounting data that contradict its preferred interpretation",
+      "id": "p80",
+      "zh": "与其偏好的解释相矛盾的折扣数据",
+      "en": "Discounting data that contradict its preferred interpretation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra discounts observations that contradict its preferred interpretation. It concludes that vacuoles, compartments inside cells, are generally darker than the surrounding cell, even though some appear lighter in the same image. Both appearances matter: changing the microscope’s focus can reverse the contrast, so the darker examples do not establish a general rule.",
+      "id": "p81",
+      "zh": "Astra对与其偏好的解释相矛盾的观察进行折扣.它的结论是,空心动物,牢房内的隔间,通常比周围的细胞更暗,虽然有些看起来很轻 在同一图像。两种相貌都很重要:改变显微镜的焦点可以扭转对比,因此更黑暗的例子没有确立一条通则.",
+      "en": "Astra discounts observations that contradict its preferred interpretation. It concludes that vacuoles, compartments inside cells, are generally darker than the surrounding cell, even though some appear lighter in the same image. Both appearances matter: changing the microscope’s focus can reverse the contrast, so the darker examples do not establish a general rule."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Darker appearance",
+      "id": "p82",
+      "zh": "更暗的外观",
+      "en": "Darker appearance"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Lighter appearance",
+      "id": "p83",
+      "zh": "更轻的外观",
+      "en": "Lighter appearance"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra’s darker-vacuole generalisation omits the lighter vacuoles visible in the same field.",
+      "id": "p84",
+      "zh": "Astra 的更暗的活地通化省略了在同一字段所可见的更轻的空地.",
+      "en": "Astra’s darker-vacuole generalisation omits the lighter vacuoles visible in the same field."
+    },
+    {
+      "kind": "heading",
+      "text": "What that answer misses",
+      "id": "p85",
+      "zh": "答案是错的",
+      "en": "What that answer misses"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Some cells have an opposite contrast. Both appearances occur because different focal depths can reverse the contrast.",
+      "id": "p86",
+      "zh": "有些细胞有相反的对比.这两种外观都会出现,因为不同的焦距深度可以扭转对比.",
+      "en": "Some cells have an opposite contrast. Both appearances occur because different focal depths can reverse the contrast."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra inspects several regions and even comments that contrast varies with focus. It then gives greater weight to the cells it calls better focused and retains only their darker-vacuole description in the final answer. The contradictory lighter regions have been inspected but are not considered in the conclusion.",
+      "id": "p87",
+      "zh": "Astra检查了几个区域,甚至对不同焦点的评论也不尽相同。然后,它给所谓的更集中的细胞以更大的分量,并在最后的答案中只保留了更暗的活体描述.对相互矛盾的较轻地区进行了视察,但结论中没有考虑。",
+      "en": "Astra inspects several regions and even comments that contrast varies with focus. It then gives greater weight to the cells it calls better focused and retains only their darker-vacuole description in the final answer. The contradictory lighter regions have been inspected but are not considered in the conclusion."
+    },
+    {
+      "kind": "heading",
+      "text": "Miscounting colonies in a routine laboratory measurement",
+      "id": "p88",
+      "zh": "在实验室例行测量中误计殖民地",
+      "en": "Miscounting colonies in a routine laboratory measurement"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra’s counting marks do not reliably correspond to individual colonies: it fails to resolve close neighbours, misses visible colonies and marks empty agar. The net result on this plate is an overcount of approximately 12% relative to the benchmark reference.",
+      "id": "p89",
+      "zh": "Astra的计数标记与个别殖民地并不相符:它不能解决近邻,错过了可见的殖民地 并标记了空地本盘上的净结果比基准参考值高了约12%.",
+      "en": "Astra’s counting marks do not reliably correspond to individual colonies: it fails to resolve close neighbours, misses visible colonies and marks empty agar. The net result on this plate is an overcount of approximately 12% relative to the benchmark reference."
+    },
+    {
+      "kind": "heading",
+      "text": "A. Closely spaced colonies",
+      "id": "p90",
+      "zh": "A类.近距离的殖民地",
+      "en": "A. Closely spaced colonies"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original image",
+      "id": "p91",
+      "zh": "原始图像",
+      "en": "Original image"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra’s counting marks",
+      "id": "p92",
+      "zh": "Astra 的计数标记",
+      "en": "Astra’s counting marks"
+    },
+    {
+      "kind": "heading",
+      "text": "B. Visible colonies left unmarked",
+      "id": "p93",
+      "zh": "乙 ⁇ .可见的殖民地没有标记",
+      "en": "B. Visible colonies left unmarked"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original image",
+      "id": "p94",
+      "zh": "原始图像",
+      "en": "Original image"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra’s counting marks",
+      "id": "p95",
+      "zh": "Astra 的计数标记",
+      "en": "Astra’s counting marks"
+    },
+    {
+      "kind": "heading",
+      "text": "C. Empty agar counted as a colony",
+      "id": "p96",
+      "zh": "丙为克.空的阿加尔算作殖民地",
+      "en": "C. Empty agar counted as a colony"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Original image",
+      "id": "p97",
+      "zh": "原始图像",
+      "en": "Original image"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra’s counting marks",
+      "id": "p98",
+      "zh": "Astra 的计数标记",
+      "en": "Astra’s counting marks"
+    },
+    {
+      "kind": "paragraph",
+      "text": "A: one counting mark between neighbouring colonies. B: two visible colonies left unmarked. C: empty agar counted as a colony. Red circles indicate Astra’s counting positions. Black arrows are editorial guides.",
+      "id": "p99",
+      "zh": "问:一个在相邻的殖民地之间计数标记。B组:两个可见的殖民地没有标记。中 国:空心的阿加被算作殖民地红色圆圈显示阿斯特拉的计数位置.黑箭是编辑指南.",
+      "en": "A: one counting mark between neighbouring colonies. B: two visible colonies left unmarked. C: empty agar counted as a colony. Red circles indicate Astra’s counting positions. Black arrows are editorial guides."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An inaccurate colony count directly affects estimates of how efficiently DNA was introduced into cells. With the plated volume and dilution held fixed, an overcount inflates that estimate by the same proportion.",
+      "id": "p100",
+      "zh": "一个不准确的聚落计数直接影响到对DNA如何被高效地引入细胞的估算.随着板状体积和稀释被固定,过高地计算出同样比例的膨胀。",
+      "en": "An inaccurate colony count directly affects estimates of how efficiently DNA was introduced into cells. With the plated volume and dilution held fixed, an overcount inflates that estimate by the same proportion."
+    },
+    {
+      "kind": "heading",
+      "text": "Building toward reliable lab assistance",
+      "id": "p101",
+      "zh": "建立可靠的实验室援助",
+      "en": "Building toward reliable lab assistance"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Accelerating biological research requires getting the everyday work right. BioBasicsBench makes that work a target for improvement: interpreting raw experimental data, checking controls and recognizing when a conclusion is not supported. Progress on these tasks could help scientists spend less time troubleshooting and more time deciding which experiments to pursue next. Tracking these capabilities will also help us understand their implications for biosafety and biosecurity.",
+      "id": "p102",
+      "zh": "加快生物研究需要做好日常工作.Bench 使这项工作成为改进的目标:解释原始实验数据,检查控件,并在不支持结论时识别。这些任务的进展可以帮助科学家少花点时间去排除麻烦,多花点时间来决定下一步要进行哪些实验。跟踪这些能力还将有助于我们了解它们对生物安全和生物安保的影响。",
+      "en": "Accelerating biological research requires getting the everyday work right. BioBasicsBench makes that work a target for improvement: interpreting raw experimental data, checking controls and recognizing when a conclusion is not supported. Progress on these tasks could help scientists spend less time troubleshooting and more time deciding which experiments to pursue next. Tracking these capabilities will also help us understand their implications for biosafety and biosecurity."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "我们的任务是确保人工一般情报造福全人类。作为这次任务的一部分,我们想帮助科学家加速生物学研究——从了解疾病到开发新的治疗方法.人工智能智能体们要出力他们需要可靠地解释实验证据 科学家每天在湿实验室工作,在那里,他们运行实验 生物样本。",
+      "en": "Our mission is to ensure that artificial general intelligence benefits all of humanity. As part of that mission, we want to help scientists accelerate biological research—from understanding disease to developing new treatments."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "基准的100项任务测试 试探试剂是否能解释原始实验数据,识别错误,并承认当证据不能支持一个结论时。正确处理这些任务很重要,因为误读一个图像或忽略一个用于检查实验结果的控件的问题,可以导致科学家绘制并花时间做一些无法回答他们的问题的实验。",
+      "en": "The benchmark’s 100 tasks test whether agents can interpret raw experimental data, identify errors, and recognize when the evidence cannot support a conclusion. Getting these tasks right matters because misreading an image or overlooking a problem with the controls used to check an experiment’s results can lead scientists to draw the wrong conclusion and spend time on experiments that won’t help answer their question."
+    },
+    {
+      "paragraphId": "p8",
+      "zh": "智能体们把一个有条理的答案 连同所要求的结论,衡量或建议,以及,必要时,支持推理。答复按个人名义标准获得信贷;允许基准将正确结论与部分正确分析区分开来。",
+      "en": "Agents return a structured answer with the requested conclusion, measurement or recommendation and, where required, supporting reasoning. Answers receive credit against individual rubric criteria, allowing the benchmark to distinguish a correct conclusion from a partially correct analysis."
+    },
+    {
+      "paragraphId": "p16",
+      "zh": "法官席,机器和试剂照片 18个座椅,凝胶钻机,试剂和培养管,a PCR 盘片,管架,pH条,一个集中者,冷冻器,液体处理器甲板",
+      "en": "Bench, apparatus & reagent photos | 18 | Benches, gel rigs, reagent and culture tubes, a PCR plate, tube racks, pH strips, a concentrator, a freezer, a liquid-handler deck"
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "2a7e8a330783d3eba8121c76f7fce4c0c3379b6b2f3ebfc6c92d939601cf1816"
 }

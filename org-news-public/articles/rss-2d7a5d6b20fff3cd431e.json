@@ -3,8 +3,200 @@
   "id": "rss-2d7a5d6b20fff3cd431e",
   "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
   "sourceTitle": "Broadening access to AI for scientists",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.096206+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.126291+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:38:27.129131+00:00",
+  "fetchedAt": "2026-12-04T03:38:29.364706+00:00",
+  "finalURL": "https://openai.com/index/expanding-chatgpt-for-academic-researchers/",
+  "language": "en",
+  "originalTitle": "Broadening access to AI for scientists",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "We’re expanding the ChatGPT for Academic Researchers program to give up to 200,000 researchers worldwide free access to ChatGPT.",
+      "id": "p1",
+      "zh": "我们正在扩大学术研究人员的ChatGPT计划, 以让全球范围内的20万名研究人员免费使用ChatGPT。",
+      "en": "We’re expanding the ChatGPT for Academic Researchers program to give up to 200,000 researchers worldwide free access to ChatGPT."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The program began as a pilot in July. Applications for the next round open Monday, November 23. We’ll award 50,000 new grants to eligible researchers on a first-come, first-served basis. Each grant gives the recipient and up to two collaborators free access to ChatGPT Plus. If you’re already on the waitlist and qualify, we’ll email you before applications open with instructions for activating your account.",
+      "id": "p2",
+      "zh": "节目于7月开始作为飞行员.下一轮公开申请:星期一11月23号.我们将给符合资格的研究人员5万笔新赠款,优先使用制。每笔赠款都让接受者以及最多两名合作者免费使用ChatGPT Plus.如果你已经在等待名单和资格,我们会在应用程序打开前发电子邮件给您, 并指示您激活您的账户。",
+      "en": "The program began as a pilot in July. Applications for the next round open Monday, November 23. We’ll award 50,000 new grants to eligible researchers on a first-come, first-served basis. Each grant gives the recipient and up to two collaborators free access to ChatGPT Plus. If you’re already on the waitlist and qualify, we’ll email you before applications open with instructions for activating your account."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Participants can use OpenAI’s frontier models and get training on how to use ChatGPT in their research. By default, we don’t use data shared through the program to train our models.",
+      "id": "p3",
+      "zh": "参与者可以使用OpenAI的前沿模型,并接受如何在研究中使用ChatGPT的培训.默认我们不使用通过程序共享的数据来训练我们的模型。",
+      "en": "Participants can use OpenAI’s frontier models and get training on how to use ChatGPT in their research. By default, we don’t use data shared through the program to train our models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Waitlist signups by country or territory as of November 12, 2026. Darker colors indicate more signups on a logarithmic scale.",
+      "id": "p4",
+      "zh": "截至11月12日按国家或地区分列的等候名单报名情况2026 (英语).更暗的颜色表示在对数尺度上更多的签注.",
+      "en": "Waitlist signups by country or territory as of November 12, 2026. Darker colors indicate more signups on a logarithmic scale."
+    },
+    {
+      "kind": "heading",
+      "text": "What we learned from the pilot",
+      "id": "p5",
+      "zh": "我们从飞行员那里学到的",
+      "en": "What we learned from the pilot"
+    },
+    {
+      "kind": "paragraph",
+      "text": "20,000 researchers in 33 countries have joined the program since the pilot began in July. Shuqi Li, a researcher at Brigham and Women’s Hospital and Harvard Medical School, looks for new drug targets that could ultimately shorten tuberculosis treatment. He is exploring whether ChatGPT can help link lab and patient data to speed up antibiotic development. Arthur Porto, assistant curator of AI biodiversity at the Florida Museum of Natural History, and his team uses AI tools to turn photographs of museum specimens into searchable databases. They also created a 3D model of a butterfly whose wings change color as you turn it, just like the real specimen.",
+      "id": "p6",
+      "zh": "自7月开始试点以来,33个国家的20,000名研究人员加入了该方案。李少奇,李少奇,李少奇,李少奇,李少奇Brigham和妇女医院以及哈佛医学院研究员,寻找能够最终缩短结核病治疗的新药物目标。他正在探索ChatGPT是否能够帮助将实验室和病人数据联系起来来加速抗生素的发展.亚瑟·波多佛罗里达自然历史博物馆人工智能生物多样性助理主管,和他的团队使用AI工具将博物馆标本的照片转换为可搜索的数据库.他们也创造了一只蝴蝶的3D模型, 它的翅膀在你转动时会改变颜色,就像真正的标本",
+      "en": "20,000 researchers in 33 countries have joined the program since the pilot began in July. Shuqi Li, a researcher at Brigham and Women’s Hospital and Harvard Medical School, looks for new drug targets that could ultimately shorten tuberculosis treatment. He is exploring whether ChatGPT can help link lab and patient data to speed up antibiotic development. Arthur Porto, assistant curator of AI biodiversity at the Florida Museum of Natural History, and his team uses AI tools to turn photographs of museum specimens into searchable databases. They also created a 3D model of a butterfly whose wings change color as you turn it, just like the real specimen."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re also publishing Science at the Frontier: How Scientists Use ChatGPT, new research from our Economic Research team examining how more than 1,800 researchers used ChatGPT during the program’s summer pilot. Surveyed participants estimated that, without AI, the same research work at the same quality would have taken nearly twice as long.",
+      "id": "p7",
+      "zh": "我们还在出版《前沿科学》:科学家如何使用ChatGPT,1800多名研究人员如何在节目的暑期试播期间使用ChatGPT。接受调查的与会者估计,没有AI,相同质量的同样的研究工作需要将近两倍的时间。",
+      "en": "We’re also publishing Science at the Frontier: How Scientists Use ChatGPT, new research from our Economic Research team examining how more than 1,800 researchers used ChatGPT during the program’s summer pilot. Surveyed participants estimated that, without AI, the same research work at the same quality would have taken nearly twice as long."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We want more researchers to have the tools and support to pursue ambitious questions and make discoveries that improve people’s lives. That is central to our mission of ensuring that AGI benefits all of humanity.",
+      "id": "p8",
+      "zh": "我们希望更多的研究者拥有工具和支持来追求雄心勃勃的问题,并做出改善人们生活的发现。这对于我们确保全球农业倡议造福全人类的使命至关重要。",
+      "en": "We want more researchers to have the tools and support to pursue ambitious questions and make discoveries that improve people’s lives. That is central to our mission of ensuring that AGI benefits all of humanity."
+    },
+    {
+      "kind": "heading",
+      "text": "Building on what we learned",
+      "id": "p9",
+      "zh": "以我们学到的东西为基础",
+      "en": "Building on what we learned"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The program’s summer pilot helped us understand how researchers use ChatGPT and how we can improve their experience. Based on feedback from researchers, we’re moving away from lottery-based selection. For the next round, we’ll provide access to the first 50,000 applications who meet the eligibility requirements.",
+      "id": "p10",
+      "zh": "计划暑期试点帮助我们了解研究人员如何使用ChatGPT,根据研究人员的反馈,我们不再选择彩票。下一轮提供符合资格要求的首批50 000份申请。",
+      "en": "The program’s summer pilot helped us understand how researchers use ChatGPT and how we can improve their experience. Based on feedback from researchers, we’re moving away from lottery-based selection. For the next round, we’ll provide access to the first 50,000 applications who meet the eligibility requirements."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The pilot gave researchers access to ChatGPT Pro. When we reviewed pilot usage, we found that most participants would have stayed within ChatGPT Plus usage limits. Based on that finding, we’re offering Plus for new grants so we can extend access to more research teams.",
+      "id": "p11",
+      "zh": "飞行员让研究人员可以访问ChatGPT Pro.当我们审查试点用途时,我们发现,大多数参与者会 留在ChatGPT Plus的使用限度。根据这个结论,让更多研究团队参与其中。",
+      "en": "The pilot gave researchers access to ChatGPT Pro. When we reviewed pilot usage, we found that most participants would have stayed within ChatGPT Plus usage limits. Based on that finding, we’re offering Plus for new grants so we can extend access to more research teams."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Each grant for this round covers the recipient and up to two collaborators, supporting up to 150,000 researchers. Our goal for the program as a whole is to reach 200,000 researchers, double the goal we announced when the pilot launched in July.",
+      "id": "p12",
+      "zh": "本轮的每笔赠款覆盖受援者和最多两名合作者,支持最多150 000名研究人员。整个计划的目标是 帮助20万名研究人员双倍于我们7月启动试点时宣布的目标.",
+      "en": "Each grant for this round covers the recipient and up to two collaborators, supporting up to 150,000 researchers. Our goal for the program as a whole is to reach 200,000 researchers, double the goal we announced when the pilot launched in July."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ll continue learning from participants about the application process, the capabilities they need, and the support that helps them use these tools in their research. This feedback will help us refine the program and shape future rounds.",
+      "id": "p13",
+      "zh": "我们将继续从参与者那里了解申请程序,他们需要的能力,以及帮助他们在研究中使用这些工具的支持。这种反馈将帮助我们完善程序并塑造出未来的轮回.",
+      "en": "We’ll continue learning from participants about the application process, the capabilities they need, and the support that helps them use these tools in their research. This feedback will help us refine the program and shape future rounds."
+    },
+    {
+      "kind": "heading",
+      "text": "Supporting researchers across fields",
+      "id": "p14",
+      "zh": "支助跨领域的研究人员",
+      "en": "Supporting researchers across fields"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Different scientific fields will use AI in different ways, and researchers will need different kinds and levels of support. We’re working with scientific communities to understand those needs and shape our tools, training, and programs around them.",
+      "id": "p15",
+      "zh": "不同的科学领域会以不同的方式使用AI,研究人员需要不同种类和不同程度的支持。我们正与科学界合作,以了解这些需求并塑造我们的工具,培训;和周围的节目。",
+      "en": "Different scientific fields will use AI in different ways, and researchers will need different kinds and levels of support. We’re working with scientific communities to understand those needs and shape our tools, training, and programs around them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our support also includes helping scientific communities turn AI-generated results into deeper understanding and new discoveries. In mathematics, we contributed $5 million to a new Simons Foundation initiative⁠ to help mathematicians examine, understand, and build on results produced by AI.",
+      "id": "p16",
+      "zh": "我们的支持还包括帮助科学界将人工智能产生的结果转化为更深入的理解和新的发现.在数学方面,我们向西蒙斯基金会的新倡议捐助了500万美元 以帮助数学家们检查明白吗?并借鉴大赦国际的成果。",
+      "en": "Our support also includes helping scientific communities turn AI-generated results into deeper understanding and new discoveries. In mathematics, we contributed $5 million to a new Simons Foundation initiative⁠ to help mathematicians examine, understand, and build on results produced by AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re also providing different ways for researchers and institutions to access our tools. ChatGPT for Academic Researchers is just one way we’re helping researchers access advanced AI tools.",
+      "id": "p17",
+      "zh": "我们还为研究人员和机构提供不同的方式来获取我们的工具。我们帮助研究者获取先进的AI工具,",
+      "en": "We’re also providing different ways for researchers and institutions to access our tools. ChatGPT for Academic Researchers is just one way we’re helping researchers access advanced AI tools."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Through ChatGPT Edu⁠, universities can give their campus communities access to ChatGPT for research, teaching, and learning, with tools for analyzing data and administrative controls for managing access.",
+      "id": "p18",
+      "zh": "通过ChatGPT Edu ⁇ ,大学可以让校园社区进入ChatGPT进行研究,教学,和学习,包括用于分析数据和管理访问的行政控制的工具。",
+      "en": "Through ChatGPT Edu⁠, universities can give their campus communities access to ChatGPT for research, teaching, and learning, with tools for analyzing data and administrative controls for managing access."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For researchers working in biology, GPT‑Rosalind⁠ brings together specialized biological reasoning and access to scientific tools and databases. The Rosalind Academic Plan⁠ helps bring these capabilities to eligible labs at U.S. universities, offering up to 30 seats at no cost for up to 12 months. Access to GPT‑Rosalind requires approval through our trusted-access process.",
+      "id": "p19",
+      "zh": "对于从事生物学工作的研究人员,GPT-Rosalind- 汇集了专门的生物推理和科学工具和数据库的获取。罗莎琳德学术计划 帮助将这些能力 带到美国合格的实验室。大学,免费提供最多30个席位,最多12个月。进入GPT-Rosalind需要通过我们信任的进入程序获得批准。",
+      "en": "For researchers working in biology, GPT‑Rosalind⁠ brings together specialized biological reasoning and access to scientific tools and databases. The Rosalind Academic Plan⁠ helps bring these capabilities to eligible labs at U.S. universities, offering up to 30 seats at no cost for up to 12 months. Access to GPT‑Rosalind requires approval through our trusted-access process."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Visit our researcher access guide to learn more about ChatGPT Edu, GPT‑Rosalind, and ChatGPT for Academic Researchers.",
+      "id": "p20",
+      "zh": "访问我们的研究人员访问指南 了解更多关于ChatGPT Edu,GPT-罗萨林德,和ChatGPT的学术研究员。",
+      "en": "Visit our researcher access guide to learn more about ChatGPT Edu, GPT‑Rosalind, and ChatGPT for Academic Researchers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As these efforts grow, researchers’ experiences will help us understand where our tools are useful, where they fall short, and what support is needed. We’ll use that feedback to improve our programs, develop training and learning resources, and create opportunities for researchers to exchange approaches with one another.",
+      "id": "p21",
+      "zh": "随着这些努力的加强,研究者的经验将帮助我们了解我们的工具在哪里有用,在那里,他们缺勤,以及需要哪些支持。我们将利用这些反馈来改进我们的节目,开发培训和学习资源;并创造机会让研究人员相互交流方法。",
+      "en": "As these efforts grow, researchers’ experiences will help us understand where our tools are useful, where they fall short, and what support is needed. We’ll use that feedback to improve our programs, develop training and learning resources, and create opportunities for researchers to exchange approaches with one another."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our goal is to give more researchers the tools and support to pursue ambitious questions—and to keep improving that support as their research and our capabilities evolve.",
+      "id": "p22",
+      "zh": "我们的目标是为更多的研究人员提供工具和支持,以追求雄心勃勃的问题——并随着他们的研究和我们的能力的发展不断改进这种支持。",
+      "en": "Our goal is to give more researchers the tools and support to pursue ambitious questions—and to keep improving that support as their research and our capabilities evolve."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Learn more about the program⁠.",
+      "id": "p23",
+      "zh": "学习更多关于程序。",
+      "en": "Learn more about the program⁠."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "我们正在扩大学术研究人员的ChatGPT计划, 以让全球范围内的20万名研究人员免费使用ChatGPT。",
+      "en": "We’re expanding the ChatGPT for Academic Researchers program to give up to 200,000 researchers worldwide free access to ChatGPT."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "节目于7月开始作为飞行员.下一轮公开申请:星期一11月23号.我们将给符合资格的研究人员5万笔新赠款,优先使用制。每笔赠款都让接受者以及最多两名合作者免费使用ChatGPT Plus.如果你已经在等待名单和资格,我们会在应用程序打开前发电子邮件给您, 并指示您激活您的账户。",
+      "en": "The program began as a pilot in July. Applications for the next round open Monday, November 23."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "我们还在出版《前沿科学》:科学家如何使用ChatGPT,1800多名研究人员如何在节目的暑期试播期间使用ChatGPT。接受调查的与会者估计,没有AI,相同质量的同样的研究工作需要将近两倍的时间。",
+      "en": "We’re also publishing Science at the Frontier: How Scientists Use ChatGPT, new research from our Economic Research team examining how more than 1,800 researchers used ChatGPT during the program’s summer pilot. Surveyed participants estimated that, without AI, the same research work at the same quality would have taken nearly twice as long."
+    },
+    {
+      "paragraphId": "p13",
+      "zh": "我们将继续从参与者那里了解申请程序,他们需要的能力,以及帮助他们在研究中使用这些工具的支持。这种反馈将帮助我们完善程序并塑造出未来的轮回.",
+      "en": "We’ll continue learning from participants about the application process, the capabilities they need, and the support that helps them use these tools in their research. This feedback will help us refine the program and shape future rounds."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "d8cff7610f9a9af7f9aacc3c27d79c42e59b8671c538085e4752c083efb27abd"
 }

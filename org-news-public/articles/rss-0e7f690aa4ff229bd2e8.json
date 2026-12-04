@@ -3,8 +3,151 @@
   "id": "rss-0e7f690aa4ff229bd2e8",
   "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
   "sourceTitle": "Strengthening NATO and allied cyber defenses with AI",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-19T17:16:49.152242+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-20T17:16:49.205991+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:37:58.819540+00:00",
+  "fetchedAt": "2026-12-04T03:38:01.360607+00:00",
+  "finalURL": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai/",
+  "language": "en",
+  "originalTitle": "Strengthening NATO and allied cyber defenses with AI",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Governments and national cyber agencies protect the systems that people, public services and economies depend on. Through Daybreak, we’re putting advanced AI into the hands of trusted defenders for authorized security work, from reviewing software and investigating suspicious activity to validating vulnerabilities, and developing and testing fixes.",
+      "id": "p1",
+      "zh": "政府和国家网络机构保护人们、公共服务和经济依赖。通过\"黎明\",我们正将高级AI交给 受信任的维权者 授权的安全工作,从审查软件和调查可疑活动到确认脆弱性,以及制定和测试修复方法。",
+      "en": "Governments and national cyber agencies protect the systems that people, public services and economies depend on. Through Daybreak, we’re putting advanced AI into the hands of trusted defenders for authorized security work, from reviewing software and investigating suspicious activity to validating vulnerabilities, and developing and testing fixes."
+    },
+    {
+      "kind": "heading",
+      "text": "Strengthening NATO’s cyber defenses",
+      "id": "p2",
+      "zh": "加强北约的网络防御",
+      "en": "Strengthening NATO’s cyber defenses"
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI works with NATO’s Communications and Information Agency (NCIA) to provide NATO’s core institutions with access to advanced cybersecurity models, helping protect Allied networks. NATO has used up to 300 billion raw input and output tokens per month as part of this work.",
+      "id": "p3",
+      "zh": "OpenAI与北约通讯和信息机构(NCIA)合作,为北约的核心机构提供获取先进网络安全模型的机会,帮助保护盟军网络。作为这项工作的一部分,北约每月使用了多达3 000亿个原始投入和产出符号。",
+      "en": "OpenAI works with NATO’s Communications and Information Agency (NCIA) to provide NATO’s core institutions with access to advanced cybersecurity models, helping protect Allied networks. NATO has used up to 300 billion raw input and output tokens per month as part of this work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "NATO’s early use of OpenAI tools shows how capable cyber defenders can put frontier models to work, supporting NATO’s mission of safeguarding the freedom and security of its member states. It also helps strengthen cyber expertise across multinational teams responsible for protecting Allied networks around the clock, and creates lessons that can benefit defenders across Europe and the broader Alliance.",
+      "id": "p4",
+      "zh": "北约早期使用OpenAI工具表明,有能力的网络维权者如何将前沿模型投入工作,* 支持北约维护其成员国自由和安全的使命。它还帮助加强负责全天候保护盟军网络的多国小组的网络专门知识,并创造经验教训,使整个欧洲和更广泛的联盟的维权者受益。",
+      "en": "NATO’s early use of OpenAI tools shows how capable cyber defenders can put frontier models to work, supporting NATO’s mission of safeguarding the freedom and security of its member states. It also helps strengthen cyber expertise across multinational teams responsible for protecting Allied networks around the clock, and creates lessons that can benefit defenders across Europe and the broader Alliance."
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI also supported ⁠ the 2026 Crossed Swords exercise. Organized by the NATO Cooperative Cyber Defence Centre of Excellence (CCDCOE), the exercise included a new training stream in which participants built, deployed, and evaluated AI agents for cyber operations, using OpenAI Daybreak in the technical environment. The training put participants alongside AI agents as operators, with an emphasis on maintaining human oversight.",
+      "id": "p5",
+      "zh": "OpenAI还支持了QQ2026\"十字花剑\"练习会.由北约合作网络防御英才中心(CCDCOE)主办,这项活动包括一个新的培训流程,参与者在其中建设,已部署,并评价了网络操作的AI代理商,在技术环境中使用OpenAI Daybreak。培训将参与者与AI代理作为运营商,重点是维持人类监督。",
+      "en": "OpenAI also supported ⁠ the 2026 Crossed Swords exercise. Organized by the NATO Cooperative Cyber Defence Centre of Excellence (CCDCOE), the exercise included a new training stream in which participants built, deployed, and evaluated AI agents for cyber operations, using OpenAI Daybreak in the technical environment. The training put participants alongside AI agents as operators, with an emphasis on maintaining human oversight."
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI remains fully committed to NATO’s principles for responsible AI adoption and to delivering solutions that are safe and secure.",
+      "id": "p6",
+      "zh": "OpenAI仍然充分致力于北约负责任的AI收养原则,并提供安全无虞的解决办法。",
+      "en": "OpenAI remains fully committed to NATO’s principles for responsible AI adoption and to delivering solutions that are safe and secure."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“AI-powered cyber defence models represent a generational leap in cyber security. They accelerate vulnerability discovery, detect emerging threats at machine speed and enable defenders to stay ahead of adversaries. For NATO, these technologies strengthen our cyber resilience, enhance our operational advantage and reinforce our ability to protect critical digital infrastructure at unprecedented scale and speed. As we scale adoption, we will build a deeper understanding of token consumption, usage patterns and the underlying economics of AI models. This insight will help us optimise costs, evaluate competing solutions and make informed procurement decisions.”",
+      "id": "p7",
+      "zh": "“由大赦国际推动的网络防御模式代表了网络安全的一个代相传的飞跃。他们加速发现弱点,以机器的速度发现新出现的威胁,使维权者能够领先于对手.对于北约来说,这些技术加强了我们的网络复原力,增强我们的业务优势,并增强我们以前所未有的规模和速度保护关键数字基础设施的能力。当我们扩大收养规模时,我们将加深对象征性消费的理解,使用模式和AI模型的基本经济学.这种洞察力将帮助我们优化成本,评估相互竞争的解决办法并作出知情的采购决定。”",
+      "en": "“AI-powered cyber defence models represent a generational leap in cyber security. They accelerate vulnerability discovery, detect emerging threats at machine speed and enable defenders to stay ahead of adversaries. For NATO, these technologies strengthen our cyber resilience, enhance our operational advantage and reinforce our ability to protect critical digital infrastructure at unprecedented scale and speed. As we scale adoption, we will build a deeper understanding of token consumption, usage patterns and the underlying economics of AI models. This insight will help us optimise costs, evaluate competing solutions and make informed procurement decisions.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Dr Dylan Browne, NCIA General Manager",
+      "id": "p8",
+      "zh": "迪伦·布朗博士NCIA 总经理",
+      "en": "—Dr Dylan Browne, NCIA General Manager"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The people defending our democracies should have the most advanced technology on their side. NATO’s cyber defenders protect networks that are essential to the security of the Alliance. Through Daybreak, we’re putting more capable tools in their hands to help them find and fix vulnerabilities before attackers can exploit them. We look forward to deepening this work with NATO and our allies, helping turn advances in AI into stronger cyber defenses.”",
+      "id": "p9",
+      "zh": "“捍卫我们民主的人民应该拥有最先进的技术。北约的网络维权者保护对联盟安全至关重要的网络.通过\"黎明\",在攻击者能利用他们之前, 我们正把更有能力的工具放在他们手中,我们期待着深化与北约和我们的盟国的合作,帮助将AI的进步转化为更强大的网络防御。”",
+      "en": "“The people defending our democracies should have the most advanced technology on their side. NATO’s cyber defenders protect networks that are essential to the security of the Alliance. Through Daybreak, we’re putting more capable tools in their hands to help them find and fix vulnerabilities before attackers can exploit them. We look forward to deepening this work with NATO and our allies, helping turn advances in AI into stronger cyber defenses.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Sasha Baker, Head of National Security Policy, OpenAI",
+      "id": "p10",
+      "zh": "- 莎莎・贝克,国家安全政策主管,开放AI",
+      "en": "—Sasha Baker, Head of National Security Policy, OpenAI"
+    },
+    {
+      "kind": "heading",
+      "text": "Supporting allied governments",
+      "id": "p11",
+      "zh": "支持盟国政府",
+      "en": "Supporting allied governments"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Beyond NATO, we have already provided access to our cyber models to defenders in Europe, including the EU’s ENISA and national cyber agencies in France (ANSSI), Germany and Poland.",
+      "id": "p12",
+      "zh": "在北约之外,我们已经为欧洲的维权者提供了使用我们的网络模型的机会,* 包括欧盟的ENISA和法国的国家网络机构,德国和波兰。",
+      "en": "Beyond NATO, we have already provided access to our cyber models to defenders in Europe, including the EU’s ENISA and national cyber agencies in France (ANSSI), Germany and Poland."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Ministry of Digital Transformation of Ukraine is using⁠ OpenAI’s Daybreak tool to strengthen the cyber defence of civilian infrastructure. The initiative is designed to help Ukrainian teams identify software vulnerabilities and develop and test fixes more quickly, supporting defenders who protect essential services amid persistent cyber attacks.",
+      "id": "p13",
+      "zh": "乌克兰数字转型部正利用OpenAI的\"黎明\"工具加强民用基础设施的网络防御.该倡议旨在帮助乌克兰团队查明软件的弱点并更快地开发和测试修复方法,支持在持续的网络攻击中保护基本服务的维权者。",
+      "en": "The Ministry of Digital Transformation of Ukraine is using⁠ OpenAI’s Daybreak tool to strengthen the cyber defence of civilian infrastructure. The initiative is designed to help Ukrainian teams identify software vulnerabilities and develop and test fixes more quickly, supporting defenders who protect essential services amid persistent cyber attacks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The EU’s cyber agency, ENISA, used our models to identify four vulnerabilities in software used across EU institutions, with fixes published for all four (1 ⁠, ⁠ 2 ⁠, ⁠ 3 ⁠, ⁠ 4 ⁠). A November ⁠ joint report from ENISA and CERT-EU ⁠ also describes a review of 27 software projects using frontier models including OpenAI models accessed through Daybreak, and tools including the Codex security plug-in. Across the models tested, 95% of the 88 potential issues assessed by software maintainers were confirmed as genuine, demonstrating the value of combining AI with human expertise.",
+      "id": "p14",
+      "zh": "欧盟的网络机构,爱妮莎,利用我们的模型,找出欧盟各机构使用的软件中的四种弱点,* 公布所有四项(1个)的校正,{\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}你觉得呢?3  ⁇ ,(中文(简体) ).ENSA和CERT-EU的联合报告也介绍了对27个软件项目的审评,这些软件使用前沿模型,包括通过Daybreak访问的OpenAI模型,和包括Codex安全插件在内的工具。在测试的模型中,软件维护者评估的88个潜在问题的95%被确认为真实的,表明将人工智能与人的专门知识相结合的价值。",
+      "en": "The EU’s cyber agency, ENISA, used our models to identify four vulnerabilities in software used across EU institutions, with fixes published for all four (1 ⁠, ⁠ 2 ⁠, ⁠ 3 ⁠, ⁠ 4 ⁠). A November ⁠ joint report from ENISA and CERT-EU ⁠ also describes a review of 27 software projects using frontier models including OpenAI models accessed through Daybreak, and tools including the Codex security plug-in. Across the models tested, 95% of the 88 potential issues assessed by software maintainers were confirmed as genuine, demonstrating the value of combining AI with human expertise."
+    },
+    {
+      "kind": "paragraph",
+      "text": "CERT Polska used OpenAI models to help identify six vulnerabilities in MikroTik RouterOS ⁠ and coordinated their disclosure with the vendor. Researchers directed the work, tested findings on real systems and verified their impact, with AI accelerating analysis and the exploration of potential vulnerabilities. MikroTik released fixes, which CERT Polska confirmed prevented the attacks it had observed, giving network operators a concrete way to protect affected devices.",
+      "id": "p15",
+      "zh": "CERT Polska使用OpenAI模型帮助确定MikroTik路由OS的6个弱点,并与供应商协调披露这些弱点。研究人员指导了这项工作,测试了真实系统的调查结果,并核实其影响,(a) 大赦国际加快分析和探讨潜在的脆弱性。MikroTik发布了修正,CERT Polska证实阻止了它观察到的袭击,向网络操作员提供保护受影响设备的具体方法。",
+      "en": "CERT Polska used OpenAI models to help identify six vulnerabilities in MikroTik RouterOS ⁠ and coordinated their disclosure with the vendor. Researchers directed the work, tested findings on real systems and verified their impact, with AI accelerating analysis and the exploration of potential vulnerabilities. MikroTik released fixes, which CERT Polska confirmed prevented the attacks it had observed, giving network operators a concrete way to protect affected devices."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We will continue working with governments, national cyber agencies and international partners to turn frontier AI capability into stronger, safer, more resilient systems, helping defenders find weaknesses, fix them faster and protect the services people rely on every day.",
+      "id": "p16",
+      "zh": "我们将继续与各国政府合作,国家网络机构和国际伙伴将边境AI能力转化为更强的,安全点更有弹性的系统,帮助维权者发现弱点,更快地修复它们,并保护人们每天依赖的服务。",
+      "en": "We will continue working with governments, national cyber agencies and international partners to turn frontier AI capability into stronger, safer, more resilient systems, helping defenders find weaknesses, fix them faster and protect the services people rely on every day."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p3",
+      "zh": "OpenAI与北约通讯和信息机构(NCIA)合作,为北约的核心机构提供获取先进网络安全模型的机会,帮助保护盟军网络。作为这项工作的一部分,北约每月使用了多达3 000亿个原始投入和产出符号。",
+      "en": "OpenAI works with NATO’s Communications and Information Agency (NCIA) to provide NATO’s core institutions with access to advanced cybersecurity models, helping protect Allied networks. NATO has used up to 300 billion raw input and output tokens per month as part of this work."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "北约早期使用OpenAI工具表明,有能力的网络维权者如何将前沿模型投入工作,* 支持北约维护其成员国自由和安全的使命。它还帮助加强负责全天候保护盟军网络的多国小组的网络专门知识,并创造经验教训,使整个欧洲和更广泛的联盟的维权者受益。",
+      "en": "NATO’s early use of OpenAI tools shows how capable cyber defenders can put frontier models to work, supporting NATO’s mission of safeguarding the freedom and security of its member states. It also helps strengthen cyber expertise across multinational teams responsible for protecting Allied networks around the clock, and creates lessons that can benefit defenders across Europe and the broader Alliance."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "OpenAI还支持了QQ2026\"十字花剑\"练习会.由北约合作网络防御英才中心(CCDCOE)主办,这项活动包括一个新的培训流程,参与者在其中建设,已部署,并评价了网络操作的AI代理商,在技术环境中使用OpenAI Daybreak。培训将参与者与AI代理作为运营商,重点是维持人类监督。",
+      "en": "OpenAI also supported ⁠ the 2026 Crossed Swords exercise. Organized by the NATO Cooperative Cyber Defence Centre of Excellence (CCDCOE), the exercise included a new training stream in which participants built, deployed, and evaluated AI agents for cyber operations, using OpenAI Daybreak in the technical environment."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "“捍卫我们民主的人民应该拥有最先进的技术。北约的网络维权者保护对联盟安全至关重要的网络.通过\"黎明\",在攻击者能利用他们之前, 我们正把更有能力的工具放在他们手中,我们期待着深化与北约和我们的盟国的合作,帮助将AI的进步转化为更强大的网络防御。",
+      "en": "“The people defending our democracies should have the most advanced technology on their side. NATO’s cyber defenders protect networks that are essential to the security of the Alliance."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "0dc6eb03f5d16d004396e16b4b9d920b83d576f1a5a4511ac7bc987d3bc6ac1c"
 }

@@ -3,8 +3,396 @@
   "id": "rss-616c68177b707eae60eb",
   "url": "https://openai.com/index/australian-universities-ai-native-graduates",
   "sourceTitle": "Australian universities are creating AI-native graduates",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-19T17:16:50.436060+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-20T17:16:50.506464+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:40:53.086030+00:00",
+  "fetchedAt": "2026-12-04T03:40:55.643642+00:00",
+  "finalURL": "https://openai.com/index/australian-universities-ai-native-graduates/",
+  "language": "en",
+  "originalTitle": "Australian universities are creating AI-native graduates",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "The future of Australia’s workforce is taking shape before today’s students receive their degrees. Across university campuses, students are using AI to investigate ideas, build assistants and turn concepts into working prototypes. They are beginning to develop the skills they will take into research, established industries and ventures of their own.",
+      "id": "p1",
+      "zh": "在今天的学生获得学位之前,澳大利亚劳动力的未来正在形成。整个大学校园,学生们正在利用AI来调查想法,建立助手,将概念转化为工作原型.他们开始培养他们研究所需的技能,建立自己的产业和企业。",
+      "en": "The future of Australia’s workforce is taking shape before today’s students receive their degrees. Across university campuses, students are using AI to investigate ideas, build assistants and turn concepts into working prototypes. They are beginning to develop the skills they will take into research, established industries and ventures of their own."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Recognising this shift, Australian universities, including UNSW Sydney, University of Sydney, La Trobe University, and Adelaide University, are forging collaborations with OpenAI to give their students and staff access to frontier AI tools.",
+      "id": "p2",
+      "zh": "认识到这一转变,澳大利亚的大学,包括联合国社会福利署悉尼办事处,悉尼大学,拉特罗贝大学,和阿德莱德大学,正在建立与OpenAI的合作,使学生和工作人员能够使用前沿AI工具。",
+      "en": "Recognising this shift, Australian universities, including UNSW Sydney, University of Sydney, La Trobe University, and Adelaide University, are forging collaborations with OpenAI to give their students and staff access to frontier AI tools."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Students, educators and IT teams are putting AI to work in clinical simulations, robot-assisted teacher training and student projects that build pathways into industry. Alongside this work, universities are developing frameworks for where and how AI can be used in learning and assessment, helping students build practical skills while knowing when to rely on their own judgment. For teachers, employers and industry practitioners, these examples offer practical lessons in designing AI-supported learning, setting clear expectations for AI use and preparing Australians for an AI-enabled workplace.",
+      "id": "p3",
+      "zh": "学生们,教育家和IT团队 正在让AI在临床模拟中工作,机器人辅助的师资培训和学生项目,建设通向工业的道路.除了这个工作,大学正在制订框架,说明在学习和评估中可以使用AI的地方和方式;帮助学生建立实用技能,同时知道何时可以依靠自己的判断.对于教师来说,雇主和行业从业人员;这些例子为设计AI支持的学习提供了实际的经验教训,明确期望使用人工智能,并为澳大利亚人建立人工智能辅助工作场所做好准备。",
+      "en": "Students, educators and IT teams are putting AI to work in clinical simulations, robot-assisted teacher training and student projects that build pathways into industry. Alongside this work, universities are developing frameworks for where and how AI can be used in learning and assessment, helping students build practical skills while knowing when to rely on their own judgment. For teachers, employers and industry practitioners, these examples offer practical lessons in designing AI-supported learning, setting clear expectations for AI use and preparing Australians for an AI-enabled workplace."
+    },
+    {
+      "kind": "paragraph",
+      "text": "New research1 commissioned by OpenAI reveals what students want from their universities, including the access to AI they increasingly expect. In a survey of more than 1,000 Australian university students, 81% said they already use AI several times a week, including nearly a third (33%) who use it multiple times a day. Over a quarter (28%) had already built an AI agent or assistant to help manage their studies, work or personal life. Four out of five students (79%) want their university to offer more opportunities to use advanced AI tools on real-world projects, with the same proportion interested in applying AI to challenges in health, climate, science or cyber security.",
+      "id": "p4",
+      "zh": "OpenAI委托进行的新研究1 揭示了学生对大学的需求,包括他们日益期待的获得AI的机会。在对1 000多名澳大利亚大学生的调查中,81%的人说他们已经每周使用几次AI,包括近三分之一的人(33%),他们每天多次使用。超过四分之一(28%)已经建立了一个人工智能代理或助理,以帮助管理他们的学习,工作或个人生活。五分之四的学生(79%)希望他们的大学提供更多机会,在现实世界项目中使用先进的AI工具,有意将AI应用于健康挑战的同样比例,气候,科学或网络安全。",
+      "en": "New research1 commissioned by OpenAI reveals what students want from their universities, including the access to AI they increasingly expect. In a survey of more than 1,000 Australian university students, 81% said they already use AI several times a week, including nearly a third (33%) who use it multiple times a day. Over a quarter (28%) had already built an AI agent or assistant to help manage their studies, work or personal life. Four out of five students (79%) want their university to offer more opportunities to use advanced AI tools on real-world projects, with the same proportion interested in applying AI to challenges in health, climate, science or cyber security."
+    },
+    {
+      "kind": "heading",
+      "text": "AI use and career readiness",
+      "id": "p5",
+      "zh": "AI的使用和职业准备情况",
+      "en": "AI use and career readiness"
+    },
+    {
+      "kind": "paragraph",
+      "text": "81%",
+      "id": "p6",
+      "zh": "81% (单位:千美元)",
+      "en": "81%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Use AI several times a week",
+      "id": "p7",
+      "zh": "每周使用几次人工智能",
+      "en": "Use AI several times a week"
+    },
+    {
+      "kind": "paragraph",
+      "text": "33%",
+      "id": "p8",
+      "zh": "33%",
+      "en": "33%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Use AI multiple times each day",
+      "id": "p9",
+      "zh": "每天多次使用人工智能",
+      "en": "Use AI multiple times each day"
+    },
+    {
+      "kind": "paragraph",
+      "text": "28%",
+      "id": "p10",
+      "zh": "28%",
+      "en": "28%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Have already built an AI agent or assistant to manage studies, work or personal life",
+      "id": "p11",
+      "zh": "已经建立了一个AI代理或助手来管理研究,工作或个人生活",
+      "en": "Have already built an AI agent or assistant to manage studies, work or personal life"
+    },
+    {
+      "kind": "paragraph",
+      "text": "61%",
+      "id": "p12",
+      "zh": "61%",
+      "en": "61%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Believe AI skills will be essential to success in their chosen career",
+      "id": "p13",
+      "zh": "相信人工智能技能对于他们选择的职业生涯的成功至关重要",
+      "en": "Believe AI skills will be essential to success in their chosen career"
+    },
+    {
+      "kind": "paragraph",
+      "text": "69%",
+      "id": "p14",
+      "zh": "69% (69%)",
+      "en": "69%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Believe AI literacy will become as fundamental as digital literacy, writing or numeracy",
+      "id": "p15",
+      "zh": "相信AI识字会变得跟数字识字一样重要,书写或算术",
+      "en": "Believe AI literacy will become as fundamental as digital literacy, writing or numeracy"
+    },
+    {
+      "kind": "paragraph",
+      "text": "65%",
+      "id": "p16",
+      "zh": "65%",
+      "en": "65%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Believe AI skills will give Australian graduates an advantage in the global workforce",
+      "id": "p17",
+      "zh": "相信AI技能将让澳大利亚毕业生在全球劳动力队伍中占有优势.",
+      "en": "Believe AI skills will give Australian graduates an advantage in the global workforce"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Findings from a survey of university students in Australia1",
+      "id": "p18",
+      "zh": "澳大利亚大学生调查的结果1",
+      "en": "Findings from a survey of university students in Australia1"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Students also see those experiences as preparation for what comes next. More than sixty percent (61%) believe AI skills will be essential to success in their chosen career, and 65% believe those skills will give Australian graduates an advantage in the global workforce. There is entrepreneurial ambition, too. More than three quarters (76%) of students surveyed said they were interested in starting a company or working for themselves, while over two thirds (68%) believed AI would make it easier to start a business.",
+      "id": "p19",
+      "zh": "学生们也认为这些经验是迎接未来发展的准备。超过60%(61%)的人认为人工智能技能对于他们所选择的职业的成功至关重要,65%的人认为,这些技能将使澳大利亚毕业生在全球劳动力队伍中享有优势。有创业野心,我也一样。超过四分之三(76%)接受调查的学生说,他们有兴趣创办一家公司或为自己工作,超过三分之二(68%)的人认为AI会更容易创办企业.",
+      "en": "Students also see those experiences as preparation for what comes next. More than sixty percent (61%) believe AI skills will be essential to success in their chosen career, and 65% believe those skills will give Australian graduates an advantage in the global workforce. There is entrepreneurial ambition, too. More than three quarters (76%) of students surveyed said they were interested in starting a company or working for themselves, while over two thirds (68%) believed AI would make it easier to start a business."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The question for higher education is how to meet students where they are. Giving them access to advanced tools is a start, but helping them use those tools with sound judgment, subject knowledge and practical experience is what will make them AI-ready for the workforce.",
+      "id": "p20",
+      "zh": "高等教育的问题是如何在学生所在地与其相会.让他们获得先进的工具是一个开始,但是帮助他们使用那些有判断力的工具,专题知识和实际经验将使他们为劳动力做好准备。",
+      "en": "The question for higher education is how to meet students where they are. Giving them access to advanced tools is a start, but helping them use those tools with sound judgment, subject knowledge and practical experience is what will make them AI-ready for the workforce."
+    },
+    {
+      "kind": "paragraph",
+      "text": "UNSW’s expanded collaboration with OpenAI is one way universities are responding. The university is bringing ChatGPT Edu to more than 80,000 students and staff, expanding access in stages as it works towards availability across the student community.",
+      "id": "p21",
+      "zh": "UNSW与OpenAI的扩大合作是大学的反应方式之一。大学正在把ChatGPT Edu带到80,000多名学生和工作人员,逐步扩大学生的入学机会,使学生群体都能入学。",
+      "en": "UNSW’s expanded collaboration with OpenAI is one way universities are responding. The university is bringing ChatGPT Edu to more than 80,000 students and staff, expanding access in stages as it works towards availability across the student community."
+    },
+    {
+      "kind": "paragraph",
+      "text": "UNSW and OpenAI plan to integrate generative AI foundations and Codex into educational programs and courses, with opportunities for students to apply AI through hackathons and industry projects. The collaboration is also intended to connect students with internships, graduate roles and startup networks.",
+      "id": "p22",
+      "zh": "UNSW和OpenAI计划将遗传性AI基金会和Codex纳入教育方案和课程,学生通过黑客和工业项目申请AI的机会。合作的目的还在于将学生与实习联系起来,毕业角色和启动网络。",
+      "en": "UNSW and OpenAI plan to integrate generative AI foundations and Codex into educational programs and courses, with opportunities for students to apply AI through hackathons and industry projects. The collaboration is also intended to connect students with internships, graduate roles and startup networks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "UNSW Master of IT student Nalin Iyer put the workforce question plainly: “It’s important to understand what industry is looking for and how AI fits into that.”",
+      "id": "p23",
+      "zh": "UNSW信息技术专业的大师Nalin Iyer直截了当地提出了劳动力问题:“重要的是要了解什么行业正在寻找,AI如何融入其中。”",
+      "en": "UNSW Master of IT student Nalin Iyer put the workforce question plainly: “It’s important to understand what industry is looking for and how AI fits into that.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The University of Sydney’s collaboration with OpenAI also aims to build practical capability across the institution. It will provide students and staff with supported access to ChatGPT Edu, with training and guidance. The rollout is staged, with access for all students scheduled for Semester 1, 2027 after a trial. The university is also establishing a $1 million AI Sustainability Research and Innovation Fund to study and advance sustainability.",
+      "id": "p24",
+      "zh": "悉尼大学与OpenAI的合作也旨在建设整个机构的实际能力.它将为学生和工作人员提供获得ChatGPT Edu的支持。训练和指导。铺设完毕,包括所有预定在一年级学习的学生。审判后2027年.该大学还正在设立一个100万美元的AI可持续性研究和创新基金来研究和推进可持续性.",
+      "en": "The University of Sydney’s collaboration with OpenAI also aims to build practical capability across the institution. It will provide students and staff with supported access to ChatGPT Edu, with training and guidance. The rollout is staged, with access for all students scheduled for Semester 1, 2027 after a trial. The university is also establishing a $1 million AI Sustainability Research and Innovation Fund to study and advance sustainability."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Representatives from the University of Sydney and OpenAI mark the start of their strategic collaboration",
+      "id": "p25",
+      "zh": "悉尼大学和OpenAI的代表标志着他们战略合作的开始",
+      "en": "Representatives from the University of Sydney and OpenAI mark the start of their strategic collaboration"
+    },
+    {
+      "kind": "paragraph",
+      "text": "La Trobe University is connecting broad access with an ambition to embed AI across its curriculum. All 3,500 staff already have access to ChatGPT Edu, with universal access planned for its 45,000 students and staff in the first quarter of 2027. Its approach includes Australia’s first Bachelor of AI Engineering (Honours), welcoming its first cohort in 2027, and Australia’s first AI MBA program.",
+      "id": "p26",
+      "zh": "拉特罗贝大学将广泛入学与将AI嵌入其课程的雄心联系起来。所有3500名员工已经可以访问ChatGPT Edu,计划在2027年第一季度为45 000名学生和工作人员提供普遍服务。其做法包括澳大利亚第一位AI工程学士(荣誉),欢迎它于2027年成立的第一支队伍,以及澳大利亚第一个AI MBA计划.",
+      "en": "La Trobe University is connecting broad access with an ambition to embed AI across its curriculum. All 3,500 staff already have access to ChatGPT Edu, with universal access planned for its 45,000 students and staff in the first quarter of 2027. Its approach includes Australia’s first Bachelor of AI Engineering (Honours), welcoming its first cohort in 2027, and Australia’s first AI MBA program."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As part of its AI-first strategy, La Trobe appointed Australia’s first Pro Vice-Chancellor AI and Chief AI Officer, Phil Laufenberg, to lead the university’s approach to AI across education, research and operations.",
+      "id": "p27",
+      "zh": "作为大赦国际第一战略的一部分,La Trobe任命澳大利亚第一位支持AI的副校长兼AI首席官员,菲尔·劳芬伯格领导大学在全教育领域对AI采取的方针,研究和操作。",
+      "en": "As part of its AI-first strategy, La Trobe appointed Australia’s first Pro Vice-Chancellor AI and Chief AI Officer, Phil Laufenberg, to lead the university’s approach to AI across education, research and operations."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“AI should happen with us, not to us. We want students in every discipline to have the skills and confidence to help shape how AI is used in their profession. That means opportunities to build, test ideas and solve real problems, alongside the critical thinking and judgement to use AI responsibly.”",
+      "id": "p28",
+      "zh": "“大赦国际应该与我们发生,对我们来说不是我们希望每个学科的学生都具有技能和信心,帮助塑造AI如何被应用到他们的职业中去.这意味着创造机会,测试想法和解决真正的问题,除了批判性思维和判断之外,还负责任地使用大赦国际。”",
+      "en": "“AI should happen with us, not to us. We want students in every discipline to have the skills and confidence to help shape how AI is used in their profession. That means opportunities to build, test ideas and solve real problems, alongside the critical thinking and judgement to use AI responsibly.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Phil Laufenberg, Pro Vice-Chancellor AI and Chief AI Officer, La Trobe University",
+      "id": "p29",
+      "zh": "-菲尔·劳芬伯格支持AI副校长和AI首席军官,拉特罗贝大学",
+      "en": "—Phil Laufenberg, Pro Vice-Chancellor AI and Chief AI Officer, La Trobe University"
+    },
+    {
+      "kind": "paragraph",
+      "text": "These efforts respond to a reality the survey makes clear: students are already experimenting with AI, but institution-wide access and support mean all have equitable opportunities to develop their skills, regardless of what they study or what individual tools they can afford.",
+      "id": "p30",
+      "zh": "这些努力符合调查表明的现实:学生已经在试验AI,但全机构范围的准入和支持意味着所有人都有发展技能的公平机会,不论他们研究了什么,也不论他们能负担多少个人工具。",
+      "en": "These efforts respond to a reality the survey makes clear: students are already experimenting with AI, but institution-wide access and support mean all have equitable opportunities to develop their skills, regardless of what they study or what individual tools they can afford."
+    },
+    {
+      "kind": "heading",
+      "text": "Practice before it counts",
+      "id": "p31",
+      "zh": "考虑其惯例",
+      "en": "Practice before it counts"
+    },
+    {
+      "kind": "paragraph",
+      "text": "At La Trobe University, some of the most interesting work begins with a simple question: how can we use AI to enhance practical experience in learning?",
+      "id": "p32",
+      "zh": "在拉特罗贝大学,一些最有趣的作品从一个简单的问题开始:我们如何利用人工智能加强学习的实际经验?",
+      "en": "At La Trobe University, some of the most interesting work begins with a simple question: how can we use AI to enhance practical experience in learning?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Dr Cameron Anderson, Head of the Paramedicine program, uses ChatGPT to create a wide range of practice activities delivered through the university’s learning management system, where students interpret an ECG, assess a possible heart attack or triage patients after a mass casualty incident. AI helps create simulations that reinforce and test classroom learning.",
+      "id": "p33",
+      "zh": "卡梅伦·安德森博士准医学计划负责人,利用ChatGPT创建一系列广泛的实践活动,通过大学的学习管理系统提供,由学生解释ECG,评估大规模伤亡事件后可能的心脏病发作或分尸病人。AI帮助创建能加强并测试课堂学习的模拟.",
+      "en": "Dr Cameron Anderson, Head of the Paramedicine program, uses ChatGPT to create a wide range of practice activities delivered through the university’s learning management system, where students interpret an ECG, assess a possible heart attack or triage patients after a mass casualty incident. AI helps create simulations that reinforce and test classroom learning."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“ChatGPT helps us create realistic clinical scenarios so our paramedicine students can practice difficult field decisions. They still need to interpret evidence, explain their reasoning and defend their decisions. It also helps identify course material needing updates in line with new research, giving us more time for teaching.”",
+      "id": "p34",
+      "zh": "“ChatGPT帮助我们创造现实的临床情景,以便我们的准医学学生能够进行困难的实地决定。他们仍然需要解释证据,解释他们的推理并为自己的决定辩护。它还有助于根据新的研究确定需要更新的课程材料,给我们更多的教学时间。”",
+      "en": "“ChatGPT helps us create realistic clinical scenarios so our paramedicine students can practice difficult field decisions. They still need to interpret evidence, explain their reasoning and defend their decisions. It also helps identify course material needing updates in line with new research, giving us more time for teaching.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Dr Cameron Anderson, Head of the Paramedicine program, La Trobe University",
+      "id": "p35",
+      "zh": "卡梅伦·安德森博士准医学计划负责人,拉特罗贝大学",
+      "en": "—Dr Cameron Anderson, Head of the Paramedicine program, La Trobe University"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Professor Therese Keane, Associate Dean for Research and Industry Engagement in La Trobe’s School of Education, uses a social robot called Fletch to help future teachers practice giving feedback to parents. Powered by OpenAI large language models hosted through Microsoft Azure, Fletch responds with speech, facial expressions and head movements.",
+      "id": "p36",
+      "zh": "特蕾丝・基恩教授研究和工业参与La Trobe教育学院副院长,使用一个叫\"Fletch\"的社会机器人来帮助未来的教师练习给父母反馈.由通过Microsoft Azure主机的OpenAI大型语言模型提供动力,弗莱彻用演讲回应,面部表情和头部运动.",
+      "en": "Professor Therese Keane, Associate Dean for Research and Industry Engagement in La Trobe’s School of Education, uses a social robot called Fletch to help future teachers practice giving feedback to parents. Powered by OpenAI large language models hosted through Microsoft Azure, Fletch responds with speech, facial expressions and head movements."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Professor Keane’s team developed realistic scenarios from interviews with highly experienced educators. Importantly, Fletch enables trainee teachers to practice situations where conversations with parents turn confrontational, developing key skills in an area that many teachers find challenging.",
+      "id": "p37",
+      "zh": "Keane教授的团队通过对经验丰富的教育工作者的采访,形成了现实的情景。重要的是,Fletch使受训教师能够练习与父母的对话变得对抗的情况,在一个许多教师认为具有挑战性的领域发展关键技能。",
+      "en": "Professor Keane’s team developed realistic scenarios from interviews with highly experienced educators. Importantly, Fletch enables trainee teachers to practice situations where conversations with parents turn confrontational, developing key skills in an area that many teachers find challenging."
+    },
+    {
+      "kind": "paragraph",
+      "text": "La Trobe is bringing AI into more of its courses and operations. The university has made OpenAI’s agentic tools Codex and ChatGPT Work available across the institution, with its handbook listing Vibe Coding for Startups and Agentic AI Software Engineering (from 2027).",
+      "id": "p38",
+      "zh": "La Trobe正在将AI带入更多的课程和业务中.大学已经使OpenAI的代理工具Codex和ChatGPT Work在全院提供,及其手册,列出起动和代理AI软件工程的Vibe Coding(从2027年开始).",
+      "en": "La Trobe is bringing AI into more of its courses and operations. The university has made OpenAI’s agentic tools Codex and ChatGPT Work available across the institution, with its handbook listing Vibe Coding for Startups and Agentic AI Software Engineering (from 2027)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The university’s AI Business Studio extends practical learning into industry. It aims to give more than 1,000 students practice experience as consultants and forward deployed engineers using ChatGPT Edu and Codex to help small and medium enterprises adopt AI by 2028 and connect graduate skills with the needs of businesses.",
+      "id": "p39",
+      "zh": "大学的AI Business Studio将实际学习推广到业界.它旨在向1 000多名学生提供使用ChatGPT Edu和Codex的顾问和前沿部署工程师的实践经验,帮助中小企业采用AI到2028年,并将毕业生技能与企业需求联系起来.",
+      "en": "The university’s AI Business Studio extends practical learning into industry. It aims to give more than 1,000 students practice experience as consultants and forward deployed engineers using ChatGPT Edu and Codex to help small and medium enterprises adopt AI by 2028 and connect graduate skills with the needs of businesses."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An AI rollout of this size needs steady work behind the scenes. La Trobe reports dozens of live use cases, training for hundreds of people and 10% month-on-month growth in active users. It manages safe access and token economics as more people take part. “ChatGPT and Codex have helped shorten early systems development and innovation from months to weeks, and importantly, enabled embedded co-design by staff and students,” Laufenberg said.",
+      "id": "p40",
+      "zh": "这种规模的AI推出需要在幕后稳步进行.La Trobe报道了数十起现场使用案例,为数百人提供培训,活跃用户每月增长10%。随着更多的人参与,它管理着安全进入和象征性的经济。“ChatGPT和Codex帮助缩短了早期系统开发和创新的时间,从几个月缩短到几周,更重要的是,Laufenberg说,",
+      "en": "An AI rollout of this size needs steady work behind the scenes. La Trobe reports dozens of live use cases, training for hundreds of people and 10% month-on-month growth in active users. It manages safe access and token economics as more people take part. “ChatGPT and Codex have helped shorten early systems development and innovation from months to weeks, and importantly, enabled embedded co-design by staff and students,” Laufenberg said."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As a newly established university created through a complex merger, Adelaide University has an opportunity to embed secure, governed and scalable uses of AI from the outset. Australia’s first new major university in a generation is building on existing use of OpenAI’s API by researchers, students and staff.",
+      "id": "p41",
+      "zh": "作为一个新成立的大学 通过复杂的合并,阿德莱德大学有机会安插安全,从一开始,人工智能的规范用途和可扩展用途。澳大利亚在一代人中的第一个新的大大学 是在研究者对OpenAI API的现有使用的基础上发展起来的,学生和工作人员。",
+      "en": "As a newly established university created through a complex merger, Adelaide University has an opportunity to embed secure, governed and scalable uses of AI from the outset. Australia’s first new major university in a generation is building on existing use of OpenAI’s API by researchers, students and staff."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Adelaide University is one of the first institutions in the higher education sector to harness OpenAI Daybreak Blue to conduct authorised defensive security work, providing a vital capability for cyber defences, including vulnerability discovery, secure code review, malware analysis, incident response and patch validation.",
+      "id": "p42",
+      "zh": "阿德莱德大学是高等教育部门最早利用OpenAI Daybreak Blue进行授权防卫安全工作的院校之一,为网络防御提供至关重要的能力,包括发现脆弱性,安全代码审查,恶意软件分析,事件应对与补丁验证.",
+      "en": "Adelaide University is one of the first institutions in the higher education sector to harness OpenAI Daybreak Blue to conduct authorised defensive security work, providing a vital capability for cyber defences, including vulnerability discovery, secure code review, malware analysis, incident response and patch validation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“This is enabling human-centric AI in a thoughtful way, providing us with access to frontier AI models to strengthen our cyber security posture.”",
+      "id": "p43",
+      "zh": "“这使大赦国际能够以深思熟虑的方式以人为中心,为我们提供边境AI模式,以加强我们的网络安全态势。”",
+      "en": "“This is enabling human-centric AI in a thoughtful way, providing us with access to frontier AI models to strengthen our cyber security posture.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Abhishek Singh, Chief Technology and Security Officer, Adelaide University",
+      "id": "p44",
+      "zh": "- 阿比谢克·辛格首席技术和安保干事,阿德莱德大学",
+      "en": "—Abhishek Singh, Chief Technology and Security Officer, Adelaide University"
+    },
+    {
+      "kind": "paragraph",
+      "text": "UNSW Senior Lecturers Mariana Rodriguez-Valenzuela (seated) and May Lim assist with the rollout of ChatGPT Edu as Joel Solomons, Education Solutions Engineer at OpenAI ANZ, looks on",
+      "id": "p45",
+      "zh": "UNSW高级讲师Mariana Rodriguez-Valenzuela (Seated)和May Lim作为Joel Solomons协助推出ChatGPT Edu,OpenAI ANZ教育解决方案工程师,看着",
+      "en": "UNSW Senior Lecturers Mariana Rodriguez-Valenzuela (seated) and May Lim assist with the rollout of ChatGPT Edu as Joel Solomons, Education Solutions Engineer at OpenAI ANZ, looks on"
+    },
+    {
+      "kind": "heading",
+      "text": "Learning when and how to use AI",
+      "id": "p46",
+      "zh": "学会何时和如何使用AI",
+      "en": "Learning when and how to use AI"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Universities are also setting clear expectations for when students can use AI and when they need to demonstrate their own knowledge.",
+      "id": "p47",
+      "zh": "大学还对学生何时可以使用人工智能以及何时需要展示自己的知识设定了明确的期望.",
+      "en": "Universities are also setting clear expectations for when students can use AI and when they need to demonstrate their own knowledge."
+    },
+    {
+      "kind": "paragraph",
+      "text": "UNSW has introduced a Can, Can’t, Must framework for assessment. Depending on the learning goal, an educator can specify that AI use is permitted, prohibited or required. That gives students a way to practice using AI appropriately while still demonstrating the foundational knowledge their field demands.",
+      "id": "p48",
+      "zh": "UNSW推出了一个罐子,不能,评估必须建立框架。根据学习目标,教育者可规定允许使用人工智能,禁止或要求这样做。这为学生提供了一个适当使用AI的实践方法,同时仍然展示其实地需求的基础知识。",
+      "en": "UNSW has introduced a Can, Can’t, Must framework for assessment. Depending on the learning goal, an educator can specify that AI use is permitted, prohibited or required. That gives students a way to practice using AI appropriately while still demonstrating the foundational knowledge their field demands."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The University of Sydney is pairing its rollout with a responsible AI framework alongside its assessment approach that ensures students demonstrate their own capabilities in supervised settings, then show how they can use AI effectively in open assessments.",
+      "id": "p49",
+      "zh": "悉尼大学正在推出一个负责任的AI框架,同时采取评估办法,确保学生展示自己的能力。被监管的设置,然后表明他们如何在公开评估中有效利用AI。",
+      "en": "The University of Sydney is pairing its rollout with a responsible AI framework alongside its assessment approach that ensures students demonstrate their own capabilities in supervised settings, then show how they can use AI effectively in open assessments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "La Trobe is also supporting wider access with practical guidance. Its library has developed free Responsible and Safe AI learning modules for all students, and AI skills development is being integrated in 50 priority first-year subjects for Semester 1, 2027. Tailored modules for Education, Law and Health connect AI literacy with professional responsibilities, while workshops and teaching resources support educators in designing learning activities and assessments.",
+      "id": "p50",
+      "zh": "La Trobe还支持在实际指导下扩大准入范围。它的图书馆为所有学生开发了免费的负责任和安全的AI学习模块,和AI技能开发正在纳入Semester 1的50个优先一年级科目。2027 (英语).专门设计的教育单元,法律和卫生将大赦国际的扫盲与专业责任联系起来;研讨会和教学资源支持教育工作者设计学习活动和评估。",
+      "en": "La Trobe is also supporting wider access with practical guidance. Its library has developed free Responsible and Safe AI learning modules for all students, and AI skills development is being integrated in 50 priority first-year subjects for Semester 1, 2027. Tailored modules for Education, Law and Health connect AI literacy with professional responsibilities, while workshops and teaching resources support educators in designing learning activities and assessments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Students already see AI skills as essential to their careers and an opportunity to get ahead. By widening ChatGPT access and bringing AI into everyday teaching, Australian universities are helping turn that ambition into practical experience. The goal is to prepare graduates who can use AI to learn, create and solve problems, with the subject knowledge and judgment to apply those skills confidently as they enter the workforce.",
+      "id": "p51",
+      "zh": "学生们已经将人工智能技能视为其职业所必不可少的,同时也是前进的机会.通过扩大ChatGPT的进入范围,并让AI进入日常教学,澳大利亚各大学正在帮助将这一抱负转化为实践经验。目标是培养能利用AI学习的毕业生,创造和解决问题,在进入劳动力队伍时,有把握地运用这些技能。",
+      "en": "Students already see AI skills as essential to their careers and an opportunity to get ahead. By widening ChatGPT access and bringing AI into everyday teaching, Australian universities are helping turn that ambition into practical experience. The goal is to prepare graduates who can use AI to learn, create and solve problems, with the subject knowledge and judgment to apply those skills confidently as they enter the workforce."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p3",
+      "zh": "学生们,教育家和IT团队 正在让AI在临床模拟中工作,机器人辅助的师资培训和学生项目,建设通向工业的道路.除了这个工作,大学正在制订框架,说明在学习和评估中可以使用AI的地方和方式;帮助学生建立实用技能,同时知道何时可以依靠自己的判断.对于教师来说,雇主和行业从业人员;这些例子为设计AI支持的学习提供了实际的经验教训,明确期望使用人工智能,并为澳大利亚人建立人工智能辅助工作场所做好准备。",
+      "en": "Students, educators and IT teams are putting AI to work in clinical simulations, robot-assisted teacher training and student projects that build pathways into industry. Alongside this work, universities are developing frameworks for where and how AI can be used in learning and assessment, helping students build practical skills while knowing when to rely on their own judgment."
+    },
+    {
+      "paragraphId": "p17",
+      "zh": "相信AI技能将让澳大利亚毕业生在全球劳动力队伍中占有优势.",
+      "en": "Believe AI skills will give Australian graduates an advantage in the global workforce"
+    },
+    {
+      "paragraphId": "p19",
+      "zh": "学生们也认为这些经验是迎接未来发展的准备。超过60%(61%)的人认为人工智能技能对于他们所选择的职业的成功至关重要,65%的人认为,这些技能将使澳大利亚毕业生在全球劳动力队伍中享有优势。",
+      "en": "Students also see those experiences as preparation for what comes next. More than sixty percent (61%) believe AI skills will be essential to success in their chosen career, and 65% believe those skills will give Australian graduates an advantage in the global workforce."
+    },
+    {
+      "paragraphId": "p51",
+      "zh": "学生们已经将人工智能技能视为其职业所必不可少的,同时也是前进的机会.通过扩大ChatGPT的进入范围,并让AI进入日常教学,澳大利亚各大学正在帮助将这一抱负转化为实践经验。目标是培养能利用AI学习的毕业生,创造和解决问题,在进入劳动力队伍时,有把握地运用这些技能。",
+      "en": "Students already see AI skills as essential to their careers and an opportunity to get ahead. By widening ChatGPT access and bringing AI into everyday teaching, Australian universities are helping turn that ambition into practical experience."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "822215207415361da2c485d3c2eabf9be680858499cba2903d4bfe290b880cfe"
 }

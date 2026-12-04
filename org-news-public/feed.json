@@ -3776,34 +3776,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-04T03:33:15.650934+00:00",
-      "lastSuccess": "2026-12-04T03:33:15.758874+00:00",
+      "attemptedAt": "2026-12-04T03:34:15.760708+00:00",
+      "lastSuccess": "2026-12-04T03:34:15.933758+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-04T03:33:15.651408+00:00",
-      "lastSuccess": "2026-12-04T03:33:15.940433+00:00",
+      "attemptedAt": "2026-12-04T03:34:15.761429+00:00",
+      "lastSuccess": "2026-12-04T03:34:15.936299+00:00",
       "count": 10
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-04T03:33:15.651798+00:00",
-      "lastSuccess": "2026-12-04T03:33:15.794942+00:00",
+      "attemptedAt": "2026-12-04T03:34:15.761955+00:00",
+      "lastSuccess": "2026-12-04T03:34:15.930944+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-04T03:33:15.652189+00:00",
-      "lastSuccess": "2026-12-04T03:33:16.775191+00:00",
+      "attemptedAt": "2026-12-04T03:34:15.762427+00:00",
+      "lastSuccess": "2026-12-04T03:34:17.065427+00:00",
       "count": 5
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-04T03:33:16.775986+00:00",
+  "lastRefresh": "2026-12-04T03:34:17.067045+00:00",
   "nextRefresh": "2026-12-04T04:17:00+00:00",
-  "deploymentMode": "github-actions"
+  "deploymentMode": "github-actions",
+  "bilingualRevision": "1593084d21f8fe6d30b5a3316a3c7c71b4d6374e2d008051e8e49d9cd365c64c"
 }

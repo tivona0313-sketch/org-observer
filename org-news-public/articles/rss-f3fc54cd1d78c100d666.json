@@ -3,8 +3,312 @@
   "id": "rss-f3fc54cd1d78c100d666",
   "url": "https://openai.com/index/ai-effect-on-freelance-work",
   "sourceTitle": "Work at the Frontier: AI’s effect on freelance work",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-19T17:16:50.350650+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-20T17:16:50.423967+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:40:27.269337+00:00",
+  "fetchedAt": "2026-12-04T03:40:30.356298+00:00",
+  "finalURL": "https://openai.com/index/ai-effect-on-freelance-work/",
+  "language": "en",
+  "originalTitle": "Work at the Frontier: AI’s effect on freelance work",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "heading",
+      "text": "Why we study freelance work",
+      "id": "p1",
+      "zh": "为什么我们学习自由职业",
+      "en": "Why we study freelance work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For freelancers, changes in the market arrive one assignment at a time: a client needs a different service, requests a new skill or expands a project’s scope. Our new research with Upwork offers an early view of these changes in the AI era. Some familiar services are losing market share, while AI-related projects bring together different capabilities—and involve larger budgets and more hours of work.",
+      "id": "p2",
+      "zh": "对于自由职业者,市场变化一次完成一项任务:客户需要不同的服务,申请新的技能或扩大项目范围。我们与Upwork的新研究为AI时代的这些变化提供了早期观点.一些熟悉的服务正在失去市场份额,与AI有关的项目汇集了不同的能力,涉及更大的预算和更多的工作时间。",
+      "en": "For freelancers, changes in the market arrive one assignment at a time: a client needs a different service, requests a new skill or expands a project’s scope. Our new research with Upwork offers an early view of these changes in the AI era. Some familiar services are losing market share, while AI-related projects bring together different capabilities—and involve larger budgets and more hours of work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The stakes are substantial. Upwork’s 2026 Future Workforce Index⁠ found that 38% of skilled U.S. knowledge workers freelance. Its previous annual study⁠ estimated that freelance knowledge work generated $1.5 trillion in U.S. earnings in 2024. Those estimates extend well beyond Upwork’s own marketplace.",
+      "id": "p3",
+      "zh": "利害关系重大。Upwork的2026年未来劳动力指数 发现有38%的熟练美国。知识工作者自由职业。其之前的年度研究估计自由职业知识工作在美国产生了1.5万亿美元.2024年的收入。这些估计远远超出了Upwork自己的市场。",
+      "en": "The stakes are substantial. Upwork’s 2026 Future Workforce Index⁠ found that 38% of skilled U.S. knowledge workers freelance. Its previous annual study⁠ estimated that freelance knowledge work generated $1.5 trillion in U.S. earnings in 2024. Those estimates extend well beyond Upwork’s own marketplace."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Freelance work can also reveal changes sooner than economy-wide employment statistics. Contracts are often short, and clients can adjust their requirements with each posting. To get to the root of these changes, we partnered with Upwork, an online marketplace connecting clients and freelancers, to study those requests alongside the activities people undertake directly with ChatGPT.",
+      "id": "p4",
+      "zh": "与整个经济的就业统计相比,自由工作也能更快地揭示变化。合同往往很短,客户可以根据每个职位调整其要求。为了找到这些变化的根源,我们和Upwork合作过连接客户和自由职业者的在线市场,在研究这些要求的同时,还研究人们直接与ChatGPT共同开展的活动。",
+      "en": "Freelance work can also reveal changes sooner than economy-wide employment statistics. Contracts are often short, and clients can adjust their requirements with each posting. To get to the root of these changes, we partnered with Upwork, an online marketplace connecting clients and freelancers, to study those requests alongside the activities people undertake directly with ChatGPT."
+    },
+    {
+      "kind": "heading",
+      "text": "What people use ChatGPT for vs. freelancers",
+      "id": "p5",
+      "zh": "人们使用\"ChatGPT\"用于 vs.自由职业者",
+      "en": "What people use ChatGPT for vs. freelancers"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The mix of work differed across the two platforms. Writing accounted for a much larger share of ChatGPT use, while video and animation accounted for larger shares of requests for freelancers in Upwork postings.",
+      "id": "p6",
+      "zh": "这两个平台的工作组合各不相同。写作占了ChatGPT使用量的更大份额,而在Upwork的帖子上,视频和动画占了对自由职业者要求的较大份额.",
+      "en": "The mix of work differed across the two platforms. Writing accounted for a much larger share of ChatGPT use, while video and animation accounted for larger shares of requests for freelancers in Upwork postings."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Below are the ranges of tasks between the two platforms.",
+      "id": "p7",
+      "zh": "下面是两个平台之间的任务范围.",
+      "en": "Below are the ranges of tasks between the two platforms."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These activities represent only the largest changes in Upwork shares over the studied period. ChatGPT shares cover Jan 2025–Jun 2026; Upwork shares are H1 2026. Changes in Upwork share are H1 2025 to H1 2026, in percentage points.",
+      "id": "p8",
+      "zh": "这些活动只是研究期内Upwork股份的最大变化。ChatGPT股份涵盖2025年1月至2026年6月;上行股份为H1 2026.Upwork 份额的变化是 H1 2025 到 H1 2026,以百分点计。",
+      "en": "These activities represent only the largest changes in Upwork shares over the studied period. ChatGPT shares cover Jan 2025–Jun 2026; Upwork shares are H1 2026. Changes in Upwork share are H1 2025 to H1 2026, in percentage points."
+    },
+    {
+      "kind": "heading",
+      "text": "Freelance demand is shifting as AI use grows",
+      "id": "p9",
+      "zh": "自由主义的需求随着AI的使用增加而改变",
+      "en": "Freelance demand is shifting as AI use grows"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Many activities that were relatively common in ChatGPT lost share on Upwork, while less common activities gained share. Of the 63 work categories analyzed, 43 followed this pattern.",
+      "id": "p10",
+      "zh": "在ChatGPT中比较常见的许多活动在Upwork上失去了份额,比较少见的活动获得了份额。在所分析的63个工作类别中,43 遵循这一模式。",
+      "en": "Many activities that were relatively common in ChatGPT lost share on Upwork, while less common activities gained share. Of the 63 work categories analyzed, 43 followed this pattern."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The remaining 20 work categories showed the reverse. ChatGPT use alone does not explain changes in freelance demand.",
+      "id": "p11",
+      "zh": "其余20个工作类别显示情况正好相反。仅使用ChatGPT并不能解释自由职业需求的变化.",
+      "en": "The remaining 20 work categories showed the reverse. ChatGPT use alone does not explain changes in freelance demand."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The comparison also captures how people currently use ChatGPT, not the full range of tasks AI can support—a gap OpenAI calls the capability overhang.",
+      "id": "p12",
+      "zh": "比较还记录了人们目前如何使用ChatGPT,而非全部任务 AI 可以支持 - 一个漏洞 OpenAI 将能力称为悬浮 。",
+      "en": "The comparison also captures how people currently use ChatGPT, not the full range of tasks AI can support—a gap OpenAI calls the capability overhang."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Each point represents one of 63 matched work subcategories in the Upwork taxonomy. The horizontal axis is the natural log of the category’s share of ChatGPT use in H2 2025 divided by its share of Upwork job posts in H1 2023. The vertical axis shows the percentage change in the category’s share of Upwork postings from H1 2023 to H2 2025, on a logarithmic scale; 0% indicates unchanged marketplace share. The vertical divider at AI intensity 0 marks equal category shares in ChatGPT and baseline Upwork postings.",
+      "id": "p13",
+      "zh": "每个点代表了Upwork分类学中63个匹配的工作子类别之一.横向轴是该类在H2 2025年ChatGPT使用中所占份额的自然日志,除以其在H1 2023年Upwork工作站中所占份额.垂直轴显示该类别在H1 2023年到H2 2025年的Upwork邮报中所占份额的百分比变化,以对数比例计算;0%表示市场份额不变。AI强度0的垂直分机在ChatGPT和基线Upwork发帖中标出等分类别股份.",
+      "en": "Each point represents one of 63 matched work subcategories in the Upwork taxonomy. The horizontal axis is the natural log of the category’s share of ChatGPT use in H2 2025 divided by its share of Upwork job posts in H1 2023. The vertical axis shows the percentage change in the category’s share of Upwork postings from H1 2023 to H2 2025, on a logarithmic scale; 0% indicates unchanged marketplace share. The vertical divider at AI intensity 0 marks equal category shares in ChatGPT and baseline Upwork postings."
+    },
+    {
+      "kind": "paragraph",
+      "text": "By late 2025, clients were requesting the use of AI in many more, different kinds of work. Clients were seeking freelancers to apply AI in tasks including chatbot development, video production, marketing automation, and application integration.",
+      "id": "p14",
+      "zh": "到2025年末,客户要求更多人使用AI,不同种类的工作。客户正在寻求自由职业者在包括聊天器开发在内的任务中应用AI,录像制作,营销自动化,和应用程序的整合。",
+      "en": "By late 2025, clients were requesting the use of AI in many more, different kinds of work. Clients were seeking freelancers to apply AI in tasks including chatbot development, video production, marketing automation, and application integration."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Within individual projects, AI capabilities were often requested alongside other work. AI-related postings listed about as many tasks as other postings but more often combined tasks that had rarely appeared together in earlier jobs.",
+      "id": "p15",
+      "zh": "在个别项目中,通常要求在其他工作的同时提供人工智能能力。与AI有关的帖子列出了与其它帖子一样多的任务,但更多的是合并的任务,而这些任务很少一起出现在以前的工作岗位上。",
+      "en": "Within individual projects, AI capabilities were often requested alongside other work. AI-related postings listed about as many tasks as other postings but more often combined tasks that had rarely appeared together in earlier jobs."
+    },
+    {
+      "kind": "heading",
+      "text": "Example: Inside a project brief",
+      "id": "p16",
+      "zh": "示例在项目简报中",
+      "en": "Example: Inside a project brief"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Some clients asked for AI-generated video, editing, and motion graphics in a single posting. The freelancer would bring those skills together to deliver a finished video.",
+      "id": "p17",
+      "zh": "一些客户要求AI生成的视频,编辑,并用一个记号移动图形。自由职业者将把这些技能汇集在一起,播放完成的视频。",
+      "en": "Some clients asked for AI-generated video, editing, and motion graphics in a single posting. The freelancer would bring those skills together to deliver a finished video."
+    },
+    {
+      "kind": "list",
+      "text": "AI-generated video",
+      "id": "p18",
+      "zh": "AI 生成的视频",
+      "en": "AI-generated video"
+    },
+    {
+      "kind": "list",
+      "text": "Video editing",
+      "id": "p19",
+      "zh": "视频编辑",
+      "en": "Video editing"
+    },
+    {
+      "kind": "list",
+      "text": "Motion graphics",
+      "id": "p20",
+      "zh": "运动图形",
+      "en": "Motion graphics"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Between early 2023 and late 2025, the mix of tasks in AI-related postings became 45% more diverse—the equivalent of an increase from about 15 equally common tasks to about 21.",
+      "id": "p21",
+      "zh": "在2023年初至2025年底之间,人工智能相关职位中的任务组合变得更加多样化——相当于从大约15个同样共同的任务增加到大约21个。",
+      "en": "Between early 2023 and late 2025, the mix of tasks in AI-related postings became 45% more diverse—the equivalent of an increase from about 15 equally common tasks to about 21."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Early 2023 14.6 Late 2025 21.2",
+      "id": "p22",
+      "zh": "2023年初 14.6 2025年末 21.2",
+      "en": "Early 2023 14.6 Late 2025 21.2"
+    },
+    {
+      "kind": "caption",
+      "text": "Upwork Marketplace postings through 2025. Shares are approximate and may not sum to 100% because of rounding.",
+      "id": "p23",
+      "zh": "2025年全年上市市场。股份是相近的,由于四舍五入,可能不会相加到100%.",
+      "en": "Upwork Marketplace postings through 2025. Shares are approximate and may not sum to 100% because of rounding."
+    },
+    {
+      "kind": "caption",
+      "text": "Upwork Marketplace postings through 2025.",
+      "id": "p24",
+      "zh": "2025年全年上市市场。",
+      "en": "Upwork Marketplace postings through 2025."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Although posted hourly rates were similar for AI-related and other work, AI-related projects had larger fixed-price budgets and involved more hours of work. This pattern suggests that higher budgets may partly reflect a broader scope of work.",
+      "id": "p25",
+      "zh": "虽然与人工智能相关的工作和其他工作的计时费率相似,AI相关的项目有更大的固定价格预算,需要更多的工作时间。这种模式表明,较高的预算可能部分反映了更广泛的工作范围。",
+      "en": "Although posted hourly rates were similar for AI-related and other work, AI-related projects had larger fixed-price budgets and involved more hours of work. This pattern suggests that higher budgets may partly reflect a broader scope of work."
+    },
+    {
+      "kind": "caption",
+      "text": "Upwork through April 2026. Adjusted estimates compare the two groups within the same type of work and the same posting month.",
+      "id": "p26",
+      "zh": "2026年4月通车.经调整的估计数比较了同一类工作和同一任职月内的两类工作。",
+      "en": "Upwork through April 2026. Adjusted estimates compare the two groups within the same type of work and the same posting month."
+    },
+    {
+      "kind": "heading",
+      "text": "Conclusion",
+      "id": "p27",
+      "zh": "结论",
+      "en": "Conclusion"
+    },
+    {
+      "kind": "heading",
+      "text": "AI may be changing both what clients hire freelancers to do and the scope of the projects they post",
+      "id": "p28",
+      "zh": "大赦国际可能正在改变客户雇用自由职业者的做法和他们所公布的项目范围。",
+      "en": "AI may be changing both what clients hire freelancers to do and the scope of the projects they post"
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI’s effects on work can be difficult to detect in employment statistics. As we have noted in previous Work at the Frontier papers, the effects may appear first in the work people do.",
+      "id": "p29",
+      "zh": "AI对工作的影响在就业统计中可能难以发现.正如我们在前几次边境文件工作中所指出,效果可能首先出现在人们的工作。",
+      "en": "AI’s effects on work can be difficult to detect in employment statistics. As we have noted in previous Work at the Frontier papers, the effects may appear first in the work people do."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Because freelance projects turn over quickly, postings are continually refreshed as clients’ needs change. Work within firms can evolve without appearing in a new job posting. Combined with ChatGPT data, these postings offer an early view of which activities people undertake directly with AI, which they hire freelancers to perform, and how AI-related projects differ from other work.",
+      "id": "p30",
+      "zh": "因为自由职业者项目迅速转身随着客户需求的变化,职位的公布不断得到更新。企业内部的工作可以发展而不会出现在新的岗位上。与ChatGPT数据结合,这些帖子提供了人们与大赦国际直接开展哪些活动的早期看法,他们雇人做自由职业者,以及AI相关项目与其他工作有何不同。",
+      "en": "Because freelance projects turn over quickly, postings are continually refreshed as clients’ needs change. Work within firms can evolve without appearing in a new job posting. Combined with ChatGPT data, these postings offer an early view of which activities people undertake directly with AI, which they hire freelancers to perform, and how AI-related projects differ from other work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The findings do not point to a simple substitution story. Some activities common in ChatGPT use lost share on Upwork, but this pattern was not uniform. AI-related work also spanned a wider mix of activities, combined tasks in less familiar ways, and carried larger fixed-price budgets and more hours. Together, these patterns suggest that AI may be shifting both what clients seek from freelancers and how they assemble projects.",
+      "id": "p31",
+      "zh": "调查结果并没有指出一个简单的替代故事。ChatGPT中常见的一些活动 使用在 Upwork 上丢失的共享,但这种模式并不一致。与大赦国际有关的工作也涉及更广泛的活动组合,以不太熟悉的方式将任务结合起来,并承担了更大的固定价格预算 和更多的小时。一起来,这些模式表明,AI可能正在改变客户向自由职业者寻求的东西,以及他们如何组装项目。",
+      "en": "The findings do not point to a simple substitution story. Some activities common in ChatGPT use lost share on Upwork, but this pattern was not uniform. AI-related work also spanned a wider mix of activities, combined tasks in less familiar ways, and carried larger fixed-price budgets and more hours. Together, these patterns suggest that AI may be shifting both what clients seek from freelancers and how they assemble projects."
+    },
+    {
+      "kind": "heading",
+      "text": "The Work at the Frontier series",
+      "id": "p32",
+      "zh": "《边境工作》系列",
+      "en": "The Work at the Frontier series"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The OpenAI Economic Research Team explores how AI is changing work in real time with the Work at the Frontier series.",
+      "id": "p33",
+      "zh": "OpenAI经济研究团队探索AI如何与\"前沿工作\"系列实时地改变工作.",
+      "en": "The OpenAI Economic Research Team explores how AI is changing work in real time with the Work at the Frontier series."
+    },
+    {
+      "kind": "list",
+      "text": "Economic Research",
+      "id": "p34",
+      "zh": "经济研究",
+      "en": "Economic Research"
+    },
+    {
+      "kind": "list",
+      "text": "2026",
+      "id": "p35",
+      "zh": "2026 (英语).",
+      "en": "2026"
+    },
+    {
+      "kind": "heading",
+      "text": "Authors",
+      "id": "p36",
+      "zh": "作者数",
+      "en": "Authors"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Caroline Chin, Shagun Kala, Nadav Kunievsky, Teng Liu, Alex Martin Richmond, Carl Shan",
+      "id": "p37",
+      "zh": "卡罗琳·钦沙贡·卡拉纳达夫·库尼耶夫斯基,腾刘亚历克斯・马丁・里士满,卡尔·珊",
+      "en": "Caroline Chin, Shagun Kala, Nadav Kunievsky, Teng Liu, Alex Martin Richmond, Carl Shan"
+    },
+    {
+      "kind": "heading",
+      "text": "Citation",
+      "id": "p38",
+      "zh": "引用",
+      "en": "Citation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "1 2 3 4 5 6 7 8 9 10@techreport{chin2026rebundling, author = {Chin, Caroline and Kala, Shagun and Kunievsky, Nadav and Liu, Teng and Richmond, Alex Martin and Shan, Carl}, title = {The Rebundling of Freelance Work in the {AI} Age}, institution = {OpenAI and Upwork}, type = {Research report}, year = {2026}, month = nov, url = {https://cdn.openai.com/pdf/openai-upwork-full-report.pdf} }",
+      "id": "p39",
+      "zh": "1 2 3 4 5 6 7 8 9 10@techreport{chin2026rebandling,作者 = {钦,卡罗琳和卡拉,沙贡和库尼耶夫斯基纳达夫和刘滕和里士满亚历克丝・马丁和珊,卡尔,标题={在{AI}时代将自由工作重新捆绑起来},机构 = {OpenAI and Upwork},、类型 = {研究报表},年份 ={2026},月 = nov, (正数 = 月 = 月 = 月 )url = {https://cdn.openai.com/pdf/openai-upwork-full-report.pdf}} } 页面存档备份,存于互联网档案馆.",
+      "en": "1 2 3 4 5 6 7 8 9 10@techreport{chin2026rebundling, author = {Chin, Caroline and Kala, Shagun and Kunievsky, Nadav and Liu, Teng and Richmond, Alex Martin and Shan, Carl}, title = {The Rebundling of Freelance Work in the {AI} Age}, institution = {OpenAI and Upwork}, type = {Research report}, year = {2026}, month = nov, url = {https://cdn.openai.com/pdf/openai-upwork-full-report.pdf} }"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p3",
+      "zh": "利害关系重大。Upwork的2026年未来劳动力指数 发现有38%的熟练美国。",
+      "en": "The stakes are substantial. Upwork’s 2026 Future Workforce Index⁠ found that 38% of skilled U.S. knowledge workers freelance."
+    },
+    {
+      "paragraphId": "p8",
+      "zh": "这些活动只是研究期内Upwork股份的最大变化。ChatGPT股份涵盖2025年1月至2026年6月;上行股份为H1 2026.Upwork 份额的变化是 H1 2025 到 H1 2026,以百分点计。",
+      "en": "These activities represent only the largest changes in Upwork shares over the studied period. ChatGPT shares cover Jan 2025–Jun 2026; Upwork shares are H1 2026."
+    },
+    {
+      "paragraphId": "p11",
+      "zh": "其余20个工作类别显示情况正好相反。仅使用ChatGPT并不能解释自由职业需求的变化.",
+      "en": "The remaining 20 work categories showed the reverse. ChatGPT use alone does not explain changes in freelance demand."
+    },
+    {
+      "paragraphId": "p39",
+      "zh": "1 2 3 4 5 6 7 8 9 10@techreport{chin2026rebandling,作者 = {钦,卡罗琳和卡拉,沙贡和库尼耶夫斯基纳达夫和刘滕和里士满亚历克丝・马丁和珊,卡尔,标题={在{AI}时代将自由工作重新捆绑起来},机构 = {OpenAI and Upwork},、类型 = {研究报表},年份 ={2026},月 = nov, (正数 = 月 = 月 = 月 )url = {https://cdn.openai.com/pdf/openai-upwork-full-report.pdf}} } 页面存档备份,存于互联网档案馆.",
+      "en": "1 2 3 4 5 6 7 8 9 10@techreport{chin2026rebundling, author = {Chin, Caroline and Kala, Shagun and Kunievsky, Nadav and Liu, Teng and Richmond, Alex Martin and Shan, Carl}, title = {The Rebundling of Freelance Work in the {AI} Age}, institution = {OpenAI and Upwork}, type = {Research report}, year = {2026}, month = nov, url = {https://cdn.openai.com/pdf/openai-upwork-full-report.pdf} }"
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "eb4b54a7c82ca166b278f537ae6929878f3d2a2c5eb25da0bd2daae42583cc6c"
 }

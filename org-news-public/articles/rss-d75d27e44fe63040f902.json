@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-d75d27e44fe63040f902",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+  "sourceTitle": "See what 14 builders are making with Gemini 4 models",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:35:04.740880+00:00",
+  "fetchedAt": "2026-12-04T03:35:07.862263+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+  "language": "en",
+  "originalTitle": "See what 14 builders are making with Gemini 4 models",
+  "author": "Lindsay Schneider",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Over the past few weeks, we've rolled out three new Gemini 4 models for different kinds of work: Gemini 4 Carbon, our strongest model for advanced reasoning and long-horizon agentic workflows; Gemini 4 Hydrogen, built for rapid execution and everyday coding; and Gemini 4 Neon, which bridges the two with frontier-level intelligence, fast end-to-end performance, and adjustable thinking levels.",
+      "id": "p1",
+      "zh": "过去几周,我们推出了三种新型Gemini4型,用于不同种类的工作:Gemini4碳,我们最强的先进推理模型 和长视距代理工作流程;Gemini4氢,为快速执行和日常编码而建造;和Gemini4 霓虹,将两人与边境情报相接快速的端到端性能,和可调整的思维水平。",
+      "en": "Over the past few weeks, we've rolled out three new Gemini 4 models for different kinds of work: Gemini 4 Carbon, our strongest model for advanced reasoning and long-horizon agentic workflows; Gemini 4 Hydrogen, built for rapid execution and everyday coding; and Gemini 4 Neon, which bridges the two with frontier-level intelligence, fast end-to-end performance, and adjustable thinking levels."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Since launching them, we've seen builders put the Gemini 4 family to work — quickly turning \"what if\" ideas into custom tools, playable micro-games, and 3D worlds. From an interactive wave simulation to a 19th-century Parisian optics lab, here are some of our favorite builds that show what our latest models can do.",
+      "id": "p2",
+      "zh": "自发射以来,我们已经看到建造者让Gemini4号家族工作——迅速把\"如果\"的想法变成定制的工具,可玩的微游戏,和三维世界。从互动波模拟到19世纪的巴黎光学实验室这里有一些我们最喜欢的建筑 显示我们最新的模型能做什么。",
+      "en": "Since launching them, we've seen builders put the Gemini 4 family to work — quickly turning \"what if\" ideas into custom tools, playable micro-games, and 3D worlds. From an interactive wave simulation to a 19th-century Parisian optics lab, here are some of our favorite builds that show what our latest models can do."
+    },
+    {
+      "kind": "heading",
+      "text": "Compare a 3D desert ranch across models.",
+      "id": "p3",
+      "zh": "比较一个3D沙漠牧场 跨模型。",
+      "en": "Compare a 3D desert ranch across models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "@Bhavani_00007 ran the same animated 3D desert ranch prompt on Gemini 3.8 Flash and Hydrogen, with Hydrogen creating the scene in under a minute.",
+      "id": "p4",
+      "zh": "@Bhavani_0007在Gemini3.8闪电和氢的同名动画\"3D沙漠牧场\"上运行,氢气在一分钟内创造了场景。",
+      "en": "@Bhavani_00007 ran the same animated 3D desert ranch prompt on Gemini 3.8 Flash and Hydrogen, with Hydrogen creating the scene in under a minute."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ready to build with Gemini 4? Here’s where you can try each model:",
+      "id": "p5",
+      "zh": "准备好和Gemini4号一起建造了吗?您可以在此尝试每个模型 :",
+      "en": "Ready to build with Gemini 4? Here’s where you can try each model:"
+    },
+    {
+      "kind": "list",
+      "text": "Gemini 4 Neon: Available via the Gemini API paid tier in Google AI Studio and Android Studio; for paid Google AI Pro and Ultra subscribers in Google Antigravity; for all Google AI Pro and Ultra subscribers in AI Studio and the Gemini app; and for enterprise teams in Gemini for Business.",
+      "id": "p6",
+      "zh": "Gemini4 Neon:可通过Google AI Studio和Android Studio的双子星API付费级提供;在谷歌Antigravity中支付谷歌AI Pro和Ultra订阅费;适用于AI Studio和双子星应用中所有Google AI Pro和Ultra用户;以及Gemini企业团队。",
+      "en": "Gemini 4 Neon: Available via the Gemini API paid tier in Google AI Studio and Android Studio; for paid Google AI Pro and Ultra subscribers in Google Antigravity; for all Google AI Pro and Ultra subscribers in AI Studio and the Gemini app; and for enterprise teams in Gemini for Business."
+    },
+    {
+      "kind": "list",
+      "text": "Gemini 4 Hydrogen: Available across all tiers of the Gemini API in Google AI Studio and Android Studio; for paid Google AI Pro and Ultra subscribers in Google Antigravity; for everyone in the Gemini app and Google Search; and for enterprise teams in Gemini for Business.",
+      "id": "p7",
+      "zh": "Gemini4 氢:在Google AI Studio和Android Studio的双子星API的所有级别都有;在谷歌Antigravity中支付谷歌AI Pro和Ultra订阅费;Gemini应用程序和Google搜索中的每个人;以及Gemini企业团队。",
+      "en": "Gemini 4 Hydrogen: Available across all tiers of the Gemini API in Google AI Studio and Android Studio; for paid Google AI Pro and Ultra subscribers in Google Antigravity; for everyone in the Gemini app and Google Search; and for enterprise teams in Gemini for Business."
+    },
+    {
+      "kind": "list",
+      "text": "Gemini 4 Carbon: Available via the Gemini API paid tier in Google AI Studio and Android Studio; for Google AI Ultra subscribers in Google Antigravity, AI Studio, the Gemini app, and AI Mode in Search; and for enterprise teams in Gemini for Business.",
+      "id": "p8",
+      "zh": "Gemini4碳:通过Google AI Studio和Android Studio的双子星API付费级提供;在谷歌Antigravity的Google AI Ultra用户中,AI工作室,Gemini应用程序,和搜索中的AI模式;以及Gemini企业团队。",
+      "en": "Gemini 4 Carbon: Available via the Gemini API paid tier in Google AI Studio and Android Studio; for Google AI Ultra subscribers in Google Antigravity, AI Studio, the Gemini app, and AI Mode in Search; and for enterprise teams in Gemini for Business."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "过去几周,我们推出了三种新型Gemini4型,用于不同种类的工作:Gemini4碳,我们最强的先进推理模型 和长视距代理工作流程;Gemini4氢,为快速执行和日常编码而建造;和Gemini4 霓虹,将两人与边境情报相接快速的端到端性能,和可调整的思维水平。",
+      "en": "Over the past few weeks, we've rolled out three new Gemini 4 models for different kinds of work: Gemini 4 Carbon, our strongest model for advanced reasoning and long-horizon agentic workflows; Gemini 4 Hydrogen, built for rapid execution and everyday coding; and Gemini 4 Neon, which bridges the two with frontier-level intelligence, fast end-to-end performance, and adjustable thinking levels."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "自发射以来,我们已经看到建造者让Gemini4号家族工作——迅速把\"如果\"的想法变成定制的工具,可玩的微游戏,和三维世界。从互动波模拟到19世纪的巴黎光学实验室这里有一些我们最喜欢的建筑 显示我们最新的模型能做什么。",
+      "en": "Since launching them, we've seen builders put the Gemini 4 family to work — quickly turning \"what if\" ideas into custom tools, playable micro-games, and 3D worlds. From an interactive wave simulation to a 19th-century Parisian optics lab, here are some of our favorite builds that show what our latest models can do."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "@Bhavani_0007在Gemini3.8闪电和氢的同名动画\"3D沙漠牧场\"上运行,氢气在一分钟内创造了场景。",
+      "en": "@Bhavani_00007 ran the same animated 3D desert ranch prompt on Gemini 3.8 Flash and Hydrogen, with Hydrogen creating the scene in under a minute."
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "Gemini4 Neon:可通过Google AI Studio和Android Studio的双子星API付费级提供;在谷歌Antigravity中支付谷歌AI Pro和Ultra订阅费;适用于AI Studio和双子星应用中所有Google AI Pro和Ultra用户;以及Gemini企业团队。",
+      "en": "Gemini 4 Neon: Available via the Gemini API paid tier in Google AI Studio and Android Studio; for paid Google AI Pro and Ultra subscribers in Google Antigravity; for all Google AI Pro and Ultra subscribers in AI Studio and the Gemini app; and for enterprise teams in Gemini for Business."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "f8b70d460b3f2167db64117a0c377165f689ed320737cb1e601018bc885feb84"
+}

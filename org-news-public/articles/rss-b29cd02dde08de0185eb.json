@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-b29cd02dde08de0185eb",
+  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "sourceTitle": "The demand for frontier intelligence",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:35:15.461387+00:00",
+  "fetchedAt": "2026-12-04T03:35:17.766211+00:00",
+  "finalURL": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+  "language": "en",
+  "originalTitle": "The demand for frontier intelligence",
+  "author": "Elliott Mokski and Suproteem Sarkar",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Business users now send three times as many requests to large reasoning models as they did seven months ago.",
+      "id": "p1",
+      "zh": "商业用户现在向大型推理模型发送的请求是7个月前的3倍.",
+      "en": "Business users now send three times as many requests to large reasoning models as they did seven months ago."
+    },
+    {
+      "kind": "paragraph",
+      "text": "By Elliott Mokski and Suproteem Sarkar",
+      "id": "p2",
+      "zh": "艾略特·莫克斯基和苏普罗特姆·萨卡尔",
+      "en": "By Elliott Mokski and Suproteem Sarkar"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Reasoning models, which are typically used to work on harder problems over longer time horizons, have been at the core of AI capability improvements for the last two years. A central question in the economics of model training is how people and organizations choose to use more capable models for their work. In a new report from OpenAI Economic Research, we analyze how businesses use OpenAI’s frontier reasoning models.1 By studying how people and organizations use frontier models, we can see both where demand for more capable AI is emerging and how that demand may change as capabilities improve.",
+      "id": "p3",
+      "zh": "理性模型,通常用于在较长的时间内解决更困难的问题,过去两年来,人工智能能力提高的核心。模式培训经济学的一个核心问题是,人们和组织如何选择在工作中使用更能胜任的模式。在OpenAI经济研究的新报告中,我们分析企业如何使用OpenAI的前沿推理模型。 1 通过研究人们和组织如何使用前沿模型,我们可以看到,对更有能力的人工智能的需求正在出现,随着能力的提高,这种需求可能会如何变化。",
+      "en": "Reasoning models, which are typically used to work on harder problems over longer time horizons, have been at the core of AI capability improvements for the last two years. A central question in the economics of model training is how people and organizations choose to use more capable models for their work. In a new report from OpenAI Economic Research, we analyze how businesses use OpenAI’s frontier reasoning models.1 By studying how people and organizations use frontier models, we can see both where demand for more capable AI is emerging and how that demand may change as capabilities improve."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In our study, we looked at changes in business user2 behavior around the release of three new AI model families this year: GPT‑5.5 in April, GPT‑5.6 in July, and GPT‑6 in early September. The results of our study show that:",
+      "id": "p4",
+      "zh": "在我们的研究中,我们研究了企业用户2行为的变化 围绕三个新的AI模型家族今年的发布:GPT 5.5,4月份,7月GPT ⁇ 5.6,以及9月初的GPT\"6\"计划.我们的研究结果表明:",
+      "en": "In our study, we looked at changes in business user2 behavior around the release of three new AI model families this year: GPT‑5.5 in April, GPT‑5.6 in July, and GPT‑6 in early September. The results of our study show that:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Business users are making more requests to frontier models.",
+      "id": "p5",
+      "zh": "商业用户正在向前沿模型提出更多的要求。",
+      "en": "Business users are making more requests to frontier models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Technical roles and departments use frontier models more often.",
+      "id": "p6",
+      "zh": "技术角色和部门更经常地使用前沿模型.",
+      "en": "Technical roles and departments use frontier models more often."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Departments with larger gains in benchmark performance see faster growth in frontier-model usage.",
+      "id": "p7",
+      "zh": "在基准业绩方面收益较大的部门,前沿模式使用率增长较快。",
+      "en": "Departments with larger gains in benchmark performance see faster growth in frontier-model usage."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The number of requests to large reasoning models has grown at a higher rate than the overall number of model requests in our sample. In the period between April 20 and November 22, pictured in the chart below, we found that weekly frontier-model requests per active business user increased 3.5x, while overall requests per active user increased 1.4x.",
+      "id": "p8",
+      "zh": "对大推理模型的请求数量增长速度高于我们样本中模型请求的总数。在4月20日至11月22日期间,如下图所示,我们发现每个活跃的商业用户 每周的前沿模式请求增加3.5x,每个活跃用户的总体要求增加了1.4x。",
+      "en": "The number of requests to large reasoning models has grown at a higher rate than the overall number of model requests in our sample. In the period between April 20 and November 22, pictured in the chart below, we found that weekly frontier-model requests per active business user increased 3.5x, while overall requests per active user increased 1.4x."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our study also analyzed how frontier-model usage varies across industries and departments. Users in technical fields, including engineering and IT, used large reasoning models more often than users in other fields such as administration and sales. The figure below compares frontier-model usage across subsets of firms and users that we matched to industries or departments. The horizontal axis shows the fraction of messages that users send to frontier models in a given industry or department relative to the average business user. For example, the share of messages sent to frontier models by the average user in a Research department is 1.18 times the share of messages sent to frontier models by the average business user.",
+      "id": "p9",
+      "zh": "我们的研究还分析了不同行业和部门如何采用前沿模式。技术领域的用户,包括工程和信息技术,在管理和销售等其他领域,使用大型推理模型的次数比用户多。下图比较了我们与行业或部门相匹配的子公司和用户的前沿模型使用情况。水平轴显示用户发送到特定行业或部门前沿模型的信息相对于一般商业用户的分量.譬如说.研究部门普通用户发送到前沿模型的信息份额是普通商业用户发送到前沿模型的信息份额的1.18倍。",
+      "en": "Our study also analyzed how frontier-model usage varies across industries and departments. Users in technical fields, including engineering and IT, used large reasoning models more often than users in other fields such as administration and sales. The figure below compares frontier-model usage across subsets of firms and users that we matched to industries or departments. The horizontal axis shows the fraction of messages that users send to frontier models in a given industry or department relative to the average business user. For example, the share of messages sent to frontier models by the average user in a Research department is 1.18 times the share of messages sent to frontier models by the average business user."
+    },
+    {
+      "kind": "heading",
+      "text": "Larger gains in GDPval benchmark performance are associated with faster growth in frontier-model usage",
+      "id": "p10",
+      "zh": "国内生产总值基准业绩的较大收益与前沿模式使用率的较快增长有关",
+      "en": "Larger gains in GDPval benchmark performance are associated with faster growth in frontier-model usage"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Finally, we studied how improvements in benchmark performance across departments related to changes in frontier-model usage. We used the GDPval benchmark3 to analyze the task categories that improved the most on GPT‑5.6. We grouped the GDPval tasks by department, such as engineering or marketing, and compared the improvements in benchmark scores with changes in each department’s share of requests sent to frontier models. While GPT‑5.6 outperformed GPT‑5.5 overall, the capability improvement varied across work categories.",
+      "id": "p11",
+      "zh": "终于,我们研究了各部门基准业绩的改善如何与前沿模式使用的变化有关。我们用GDPval基准3来分析在GPT 5.6上改进最多的任务类别。我们按部门划分了GDP任务例如工程或市场营销,并将基准分数的改善同每个部门向前沿模型发出的请求份额的变化进行比较。虽然GPT的绩效总体上超过了GPT的5.5,不同工作类别的能力改进各不相同。",
+      "en": "Finally, we studied how improvements in benchmark performance across departments related to changes in frontier-model usage. We used the GDPval benchmark3 to analyze the task categories that improved the most on GPT‑5.6. We grouped the GDPval tasks by department, such as engineering or marketing, and compared the improvements in benchmark scores with changes in each department’s share of requests sent to frontier models. While GPT‑5.6 outperformed GPT‑5.5 overall, the capability improvement varied across work categories."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Departments where GPT‑5.6 improved more on GDPval tended to see faster proportional growth in frontier-model usage share. Across the 19 studied departments, the correlation between capability growth and usage growth was 0.34. This correlation suggests that benchmarks may be useful tools for forecasting usage, but also that benchmarks do not fully account for all of the factors that influence usage.",
+      "id": "p12",
+      "zh": "在GPT 5.6提高国内生产总值的部门,前沿模式的使用份额往往有较快的成比例增长。在19个被研究的系里能力增长和使用增长之间的相互关系为0.34。这种相关性表明,基准可能是预测使用情况的有用工具,但是,这些基准并没有充分反映影响使用的所有因素。",
+      "en": "Departments where GPT‑5.6 improved more on GDPval tended to see faster proportional growth in frontier-model usage share. Across the 19 studied departments, the correlation between capability growth and usage growth was 0.34. This correlation suggests that benchmarks may be useful tools for forecasting usage, but also that benchmarks do not fully account for all of the factors that influence usage."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Overall, our research shows that business users are increasingly turning to frontier models, and the pattern of that usage offers insight into where more capable AI is finding a role at work. Benchmark gains help explain some of these shifts, but do not capture the full picture. As models improve, studying new capabilities alongside how people use these capabilities will help us understand how demand for frontier intelligence evolves.",
+      "id": "p13",
+      "zh": "总体而言,我们的研究表明 商业用户 越来越多地转向前沿模型,并且这种使用模式使人们深入了解,在哪些方面,较有能力的大赦国际正在工作中发挥作用。基准收益有助于解释其中一些转变,但不能把整个画面都拍下来。随着模型的改进,研究新的能力,以及人们如何使用这些能力,将有助于我们了解对边境情报的需求是如何演变的。",
+      "en": "Overall, our research shows that business users are increasingly turning to frontier models, and the pattern of that usage offers insight into where more capable AI is finding a role at work. Benchmark gains help explain some of these shifts, but do not capture the full picture. As models improve, studying new capabilities alongside how people use these capabilities will help us understand how demand for frontier intelligence evolves."
+    },
+    {
+      "kind": "list",
+      "text": "2026",
+      "id": "p14",
+      "zh": "2026 (英语).",
+      "en": "2026"
+    },
+    {
+      "kind": "list",
+      "text": "Economic Research",
+      "id": "p15",
+      "zh": "经济研究",
+      "en": "Economic Research"
+    },
+    {
+      "kind": "heading",
+      "text": "Authors",
+      "id": "p16",
+      "zh": "作者数",
+      "en": "Authors"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Elliott Mokski, Suproteem Sarkar",
+      "id": "p17",
+      "zh": "艾略特・莫克斯基,苏波罗特姆·萨卡尔",
+      "en": "Elliott Mokski, Suproteem Sarkar"
+    },
+    {
+      "kind": "heading",
+      "text": "Footnotes",
+      "id": "p18",
+      "zh": "脚注",
+      "en": "Footnotes"
+    },
+    {
+      "kind": "heading",
+      "text": "Citation",
+      "id": "p19",
+      "zh": "引用",
+      "en": "Citation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "1 2 3 4 5 6 7@misc{OpenAIFrontierIntelligence2026, author = {Mokski, Elliott and Sarkar, Suproteem}, title = {The demand for frontier intelligence}, year = {2026}, month = dec, url = {https://openai.com/index/the-demand-for-frontier-intelligence/} }",
+      "id": "p20",
+      "zh": "12,3,4,5,6 7@OpenAIFrontier Intelligence2026, (英语).作者 = {Mokski,  ⁇ ;艾略特和萨克苏普罗特姆],标题={边境情报需求},年份 ={2026},月=决定,url = {https://openai.com/index/the-creat-for-frontier-intelligence/}}) 页面存档备份,存于互联网档案馆.",
+      "en": "1 2 3 4 5 6 7@misc{OpenAIFrontierIntelligence2026, author = {Mokski, Elliott and Sarkar, Suproteem}, title = {The demand for frontier intelligence}, year = {2026}, month = dec, url = {https://openai.com/index/the-demand-for-frontier-intelligence/} }"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In our analysis, we use “frontier” to refer to a large reasoning model. For instance, GPT-5.5-Thinking or GPT-6-Astra would count; GPT-5.5-Instant or GPT-6-Luna would not. We consider both Sol-class and Astra-class models to be “large.” ↩",
+      "id": "p21",
+      "zh": "在我们的分析中,我们用“边境”来指代一个大型推理模型。比如说,GPT-5.5-思考或GPT-6-Astra将计算在内;GPT-5.5-即时或GPT-6-Luna不会.我们认为Sol级和Astra级的模型都是“大”的。",
+      "en": "In our analysis, we use “frontier” to refer to a large reasoning model. For instance, GPT-5.5-Thinking or GPT-6-Astra would count; GPT-5.5-Instant or GPT-6-Luna would not. We consider both Sol-class and Astra-class models to be “large.” ↩"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our sample consists of users of ChatGPT Business, a self-service plan, and ChatGPT Enterprise, a contract-based plan. Throughout this report, we refer to these users as business users.↩",
+      "id": "p22",
+      "zh": "我们的样本包括ChatGPT业务的用户,自助计划,和ChatGPT企业,一个基于合同的计划。在本报告中,我们把这些用户称为业务用户。",
+      "en": "Our sample consists of users of ChatGPT Business, a self-service plan, and ChatGPT Enterprise, a contract-based plan. Throughout this report, we refer to these users as business users.↩"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GDPval is a benchmark that evaluates AI models on self-contained professional tasks. Although knowledge work in practice is often more open-ended, changes in performance across GDPval task categories may be informative of changes in model performance across corresponding categories of knowledge work.↩",
+      "id": "p23",
+      "zh": "GDPval是评价AI模型自成一体的专业任务的基准.虽然实践中的知识工作往往更加开放,国内总产值任务类别的业绩变化可能说明相应知识工作类别模式业绩的变化。",
+      "en": "GDPval is a benchmark that evaluates AI models on self-contained professional tasks. Although knowledge work in practice is often more open-ended, changes in performance across GDPval task categories may be informative of changes in model performance across corresponding categories of knowledge work.↩"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p3",
+      "zh": "理性模型,通常用于在较长的时间内解决更困难的问题,过去两年来,人工智能能力提高的核心。模式培训经济学的一个核心问题是,人们和组织如何选择在工作中使用更能胜任的模式。",
+      "en": "Reasoning models, which are typically used to work on harder problems over longer time horizons, have been at the core of AI capability improvements for the last two years. A central question in the economics of model training is how people and organizations choose to use more capable models for their work."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "在我们的研究中,我们研究了企业用户2行为的变化 围绕三个新的AI模型家族今年的发布:GPT 5.5,4月份,7月GPT ⁇ 5.6,以及9月初的GPT\"6\"计划.我们的研究结果表明:",
+      "en": "In our study, we looked at changes in business user2 behavior around the release of three new AI model families this year: GPT‑5.5 in April, GPT‑5.6 in July, and GPT‑6 in early September. The results of our study show that:"
+    },
+    {
+      "paragraphId": "p13",
+      "zh": "总体而言,我们的研究表明 商业用户 越来越多地转向前沿模型,并且这种使用模式使人们深入了解,在哪些方面,较有能力的大赦国际正在工作中发挥作用。基准收益有助于解释其中一些转变,但不能把整个画面都拍下来。",
+      "en": "Overall, our research shows that business users are increasingly turning to frontier models, and the pattern of that usage offers insight into where more capable AI is finding a role at work. Benchmark gains help explain some of these shifts, but do not capture the full picture."
+    },
+    {
+      "paragraphId": "p20",
+      "zh": "12,3,4,5,6 7@OpenAIFrontier Intelligence2026, (英语).作者 = {Mokski,  ⁇ ;艾略特和萨克苏普罗特姆],标题={边境情报需求},年份 ={2026},月=决定,url = {https://openai.com/index/the-creat-for-frontier-intelligence/}}) 页面存档备份,存于互联网档案馆.",
+      "en": "1 2 3 4 5 6 7@misc{OpenAIFrontierIntelligence2026, author = {Mokski, Elliott and Sarkar, Suproteem}, title = {The demand for frontier intelligence}, year = {2026}, month = dec, url = {https://openai.com/index/the-demand-for-frontier-intelligence/} }"
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "c547ac8f270d8c2cc64b9b1829ac8e561ad1c3751ad452982ddd86d393ea8b64"
+}

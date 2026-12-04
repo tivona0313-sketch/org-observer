@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-89a905d5eae9fa3ef5a8",
+  "url": "https://openai.com/business/customer-stories/ifood",
+  "sourceTitle": "How iFood scales coding agents across 15,000 repositories",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:36:08.297435+00:00",
+  "fetchedAt": "2026-12-04T03:36:11.067931+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/ifood/",
+  "language": "en",
+  "originalTitle": "How iFood scales coding agents across 15,000 repositories",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Company size: Enterprise",
+      "id": "p1",
+      "zh": "公司规模 :企业",
+      "en": "Company size: Enterprise"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: Latin America",
+      "id": "p2",
+      "zh": "地区 :拉丁美洲",
+      "en": "Region: Latin America"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Technology",
+      "id": "p3",
+      "zh": "工业:技术",
+      "en": "Industry: Technology"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: API",
+      "id": "p4",
+      "zh": "产品:API 互联网档案馆的存檔,存档日期2013-12-02.",
+      "en": "Products: API"
+    },
+    {
+      "kind": "paragraph",
+      "text": "15,000",
+      "id": "p5",
+      "zh": "15 000个",
+      "en": "15,000"
+    },
+    {
+      "kind": "paragraph",
+      "text": "code repositories at iFood",
+      "id": "p6",
+      "zh": "iFood 代码寄存器",
+      "en": "code repositories at iFood"
+    },
+    {
+      "kind": "paragraph",
+      "text": "25,000+",
+      "id": "p7",
+      "zh": "25 000岁以上",
+      "en": "25,000+"
+    },
+    {
+      "kind": "paragraph",
+      "text": "runs completed by the platform",
+      "id": "p8",
+      "zh": "运行由平台完成",
+      "en": "runs completed by the platform"
+    },
+    {
+      "kind": "paragraph",
+      "text": "US$0.04",
+      "id": "p9",
+      "zh": "0.04美元 (单位:千美元)",
+      "en": "US$0.04"
+    },
+    {
+      "kind": "paragraph",
+      "text": "average inference cost per run",
+      "id": "p10",
+      "zh": "每次平均推算费用",
+      "en": "average inference cost per run"
+    },
+    {
+      "kind": "paragraph",
+      "text": "2x+",
+      "id": "p11",
+      "zh": "2个+",
+      "en": "2x+"
+    },
+    {
+      "kind": "paragraph",
+      "text": "as many vulnerabilities fixed through the security platform",
+      "id": "p12",
+      "zh": "通过安全平台固定的弱点数量",
+      "en": "as many vulnerabilities fixed through the security platform"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Remote Agents Platform turned engineering tasks into API calls: teams delegate the work, execution takes place in a remote sandbox, and the result comes back as a merge request. In the internal security platform, the number of vulnerabilities fixed more than doubled.",
+      "id": "p13",
+      "zh": "远程代理平台将工程任务转化为API呼叫:团队授权工作,执行发生在一个遥远的沙盒中,并且结果以合并请求的形式出现。在内部安全平台上,脆弱性的固定数量增加了一倍以上。",
+      "en": "The Remote Agents Platform turned engineering tasks into API calls: teams delegate the work, execution takes place in a remote sandbox, and the result comes back as a merge request. In the internal security platform, the number of vulnerabilities fixed more than doubled."
+    },
+    {
+      "kind": "heading",
+      "text": "The challenge isn’t the task—it’s the scale",
+      "id": "p14",
+      "zh": "挑战不是任务,而是规模",
+      "en": "The challenge isn’t the task—it’s the scale"
+    },
+    {
+      "kind": "paragraph",
+      "text": "iFood maintains more than 15,000 code repositories. Each periodically needs specific tasks performed: validating code to ensure it meets internal standards, fixing vulnerable dependencies, or running an analysis.",
+      "id": "p15",
+      "zh": "iFood维护超过15,000个代码寄存器.每项任务需要定期完成:验证代码以确保其符合内部标准,确定脆弱的依赖性,或运行分析。",
+      "en": "iFood maintains more than 15,000 code repositories. Each periodically needs specific tasks performed: validating code to ensure it meets internal standards, fixing vulnerable dependencies, or running an analysis."
+    },
+    {
+      "kind": "paragraph",
+      "text": "None of these tasks is difficult on its own. The challenge comes when those tasks multiply.",
+      "id": "p16",
+      "zh": "单靠这些任务并不困难。当这些任务增加时,就会面临挑战。",
+      "en": "None of these tasks is difficult on its own. The challenge comes when those tasks multiply."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Solving this for one repository is easy. The challenge is solving it at scale,” says Victor Coelho, Senior Software Engineer at iFood. “The Remote Agents Platform is designed to make it possible to solve this at scale across all 15,000 repositories.”",
+      "id": "p17",
+      "zh": "“为一个存放处处理这一点是很容易的。挑战在于大规模解决,iFood公司的高级软件工程师.“远程代理平台旨在使所有15 000个储存库都能大规模解决这一问题。”",
+      "en": "“Solving this for one repository is easy. The challenge is solving it at scale,” says Victor Coelho, Senior Software Engineer at iFood. “The Remote Agents Platform is designed to make it possible to solve this at scale across all 15,000 repositories.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Before the platform, each team tackled the problem in its own way—and they all ran into the same obstacle.",
+      "id": "p18",
+      "zh": "在平台之前,每个小组都以自己的方式处理问题,他们都遇到了同样的障碍。",
+      "en": "Before the platform, each team tackled the problem in its own way—and they all ran into the same obstacle."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Before, we had fragmented solutions. Imagine several teams at iFood trying to solve different problems, but without this layer, this agentic runtime, available to them. In the end, those solutions always ran into the same problem.”",
+      "id": "p19",
+      "zh": "“在此之前,我们有零碎的解决办法。想象一下IFood的几个团队 试图解决不同的问题,但是没有这层这个代理运行时间,供他们使用。最终这些解决办法总是遇到同样的问题。”",
+      "en": "“Before, we had fragmented solutions. Imagine several teams at iFood trying to solve different problems, but without this layer, this agentic runtime, available to them. In the end, those solutions always ran into the same problem.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "What was missing wasn’t intelligence or a use case. It was execution infrastructure. A dedicated runtime.",
+      "id": "p20",
+      "zh": "所缺少的不是情报或使用案例。这是执行基础设施。一个专门的运行时间。",
+      "en": "What was missing wasn’t intelligence or a use case. It was execution infrastructure. A dedicated runtime."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Teams can focus on solving their business problems and delegate execution to our platform.”",
+      "id": "p21",
+      "zh": "“各小组可以集中力量解决其业务问题,并将执行工作委托给我们的平台。”",
+      "en": "“Teams can focus on solving their business problems and delegate execution to our platform.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Victor Coelho, Senior Software Engineer, iFood",
+      "id": "p22",
+      "zh": "维克多·科埃略高级软件工程师,iFood 粮食",
+      "en": "—Victor Coelho, Senior Software Engineer, iFood"
+    },
+    {
+      "kind": "heading",
+      "text": "A coding agent in the cloud, accessible through an API",
+      "id": "p23",
+      "zh": "云中的编码代理人,通过 API 可访问",
+      "en": "A coding agent in the cloud, accessible through an API"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The team describes the Remote Agents Platform as an API that launches a remote agentic coding task. The cycle has three steps: the user submits a prompt and environment requirements through a REST call; the platform processes the task on a dedicated remote runner inside an isolated sandbox; and the result is retrieved later.",
+      "id": "p24",
+      "zh": "团队将\"远程代理\"平台描述为发射远程代理编码任务的API.循环有三个步骤:(a) 用户通过REST电话及时提出环境要求;平台在孤立的沙盒内处理专用远程跑车的任务;,结果将在稍后检索。",
+      "en": "The team describes the Remote Agents Platform as an API that launches a remote agentic coding task. The cycle has three steps: the user submits a prompt and environment requirements through a REST call; the platform processes the task on a dedicated remote runner inside an isolated sandbox; and the result is retrieved later."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The platform’s entry point, its interface, is a simple REST API. Users can use this API to create the runs they need. Internally, we handle and manage the entire lifecycle and delegate execution to isolated sandboxes,” he explains. Task progress can be monitored in real time.",
+      "id": "p25",
+      "zh": "\" 平台的切入点,其接口,是一个简单的 REST API。用户可以使用这个API来创建他们需要的运行.内部,我们处理和管理整个生命周期,并将处决委托给孤立的沙盒。可以实时监测任务进展情况。",
+      "en": "“The platform’s entry point, its interface, is a simple REST API. Users can use this API to create the runs they need. Internally, we handle and manage the entire lifecycle and delegate execution to isolated sandboxes,” he explains. Task progress can be monitored in real time."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The runner’s internal design alternates between two different types of steps—and that combination makes the overall workflow predictable.",
+      "id": "p26",
+      "zh": "跑者的内部设计在两种不同类型的步骤之间替补——这种组合使得整个工作流程可以预测。",
+      "en": "The runner’s internal design alternates between two different types of steps—and that combination makes the overall workflow predictable."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Deterministic steps bookend the workflow: cloning the repository, importing the skills the agent can use, and setting up the working branch at the start; publishing the merge request and making the generated artifacts available at the end. In between is the agentic execution itself, running GPT‑5.6 Luna inside the sandbox.",
+      "id": "p27",
+      "zh": "决定性步骤将工作流程结束 :克隆存储器,输入代理商可以使用的技能,并在开始时设立工作处;发布合并请求,并在末尾提供生成的文物。在两者之间是代理处决本身,运行GPT ⁇ 5.6月 在沙盒内。",
+      "en": "Deterministic steps bookend the workflow: cloning the repository, importing the skills the agent can use, and setting up the working branch at the start; publishing the merge request and making the generated artifacts available at the end. In between is the agentic execution itself, running GPT‑5.6 Luna inside the sandbox."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“It’s a combination of those two things: deterministic steps and agentic execution within the workflow.”",
+      "id": "p28",
+      "zh": "\" 这两件事的结合:确定步骤和工作流程内的代理执行。”",
+      "en": "“It’s a combination of those two things: deterministic steps and agentic execution within the workflow.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The sandbox runs Ubuntu and includes the toolchains iFood’s ecosystem requires—Python, Java, Kotlin, C#, TypeScript, Rust, JavaScript, and Go—along with general-purpose tools. Beyond the sandbox, the agent can access Nexus, GitLab, Docker, Snyk, Kubernetes, and AWS.",
+      "id": "p29",
+      "zh": "沙盒运行着Ubuntu,包括工具链 iFood的生态系统需要-Python,爪哇岛科特林,你好吗?C#, 说说看,类型脚本,鲁斯Java 脚本,和通用工具一起使用。在沙盒外边智能体可以进入Nexus,吉特拉布,你好吗?达克斯奈克 斯奈克 斯奈克 斯奈克 斯奈克库伯内特斯,和AWS(英语:AWS).",
+      "en": "The sandbox runs Ubuntu and includes the toolchains iFood’s ecosystem requires—Python, Java, Kotlin, C#, TypeScript, Rust, JavaScript, and Go—along with general-purpose tools. Beyond the sandbox, the agent can access Nexus, GitLab, Docker, Snyk, Kubernetes, and AWS."
+    },
+    {
+      "kind": "heading",
+      "text": "Why GPT‑5.6 Luna",
+      "id": "p30",
+      "zh": "为什么是GPT? 5.6月",
+      "en": "Why GPT‑5.6 Luna"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The model choice came down to three factors considered together, rather than just one.",
+      "id": "p31",
+      "zh": "模型的选择 有三个因素 一起考虑,不只是一个。",
+      "en": "The model choice came down to three factors considered together, rather than just one."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We chose GPT‑5.6 Luna because, among models at the same checkpoint, the benchmarks showed it offered a great balance of intelligence, efficiency, and execution speed—how quickly it could complete tasks. Those three qualities together led us to choose GPT‑5.6 Luna.”",
+      "id": "p32",
+      "zh": "“我们选择了GPT ⁇ 5.6 Luna是因为,在同一检查站的模特中,基准显示它提供了 巨大的智能平衡,效率,以及执行速度——它能怎样快地完成任务。这三种品质共同导致我们选择了GPT-5.6 Luna。”",
+      "en": "“We chose GPT‑5.6 Luna because, among models at the same checkpoint, the benchmarks showed it offered a great balance of intelligence, efficiency, and execution speed—how quickly it could complete tasks. Those three qualities together led us to choose GPT‑5.6 Luna.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "That balance matters more for a platform built to scale than it would for a one-off use case. With tens of thousands of tokens being consumed, the average cost of four U.S. cents per run stops being a minor detail and becomes an architectural consideration.",
+      "id": "p33",
+      "zh": "这种平衡对一个能够扩大规模的平台比一次性使用平台更为重要。随着数以万计的代币被消耗,四个美国的平均成本。每跑一分钱不再是一个小细节,成为建筑学方面的考虑.",
+      "en": "That balance matters more for a platform built to scale than it would for a one-off use case. With tens of thousands of tokens being consumed, the average cost of four U.S. cents per run stops being a minor detail and becomes an architectural consideration."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Given our plans to scale the platform across many use cases at iFood, the balance of efficiency and intelligence that OpenAI’s model provides ensures we can scale sustainably.”",
+      "id": "p34",
+      "zh": "“鉴于我们计划在iFood的许多使用案例中扩大该平台,OpenAI模式所提供的效率和智能的平衡确保了我们能够持续扩大规模。",
+      "en": "“Given our plans to scale the platform across many use cases at iFood, the balance of efficiency and intelligence that OpenAI’s model provides ensures we can scale sustainably.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Victor Coelho, Senior Software Engineer, iFood",
+      "id": "p35",
+      "zh": "维克多·科埃略高级软件工程师,iFood 粮食",
+      "en": "—Victor Coelho, Senior Software Engineer, iFood"
+    },
+    {
+      "kind": "heading",
+      "text": "How to tell whether the agent completed the task",
+      "id": "p36",
+      "zh": "如何确定代理人是否完成了任务",
+      "en": "How to tell whether the agent completed the task"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Delegating execution at scale creates a new challenge: automatically determining whether the agent did what it was supposed to do.",
+      "id": "p37",
+      "zh": "大规模下放执行权带来了新的挑战:自动确定代理人是否做了它应该做的事。",
+      "en": "Delegating execution at scale creates a new challenge: automatically determining whether the agent did what it was supposed to do."
+    },
+    {
+      "kind": "paragraph",
+      "text": "iFood’s answer comes in the step after the session. Once execution is complete, the result is processed using OpenAI’s Structured Outputs, which requires the output to conform to a predefined contract.",
+      "id": "p38",
+      "zh": "iFood的答案出现在会后一步。一旦执行完毕,使用 OpenAI 的结构化产出处理结果,要求产出符合预先界定的合同。",
+      "en": "iFood’s answer comes in the step after the session. Once execution is complete, the result is processed using OpenAI’s Structured Outputs, which requires the output to conform to a predefined contract."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We process the result using Structured Outputs, which ensures the response follows a predefined contract. From the agent’s session, we can identify the outputs within the response structure we expect. This helps reduce uncertainty and ensures we can always get a response from the agent’s session, whether positive or negative.”",
+      "id": "p39",
+      "zh": "“我们利用结构化产出处理结果,以确保反应遵循预先界定的合同。从代理会议,我们能够确定我们所期望的反应结构内的产出。这有助于减少不确定性,并确保我们始终能够从代理人会议上得到回应,无论是正的还是负的。”",
+      "en": "“We process the result using Structured Outputs, which ensures the response follows a predefined contract. From the agent’s session, we can identify the outputs within the response structure we expect. This helps reduce uncertainty and ensures we can always get a response from the agent’s session, whether positive or negative.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Victor Coelho, Senior Software Engineer, iFood",
+      "id": "p40",
+      "zh": "维克多·科埃略高级软件工程师,iFood 粮食",
+      "en": "—Victor Coelho, Senior Software Engineer, iFood"
+    },
+    {
+      "kind": "heading",
+      "text": "The first major user: security",
+      "id": "p41",
+      "zh": "第一个主要用户:警卫",
+      "en": "The first major user: security"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The platform already powers an internal iFood security product that scans the 15,000 repositories for vulnerable dependencies and attempts to fix them.",
+      "id": "p42",
+      "zh": "该平台已经对内部iFood安全产品进行授权,该产品扫描了15,000个储存库的脆弱依赖性,并试图加以修复。",
+      "en": "The platform already powers an internal iFood security product that scans the 15,000 repositories for vulnerable dependencies and attempts to fix them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The migration had a direct impact: “With our platform, the accuracy of those changes, those fixes, more than doubled,” says Coelho.",
+      "id": "p43",
+      "zh": "移徙产生了直接影响:“通过我们的平台,这些变化的准确性,那些修饰,科埃略说,",
+      "en": "The migration had a direct impact: “With our platform, the accuracy of those changes, those fixes, more than doubled,” says Coelho."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This use case illustrates the idea behind the platform: the security team didn’t need to build its own agentic runtime or become experts in agent orchestration. It needed to call an API.",
+      "id": "p44",
+      "zh": "这一使用案例说明了平台背后的想法:安全小组不需要建立自己的代理运行时间,也不需要成为代理管弦乐的专家。它需要给API打电话。",
+      "en": "This use case illustrates the idea behind the platform: the security team didn’t need to build its own agentic runtime or become experts in agent orchestration. It needed to call an API."
+    },
+    {
+      "kind": "heading",
+      "text": "Asynchronous execution gives developers their time back",
+      "id": "p45",
+      "zh": "同步执行让开发者返回时间",
+      "en": "Asynchronous execution gives developers their time back"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The team emphasizes what asynchronous execution frees developers to do, rather than replacement.",
+      "id": "p46",
+      "zh": "团队强调同步执行让开发者可以做的是什么,而不是替换。",
+      "en": "The team emphasizes what asynchronous execution frees developers to do, rather than replacement."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Because the task is delegated and runs without supervision, the developer doesn’t have to stay focused on monitoring it.",
+      "id": "p47",
+      "zh": "因为任务是授权的 并且没有监督开发商不必专注于监测它。",
+      "en": "Because the task is delegated and runs without supervision, the developer doesn’t have to stay focused on monitoring it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“While they’re in a meeting, they can launch a code fix, a performance analysis, or another task that’s a little more routine—something they can delegate without having to monitor it at that moment.”",
+      "id": "p48",
+      "zh": "\" 当他们正在开会时,他们可以启动一个代码固定,业绩分析,或更例行的另一项任务,",
+      "en": "“While they’re in a meeting, they can launch a code fix, a performance analysis, or another task that’s a little more routine—something they can delegate without having to monitor it at that moment.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Routine work no longer competes for the team’s attention. That leaves time for problems that require judgment.",
+      "id": "p49",
+      "zh": "常规工作不再争夺球队的注意力.这给需要判断的问题留下了时间。",
+      "en": "Routine work no longer competes for the team’s attention. That leaves time for problems that require judgment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“You can unlock those productivity gains without necessarily having to monitor the work as it happens.”",
+      "id": "p50",
+      "zh": "“你可以释放这些生产力增益,而不必在工作发生时进行监督。”",
+      "en": "“You can unlock those productivity gains without necessarily having to monitor the work as it happens.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Victor Coelho, Senior Software Engineer, iFood",
+      "id": "p51",
+      "zh": "维克多·科埃略高级软件工程师,iFood 粮食",
+      "en": "—Victor Coelho, Senior Software Engineer, iFood"
+    },
+    {
+      "kind": "heading",
+      "text": "Modeled on the APIs that inspired it",
+      "id": "p52",
+      "zh": "在激发它的API上建模",
+      "en": "Modeled on the APIs that inspired it"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Remote Agents Platform was designed as an internal layer with similarities to the way OpenAI makes this type of task available to external customers.",
+      "id": "p53",
+      "zh": "远程代理平台被设计为内部层,与OpenAI为外部客户提供这类任务的方式有相似之处.",
+      "en": "The Remote Agents Platform was designed as an internal layer with similarities to the way OpenAI makes this type of task available to external customers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The Remote Agents Platform drew a lot of inspiration from OpenAI’s APIs, both the Batch API and the Agents API, which is an even more recent OpenAI product. We built a platform that resembles those products, but is internal to iFood.”",
+      "id": "p54",
+      "zh": "\" 远程代理平台从OpenAI的API中获得了许多灵感,巴奇API和智能体API,这是最新推出的OpenAI产品。我们搭建了一个类似这些产品的平台但却是IFood内部的\".",
+      "en": "“The Remote Agents Platform drew a lot of inspiration from OpenAI’s APIs, both the Batch API and the Agents API, which is an even more recent OpenAI product. We built a platform that resembles those products, but is internal to iFood.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The inspiration went beyond the concept. It extends to the design of the interfaces, the organization of resources, and the approach to asynchronous execution with results retrieved later.",
+      "id": "p55",
+      "zh": "灵感超越了这个概念.它延伸至接口的设计,资源安排,以及采用与随后获取的结果同步执行的方法。",
+      "en": "The inspiration went beyond the concept. It extends to the design of the interfaces, the organization of resources, and the approach to asynchronous execution with results retrieved later."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“These products directly inspired how we built our solution.”",
+      "id": "p56",
+      "zh": "“这些产品直接启发了我们如何构建我们的解决方案。”",
+      "en": "“These products directly inspired how we built our solution.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Victor Coelho, Senior Software Engineer, iFood",
+      "id": "p57",
+      "zh": "维克多·科埃略高级软件工程师,iFood 粮食",
+      "en": "—Victor Coelho, Senior Software Engineer, iFood"
+    },
+    {
+      "kind": "heading",
+      "text": "Results at a glance",
+      "id": "p58",
+      "zh": "A. 概观结果",
+      "en": "Results at a glance"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The platform has completed more than 25,000 tasks, consuming more than 27 billion tokens, at an average cost of US$0.04 per run.",
+      "id": "p59",
+      "zh": "该平台已完成了超过25,000项任务,消费超过270亿令牌,平均费用为每轮0.04美元。",
+      "en": "The platform has completed more than 25,000 tasks, consuming more than 27 billion tokens, at an average cost of US$0.04 per run."
+    },
+    {
+      "kind": "paragraph",
+      "text": "After migrating to the Remote Agents Platform, the internal security platform more than doubled both the accuracy of its fixes and the number of vulnerabilities resolved.",
+      "id": "p60",
+      "zh": "在迁移到远程代理平台后,内部安全平台的准确性和解决的薄弱环节数量都翻了一番多。",
+      "en": "After migrating to the Remote Agents Platform, the internal security platform more than doubled both the accuracy of its fixes and the number of vulnerabilities resolved."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Coverage extends across iFood’s more than 15,000 code repositories.",
+      "id": "p61",
+      "zh": "超过15 000个密码库。",
+      "en": "Coverage extends across iFood’s more than 15,000 code repositories."
+    },
+    {
+      "kind": "paragraph",
+      "text": "All runs use GPT‑5.6 Luna, chosen for its balance of intelligence, efficiency, and speed.",
+      "id": "p62",
+      "zh": "所有运行都使用GPT ⁇ 5.6 Luna,为了保持智力平衡被选中效率,和速度。",
+      "en": "All runs use GPT‑5.6 Luna, chosen for its balance of intelligence, efficiency, and speed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Structured Outputs ensures that each session returns a result that follows a predefined contract, whether positive or negative.",
+      "id": "p63",
+      "zh": "结构化产出确保每个会话都返回一个遵循预定合同的结果,无论是正面还是负面。",
+      "en": "Structured Outputs ensures that each session returns a result that follows a predefined contract, whether positive or negative."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product teams have moved from building fragmented solutions to delegating agentic execution through a REST API.",
+      "id": "p64",
+      "zh": "产品小组已经从建立零碎的解决办法转向通过REST API授权代理执行。",
+      "en": "Product teams have moved from building fragmented solutions to delegating agentic execution through a REST API."
+    },
+    {
+      "kind": "heading",
+      "text": "Lessons for leaders",
+      "id": "p65",
+      "zh": "领导人的经验教训",
+      "en": "Lessons for leaders"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The bottleneck is often the runtime, not the use case. Several teams already knew what they wanted to automate; they lacked an environment in which to run it.",
+      "id": "p66",
+      "zh": "瓶颈经常是运行时间,而不是用例 。有几支球队已经知道他们想将什么自动化;他们缺少一个环境 运行它。",
+      "en": "The bottleneck is often the runtime, not the use case. Several teams already knew what they wanted to automate; they lacked an environment in which to run it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Combine deterministic steps with agentic execution. Cloning, publishing, and making artifacts available don’t require a model; the complex task in between does.",
+      "id": "p67",
+      "zh": "将确定性步骤与代理执行相结合。克隆,出版,提供文物不需要模型;两者之间复杂的任务确实如此。",
+      "en": "Combine deterministic steps with agentic execution. Cloning, publishing, and making artifacts available don’t require a model; the complex task in between does."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Treat cost per run as an architectural decision. At scale, the cost per task determines what is feasible to automate.",
+      "id": "p68",
+      "zh": "将每次运行的费用作为建筑决定。在规模上,每个任务的成本决定了实现自动化的可行性。",
+      "en": "Treat cost per run as an architectural decision. At scale, the cost per task determines what is feasible to automate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Require outputs to follow a contract. Without a structured response, there’s no way to know at scale whether the agent achieved its objective.",
+      "id": "p69",
+      "zh": "要求产出遵守合同。没有有条理的反应,无法从规模上知道代理人是否实现了它的目标。",
+      "en": "Require outputs to follow a contract. Without a structured response, there’s no way to know at scale whether the agent achieved its objective."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Asynchronous execution is the real productivity gain. The value lies in not having to monitor the work, rather than completing it faster while watching over it.",
+      "id": "p70",
+      "zh": "同步执行是真正的生产力增益.价值在于不必监督工作,而不是在看着它的同时更快地完成它。",
+      "en": "Asynchronous execution is the real productivity gain. The value lies in not having to monitor the work, rather than completing it faster while watching over it."
+    },
+    {
+      "kind": "heading",
+      "text": "Tips",
+      "id": "p71",
+      "zh": "提示",
+      "en": "Tips"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Expose agentic capabilities through an internal API so other teams can use them without rebuilding the infrastructure.",
+      "id": "p72",
+      "zh": "通过内部API来曝光代理能力,使其他团队可以在不重建基础设施的情况下使用.",
+      "en": "Expose agentic capabilities through an internal API so other teams can use them without rebuilding the infrastructure."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Isolate each run in its own sandbox, with your ecosystem’s toolchains already installed.",
+      "id": "p73",
+      "zh": "将每一跑道隔离在自己的沙箱里,已经安装了您的生态系统工具链。",
+      "en": "Isolate each run in its own sandbox, with your ecosystem’s toolchains already installed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Choose a model by considering intelligence, cost, and speed together, rather than a single benchmark.",
+      "id": "p74",
+      "zh": "通过考虑智能来选择一个模型,成本,以速度相助,而不是一个单一的基准。",
+      "en": "Choose a model by considering intelligence, cost, and speed together, rather than a single benchmark."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Use structured outputs to classify success and failure automatically.",
+      "id": "p75",
+      "zh": "使用结构化输出自动对成败进行分类.",
+      "en": "Use structured outputs to classify success and failure automatically."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Start with an internal user with a clear pain point and high volume—at iFood, that was the security platform.",
+      "id": "p76",
+      "zh": "从内部用户开始,有明显的疼痛点和高音量——在iFood,这是安全平台。",
+      "en": "Start with an internal user with a clear pain point and high volume—at iFood, that was the security platform."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The team plans to bring the platform to many more use cases across iFood, expanding the range of internal products that delegate agentic execution to it—with cost per task determining whether that expansion can be sustained.",
+      "id": "p77",
+      "zh": "团队计划让平台在iFood全程使用更多案件,扩大内部产品的范围,将代理执行委托给它——每个任务的费用决定这种扩展是否能够持续。",
+      "en": "The team plans to bring the platform to many more use cases across iFood, expanding the range of internal products that delegate agentic execution to it—with cost per task determining whether that expansion can be sustained."
+    },
+    {
+      "kind": "heading",
+      "text": "Join the new era of work",
+      "id": "p78",
+      "zh": "加入新的工作时代",
+      "en": "Join the new era of work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More than 1 million businesses around the world are achieving meaningful results with OpenAI.",
+      "id": "p79",
+      "zh": "世界各地有100多万家企业在OpenAI公司取得了有意义的成果.",
+      "en": "More than 1 million businesses around the world are achieving meaningful results with OpenAI."
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p80",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p81",
+      "zh": "产品更新,实用指南,即将到来的事件,还有更多。",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p15",
+      "zh": "iFood维护超过15,000个代码寄存器.每项任务需要定期完成:验证代码以确保其符合内部标准,确定脆弱的依赖性,或运行分析。",
+      "en": "iFood maintains more than 15,000 code repositories. Each periodically needs specific tasks performed: validating code to ensure it meets internal standards, fixing vulnerable dependencies, or running an analysis."
+    },
+    {
+      "paragraphId": "p17",
+      "zh": "“为一个存放处处理这一点是很容易的。挑战在于大规模解决,iFood公司的高级软件工程师.“远程代理平台旨在使所有15 000个储存库都能大规模解决这一问题。",
+      "en": "“Solving this for one repository is easy. The challenge is solving it at scale,” says Victor Coelho, Senior Software Engineer at iFood. “The Remote Agents Platform is designed to make it possible to solve this at scale across all 15,000 repositories.”"
+    },
+    {
+      "paragraphId": "p24",
+      "zh": "团队将\"远程代理\"平台描述为发射远程代理编码任务的API.循环有三个步骤:(a) 用户通过REST电话及时提出环境要求;平台在孤立的沙盒内处理专用远程跑车的任务;,结果将在稍后检索。",
+      "en": "The team describes the Remote Agents Platform as an API that launches a remote agentic coding task. The cycle has three steps: the user submits a prompt and environment requirements through a REST call; the platform processes the task on a dedicated remote runner inside an isolated sandbox; and the result is retrieved later."
+    },
+    {
+      "paragraphId": "p27",
+      "zh": "决定性步骤将工作流程结束 :克隆存储器,输入代理商可以使用的技能,并在开始时设立工作处;发布合并请求,并在末尾提供生成的文物。在两者之间是代理处决本身,运行GPT ⁇ 5.6月 在沙盒内。",
+      "en": "Deterministic steps bookend the workflow: cloning the repository, importing the skills the agent can use, and setting up the working branch at the start; publishing the merge request and making the generated artifacts available at the end. In between is the agentic execution itself, running GPT‑5.6 Luna inside the sandbox."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "ecc1b724d780fc28159916054eac8b31bbd8be3c95ddc0d77c0d739f166b387e"
+}

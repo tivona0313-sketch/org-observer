@@ -3,8 +3,277 @@
   "id": "rss-37e4452e64c861cffe83",
   "url": "https://openai.com/index/cogent-security",
   "sourceTitle": "Cogent and OpenAI build cyber defense factories for enterprises",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.203575+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.245151+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:40:34.398463+00:00",
+  "fetchedAt": "2026-12-04T03:40:36.855741+00:00",
+  "finalURL": "https://openai.com/index/cogent-security/",
+  "language": "en",
+  "originalTitle": "Cogent and OpenAI build cyber defense factories for enterprises",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Company size: Startup",
+      "id": "p1",
+      "zh": "公司规模 :启动",
+      "en": "Company size: Startup"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: North America",
+      "id": "p2",
+      "zh": "地区 :北美",
+      "en": "Region: North America"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Technology",
+      "id": "p3",
+      "zh": "工业:技术",
+      "en": "Industry: Technology"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: API, Codex, Daybreak",
+      "id": "p4",
+      "zh": "产品:API, (英语).代码黎明时节",
+      "en": "Products: API, Codex, Daybreak"
+    },
+    {
+      "kind": "paragraph",
+      "text": "75%",
+      "id": "p5",
+      "zh": "75% (单位:千美元)",
+      "en": "75%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Lower mean time to remediate vulnerabilities",
+      "id": "p6",
+      "zh": "弥补脆弱性的平均时间更短",
+      "en": "Lower mean time to remediate vulnerabilities"
+    },
+    {
+      "kind": "paragraph",
+      "text": "5x",
+      "id": "p7",
+      "zh": "5个",
+      "en": "5x"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More vulnerabilities triaged",
+      "id": "p8",
+      "zh": "脆弱性增加",
+      "en": "More vulnerabilities triaged"
+    },
+    {
+      "kind": "paragraph",
+      "text": "As Cogent Security⁠ sees enterprises facing more security risks than ever, it has found that the hardest part is not finding vulnerabilities, but fixing them. Remediation work is complex and spans multiple teams. It requires contextual understanding of a company’s environment: how could an attacker exploit a vulnerability, which business systems are at stake, and what changes can be made safely.",
+      "id": "p9",
+      "zh": "由于Cogent Security 发现企业面临比以往更多的安全风险,它发现最难的部分不是发现弱点,但要修补它们。补救工作很复杂,涉及多个小组。这需要从背景上了解公司的环境:攻击者如何利用脆弱性,哪些业务系统处于危险之中,以及哪些变化可以安全进行。",
+      "en": "As Cogent Security⁠ sees enterprises facing more security risks than ever, it has found that the hardest part is not finding vulnerabilities, but fixing them. Remediation work is complex and spans multiple teams. It requires contextual understanding of a company’s environment: how could an attacker exploit a vulnerability, which business systems are at stake, and what changes can be made safely."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Cogent builds Cyber Defense Factories for enterprises to autonomously find and eliminate those risks. The factories are designed to help defenders move at machine speed, in response to the acceleration in vulnerability discovery and exploitation.",
+      "id": "p10",
+      "zh": "Cogent为企业自主寻找和消除这些风险建立网络防御工厂。工厂的设计是为了帮助维权者以机器的速度行动,为了应对脆弱性发现和开采的加速。",
+      "en": "Cogent builds Cyber Defense Factories for enterprises to autonomously find and eliminate those risks. The factories are designed to help defenders move at machine speed, in response to the acceleration in vulnerability discovery and exploitation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The company’s AI agents combine GPT‑6.1 Sol and GPT‑5.6 with its enterprise context and controls to handle investigation through verified remediation. The agents assess exposures, execute permitted changes, and confirm the risk has been eliminated. Cogent also conducts internal research with Cyber and Daybreak, exploring attack paths and defensive capabilities.",
+      "id": "p11",
+      "zh": "公司的AI代理商将GPT ⁇ 6.1 Sol和GPT ⁇ 5.6与其企业背景和通过经核实的补救处理调查的控制结合起来。毒剂评估暴露,执行允许的更改,并证实风险已经消除。Cogent还利用网络和日出进行内部研究,探索出攻击路径和防御能力.",
+      "en": "The company’s AI agents combine GPT‑6.1 Sol and GPT‑5.6 with its enterprise context and controls to handle investigation through verified remediation. The agents assess exposures, execute permitted changes, and confirm the risk has been eliminated. Cogent also conducts internal research with Cyber and Daybreak, exploring attack paths and defensive capabilities."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The ability of OpenAI models to sustain long-running tasks unlocks a new level of autonomy in enterprise defense: AI agents can now carry work from investigation through verified remediation.”",
+      "id": "p12",
+      "zh": "“OpenAI模型维持长期任务的能力释放出企业防御的新水平的自主性:人工智能智能体现在可以通过经核实的补救来完成调查工作。”",
+      "en": "“The ability of OpenAI models to sustain long-running tasks unlocks a new level of autonomy in enterprise defense: AI agents can now carry work from investigation through verified remediation.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Geng Sng, Co-founder and CTO, Cogent",
+      "id": "p13",
+      "zh": "——郑生,联合创始人和CTO,勾当",
+      "en": "—Geng Sng, Co-founder and CTO, Cogent"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For each customer, Cogent’s Context Engine maintains an enterprise knowledge graph of assets, vulnerabilities, identities, ownership, and dependencies. Specialized background agents continuously reconcile information across security tools and systems, giving investigation and remediation agents a shared understanding of the environment.",
+      "id": "p14",
+      "zh": "对于每个客户,Cogent的上下文引擎保持了企业资产知识图,脆弱性,身份证明,所有权,和依赖。专业背景人员不断核对各种安全工具和系统的信息,使调查和补救人员对环境有共同的理解。",
+      "en": "For each customer, Cogent’s Context Engine maintains an enterprise knowledge graph of assets, vulnerabilities, identities, ownership, and dependencies. Specialized background agents continuously reconcile information across security tools and systems, giving investigation and remediation agents a shared understanding of the environment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6 Astra handles upfront planning and complex reasoning for that work. This enables what Geng Sng, Co-founder and CTO of Cogent, describes as a “memory harness for the enterprise.” He says, “We don’t have to relearn what the world looks like every time a new task happens.” Reusing context reduces latency, inference costs, and inconsistent results.",
+      "id": "p15",
+      "zh": "GPT-6 Astra负责这项工作的先期规划和复杂推理。这让耿星君...康根联合创始人和CTO,他说,“每当新任务发生时,我们不必再学习世界的模样。 ”重新使用环境会减少延迟,推理费用,和不一致的结果。",
+      "en": "GPT‑6 Astra handles upfront planning and complex reasoning for that work. This enables what Geng Sng, Co-founder and CTO of Cogent, describes as a “memory harness for the enterprise.” He says, “We don’t have to relearn what the world looks like every time a new task happens.” Reusing context reduces latency, inference costs, and inconsistent results."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Cogent’s Agent Policies define each enterprise’s permitted changes and approval requirements, and its policy-enforcement engine, TRACE, checks tool calls against the policies before execution. The checks are deterministic and require no separate model inference.",
+      "id": "p16",
+      "zh": "Cogent的代理政策界定了每个企业允许的变更和批准要求,及其政策执行引擎,TRACE, (美国)检查工具在执行前会违反政策。检查是决定性的,不需要单独的模型推理.",
+      "en": "Cogent’s Agent Policies define each enterprise’s permitted changes and approval requirements, and its policy-enforcement engine, TRACE, checks tool calls against the policies before execution. The checks are deterministic and require no separate model inference."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An Agent Gateway independently checks authorization, and higher-risk work can run in isolated sandboxes. Customers can delegate investigation, require approval for changes, or permit bounded autonomous remediation.",
+      "id": "p17",
+      "zh": "一个代理网关 独立检查授权,高风险工作可以在孤立的沙盒中进行。客户可以委托调查,需要批准更改,或允许有限度的自主补救。",
+      "en": "An Agent Gateway independently checks authorization, and higher-risk work can run in isolated sandboxes. Customers can delegate investigation, require approval for changes, or permit bounded autonomous remediation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "When critical security flaws known as PHP2Shell were disclosed in PHP, a programming language used to run websites, customers turned to the Cyber Defense Factories that Cogent had already deployed in their environments.",
+      "id": "p18",
+      "zh": "当在PHP中披露称为PHP2Shell的关键安全缺陷时,用于运行网站的编程语言,顾客转向了Cogent已经部署在他们的环境中的网络防御工厂.",
+      "en": "When critical security flaws known as PHP2Shell were disclosed in PHP, a programming language used to run websites, customers turned to the Cyber Defense Factories that Cogent had already deployed in their environments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6.1 Sol and GPT‑6 Astra provided the deep reasoning for investigation and remediation planning. Using Cogent’s context layer, agents identified affected systems, assessed exposure, and developed plans that accounted for application dependencies and operational constraints. Then they orchestrated fixes using customer-defined approval and execution workflows and verified the resolution.",
+      "id": "p19",
+      "zh": "GPT ⁇ 6.1 Sol和GPT ⁇ 6 Astra为调查和补救规划提供了深刻的理由。使用 Cogent 的背景层,查明受影响的系统,评估的接触情况,并制定了计划,说明应用程序的依赖性和业务制约因素。然后,他们利用客户定义的核准和执行工作流程来安排修正,并核查了决议。",
+      "en": "GPT‑6.1 Sol and GPT‑6 Astra provided the deep reasoning for investigation and remediation planning. Using Cogent’s context layer, agents identified affected systems, assessed exposure, and developed plans that accounted for application dependencies and operational constraints. Then they orchestrated fixes using customer-defined approval and execution workflows and verified the resolution."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Cogent reports that customers are using its Cyber Defense Factories to resolve vulnerabilities faster and expand investigation capacity. With Cogent, a Fortune 1000 automotive customer reduced its mean time to remediate critical vulnerabilities by 75%, and a Fortune 500 IT services customer achieved 5× vulnerability-triage throughput.",
+      "id": "p20",
+      "zh": "Cogent报告说,客户正在利用其网络防御工厂更快地解决薄弱环节并扩展调查能力。与康金特,a \" 财富 \" 1000汽车客户将其补救关键脆弱性的平均时间减少了75%,和财富500个信息技术服务客户取得了5x脆弱性-特里克的吞吐量。",
+      "en": "Cogent reports that customers are using its Cyber Defense Factories to resolve vulnerabilities faster and expand investigation capacity. With Cogent, a Fortune 1000 automotive customer reduced its mean time to remediate critical vulnerabilities by 75%, and a Fortune 500 IT services customer achieved 5× vulnerability-triage throughput."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Global electronic trading platform MarketAxess leverages Cogent to help strengthen its risk-based approach to exposure management. “Cogent brings together vulnerability data, business context, security controls, and attack path analysis to help us validate real exposures and prioritize remediation where it matters most. What stands out is how quickly the Cogent team responds to emerging threats and turns our feedback into practical capabilities,” says Vijay Bala, CISO, MarketAxess.",
+      "id": "p21",
+      "zh": "全球电子交易平台 \" MarketAxess \" 发挥杠杆作用,帮助加强基于风险的接触管理方法。“核心汇集了脆弱性数据,商业环境,安全管制,并攻击路径分析 帮助我们验证真实的暴露 并优先 补救在最重要的地方。Vijay Bala说,独联体统计局,市场轴心.",
+      "en": "Global electronic trading platform MarketAxess leverages Cogent to help strengthen its risk-based approach to exposure management. “Cogent brings together vulnerability data, business context, security controls, and attack path analysis to help us validate real exposures and prioritize remediation where it matters most. What stands out is how quickly the Cogent team responds to emerging threats and turns our feedback into practical capabilities,” says Vijay Bala, CISO, MarketAxess."
+    },
+    {
+      "kind": "heading",
+      "text": "Why Cogent builds with OpenAI models and Codex",
+      "id": "p22",
+      "zh": "为何 Cogent 用 OpenAI 模型和 Codex 构建 ?",
+      "en": "Why Cogent builds with OpenAI models and Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Cogent continuously evaluates closed-source and open-source alternatives and reports stronger reasoning on long-running security tasks, higher fidelity, fewer hallucinations on technical codebases, and more reliable execution with OpenAI models. The models can chain tool calls sequentially and in parallel while retaining context across remediation workflows.",
+      "id": "p23",
+      "zh": "Cogent不断评价封闭源码和开源选项,并报告对长期安全任务的更有力推理,至高无上,技术密码库上的幻觉减少,以及使用OpenAI模型更可靠的执行.这些模型可以按顺序和平行地对工具进行连锁,同时保留补救工作流程的上下文。",
+      "en": "Cogent continuously evaluates closed-source and open-source alternatives and reports stronger reasoning on long-running security tasks, higher fidelity, fewer hallucinations on technical codebases, and more reliable execution with OpenAI models. The models can chain tool calls sequentially and in parallel while retaining context across remediation workflows."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Cogent prioritizes reasoning quality for complex investigations and cost for more straightforward work. It uses GPT‑6.1 Sol for general execution and GPT‑5.6 for routine vulnerability-management tasks where advanced reasoning is less critical.",
+      "id": "p24",
+      "zh": "协作者优先处理复杂调查的推理质量和更为直接的工作费用。它使用GPT-6.1 Sol进行一般执行,而GPT-5.6则用于较不关键的日常脆弱性管理任务。",
+      "en": "Cogent prioritizes reasoning quality for complex investigations and cost for more straightforward work. It uses GPT‑6.1 Sol for general execution and GPT‑5.6 for routine vulnerability-management tasks where advanced reasoning is less critical."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“OpenAI models are more cost-efficient relative to the other providers. That’s a big plus for us, especially if we’re running these huge agent swarms.”",
+      "id": "p25",
+      "zh": "“与其他供应商相比,开放AI模型更具成本效益。这对我们来说是一个巨大的好处,尤其如果我们经营着这些庞大的智能体群。",
+      "en": "“OpenAI models are more cost-efficient relative to the other providers. That’s a big plus for us, especially if we’re running these huge agent swarms.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Geng Sng, Co-founder and CTO, Cogent",
+      "id": "p26",
+      "zh": "——郑生,联合创始人和CTO,勾当",
+      "en": "—Geng Sng, Co-founder and CTO, Cogent"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Using OpenAI models has also reduced the supporting software Cogent needs to build for remediation and patching. “A lot of the work that we had to do at the harness level is no longer required,” Geng says. He also shared that OpenAI APIs have “streamlined request routing and agent orchestration, significantly reducing internal engineering overhead and accelerating our time-to-market for complex security workflows.”",
+      "id": "p27",
+      "zh": "使用OpenAI模型也减少了辅助软件Cogent用于补救和补丁的构建需要.Geng说,“我们不得不在拉带层面做的许多工作已不再需要。”他还说,OpenAI APIs有“流线化请求的路由和代理管弦,大幅降低内部工程管理费用,并加快复杂安保工作流程的上市时间。”",
+      "en": "Using OpenAI models has also reduced the supporting software Cogent needs to build for remediation and patching. “A lot of the work that we had to do at the harness level is no longer required,” Geng says. He also shared that OpenAI APIs have “streamlined request routing and agent orchestration, significantly reducing internal engineering overhead and accelerating our time-to-market for complex security workflows.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Most of Cogent’s engineers also choose Codex for development. Geng says they’re more productive pairing Codex with OpenAI models vs. using the same models in an open-source coding environment. “Codex just comes with tools that we don’t have to build ourselves,” says Geng.",
+      "id": "p28",
+      "zh": "Cogent的大多数工程师也选择了Codex用于开发.Geng表示它们与OpenAI模型对等,在开源编码环境中使用相同的模型.」Geng说:“Codex只是带着我们不需要自己建造的工具,",
+      "en": "Most of Cogent’s engineers also choose Codex for development. Geng says they’re more productive pairing Codex with OpenAI models vs. using the same models in an open-source coding environment. “Codex just comes with tools that we don’t have to build ourselves,” says Geng."
+    },
+    {
+      "kind": "heading",
+      "text": "Expanding autonomous cyber defense",
+      "id": "p29",
+      "zh": "扩大自主网络防御.",
+      "en": "Expanding autonomous cyber defense"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Through Trusted Access for Cyber and Daybreak, Cogent receives technical support for its internal red-teaming and attack-path research. Daybreak Red, an access tier within Daybreak, provides the team with specialized OpenAI models for authorized offensive and vulnerability research. “Good defense requires good offense,” Geng says.",
+      "id": "p30",
+      "zh": "通过对网络和黎明的托管访问,Cogent公司内部的红色小组和攻击路径研究得到了技术支持。黎明红,在\"黎明\"中有一个进入层,为团队提供专门的OpenAI模型,用于授权的进攻和脆弱性研究.Geng说,“良好的防卫需要良好的犯罪。”",
+      "en": "Through Trusted Access for Cyber and Daybreak, Cogent receives technical support for its internal red-teaming and attack-path research. Daybreak Red, an access tier within Daybreak, provides the team with specialized OpenAI models for authorized offensive and vulnerability research. “Good defense requires good offense,” Geng says."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Through Trusted Access for Cyber and Daybreak, we can explore how vulnerabilities could be chained across identities, resources, and network controls. We use that research to understand what our agents can do and which defensive capabilities to build next.”",
+      "id": "p31",
+      "zh": "“通过信任的网络和黎明访问,我们可以探索如何将各种脆弱性连在一起,资源,和网络控制。我们利用这一研究来了解我们的代理人能够做什么,以及下一步要建立哪些防御能力。”",
+      "en": "“Through Trusted Access for Cyber and Daybreak, we can explore how vulnerabilities could be chained across identities, resources, and network controls. We use that research to understand what our agents can do and which defensive capabilities to build next.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Geng Sng, Co-founder and CTO, Cogent",
+      "id": "p32",
+      "zh": "——郑生,联合创始人和CTO,勾当",
+      "en": "—Geng Sng, Co-founder and CTO, Cogent"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Cogent plans to expand its capabilities as the key partner for enterprises to build their own Cyber Defense Factories. Its roadmap includes increasingly autonomous remediation, broadening the range and complexity of fixes agents can execute, from straightforward configuration changes to multi-step workflows spanning different enterprise systems.",
+      "id": "p33",
+      "zh": "Cogent计划扩大其能力,作为企业建立自己的网络防御工厂的关键伙伴。其路线图包括日益自主的补救,扩大补救代理人可以执行的范围和复杂性,从直接的配置改变到跨越不同企业系统的多步骤工作流程。",
+      "en": "Cogent plans to expand its capabilities as the key partner for enterprises to build their own Cyber Defense Factories. Its roadmap includes increasingly autonomous remediation, broadening the range and complexity of fixes agents can execute, from straightforward configuration changes to multi-step workflows spanning different enterprise systems."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The company is also developing autonomous discovery and validation. Its goal is a closed-loop system that finds and eliminates risk while continuously learning from every vulnerability to improve future investigations and fixes.",
+      "id": "p34",
+      "zh": "该公司还正在开发自主的发现和验证.其目标是建立封闭式逃生系统,发现并消除风险,同时不断从每一种脆弱性中学习,以改进今后的调查和纠正。",
+      "en": "The company is also developing autonomous discovery and validation. Its goal is a closed-loop system that finds and eliminates risk while continuously learning from every vulnerability to improve future investigations and fixes."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p10",
+      "zh": "Cogent为企业自主寻找和消除这些风险建立网络防御工厂。工厂的设计是为了帮助维权者以机器的速度行动,为了应对脆弱性发现和开采的加速。",
+      "en": "Cogent builds Cyber Defense Factories for enterprises to autonomously find and eliminate those risks. The factories are designed to help defenders move at machine speed, in response to the acceleration in vulnerability discovery and exploitation."
+    },
+    {
+      "paragraphId": "p11",
+      "zh": "公司的AI代理商将GPT ⁇ 6.1 Sol和GPT ⁇ 5.6与其企业背景和通过经核实的补救处理调查的控制结合起来。毒剂评估暴露,执行允许的更改,并证实风险已经消除。",
+      "en": "The company’s AI agents combine GPT‑6.1 Sol and GPT‑5.6 with its enterprise context and controls to handle investigation through verified remediation. The agents assess exposures, execute permitted changes, and confirm the risk has been eliminated."
+    },
+    {
+      "paragraphId": "p18",
+      "zh": "当在PHP中披露称为PHP2Shell的关键安全缺陷时,用于运行网站的编程语言,顾客转向了Cogent已经部署在他们的环境中的网络防御工厂.",
+      "en": "When critical security flaws known as PHP2Shell were disclosed in PHP, a programming language used to run websites, customers turned to the Cyber Defense Factories that Cogent had already deployed in their environments."
+    },
+    {
+      "paragraphId": "p33",
+      "zh": "Cogent计划扩大其能力,作为企业建立自己的网络防御工厂的关键伙伴。其路线图包括日益自主的补救,扩大补救代理人可以执行的范围和复杂性,从直接的配置改变到跨越不同企业系统的多步骤工作流程。",
+      "en": "Cogent plans to expand its capabilities as the key partner for enterprises to build their own Cyber Defense Factories. Its roadmap includes increasingly autonomous remediation, broadening the range and complexity of fixes agents can execute, from straightforward configuration changes to multi-step workflows spanning different enterprise systems."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "b5c740a505bbcc2ecc53612aaa3ba8d4e8f266494bdbbd9900c387ca49aa0660"
 }

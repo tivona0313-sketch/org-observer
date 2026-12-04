@@ -3,8 +3,263 @@
   "id": "rss-a8e215d1c3fca63aee0f",
   "url": "https://openai.com/index/franklin-templeton",
   "sourceTitle": "Franklin Templeton uses OpenAI to support investment research",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-19T17:16:50.592074+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-20T17:16:50.665650+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:41:12.105730+00:00",
+  "fetchedAt": "2026-12-04T03:41:14.353411+00:00",
+  "finalURL": "https://openai.com/index/franklin-templeton/",
+  "language": "en",
+  "originalTitle": "Franklin Templeton uses OpenAI to support investment research",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare views and examine risks.",
+      "id": "p1",
+      "zh": "从股权研究开始富兰克林·坦普顿(Franklin Templeton)正在开发AI工作流程来帮助投资组合管理人员比较观点并审查风险.",
+      "en": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare views and examine risks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Enterprise",
+      "id": "p2",
+      "zh": "公司规模 :企业",
+      "en": "Company size: Enterprise"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: North America",
+      "id": "p3",
+      "zh": "地区 :北美",
+      "en": "Region: North America"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Finance",
+      "id": "p4",
+      "zh": "工业:财务",
+      "en": "Industry: Finance"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: Codex",
+      "id": "p5",
+      "zh": "产品:代码",
+      "en": "Products: Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Franklin Templeton wants AI to help portfolio managers examine different research views and the risks behind an investment idea. Codex is one of several tools our investment teams are using to develop workflows for investment research.",
+      "id": "p6",
+      "zh": "富兰克林·坦普顿希望AI帮助投资组合管理人员审查不同的研究观点和投资理念背后的风险.Codex是我们投资团队用来开发投资研究工作流程的几种工具之一.",
+      "en": "Franklin Templeton wants AI to help portfolio managers examine different research views and the risks behind an investment idea. Codex is one of several tools our investment teams are using to develop workflows for investment research."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The biggest unlock from using OpenAI’s tools is the ability to merge continuous intelligence with human judgment. It has really transitioned because, beforehand, AI was automating our human-led process. Now AI is actually automating the ability to surface intelligent insights, and that intelligence layer plus human judgment is just a fantastic unlock.”",
+      "id": "p7",
+      "zh": "“使用OpenAI工具的最大解锁是将连续智能与人类判断相结合的能力。它真的转变了,因为,之前,AI正在实现我们人类主导的进程自动化。现在AI实际上正在自动化 能力表面智能的洞察,而智能层加上人类的判断 只是一个奇妙的解锁。”",
+      "en": "“The biggest unlock from using OpenAI’s tools is the ability to merge continuous intelligence with human judgment. It has really transitioned because, beforehand, AI was automating our human-led process. Now AI is actually automating the ability to surface intelligent insights, and that intelligence layer plus human judgment is just a fantastic unlock.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Katrina Dudley, Senior Vice President, Public Market Investments, Franklin Templeton",
+      "id": "p8",
+      "zh": "- 卡特琳娜·杜德利(英语:Katrina Dudley),高级副总统,公共市场投资,富兰克林·坦普顿",
+      "en": "—Katrina Dudley, Senior Vice President, Public Market Investments, Franklin Templeton"
+    },
+    {
+      "kind": "heading",
+      "text": "Creating connected, continuous intelligence",
+      "id": "p9",
+      "zh": "创建连接,持续情报",
+      "en": "Creating connected, continuous intelligence"
+    },
+    {
+      "kind": "paragraph",
+      "text": "When Franklin Templeton first tried using AI, the team put data in a database and connected the models to it. But it didn’t produce the answers the teams needed because the models didn’t understand how the data fit together. When the team added agents and a semantic layer, a structured model of what the firm’s data means and how it’s connected, the results changed. The team is using Codex and other tools to develop this connected intelligence layer. \"We've been able to build what we think of as a connected intelligence layer,\" Dudley says. \"We're bringing the data into the tools, and we're surfacing insights that make a difference.\"",
+      "id": "p10",
+      "zh": "当富兰克林·坦普顿第一次尝试使用AI时,团队将数据放入数据库,并将模型连接到数据库中。但并没有给出团队所需的答案, 因为模型无法理解数据是如何组合的。当团队增加了代理和一个语义层时,公司数据的含义及其联系方式的结构化模型,结果变了。团队正在使用Codex等工具来开发这个相接的情报层.杜德利说:\"我们已经能够建立我们所认为的连通的情报层\".\"我们把数据带入工具,我们的洞察力会有所改变。”",
+      "en": "When Franklin Templeton first tried using AI, the team put data in a database and connected the models to it. But it didn’t produce the answers the teams needed because the models didn’t understand how the data fit together. When the team added agents and a semantic layer, a structured model of what the firm’s data means and how it’s connected, the results changed. The team is using Codex and other tools to develop this connected intelligence layer. \"We've been able to build what we think of as a connected intelligence layer,\" Dudley says. \"We're bringing the data into the tools, and we're surfacing insights that make a difference.\""
+    },
+    {
+      "kind": "paragraph",
+      "text": "Research, risk, compliance, and trading offer different perspectives on an investment. Franklin Templeton’s ambition is to bring those inputs together for portfolio managers. “We're able to bring that all in and then use that to surface insights to the people who are making decisions, which are our portfolio managers,” Dudley says.",
+      "id": "p11",
+      "zh": "研究,风险,合规,贸易为投资提供了不同的观点。富兰克林·坦普顿(Franklin Templeton)的雄心是把这些投入汇集到组合管理者身上。“我们能够把这些东西都带进来,然后用它们来向作出决定的人们展示见解,Dudley说,",
+      "en": "Research, risk, compliance, and trading offer different perspectives on an investment. Franklin Templeton’s ambition is to bring those inputs together for portfolio managers. “We're able to bring that all in and then use that to surface insights to the people who are making decisions, which are our portfolio managers,” Dudley says."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Dudley describes the earlier equity-research workflow as human-led and sequential: an analyst performs first-pass stock analysis, reviews earnings calls, and studies competitors in each business line. The goal is to surface useful information as analysts prepare new ideas to be pitched to portfolio managers or provide updates on existing positions in the portfolio. As she puts it, “It's just continuous intelligence combined with that human judgment.”",
+      "id": "p12",
+      "zh": "Dudley将早期的股权研究工作流程描述为由人主导并相继进行:分析员进行第一通道库存分析,审核收入电话,并研究每个商业领域的竞争者。目标是在分析员准备向投资组合管理人员介绍新想法或提供投资组合现有职位的最新情况时,展示有用的信息。正如她所说,“它只是连续的智能结合了人类的判断。”",
+      "en": "Dudley describes the earlier equity-research workflow as human-led and sequential: an analyst performs first-pass stock analysis, reviews earnings calls, and studies competitors in each business line. The goal is to surface useful information as analysts prepare new ideas to be pitched to portfolio managers or provide updates on existing positions in the portfolio. As she puts it, “It's just continuous intelligence combined with that human judgment.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the workflow Franklin Templeton envisions, its investment teams will have access to a governed, reusable intelligence foundation that brings together trusted connectors, portfolio and workflow context, and agentic capabilities that surface actionable insights for its analysts and portfolio managers.",
+      "id": "p13",
+      "zh": "在富兰克林·坦普顿的工作流程中,其投资团队将有机会接触受治理者,可重新使用的情报基础 集合了信任的连接器,组合和工作流程背景,和能为分析员和投资组合管理人员展示可操作的见解的代理能力。",
+      "en": "In the workflow Franklin Templeton envisions, its investment teams will have access to a governed, reusable intelligence foundation that brings together trusted connectors, portfolio and workflow context, and agentic capabilities that surface actionable insights for its analysts and portfolio managers."
+    },
+    {
+      "kind": "heading",
+      "text": "Creating workflows specific to each role",
+      "id": "p14",
+      "zh": "创建针对每个角色的工作流程",
+      "en": "Creating workflows specific to each role"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Franklin Templeton has used Codex in hackathons, bringing experts alongside investment practitioners as they develop their own tools. Its Investment AI champions are working to turn experiments into production-ready workflows, with security review, expert support, and data controls as part of that process.",
+      "id": "p15",
+      "zh": "富兰克林·坦普顿在黑客赛中使用了Codex,将专家与投资从业者一道开发自己的工具。它的投资AI的冠军 正在努力将实验转化为生产准备的工作流程,与安全审查,专家支持,和数据控制是这一进程的一部分。",
+      "en": "Franklin Templeton has used Codex in hackathons, bringing experts alongside investment practitioners as they develop their own tools. Its Investment AI champions are working to turn experiments into production-ready workflows, with security review, expert support, and data controls as part of that process."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Dudley says, “We have moved from augmenting our research process to reimagining the investment research workflow.”",
+      "id": "p16",
+      "zh": "达德利说,“我们已经从扩大研究进程转向重新设想投资研究工作流程。”",
+      "en": "Dudley says, “We have moved from augmenting our research process to reimagining the investment research workflow.”"
+    },
+    {
+      "kind": "heading",
+      "text": "Building AI around how investing works",
+      "id": "p17",
+      "zh": "围绕投资的运作方式构建AI",
+      "en": "Building AI around how investing works"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Some of what makes AI helpful in other settings doesn't work in asset management. Many tools learn a user's preferences and show them more of the same, so if someone favors one research provider, the tool surfaces more of that provider's reports. For an investment team, that narrowing potentially brings a biased perspective into the investment process. Franklin Templeton wants the opposite. \"We want to make sure that they're accessing that diversity of research and diversity of opinion,\" Dudley says.",
+      "id": "p18",
+      "zh": "一些让AI在其他场合有所帮助的东西在资产管理上行不通.许多工具学习一个用户的喜好 并显示更多的相同的,所以如果有人喜欢一个研究提供者,工具会显示更多的提供者的报告。对于一个投资团队,这种缩小可能给投资进程带来偏见。富兰克林·坦普顿希望相反.杜德利说:\"我们想确保他们正在获取研究的多样性和观点的多样性\".",
+      "en": "Some of what makes AI helpful in other settings doesn't work in asset management. Many tools learn a user's preferences and show them more of the same, so if someone favors one research provider, the tool surfaces more of that provider's reports. For an investment team, that narrowing potentially brings a biased perspective into the investment process. Franklin Templeton wants the opposite. \"We want to make sure that they're accessing that diversity of research and diversity of opinion,\" Dudley says."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Franklin Templeton wants its AI systems to emphasize investment risks. “We need AI to understand that a great investment idea is one that is well reasoned, but it also has analyzed the risks and makes our portfolio managers aware of the risk,” Dudley says. “If you’re looking at a research note, focusing on the fact someone has identified the investment risks is not a bad thing from our perspective. It makes for a more informed investment decision.”",
+      "id": "p19",
+      "zh": "富兰克林·坦普顿希望它的AI系统强调投资风险.“我们需要大赦国际理解,一个伟大的投资思想是有充分理由的,Dudley说,\"如果你在看研究笔记,从我们的观点来看,注重某个人已查明投资风险并不是一件坏事。它要求作出更知情的投资决定。”",
+      "en": "Franklin Templeton wants its AI systems to emphasize investment risks. “We need AI to understand that a great investment idea is one that is well reasoned, but it also has analyzed the risks and makes our portfolio managers aware of the risk,” Dudley says. “If you’re looking at a research note, focusing on the fact someone has identified the investment risks is not a bad thing from our perspective. It makes for a more informed investment decision.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Franklin Templeton's experience points to some investment management best practices:",
+      "id": "p20",
+      "zh": "富兰克林·坦普顿的经验表明了一些投资管理的最佳做法:",
+      "en": "Franklin Templeton's experience points to some investment management best practices:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Our message from leadership is consistent: we encourage innovation and experimentation with AI within clearly defined risk guardrails. Not every initiative will succeed, but each should generate insights that strengthen our capabilities, inform future decisions, and drive continuous improvement,” Dudley says.",
+      "id": "p21",
+      "zh": "“我们领导人发出的信息是一贯的:我们鼓励在明确界定的风险防护栏内进行创新和试验。并不是每个倡议都会成功但每个人都应该产生 强化我们的能力的洞察力,通报今后的决定,Dudley说,",
+      "en": "“Our message from leadership is consistent: we encourage innovation and experimentation with AI within clearly defined risk guardrails. Not every initiative will succeed, but each should generate insights that strengthen our capabilities, inform future decisions, and drive continuous improvement,” Dudley says."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Get new tools into people's hands: Dudley says Franklin Templeton has brought practical labs to teams quickly after new technology launches, so they can test how it fits their work.",
+      "id": "p22",
+      "zh": "让新工具进入人们的手中:达德利说富兰克林·坦普顿在新技术推出后 很快地给团队带来了实用的实验室这样他们就能测试 如何适合他们的工作。",
+      "en": "Get new tools into people's hands: Dudley says Franklin Templeton has brought practical labs to teams quickly after new technology launches, so they can test how it fits their work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Help teams learn the tools: Dudley says, \"The goal is getting them to actually understand the power of the technology.\"",
+      "id": "p23",
+      "zh": "帮助团队学习工具:达德利说,\"目标是让他们真正了解技术的力量\".",
+      "en": "Help teams learn the tools: Dudley says, \"The goal is getting them to actually understand the power of the technology.\""
+    },
+    {
+      "kind": "paragraph",
+      "text": "Build with appropriate controls: Security review, expert support, and data agreements are part of Franklin Templeton’s path from experimentation toward production-grade tools.",
+      "id": "p24",
+      "zh": "在适当的控制下构建 :安全审查,专家支持,数据协议是富兰克林·坦普尔顿从实验走向生产级工具之路的一部分。",
+      "en": "Build with appropriate controls: Security review, expert support, and data agreements are part of Franklin Templeton’s path from experimentation toward production-grade tools."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“With OpenAI, our teams feel like they’re at the forefront of technology.”",
+      "id": "p25",
+      "zh": "“与OpenAI,我们的团队觉得自己站在技术的最前沿。",
+      "en": "“With OpenAI, our teams feel like they’re at the forefront of technology.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Katrina Dudley, Senior Vice President, Public Market Investments, Franklin Templeton",
+      "id": "p26",
+      "zh": "- 卡特琳娜·杜德利(英语:Katrina Dudley),高级副总统,公共市场投资,富兰克林·坦普顿",
+      "en": "—Katrina Dudley, Senior Vice President, Public Market Investments, Franklin Templeton"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Dudley’s longer-term goal is to make that connected intelligence accessible across investment teams, from analysts to the leaders of each investment group.",
+      "id": "p27",
+      "zh": "达德利的长期目标是让各投资团队能够获取连通的情报,从分析师到每个投资集团的领导人。",
+      "en": "Dudley’s longer-term goal is to make that connected intelligence accessible across investment teams, from analysts to the leaders of each investment group."
+    },
+    {
+      "kind": "paragraph",
+      "text": "She wants analysts to spend more time in the field, speaking with many different experts and professionals, including executives at private companies, and bringing what they learn back to their investment teams. For Dudley, that human perspective remains essential as the tools develop.",
+      "id": "p28",
+      "zh": "她想让分析家多花点时间到现场与许多不同的专家和专业人员交谈,包括私营公司的管理人员,把他们学到的知识带回投资团队对于达德利,随着工具的发展,人的观点仍然至关重要。",
+      "en": "She wants analysts to spend more time in the field, speaking with many different experts and professionals, including executives at private companies, and bringing what they learn back to their investment teams. For Dudley, that human perspective remains essential as the tools develop."
+    },
+    {
+      "kind": "heading",
+      "text": "Join the new era of work",
+      "id": "p29",
+      "zh": "加入新的工作时代",
+      "en": "Join the new era of work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More than 1 million businesses around the world are achieving meaningful results with OpenAI.",
+      "id": "p30",
+      "zh": "世界各地有100多万家企业在OpenAI公司取得了有意义的成果.",
+      "en": "More than 1 million businesses around the world are achieving meaningful results with OpenAI."
+    },
+    {
+      "kind": "heading",
+      "text": "Keep reading",
+      "id": "p31",
+      "zh": "继续读",
+      "en": "Keep reading"
+    },
+    {
+      "kind": "paragraph",
+      "text": "How Itaú is building generative AI for its entire customer base",
+      "id": "p32",
+      "zh": "Itaú如何为整个客户群建立基因AI",
+      "en": "How Itaú is building generative AI for its entire customer base"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "从股权研究开始富兰克林·坦普顿(Franklin Templeton)正在开发AI工作流程来帮助投资组合管理人员比较观点并审查风险.",
+      "en": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare views and examine risks."
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "富兰克林·坦普顿希望AI帮助投资组合管理人员审查不同的研究观点和投资理念背后的风险.Codex是我们投资团队用来开发投资研究工作流程的几种工具之一.",
+      "en": "Franklin Templeton wants AI to help portfolio managers examine different research views and the risks behind an investment idea. Codex is one of several tools our investment teams are using to develop workflows for investment research."
+    },
+    {
+      "paragraphId": "p11",
+      "zh": "研究,风险,合规,贸易为投资提供了不同的观点。富兰克林·坦普顿(Franklin Templeton)的雄心是把这些投入汇集到组合管理者身上。",
+      "en": "Research, risk, compliance, and trading offer different perspectives on an investment. Franklin Templeton’s ambition is to bring those inputs together for portfolio managers. “We're able to bring that all in and then use that to surface insights to the people who are making decisions, which are our portfolio managers,” Dudley says."
+    },
+    {
+      "paragraphId": "p18",
+      "zh": "一些让AI在其他场合有所帮助的东西在资产管理上行不通.许多工具学习一个用户的喜好 并显示更多的相同的,所以如果有人喜欢一个研究提供者,工具会显示更多的提供者的报告。对于一个投资团队,这种缩小可能给投资进程带来偏见。",
+      "en": "Some of what makes AI helpful in other settings doesn't work in asset management. Many tools learn a user's preferences and show them more of the same, so if someone favors one research provider, the tool surfaces more of that provider's reports."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "dfb1eee1fdff5c3a9870acedf66746f323e1fb8e672a5935c5570b8b32b6c69b"
 }

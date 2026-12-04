@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-ed36a6f663ddfbb00cf6",
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "sourceTitle": "People must remain in control of the future",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:35:52.627241+00:00",
+  "fetchedAt": "2026-12-04T03:35:54.568516+00:00",
+  "finalURL": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+  "language": "en",
+  "originalTitle": "People must remain in control of the future",
+  "author": "Sam Altman, Greg Brockman, and OpenAI",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Our core belief is that AI should maximize human empowerment and ensure that people remain in control of the future. This is both the reason to keep building AI and the reason to place limits on how capable superintelligence becomes relative to people.",
+      "id": "p1",
+      "zh": "我们的核心信念是,大赦国际应最大限度地增强人的权能,确保人们继续掌握未来。这既是不断建立AI的理由,也是对能力超智能如何与人相对加以限制的理由.",
+      "en": "Our core belief is that AI should maximize human empowerment and ensure that people remain in control of the future. This is both the reason to keep building AI and the reason to place limits on how capable superintelligence becomes relative to people."
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI is already accelerating scientific discovery, enabling new businesses, helping us find treatments for diseases, and strengthening our national security—including our ability to defend against cyber threats. We believe it is imperative to continue building smarter AI. But as we look ahead to superintelligence, we must make deliberate choices about the kind of world we want to build. We must preserve individual agency, freedom, and humanity’s control over its own future.",
+      "id": "p2",
+      "zh": "AI已经加速科学发现,扶持新的企业,帮助我们找到治疗疾病的方法,并且加强我们的国家安全——包括我们防范网络威胁的能力。我们认为,必须继续建设更聪明的AI。但当我们展望超级情报时我们必须对我们希望建立什么样的世界作出深思熟虑的选择。我们必须保护单个机构,自由, 自由, 自由,以及人类对自己未来的控制。",
+      "en": "AI is already accelerating scientific discovery, enabling new businesses, helping us find treatments for diseases, and strengthening our national security—including our ability to defend against cyber threats. We believe it is imperative to continue building smarter AI. But as we look ahead to superintelligence, we must make deliberate choices about the kind of world we want to build. We must preserve individual agency, freedom, and humanity’s control over its own future."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We look at AI development through three overlapping lenses: commercial, national, and human. From a commercial perspective, competition drives progress, gives people choice, and helps prevent a concentration of power. From a national perspective, countries have a growing stake in developing the most capable systems as vital to their security and competitiveness. And as we approach superintelligence, we have a shared interest in ensuring its responsible development. AI developers must continue to compete commercially and nationally while also working together to establish common standards for superintelligence. We believe in a competitive AI ecosystem in which many companies can succeed, rather than a race in which one company should emerge as the sole winner.",
+      "id": "p3",
+      "zh": "我们通过三个相重叠的视角来看待AI的发展:商业,国家,和人类。从商业角度看,竞争推动进步,给人们选择,并且有助于防止权力的集中。从国家的角度来说,发展对其安全和竞争力至关重要的、最有能力的系统,对各国的利害关系越来越大。当我们接近超级情报时我们共同关心的是确保其负责任的发展。AI开发商必须继续在商业上和国家上竞争,同时合作为超级智能制定共同标准.我们相信一个有竞争力的AI生态系统,许多公司在其中可以获得成功,而不是竞相让一家公司成为唯一的赢家。",
+      "en": "We look at AI development through three overlapping lenses: commercial, national, and human. From a commercial perspective, competition drives progress, gives people choice, and helps prevent a concentration of power. From a national perspective, countries have a growing stake in developing the most capable systems as vital to their security and competitiveness. And as we approach superintelligence, we have a shared interest in ensuring its responsible development. AI developers must continue to compete commercially and nationally while also working together to establish common standards for superintelligence. We believe in a competitive AI ecosystem in which many companies can succeed, rather than a race in which one company should emerge as the sole winner."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We propose two principles for shaping such standards:",
+      "id": "p4",
+      "zh": "我们提出制定这种标准的两项原则:",
+      "en": "We propose two principles for shaping such standards:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "First, there should be evolving limits on how smart superintelligence becomes relative to people. Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control. These limits can evolve as confidence in safety, security, and alignment techniques increases and as human capabilities grow.",
+      "id": "p5",
+      "zh": "首先,对于智能超智能如何与人相对应,应该有不断发展的局限性.即使我们成功地建立了完全一致的AI,远远超出我们理解范围的东西也可能超出我们的控制范围。这些限制可以随着对安全的信心而演变,保安人员,随着人的能力的提高,调和技术也随之增加。",
+      "en": "First, there should be evolving limits on how smart superintelligence becomes relative to people. Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control. These limits can evolve as confidence in safety, security, and alignment techniques increases and as human capabilities grow."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Second, progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place. Shared safety standards are essential to ensuring that progress can continue without putting those who exercise greater caution at a competitive disadvantage. These standards must be designed to accommodate different technical approaches, minimize opportunities for misuse by third parties, and promote consistent application, while recognizing that their interpretation will inevitably require some degree of judgment.",
+      "id": "p6",
+      "zh": "第二,我们...超越连续能力阈值的进展需要证明有足够的保障措施。共同的安全标准对于确保继续取得进展而不使那些更加谨慎的人处于竞争劣势至关重要。这些标准的设计必须适应不同的技术方法,尽量减少第三方滥用的机会,并促进一致适用,同时也认识到,对其解释将不可避免地需要某种程度的判断。",
+      "en": "Second, progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place. Shared safety standards are essential to ensuring that progress can continue without putting those who exercise greater caution at a competitive disadvantage. These standards must be designed to accommodate different technical approaches, minimize opportunities for misuse by third parties, and promote consistent application, while recognizing that their interpretation will inevitably require some degree of judgment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We currently believe that perplexity—our closest approximation of model IQ—used alongside other evaluations offers the most promising basis for establishing shared standards based on capability thresholds. Because models have become increasingly difficult to monitor as they have grown more capable, we believe the criteria for proceeding beyond the first threshold should focus on monitorability. Ultimately, determining how far superintelligence should exceed human intelligence is one of the most consequential questions of our time, and one that society must answer.",
+      "id": "p7",
+      "zh": "目前我们认为,我们与其他评价一起使用的模型I的近似性为建立基于共同标准的最有希望的基础。关于能力阈值。由于模型随着能力增强而越来越难以监测,我们认为,超过第一个阈值的标准应侧重于可监测性。最终决定超级智能应超过人类智能多远 是当代最深层次的问题之一以及一个社会必须回答的问题。",
+      "en": "We currently believe that perplexity—our closest approximation of model IQ—used alongside other evaluations offers the most promising basis for establishing shared standards based on capability thresholds. Because models have become increasingly difficult to monitor as they have grown more capable, we believe the criteria for proceeding beyond the first threshold should focus on monitorability. Ultimately, determining how far superintelligence should exceed human intelligence is one of the most consequential questions of our time, and one that society must answer."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Increasingly, we find ourselves making consequential safety decisions without knowing whether other labs are operating according to comparable standards. For example, in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI. That’s why shared standards are so important. We decided to publish our perplexity progress over time, despite its competitive sensitivity, as a concrete step to help establish a shared measure of AI progress.",
+      "id": "p8",
+      "zh": "越来越,我们发现自己在做出相应的安全决定时,不知道其他实验室是否按照可比标准运作。譬如说.在9月,我们暂停了对我们最有能力的模式的培训和评估,以开展安全和安保工作,对OpenAI来说,这是一场真正的竞争成本。共同标准之所以如此重要,我们决定公布我们一段时期以来的迷惑性进展,尽管它具有竞争敏感性,作为帮助确定共同衡量大赦国际进展的具体步骤。",
+      "en": "Increasingly, we find ourselves making consequential safety decisions without knowing whether other labs are operating according to comparable standards. For example, in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI. That’s why shared standards are so important. We decided to publish our perplexity progress over time, despite its competitive sensitivity, as a concrete step to help establish a shared measure of AI progress."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future. This is a commitment every frontier lab should be willing to make.",
+      "id": "p9",
+      "zh": "我们宁愿建立超级情报机构,也不愿以放弃人类对自己未来的控制的方式建立这种情报机构。这是每一个前沿实验室都愿意做出的一项承诺。",
+      "en": "We would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future. This is a commitment every frontier lab should be willing to make."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "我们的核心信念是,大赦国际应最大限度地增强人的权能,确保人们继续掌握未来。这既是不断建立AI的理由,也是对能力超智能如何与人相对加以限制的理由.",
+      "en": "Our core belief is that AI should maximize human empowerment and ensure that people remain in control of the future. This is both the reason to keep building AI and the reason to place limits on how capable superintelligence becomes relative to people."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "AI已经加速科学发现,扶持新的企业,帮助我们找到治疗疾病的方法,并且加强我们的国家安全——包括我们防范网络威胁的能力。我们认为,必须继续建设更聪明的AI。",
+      "en": "AI is already accelerating scientific discovery, enabling new businesses, helping us find treatments for diseases, and strengthening our national security—including our ability to defend against cyber threats. We believe it is imperative to continue building smarter AI."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "我们通过三个相重叠的视角来看待AI的发展:商业,国家,和人类。从商业角度看,竞争推动进步,给人们选择,并且有助于防止权力的集中。",
+      "en": "We look at AI development through three overlapping lenses: commercial, national, and human. From a commercial perspective, competition drives progress, gives people choice, and helps prevent a concentration of power."
+    },
+    {
+      "paragraphId": "p8",
+      "zh": "越来越,我们发现自己在做出相应的安全决定时,不知道其他实验室是否按照可比标准运作。譬如说.在9月,我们暂停了对我们最有能力的模式的培训和评估,以开展安全和安保工作,对OpenAI来说,这是一场真正的竞争成本。",
+      "en": "Increasingly, we find ourselves making consequential safety decisions without knowing whether other labs are operating according to comparable standards. For example, in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "29a526f42aa344020a45da57ccfa3a77f958eea8ee91909b4310364d899981d3"
+}

@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-2ea956b89775aa4a05c9",
+  "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+  "sourceTitle": "Introducing MedGemma 2: our most advanced open model for healthcare",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:34:28.929164+00:00",
+  "fetchedAt": "2026-12-04T03:34:32.420748+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+  "language": "en",
+  "originalTitle": "Introducing MedGemma 2: our most advanced open model for healthcare",
+  "author": "Gaurav Mohta",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Today, we’re releasing MedGemma 2, our most advanced open model for health AI developers. Built on Gemma 4 and trained on an expanded body of clinical knowledge, MedGemma 2 goes beyond simple question-answering to enable tools that assist healthcare clinicians in real-world clinical workflows. Designed for clinician oversight, applications built on MedGemma 2 can help clinicians flag missing information, pull from authorized medical records, evaluate clinical scores, and answer medical questions with grounding in clinical guidelines.",
+      "id": "p1",
+      "zh": "今天,我们...我们正释放MedGemma 2,我们最先进的开放模式 健康AI开发者。建造在Gemma 4上 并接受了扩大的临床知识训练MedGemma 2超越了简单的问答,使一些工具能够在现实世界的临床工作流程中帮助医护临床医生.设计为临床医生监督,在MedGemma 2上构建的应用程序可以帮助临床医生标出缺失的信息,取出授权的医疗记录,评估临床分数,并用临床指南来回答医疗问题。",
+      "en": "Today, we’re releasing MedGemma 2, our most advanced open model for health AI developers. Built on Gemma 4 and trained on an expanded body of clinical knowledge, MedGemma 2 goes beyond simple question-answering to enable tools that assist healthcare clinicians in real-world clinical workflows. Designed for clinician oversight, applications built on MedGemma 2 can help clinicians flag missing information, pull from authorized medical records, evaluate clinical scores, and answer medical questions with grounding in clinical guidelines."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Building tools for healthcare is uniquely challenging. Every health system operates with its own clinical guidelines, local languages, hardware limits, and strict patient privacy rules. That’s why we introduced MedGemma in 2025 — to give developers around the world an open model that could adapt to the patients and settings they serve. In the 18 months since, developers have downloaded MedGemma more than 10 million times, created over 1,000 specialized derivative models, and built a wide variety of applications. The foundational research behind MedGemma was recently published in Nature Medicine.",
+      "id": "p2",
+      "zh": "建立保健工具具有独特的挑战性。每个卫生系统都有自己的临床指南,当地语言,硬件限制,和严格的病人隐私规则。所以我们在2025年引入了MedGemma, 给世界各地的开发者一个开放的模型,之后的18个月里,开发者下载了MedGemma超过1000万次,创建了超过1000个专业衍生模型,并建立了多种应用.MedGemma背后的基础研究最近被发表在\"自然医学\"上.",
+      "en": "Building tools for healthcare is uniquely challenging. Every health system operates with its own clinical guidelines, local languages, hardware limits, and strict patient privacy rules. That’s why we introduced MedGemma in 2025 — to give developers around the world an open model that could adapt to the patients and settings they serve. In the 18 months since, developers have downloaded MedGemma more than 10 million times, created over 1,000 specialized derivative models, and built a wide variety of applications. The foundational research behind MedGemma was recently published in Nature Medicine."
+    },
+    {
+      "kind": "heading",
+      "text": "Putting the universe of medical tools to work",
+      "id": "p3",
+      "zh": "使医疗工具的宇宙发挥作用",
+      "en": "Putting the universe of medical tools to work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Modern healthcare requires clinicians to synthesize data across many fragmented systems to get a complete picture of a patient’s clinical care. MedGemma 2 includes native capabilities that allow systems built with the model to recognize when more information is needed, call the right tools, and help clinicians reason over the results.",
+      "id": "p4",
+      "zh": "现代医疗需要临床医生将数据综合到许多分散的系统,以便全面了解病人的临床护理情况。MedGemma 2 包含本土能力,允许与模型相建的系统在需要更多信息时识别,调用正确的工具,帮助临床医生解释结果",
+      "en": "Modern healthcare requires clinicians to synthesize data across many fragmented systems to get a complete picture of a patient’s clinical care. MedGemma 2 includes native capabilities that allow systems built with the model to recognize when more information is needed, call the right tools, and help clinicians reason over the results."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Using MedGemma 2 alongside clinical oversight and validation, developers can build applications that:",
+      "id": "p5",
+      "zh": "使用MedGemma 2 并同时进行临床监督和验证,开发者可以构建以下应用程序:",
+      "en": "Using MedGemma 2 alongside clinical oversight and validation, developers can build applications that:"
+    },
+    {
+      "kind": "list",
+      "text": "Access patient records: query and reason about electronic health records using FHIR (the universal digital language for medical records) to surface the right patient history to clinicians at the right time.",
+      "id": "p6",
+      "zh": "获取患者记录 :使用FHIR(医疗记录的通用数字语言)向右侧的临床医生展示正确的病人病史,询问和说明电子健康记录的理由时间。",
+      "en": "Access patient records: query and reason about electronic health records using FHIR (the universal digital language for medical records) to surface the right patient history to clinicians at the right time."
+    },
+    {
+      "kind": "list",
+      "text": "Calculate formulas from medical guidelines: generate code that developers can run in their own secure environment to evaluate clinical scores based on established guidelines.",
+      "id": "p7",
+      "zh": "从医疗指南中计算公式:生成代码,开发者可在自己的安全环境中运行,以根据既定准则评价临床分数.",
+      "en": "Calculate formulas from medical guidelines: generate code that developers can run in their own secure environment to evaluate clinical scores based on established guidelines."
+    },
+    {
+      "kind": "list",
+      "text": "Cite institutional guidelines: search medical literature (such as PubMed) or a hospital’s own care protocols and cite source passages, so clinicians can verify responses.",
+      "id": "p8",
+      "zh": "特定机构准则:搜索医学文献(如PubMed)或医院本身的护理协议,并引用来源段落,所以临床医生可以核实反应",
+      "en": "Cite institutional guidelines: search medical literature (such as PubMed) or a hospital’s own care protocols and cite source passages, so clinicians can verify responses."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These capabilities provide a flexible foundation while developers retain full control to adapt and validate their tools for their unique clinical settings.",
+      "id": "p9",
+      "zh": "这些能力提供了一个灵活的基础,而开发者则保留了完全的控制,以适应和验证他们独特的临床环境的工具.",
+      "en": "These capabilities provide a flexible foundation while developers retain full control to adapt and validate their tools for their unique clinical settings."
+    },
+    {
+      "kind": "heading",
+      "text": "Sizing the model to fit every setting",
+      "id": "p10",
+      "zh": "缩小模型的大小以适应每个环境",
+      "en": "Sizing the model to fit every setting"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Because MedGemma 2 is open, developers can adapt it into applications that run where their patient data lives, in workflows that are optimized for their communities.",
+      "id": "p11",
+      "zh": "因为MedGemma 2是开放的,开发者可以将其修改为运行于患者数据所在的应用程序,在为其社区优化的工作流程中。",
+      "en": "Because MedGemma 2 is open, developers can adapt it into applications that run where their patient data lives, in workflows that are optimized for their communities."
+    },
+    {
+      "kind": "list",
+      "text": "MedGemma 2 26B (MoE): Activates only 4B parameters during inference, making it fast and cost-effective for server and local hosting while providing advanced reasoning, summarization, imaging, and tool-use capabilities.",
+      "id": "p12",
+      "zh": "MedGemma 2 26B (英语:在推理中只激活4B参数,使它在提供先进的推理的同时,对服务器和本地托管具有快速和成本效益,归纳,图像,和工具使用能力。",
+      "en": "MedGemma 2 26B (MoE): Activates only 4B parameters during inference, making it fast and cost-effective for server and local hosting while providing advanced reasoning, summarization, imaging, and tool-use capabilities."
+    },
+    {
+      "kind": "list",
+      "text": "MedGemma 2 E4B: Optimized for on-device deployment on phones, tablets, and laptops. Its low memory footprint allows for mobile applications that can run entirely offline at the point of care.",
+      "id": "p13",
+      "zh": "MedGemma 2 E4B : (中文(简体) ).优化在电话上安装设备,药片,还有笔记本电脑它的低内存足迹允许移动应用程序在注意点可以完全下线运行.",
+      "en": "MedGemma 2 E4B: Optimized for on-device deployment on phones, tablets, and laptops. Its low memory footprint allows for mobile applications that can run entirely offline at the point of care."
+    },
+    {
+      "kind": "heading",
+      "text": "Closing care gaps around the world",
+      "id": "p14",
+      "zh": "缩小世界各地的护理差距",
+      "en": "Closing care gaps around the world"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Health organizations are already using MedGemma to build tools to close local care gaps, from rural clinics in Uganda and maternal health networks in Kenya to major public hospitals in India. In Tanzania, Jacaranda Health fine-tuned MedGemma to bring its maternal health platform, PROMPTS, to speakers of local languages. Using two-way SMS, the platform lets mothers report concerning symptoms and quickly receive nurse-approved guidance and care.",
+      "id": "p15",
+      "zh": "卫生组织已经在利用MedGemma建立工具,以缩小当地护理差距,从乌干达的农村诊所和肯尼亚的产妇保健网络,到印度的主要公立医院。在坦桑尼亚,Jacaranda Health对MedGemma进行了微调,以引入其孕产妇保健平台,提议,请讲当地语言的人发言。使用双向简讯该平台允许母亲报告症状,并迅速得到护士批准的指导和护理。",
+      "en": "Health organizations are already using MedGemma to build tools to close local care gaps, from rural clinics in Uganda and maternal health networks in Kenya to major public hospitals in India. In Tanzania, Jacaranda Health fine-tuned MedGemma to bring its maternal health platform, PROMPTS, to speakers of local languages. Using two-way SMS, the platform lets mothers report concerning symptoms and quickly receive nurse-approved guidance and care."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In India, the All India Institute of Medical Sciences (AIIMS) in New Delhi is helping clinicians manage high-volume care for local populations. AIIMS is adapting MedGemma and our other open models to build and evaluate applications for outpatient triage and dermatology screening.",
+      "id": "p16",
+      "zh": "在印度,新德里全印度医学科学研究所(AIIMS)正在帮助临床医生管理对当地居民的大量护理。AIIMS正在改造MedGemma和我们的其他开放模型,以建立和评估门诊分尸和皮肤检查的应用。",
+      "en": "In India, the All India Institute of Medical Sciences (AIIMS) in New Delhi is helping clinicians manage high-volume care for local populations. AIIMS is adapting MedGemma and our other open models to build and evaluate applications for outpatient triage and dermatology screening."
+    },
+    {
+      "kind": "heading",
+      "text": "Getting started with MedGemma 2",
+      "id": "p17",
+      "zh": "开始使用 MedGemma 2",
+      "en": "Getting started with MedGemma 2"
+    },
+    {
+      "kind": "paragraph",
+      "text": "MedGemma 2 is available today on Hugging Face, LiteRT-LM, llama.cpp, Ollama, Unsloth, MLX, and many third-party ecosystems; see our Getting Started page to learn more. Google Cloud customers can deploy MedGemma 2 through the Gemini platform and developers can experiment with MedGemma 2 E4B on-device with LiteRT-LM checkpoints on Hugging Face.",
+      "id": "p18",
+      "zh": "MedGemma 2今天在Hugging Face上提供,LITERT-LM(英语:LiteRT-LM),(原始内容存档于2018-10-26). Lama.cpp,.欧拉玛解闷,MLX, (英语).和许多第三方生态系统;见我们的\"开始\"网页 学习更多。Google Cloud客户可以通过Gemini平台部署MedGemma 2,开发者可以在Hugging Face上用LiteRT-LM检查站进行MedGemma 2 E4B的检测实验.",
+      "en": "MedGemma 2 is available today on Hugging Face, LiteRT-LM, llama.cpp, Ollama, Unsloth, MLX, and many third-party ecosystems; see our Getting Started page to learn more. Google Cloud customers can deploy MedGemma 2 through the Gemini platform and developers can experiment with MedGemma 2 E4B on-device with LiteRT-LM checkpoints on Hugging Face."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For more technical details on this release, see our companion post on the Google Research Blog.",
+      "id": "p19",
+      "zh": "关于这个版本的更多技术细节,请参看Google研究博客上的相伴文章。",
+      "en": "For more technical details on this release, see our companion post on the Google Research Blog."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "今天,我们...我们正释放MedGemma 2,我们最先进的开放模式 健康AI开发者。建造在Gemma 4上 并接受了扩大的临床知识训练MedGemma 2超越了简单的问答,使一些工具能够在现实世界的临床工作流程中帮助医护临床医生.设计为临床医生监督,在MedGemma 2上构建的应用程序可以帮助临床医生标出缺失的信息,取出授权的医疗记录,评估临床分数,并用临床指南来回答医疗问题。",
+      "en": "Today, we’re releasing MedGemma 2, our most advanced open model for health AI developers. Built on Gemma 4 and trained on an expanded body of clinical knowledge, MedGemma 2 goes beyond simple question-answering to enable tools that assist healthcare clinicians in real-world clinical workflows."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "建立保健工具具有独特的挑战性。每个卫生系统都有自己的临床指南,当地语言,硬件限制,和严格的病人隐私规则。",
+      "en": "Building tools for healthcare is uniquely challenging. Every health system operates with its own clinical guidelines, local languages, hardware limits, and strict patient privacy rules."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "现代医疗需要临床医生将数据综合到许多分散的系统,以便全面了解病人的临床护理情况。MedGemma 2 包含本土能力,允许与模型相建的系统在需要更多信息时识别,调用正确的工具,帮助临床医生解释结果",
+      "en": "Modern healthcare requires clinicians to synthesize data across many fragmented systems to get a complete picture of a patient’s clinical care. MedGemma 2 includes native capabilities that allow systems built with the model to recognize when more information is needed, call the right tools, and help clinicians reason over the results."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "使用MedGemma 2 并同时进行临床监督和验证,开发者可以构建以下应用程序:",
+      "en": "Using MedGemma 2 alongside clinical oversight and validation, developers can build applications that:"
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "def49698866f47acf4844d5e5cff6bf843dd176df1513c1651410eeb568bc0a7"
+}

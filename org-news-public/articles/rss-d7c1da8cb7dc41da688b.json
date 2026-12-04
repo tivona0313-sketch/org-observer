@@ -3,8 +3,102 @@
   "id": "rss-d7c1da8cb7dc41da688b",
   "url": "https://openai.com/index/children-first-declaration",
   "sourceTitle": "Supporting research on AI and children’s safety",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.173686+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.212296+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:39:35.831314+00:00",
+  "fetchedAt": "2026-12-04T03:39:37.709146+00:00",
+  "finalURL": "https://openai.com/index/children-first-declaration/",
+  "language": "en",
+  "originalTitle": "Supporting research on AI and children’s safety",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "OpenAI pledges $2 million as part of a global effort to better understand AI’s impact on children and support their safety and wellbeing.",
+      "id": "p1",
+      "zh": "OpenAI承诺提供200万美元,作为全球努力的一部分,以更好地了解AI对儿童的影响,支持他们的安全和福祉。",
+      "en": "OpenAI pledges $2 million as part of a global effort to better understand AI’s impact on children and support their safety and wellbeing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Earlier this week at the Paris Peace Forum, OpenAI signed the Charter of Engagement for Safer AI for Children ⁠ and committed $2 million to support the scientific research network under the Coalition for Children’s Rights and Protection in the Age of AI.",
+      "id": "p2",
+      "zh": "本周早些时候,在巴黎和平论坛上,OpenAI 签署了《加强儿童安全倡议参与宪章》,承诺200万美元支持儿童权利联盟下的科学研究网络。A. 大赦国际时代的保护问题",
+      "en": "Earlier this week at the Paris Peace Forum, OpenAI signed the Charter of Engagement for Safer AI for Children ⁠ and committed $2 million to support the scientific research network under the Coalition for Children’s Rights and Protection in the Age of AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This builds on our call for global standards on youth AI safety, and sustained collaboration among governments, researchers, civil society and industry to translate shared evidence into practical safeguards.",
+      "id": "p3",
+      "zh": "这基于我们要求全球青年AI安全标准的呼吁,以及各国政府之间的持续合作,研究人员,民间社会和工业界将共同证据转化为实际保障措施。",
+      "en": "This builds on our call for global standards on youth AI safety, and sustained collaboration among governments, researchers, civil society and industry to translate shared evidence into practical safeguards."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our contribution supports shared measurement work: developing tools researchers can use to better understand and measure AI’s risks and opportunities for children, helping inform safer products and better policy.",
+      "id": "p4",
+      "zh": "我们的贡献支持共同的衡量工作:开发工具的研究人员可以用来更好地了解和衡量大赦国际对儿童的风险和机会,帮助为更安全的产品和更好的政策提供信息。",
+      "en": "Our contribution supports shared measurement work: developing tools researchers can use to better understand and measure AI’s risks and opportunities for children, helping inform safer products and better policy."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The charter sets out shared principles for safe, age-appropriate AI, alongside a research programme and safeguards for its independence. Research teams retain control over their conclusions, and findings will be published, including negative or inconclusive results.",
+      "id": "p5",
+      "zh": "宪章规定了安全、安全和公正的共同原则。与年龄相适应的大赦国际,与研究方案和保障其独立性相结合。研究团队仍然控制着他们的结论,并将公布调查结果,包括负面或无结论的结果。",
+      "en": "The charter sets out shared principles for safe, age-appropriate AI, alongside a research programme and safeguards for its independence. Research teams retain control over their conclusions, and findings will be published, including negative or inconclusive results."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This work will help build the evidence needed to support the benefits of AI for young people while addressing risks to their safety and development. It builds on our support for comprehensive youth AI safety legislation that establishes strong, enforceable protections while preserving access to tools for learning, creativity and opportunity. Such frameworks should include age-appropriate safeguards by default, tools for parents, regular risk assessments and mitigation, and meaningful accountability. We look forward to engaging with European policymakers as the EU Kids Act develops, and with partners around the world to advance stronger protections and opportunities for young people.",
+      "id": "p6",
+      "zh": "这项工作将有助于建立必要的证据,支持大赦国际为青年人带来的益处,同时解决他们的安全和发展面临的风险。它建立在我们对全面的青年AI安全立法的支持上,这些立法确立了强有力的,提供可执行的保护,同时保留获得学习工具的机会;创造力和机会。这种框架应包括默认情况下适龄的保障措施,为父母提供的工具,定期风险评估和缓解,和有意义的问责制。随着《欧盟儿童法》的发展,我们期待着与欧洲决策者接触,并与世界各地的伙伴一道,推动为青年人提供更强有力的保护和机会。",
+      "en": "This work will help build the evidence needed to support the benefits of AI for young people while addressing risks to their safety and development. It builds on our support for comprehensive youth AI safety legislation that establishes strong, enforceable protections while preserving access to tools for learning, creativity and opportunity. Such frameworks should include age-appropriate safeguards by default, tools for parents, regular risk assessments and mitigation, and meaningful accountability. We look forward to engaging with European policymakers as the EU Kids Act develops, and with partners around the world to advance stronger protections and opportunities for young people."
+    },
+    {
+      "kind": "list",
+      "text": "2026",
+      "id": "p7",
+      "zh": "2026 (英语).",
+      "en": "2026"
+    },
+    {
+      "kind": "heading",
+      "text": "Author",
+      "id": "p8",
+      "zh": "作者",
+      "en": "Author"
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI",
+      "id": "p9",
+      "zh": "开放AI",
+      "en": "OpenAI"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "OpenAI承诺提供200万美元,作为全球努力的一部分,以更好地了解AI对儿童的影响,支持他们的安全和福祉。",
+      "en": "OpenAI pledges $2 million as part of a global effort to better understand AI’s impact on children and support their safety and wellbeing."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "本周早些时候,在巴黎和平论坛上,OpenAI 签署了《加强儿童安全倡议参与宪章》,承诺200万美元支持儿童权利联盟下的科学研究网络。A. 大赦国际时代的保护问题",
+      "en": "Earlier this week at the Paris Peace Forum, OpenAI signed the Charter of Engagement for Safer AI for Children ⁠ and committed $2 million to support the scientific research network under the Coalition for Children’s Rights and Protection in the Age of AI."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "我们的贡献支持共同的衡量工作:开发工具的研究人员可以用来更好地了解和衡量大赦国际对儿童的风险和机会,帮助为更安全的产品和更好的政策提供信息。",
+      "en": "Our contribution supports shared measurement work: developing tools researchers can use to better understand and measure AI’s risks and opportunities for children, helping inform safer products and better policy."
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "这项工作将有助于建立必要的证据,支持大赦国际为青年人带来的益处,同时解决他们的安全和发展面临的风险。它建立在我们对全面的青年AI安全立法的支持上,这些立法确立了强有力的,提供可执行的保护,同时保留获得学习工具的机会;创造力和机会。",
+      "en": "This work will help build the evidence needed to support the benefits of AI for young people while addressing risks to their safety and development. It builds on our support for comprehensive youth AI safety legislation that establishes strong, enforceable protections while preserving access to tools for learning, creativity and opportunity."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "ce57568d8e94cf456fd31e9614a3ee28ed59f6e9013c13c887205e0835218ac0"
 }

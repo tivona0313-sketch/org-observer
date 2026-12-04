@@ -3,8 +3,193 @@
   "id": "rss-3b3be741a87f5e2153e6",
   "url": "https://openai.com/index/introducing-openai-for-chile",
   "sourceTitle": "Introducing OpenAI for Chile",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-19T22:58:08.096991+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-20T22:58:08.140026+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:37:58.939810+00:00",
+  "fetchedAt": "2026-12-04T03:38:01.534530+00:00",
+  "finalURL": "https://openai.com/index/introducing-openai-for-chile/",
+  "language": "en",
+  "originalTitle": "Introducing OpenAI for Chile",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Today we’re launching OpenAI for Chile, a partnership with the Government of Chile, led by the Ministry of Science, Technology, Knowledge and Innovation, to support responsible AI adoption in public administration, build civil servants’ skills and help local startups develop useful AI applications.",
+      "id": "p1",
+      "zh": "今天我们为智利推出OpenAI,与智利政府建立伙伴关系,由科学部领导,技术,知识与创新,支持在公共行政中负责任地采用大赦国际;提高公务员的技能,帮助当地创业者开发有用的人工智能应用程序。",
+      "en": "Today we’re launching OpenAI for Chile, a partnership with the Government of Chile, led by the Ministry of Science, Technology, Knowledge and Innovation, to support responsible AI adoption in public administration, build civil servants’ skills and help local startups develop useful AI applications."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The partnership builds on Chile’s National AI Policy and action plan ⁠, which support talent development, research and responsible adoption.",
+      "id": "p2",
+      "zh": "这一伙伴关系以智利的AI国家政策和行动计划为基础,支持人才发展,研究和负责任的收养。",
+      "en": "The partnership builds on Chile’s National AI Policy and action plan ⁠, which support talent development, research and responsible adoption."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Memorandum of Understanding was signed on the sidelines of Semafor’s Silicon Valley & The World conference in California, with Minister Ximena Lincolao leading the agreement on behalf of Chile.",
+      "id": "p3",
+      "zh": "《谅解备忘录》是在Semafor的硅谷和加利福尼亚的世界会议期间签署的,由西梅娜·林科劳部长代表智利领导这项协议。",
+      "en": "The Memorandum of Understanding was signed on the sidelines of Semafor’s Silicon Valley & The World conference in California, with Minister Ximena Lincolao leading the agreement on behalf of Chile."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The partnership is supported by the U.S. Department of Commerce’s American SI Exports Program⁠, of which OpenAI is an anchor partner, helping Chile advance its own AI ambitions through public sector innovation, skills development, and entrepreneurship.",
+      "id": "p4",
+      "zh": "该伙伴关系得到了美国的支持.商务部的美国SI出口方案其中OpenAI为主播,通过公共部门创新,帮助智利推进其自身的AI抱负,技能发展,和创业。",
+      "en": "The partnership is supported by the U.S. Department of Commerce’s American SI Exports Program⁠, of which OpenAI is an anchor partner, helping Chile advance its own AI ambitions through public sector innovation, skills development, and entrepreneurship."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Artificial Intelligence is going to be one of the most important ways we make people’s lives better—from accelerating scientific discovery to helping people build things we haven’t imagined yet. I’m excited to work with Chile to help public servants use these tools, improve public services, and support entrepreneurs building new companies. I am excited to see Chilean startups solve some of the most important problems in the world and build things that benefit people everywhere.”",
+      "id": "p5",
+      "zh": "\" 人工智能将是我们改善人们生活的最重要方式之一 -- -- 从加速科学发现到帮助人们建造我们的东西现在还无法想象。我很高兴能与智利合作,改善公共服务,支持企业家建立新公司。我兴奋地看到智利的创业者解决了世界上一些最重要的问题,并建造了有益于各地人民的东西。",
+      "en": "“Artificial Intelligence is going to be one of the most important ways we make people’s lives better—from accelerating scientific discovery to helping people build things we haven’t imagined yet. I’m excited to work with Chile to help public servants use these tools, improve public services, and support entrepreneurs building new companies. I am excited to see Chilean startups solve some of the most important problems in the world and build things that benefit people everywhere.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Sam Altman, CEO, OpenAI",
+      "id": "p6",
+      "zh": "- 萨姆·阿尔特曼,首席执行官,开放AI",
+      "en": "—Sam Altman, CEO, OpenAI"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We are incredibly excited about this collaboration and the extraordinary opportunities it will open for scientific discovery, entrepreneurship, and innovation across Chile. This is about empowering Chileans to push the boundaries of what is possible, create new technologies, and develop solutions that improve people's lives.”",
+      "id": "p7",
+      "zh": "“我们对这种合作以及它将为科学发现提供的特殊机会感到极为兴奋,创业,和整个智利的创新。这是关于授权智利人 推动可能的界限,创造新技术,制定改善人民生活的解决办法。”",
+      "en": "“We are incredibly excited about this collaboration and the extraordinary opportunities it will open for scientific discovery, entrepreneurship, and innovation across Chile. This is about empowering Chileans to push the boundaries of what is possible, create new technologies, and develop solutions that improve people's lives.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Ximena Lincolao, Minister of Science, Technology, Knowledge and Innovation of Chile",
+      "id": "p8",
+      "zh": "伊梅娜·林可劳科学部长,技术,智利的知识与创新",
+      "en": "—Ximena Lincolao, Minister of Science, Technology, Knowledge and Innovation of Chile"
+    },
+    {
+      "kind": "heading",
+      "text": "Putting AI to work in Chile",
+      "id": "p9",
+      "zh": "让大赦国际在智利工作",
+      "en": "Putting AI to work in Chile"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The partnership will explore technology adoption in the ministry’s administrative processes, including potential support from OpenAI on adopting new models, alongside advice and training for ministry personnel.",
+      "id": "p10",
+      "zh": "该伙伴关系将探讨在该部的行政程序中采用技术的问题,包括OpenAI对采用新模式的潜在支持,与对部委人员的咨询和培训相配合。",
+      "en": "The partnership will explore technology adoption in the ministry’s administrative processes, including potential support from OpenAI on adopting new models, alongside advice and training for ministry personnel."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For civil servants, the partnership will explore practical AI literacy, upskilling and reskilling tailored to their roles. Activities could include workshops and a train-the-trainer approach, covering effective use of AI tools, checking outputs, protecting sensitive information and maintaining human oversight.",
+      "id": "p11",
+      "zh": "对于公务员来说,伙伴关系将探索实用的人工智能扫盲,提高技能,并根据他们的角色重新进行技能更新。活动可包括讲习班和培训员培训办法,包括有效使用人工智能工具,检查产出,保护敏感信息并维持人类监督。",
+      "en": "For civil servants, the partnership will explore practical AI literacy, upskilling and reskilling tailored to their roles. Activities could include workshops and a train-the-trainer approach, covering effective use of AI tools, checking outputs, protecting sensitive information and maintaining human oversight."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To support Chile’s AI startup and innovation ecosystem, the partners will explore access to relevant OpenAI programs and technology, practical learning, technical guidance and mentorship. Cooperation could also connect entrepreneurs with public institutions, universities and other local partners to develop applications that support Chile’s economic development and public-service priorities.",
+      "id": "p12",
+      "zh": "为了支持智利人工智能的启动和创新生态系统,合作伙伴将探索获得相关OpenAI方案和技术的机会,实用的学习,技术指导和辅导。合作还可以将企业家与公共机构联系起来,大学和其他当地合作伙伴开发支持智利经济发展和公共服务优先事项的应用程序。",
+      "en": "To support Chile’s AI startup and innovation ecosystem, the partners will explore access to relevant OpenAI programs and technology, practical learning, technical guidance and mentorship. Cooperation could also connect entrepreneurs with public institutions, universities and other local partners to develop applications that support Chile’s economic development and public-service priorities."
+    },
+    {
+      "kind": "paragraph",
+      "text": "A joint task force of ministry and OpenAI representatives is expected to agree priorities and an initial workplan, with leads, milestones and measures of success for each activity.",
+      "id": "p13",
+      "zh": "由部委和OpenAI代表组成的联合工作队将商定优先事项和初步工作计划,带着线索,每项活动的里程碑和成功度量。",
+      "en": "A joint task force of ministry and OpenAI representatives is expected to agree priorities and an initial workplan, with leads, milestones and measures of success for each activity."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Specific activities, eligibility, resources and access to technology will be agreed separately. The MoU sets no investment or purchasing commitment. Activities will be subject to appropriate safeguards for privacy, information security and responsible use.",
+      "id": "p14",
+      "zh": "具体活动,资格,资源和技术的获取将另行商定。谅解备忘录没有规定投资或购买承诺。活动将受到隐私方面的适当保障,信息安全和负责任的使用。",
+      "en": "Specific activities, eligibility, resources and access to technology will be agreed separately. The MoU sets no investment or purchasing commitment. Activities will be subject to appropriate safeguards for privacy, information security and responsible use."
+    },
+    {
+      "kind": "heading",
+      "text": "About OpenAI for Countries",
+      "id": "p15",
+      "zh": "关于国家开放AI",
+      "en": "About OpenAI for Countries"
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI for Chile is part of OpenAI for Countries, our global initiative to help countries use AI to advance their national priorities, strengthen their economies and expand opportunity. We work with governments and local partners to turn AI’s potential into practical benefits for their people.",
+      "id": "p16",
+      "zh": "智利的OpenAI是各国OpenAI的一部分,我们的全球性倡议,帮助各国利用大赦国际推进其国家优先事项,加强其经济并增加机会。我们与政府和当地伙伴合作,将大赦国际的潜力转化为对其人民的实际好处。",
+      "en": "OpenAI for Chile is part of OpenAI for Countries, our global initiative to help countries use AI to advance their national priorities, strengthen their economies and expand opportunity. We work with governments and local partners to turn AI’s potential into practical benefits for their people."
+    },
+    {
+      "kind": "list",
+      "text": "2026",
+      "id": "p17",
+      "zh": "2026 (英语).",
+      "en": "2026"
+    },
+    {
+      "kind": "heading",
+      "text": "Author",
+      "id": "p18",
+      "zh": "作者",
+      "en": "Author"
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI",
+      "id": "p19",
+      "zh": "开放AI",
+      "en": "OpenAI"
+    },
+    {
+      "kind": "heading",
+      "text": "Keep reading",
+      "id": "p20",
+      "zh": "继续读",
+      "en": "Keep reading"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Grab and OpenAI bring practical AI skills to Southeast Asia",
+      "id": "p21",
+      "zh": "Grab和OpenAI为东南亚带来实用的AI技能",
+      "en": "Grab and OpenAI bring practical AI skills to Southeast Asia"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Global Affairs",
+      "id": "p22",
+      "zh": "全球事务",
+      "en": "Global Affairs"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "今天我们为智利推出OpenAI,与智利政府建立伙伴关系,由科学部领导,技术,知识与创新,支持在公共行政中负责任地采用大赦国际;提高公务员的技能,帮助当地创业者开发有用的人工智能应用程序。",
+      "en": "Today we’re launching OpenAI for Chile, a partnership with the Government of Chile, led by the Ministry of Science, Technology, Knowledge and Innovation, to support responsible AI adoption in public administration, build civil servants’ skills and help local startups develop useful AI applications."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "该伙伴关系得到了美国的支持.商务部的美国SI出口方案其中OpenAI为主播,通过公共部门创新,帮助智利推进其自身的AI抱负,技能发展,和创业。",
+      "en": "The partnership is supported by the U.S. Department of Commerce’s American SI Exports Program⁠, of which OpenAI is an anchor partner, helping Chile advance its own AI ambitions through public sector innovation, skills development, and entrepreneurship."
+    },
+    {
+      "paragraphId": "p10",
+      "zh": "该伙伴关系将探讨在该部的行政程序中采用技术的问题,包括OpenAI对采用新模式的潜在支持,与对部委人员的咨询和培训相配合。",
+      "en": "The partnership will explore technology adoption in the ministry’s administrative processes, including potential support from OpenAI on adopting new models, alongside advice and training for ministry personnel."
+    },
+    {
+      "paragraphId": "p12",
+      "zh": "为了支持智利人工智能的启动和创新生态系统,合作伙伴将探索获得相关OpenAI方案和技术的机会,实用的学习,技术指导和辅导。合作还可以将企业家与公共机构联系起来,大学和其他当地合作伙伴开发支持智利经济发展和公共服务优先事项的应用程序。",
+      "en": "To support Chile’s AI startup and innovation ecosystem, the partners will explore access to relevant OpenAI programs and technology, practical learning, technical guidance and mentorship. Cooperation could also connect entrepreneurs with public institutions, universities and other local partners to develop applications that support Chile’s economic development and public-service priorities."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "6ec24d5ca2657c361b5bb0ee63c7cced6b3bd3e72fd2502b5a4bbb10e88dd0f0"
 }

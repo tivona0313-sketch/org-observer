@@ -3,8 +3,620 @@
   "id": "rss-9342dbf934e428aa00c1",
   "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
   "sourceTitle": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-19T22:58:07.995821+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-20T22:58:08.049892+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:37:06.008510+00:00",
+  "fetchedAt": "2026-12-04T03:37:09.521589+00:00",
+  "finalURL": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
+  "language": "en",
+  "originalTitle": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Our Codex-powered system automates finding and fixing performance issues.",
+      "id": "p1",
+      "zh": "我们的Codex动力系统 自动发现和解决性能问题。",
+      "en": "Our Codex-powered system automates finding and fixing performance issues."
+    },
+    {
+      "kind": "paragraph",
+      "text": "By Okay Zed and Cyrus Forbes, Members of Technical Staff",
+      "id": "p2",
+      "zh": "由OK赛德和赛勒斯福布斯,技术人员",
+      "en": "By Okay Zed and Cyrus Forbes, Members of Technical Staff"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The staggering pace of agentic development has made traditional approaches to performance engineering unsustainable. To keep up, we built the Performance Factory, an autonomous system that uses the full capabilities of Codex and our models to find and fix regressions at an unprecedented speed. The Performance Factory, which runs in the cloud and automates investigating and resolving performance problems, enables us to keep pace with the ambition of our roadmap.",
+      "id": "p3",
+      "zh": "代理发展速度之快使传统的性能工程方法难以为继。为了跟上我们建造了表演厂,利用Codex和我们的模型的全部能力 以前所未有的速度发现和修复回归的自主系统表演厂,在云中运行 自动调查和解决性能问题,使我们能够跟上行进图的雄心壮志。",
+      "en": "The staggering pace of agentic development has made traditional approaches to performance engineering unsustainable. To keep up, we built the Performance Factory, an autonomous system that uses the full capabilities of Codex and our models to find and fix regressions at an unprecedented speed. The Performance Factory, which runs in the cloud and automates investigating and resolving performance problems, enables us to keep pace with the ambition of our roadmap."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the Performance Factory, our engineers define workflows for recurring jobs and write instructions for the Codex agents that carry them out. In particular, the Regression Workflow opens a task when a performance alert fires. An agent investigates the slowdown, records its findings in the task, and proposes a fix for an engineer to review. After deployment, another agent picks up the same task to check whether performance has returned to baseline. From investigating to authoring the fix to verifying mitigation, this first workflow in the Performance Factory has automated the entire process of fixing regressions. In just over three months, the Regression Workflow tracked more than 1,700 investigations and root caused over 600 cases. That’s 17 automated investigations every day.",
+      "id": "p4",
+      "zh": "在表演厂,我们的工程师定义了重复性工作的工作流程,并为执行这些工作的Codex代理员写出指示.特别是,后退工作流程在性能警报起火时打开任务.一个智能体调查减速记录其在这项任务中的调查结果,并提议一个固定的 工程师审查。部署后,另一代理负责检查性能是否恢复到基线。从调查到写定 核查缓解,性能工厂的这个第一个工作流程 使整段回归过程自动化刚过了三个月,\" 回归工作流 \" 追踪了1 700多起调查和根源,造成600多起案件。每天有17起自动调查。",
+      "en": "In the Performance Factory, our engineers define workflows for recurring jobs and write instructions for the Codex agents that carry them out. In particular, the Regression Workflow opens a task when a performance alert fires. An agent investigates the slowdown, records its findings in the task, and proposes a fix for an engineer to review. After deployment, another agent picks up the same task to check whether performance has returned to baseline. From investigating to authoring the fix to verifying mitigation, this first workflow in the Performance Factory has automated the entire process of fixing regressions. In just over three months, the Regression Workflow tracked more than 1,700 investigations and root caused over 600 cases. That’s 17 automated investigations every day."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Here, we’ll share how our use of Codex evolved into what’s now the Performance Factory, walk through our first running workflow, and share early lessons from building and running agent workflows in production.",
+      "id": "p5",
+      "zh": "在这里,我们将分享我们如何使用 Codex 演变成现在的 性能工厂,穿过我们第一个运行的工作流程,并分享在生产中建立和运行代理工作流程的早期经验教训。",
+      "en": "Here, we’ll share how our use of Codex evolved into what’s now the Performance Factory, walk through our first running workflow, and share early lessons from building and running agent workflows in production."
+    },
+    {
+      "kind": "heading",
+      "text": "The path from manual investigations to automated workflows",
+      "id": "p6",
+      "zh": "从人工调查到自动化工作流程的路径",
+      "en": "The path from manual investigations to automated workflows"
+    },
+    {
+      "kind": "paragraph",
+      "text": "As we used Codex for more of our performance work, we noticed a progression in how our team worked. We hope other service teams can learn from our process as they adopt agentic workflows in other domains.",
+      "id": "p7",
+      "zh": "当我们用Codex做更多的表演工作时我们注意到我们团队的工作方式有了进展。我们希望其他服务小组能够从我们的程序中学习,因为它们在其他领域采用代理工作流程。",
+      "en": "As we used Codex for more of our performance work, we noticed a progression in how our team worked. We hope other service teams can learn from our process as they adopt agentic workflows in other domains."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Software work evolves from manual labor to partnering with machines to agent factories.",
+      "id": "p8",
+      "zh": "软件工作从手工劳动演变为与机器合作,再演变为代理工厂.",
+      "en": "Software work evolves from manual labor to partnering with machines to agent factories."
+    },
+    {
+      "kind": "paragraph",
+      "text": "1. Pre-Codex.Before Codex, engineers manually examined metrics and logs, compared traces, debugged live machines, and read code to investigate a slowdown. This work was time consuming, and knowing where to look often required deep knowledge of the service. Relevant signals were easy to miss. When we encountered the same kinds of problems repeatedly—like regressions in ChatGPT’s first token latency—we built advanced tools, like CPU and allocation profilers, to make those investigations easier. Over time, we accumulated more than 30 performance tools.",
+      "id": "p9",
+      "zh": "1. 国家科德克斯预科 科德克斯之前工程师手动检查了测量和日志,以比拟的痕迹,调试了活机,并读取代码 以调查减速。这项工作很耗时,并且知道该往何处看往往需要深入了解这项服务。相关信号很容易被错过。当我们屡次遇到同样的问题时——就像ChatGPT的第一个标志性后遗症的后遗症——我们建立了先进的工具,如 CPU 和 分配配置器,以方便调查。随着时间的推移,我们积累了30多件表演工具。",
+      "en": "1. Pre-Codex.Before Codex, engineers manually examined metrics and logs, compared traces, debugged live machines, and read code to investigate a slowdown. This work was time consuming, and knowing where to look often required deep knowledge of the service. Relevant signals were easy to miss. When we encountered the same kinds of problems repeatedly—like regressions in ChatGPT’s first token latency—we built advanced tools, like CPU and allocation profilers, to make those investigations easier. Over time, we accumulated more than 30 performance tools."
+    },
+    {
+      "kind": "paragraph",
+      "text": "2. Codex as a partner. Once we hadCodex as a partner, engineers could ask, “Why did this get slower?” and work with Codex to investigate, even in an unfamiliar system. Codex could search large codebases, find relevant metrics and traces, follow interactions across services, and do appropriate profiling to piece together what had happened. But engineers still had to steer the process, knowing which performance tools to use and how to guide the investigation. Difficult investigations were more debuggable for more people, with less expertise and time required.",
+      "id": "p10",
+      "zh": "2. 联合国作为搭档的\"Codex\".有一次我们把Codex当搭档工程师可以问,与Codex合作调查,即使在一个陌生的系统。Codex可以搜索大代码库,找到相关的指标和痕迹,跟踪各种服务之间的相互作用,并做适当的剖面分析 将所发生的事情拼凑在一起但工程师们仍必须引导这个过程,了解使用何种性能工具以及如何指导调查。对于更多的人来说,困难的调查更容易被调试,需要的专业知识和时间较少。",
+      "en": "2. Codex as a partner. Once we hadCodex as a partner, engineers could ask, “Why did this get slower?” and work with Codex to investigate, even in an unfamiliar system. Codex could search large codebases, find relevant metrics and traces, follow interactions across services, and do appropriate profiling to piece together what had happened. But engineers still had to steer the process, knowing which performance tools to use and how to guide the investigation. Difficult investigations were more debuggable for more people, with less expertise and time required."
+    },
+    {
+      "kind": "paragraph",
+      "text": "3. Reusable skills. To automate further, we captured our performance team’s investigation process in a shared skill called perf-forensics. It tells Codex which tools are available, when to use them, and how to work through a slowdown so Codex can try to resolve the problem from a few angles:",
+      "id": "p11",
+      "zh": "3个P-4可再利用的技能。要进一步自动化,我们以共同的技能 抓住了我们的表演团队的调查过程 被称为法学院。它告诉了Codex哪些工具是可用的,何时使用它们,以及如何通过减速来工作 这样Codex就可以尝试从几个角度解决问题:",
+      "en": "3. Reusable skills. To automate further, we captured our performance team’s investigation process in a shared skill called perf-forensics. It tells Codex which tools are available, when to use them, and how to work through a slowdown so Codex can try to resolve the problem from a few angles:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Find when the slowdown began",
+      "id": "p12",
+      "zh": "发现何时开始减速",
+      "en": "Find when the slowdown began"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Identify the affected requests",
+      "id": "p13",
+      "zh": "查明受影响的请求",
+      "en": "Identify the affected requests"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Investigate whether deployments or configuration changes could explain it",
+      "id": "p14",
+      "zh": "调查部署或配置变化能否解释",
+      "en": "Investigate whether deployments or configuration changes could explain it"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We tested and refined the perf-forensics skill using evals based on past regressions. For the types of regressions we focused on (for example, ChatGPT latency and availability drops), we could now give Codex an alert and get back a diagnosis in a single run, without guiding it through each step.",
+      "id": "p15",
+      "zh": "我们测试并完善了法术技能, 使用基于过去回归的电压。对于我们关注的回归类型(例如,ChatGPT 延迟和可用率下降),我们现在可以给Codex一个警报 并在一次运行中恢复诊断,而不引导它通过每一步。",
+      "en": "We tested and refined the perf-forensics skill using evals based on past regressions. For the types of regressions we focused on (for example, ChatGPT latency and availability drops), we could now give Codex an alert and get back a diagnosis in a single run, without guiding it through each step."
+    },
+    {
+      "kind": "paragraph",
+      "text": "4. The human proxy. As we added and refined perf-related Codex skills like perf-forensics, we started to feel like a proxy between our alerts and Codex. An alert would fire, and an engineer would simply copy and paste it into Codex with the right skill, then paste the findings back into Slack.",
+      "id": "p16",
+      "zh": "⁇ 四.人类的代理。随着我们添加和完善 与perf相关的 Codex 技能,如perf-forensics,我们开始觉得我们警报和Codex之间有代理关系警报会响起,一个工程师会用正确的技术 把它复制并粘入Codex中然后把发现贴回Slack",
+      "en": "4. The human proxy. As we added and refined perf-related Codex skills like perf-forensics, we started to feel like a proxy between our alerts and Codex. An alert would fire, and an engineer would simply copy and paste it into Codex with the right skill, then paste the findings back into Slack."
+    },
+    {
+      "kind": "paragraph",
+      "text": "5. Automated investigations. Next, we moved investigations to the cloud so an alert could start a Codex session automatically. Codex investigated the slowdown and posted its findings in the Slack thread, but the automation ended with that reply. An engineer still had to pick up the diagnosis, develop a fix, and check whether it worked after deployment. As alerts accumulated, even figuring out which regressions needed attention meant sifting through Slack threads.",
+      "id": "p17",
+      "zh": "5 (韩语).自动调查。下一个我们把调查移到云里 这样一个警报就可以自动启动一个 Codex 会话Codex调查了减速 并将其发现贴在了Slack线上但是,自动化 以这个答复结束。一个工程师仍然得接受诊断开发一个固定,并检查部署后是否有效。随着警报的积累,甚至找出哪些回归需要注意 意味着通过\"黑线\"进行筛分",
+      "en": "5. Automated investigations. Next, we moved investigations to the cloud so an alert could start a Codex session automatically. Codex investigated the slowdown and posted its findings in the Slack thread, but the automation ended with that reply. An engineer still had to pick up the diagnosis, develop a fix, and check whether it worked after deployment. As alerts accumulated, even figuring out which regressions needed attention meant sifting through Slack threads."
+    },
+    {
+      "kind": "paragraph",
+      "text": "6. The factory. We built the Performance Factory to run end-to-end agentic performance engineering workflows. It tracks what each active task needs next and assigns an agent when that step is ready. Each task keeps its state and findings, so work can pass between agents and engineers and resume after a code review or deployment. For a regression, the work starts with investigating an alert and ends with verifying recovery in production. We can turn common optimizations into workflows that run regularly across our services. A workflow that spots a potential optimization can open a task in another workflow to test and implement it.",
+      "id": "p18",
+      "zh": "6 (韩语).工厂我们建造了性能工厂 运行端到端的性能工程工作流程。它跟踪每个执行中的任务接下来需要什么,并在该步骤准备就绪时指定一个代理.每项任务都保持其状态和结论,因此,工作可以在代理和工程师之间传递,并在代码审查或部署后恢复.对于一个倒退,这项工作首先调查警报,最后核查生产中的恢复情况。我们可以把共同的优化转化为工作流程,在服务中经常运行。一个能发现潜在优化的工作流程,可以在另一个工作流程中打开一个任务来测试和执行.",
+      "en": "6. The factory. We built the Performance Factory to run end-to-end agentic performance engineering workflows. It tracks what each active task needs next and assigns an agent when that step is ready. Each task keeps its state and findings, so work can pass between agents and engineers and resume after a code review or deployment. For a regression, the work starts with investigating an alert and ends with verifying recovery in production. We can turn common optimizations into workflows that run regularly across our services. A workflow that spots a potential optimization can open a task in another workflow to test and implement it."
+    },
+    {
+      "kind": "heading",
+      "text": "The Performance Factory system’s four parts",
+      "id": "p19",
+      "zh": "业绩工厂系统的四个部分",
+      "en": "The Performance Factory system’s four parts"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Performance Factory is made up of four components: a task tracker with configurable workflows, a dispatch loop that assigns ready work to agents, an API that runs Codex in the cloud, and subscriptions that wake agents when something changes (such as a GitHub review comment posting or a deployment completing).",
+      "id": "p20",
+      "zh": "表演厂由四个部分组成:任务跟踪器,可配置工作流程,一个调度环路, 向智能体们分配工作,一个在云中运行代码的API,和在某事发生改变时提醒代理商的订阅(例如GitHub评论发布或部署完成)。",
+      "en": "The Performance Factory is made up of four components: a task tracker with configurable workflows, a dispatch loop that assigns ready work to agents, an API that runs Codex in the cloud, and subscriptions that wake agents when something changes (such as a GitHub review comment posting or a deployment completing)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Performance Factory consists of a task service, dispatch loop, cloud execution, and subscriptions.",
+      "id": "p21",
+      "zh": "性能工厂包括一项任务服务,发送回路,云处决,和订阅费。",
+      "en": "Performance Factory consists of a task service, dispatch loop, cloud execution, and subscriptions."
+    },
+    {
+      "kind": "heading",
+      "text": "Task service with configurable workflows",
+      "id": "p22",
+      "zh": "可配置工作流程的任务服务",
+      "en": "Task service with configurable workflows"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The task service is where engineers define workflows by adding configuration files and prompts for the agents to follow, written in Markdown. The configuration lists the states a task can move through, the allowed transitions, and which steps need an engineer. Separate prompts tell agents what to do at each step.",
+      "id": "p23",
+      "zh": "任务服务是工程师通过添加配置文件来定义工作流程,并提示代理商遵循,写在Markdown。配置列出一个任务可以穿过的状态,允许的过渡,哪些步骤需要工程师单独的提示告诉智能体 在每个步骤做什么。",
+      "en": "The task service is where engineers define workflows by adding configuration files and prompts for the agents to follow, written in Markdown. The configuration lists the states a task can move through, the allowed transitions, and which steps need an engineer. Separate prompts tell agents what to do at each step."
+    },
+    {
+      "kind": "heading",
+      "text": "Plain text",
+      "id": "p24",
+      "zh": "纯文本",
+      "en": "Plain text"
+    },
+    {
+      "kind": "paragraph",
+      "text": "code-change/ ├── config.toml └── work/ ├── implementing.md └── reviewing.md",
+      "id": "p25",
+      "zh": "代码更改/ QQ 配置. toml 工作/ 执行. md QQ 复议. md",
+      "en": "code-change/ ├── config.toml └── work/ ├── implementing.md └── reviewing.md"
+    },
+    {
+      "kind": "paragraph",
+      "text": "A code change task contains a configuration file, along with Markdown prompts for implementing and reviewing.",
+      "id": "p26",
+      "zh": "一个代码更改任务包含一个配置文件,与Markdown一起推动执行和审查。",
+      "en": "A code change task contains a configuration file, along with Markdown prompts for implementing and reviewing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Each piece of work becomes a task in a workflow, and all workflows are visible in a UI. Engineers can see what’s open, follow progress, and share a task with a teammate who might have more context or be able to help with the next step.",
+      "id": "p27",
+      "zh": "每个作品都成为工作流程中的一项任务,并且所有的工作流程在UI中可见.工程师可以看到什么是开放的,跟踪进展,并且与可能拥有更多背景或能够帮助下一步的队友分担任务.",
+      "en": "Each piece of work becomes a task in a workflow, and all workflows are visible in a UI. Engineers can see what’s open, follow progress, and share a task with a teammate who might have more context or be able to help with the next step."
+    },
+    {
+      "kind": "heading",
+      "text": "Dispatch loop that assigns work",
+      "id": "p28",
+      "zh": "分配工作的调度回路",
+      "en": "Dispatch loop that assigns work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "A dispatch loop periodically checks which tasks are ready for the next step. It assigns an agent to each task by starting a Codex turn with the instructions for the task’s current state. The agent records its progress on the task and moves it to the next state if it completes the step.",
+      "id": "p29",
+      "zh": "一个调度循环 定期检查哪些任务已经准备好 下一步。它通过启动 Codex 转弯, 指定每个任务的代理, 并附有任务当前状态的指令 。代理记录了任务的进展,如果完成该步骤,则将其移动到下一个状态.",
+      "en": "A dispatch loop periodically checks which tasks are ready for the next step. It assigns an agent to each task by starting a Codex turn with the instructions for the task’s current state. The agent records its progress on the task and moves it to the next state if it completes the step."
+    },
+    {
+      "kind": "heading",
+      "text": "Codex in the cloud",
+      "id": "p30",
+      "zh": "云中代码",
+      "en": "Codex in the cloud"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Once a task is assigned, the agent needs a place to do the work, with access to the same tools an engineer would use. We built an internal API to programmatically invoke a Codex turn in the cloud. The Codex turn runs on an environment inside our network, with access to our code repositories and the observability tools our engineers use, such as metrics, logs, traces, CPU profiles, and memory snapshots.",
+      "id": "p31",
+      "zh": "一旦任务完成,经纪人需要一个工作的地方,与工程师使用的工具相同。我们建立了一个内部API 以程序上引用 Codex 转出云端。密码系统在网络内部的环境下运行以及我们工程师使用的可观察工具诸如衡量标准,木头,痕迹,CPU 简介,和记忆快照。",
+      "en": "Once a task is assigned, the agent needs a place to do the work, with access to the same tools an engineer would use. We built an internal API to programmatically invoke a Codex turn in the cloud. The Codex turn runs on an environment inside our network, with access to our code repositories and the observability tools our engineers use, such as metrics, logs, traces, CPU profiles, and memory snapshots."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The agent runs under a service identity, so we can scope its permissions and see which actions came from our performance agents. Moving agentic work to the cloud lets us run work in parallel without relying on engineers’ laptops being open or manually managing individual cloud development boxes.",
+      "id": "p32",
+      "zh": "智能体以服务身份行事因此,我们可以 范围它的许可, 看看哪些行动 来自我们的表演代理。将代理工作移到云端,让我们可以并行工作,而不必依赖工程师的笔记本电脑打开或手动管理单个云端开发箱。",
+      "en": "The agent runs under a service identity, so we can scope its permissions and see which actions came from our performance agents. Moving agentic work to the cloud lets us run work in parallel without relying on engineers’ laptops being open or manually managing individual cloud development boxes."
+    },
+    {
+      "kind": "heading",
+      "text": "Subscriptions that wake the agent when something changes",
+      "id": "p33",
+      "zh": "订阅, 当有变化时会唤醒代理",
+      "en": "Subscriptions that wake the agent when something changes"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Some work has to wait for a person or a deployment; an agent shouldn’t have to keep running in the meantime. When a task needs to wait, it can subscribe to events like review comments or failed CI checks on a GitHub pull request to get notified when it’s time to pick the work back up. When an incoming event matches the subscription, the task becomes ready again and the dispatch loop can then assign an agent to continue the work.",
+      "id": "p34",
+      "zh": "有些工作需要等待人员或部署;代理商不必同时继续运行。当一个任务需要等待时,它可以订阅评论评论等事件, 也可以在GitHub拉拉请求上进行CI检查失败,当即将到来的活动与订阅匹配时,任务再次准备好,然后发送回路可以指定一个代理继续工作。",
+      "en": "Some work has to wait for a person or a deployment; an agent shouldn’t have to keep running in the meantime. When a task needs to wait, it can subscribe to events like review comments or failed CI checks on a GitHub pull request to get notified when it’s time to pick the work back up. When an incoming event matches the subscription, the task becomes ready again and the dispatch loop can then assign an agent to continue the work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Finding, root causing, and solving regressions is the first workflow we built inside the Performance Factory. We call it the Regression Workflow. A performance regression moves through several stages: needs investigation, root caused, fix proposed, and resolved, so we built the automated workflow to reflect and move a task through those same stages.",
+      "id": "p35",
+      "zh": "发现,根导致,解决倒退是我们在表演厂里建立的第一个工作流程。我们称之为\"倒退的工作流\".性能回归会经历几个阶段:需要调查,根导致,修补建议,并决心,因此,我们建立了自动化工作流程 来反映和移动一个任务 通过相同的阶段。",
+      "en": "Finding, root causing, and solving regressions is the first workflow we built inside the Performance Factory. We call it the Regression Workflow. A performance regression moves through several stages: needs investigation, root caused, fix proposed, and resolved, so we built the automated workflow to reflect and move a task through those same stages."
+    },
+    {
+      "kind": "paragraph",
+      "text": "When one of its configured performance alerts fires, the Regression Workflow opens a task that agents pick up and move across these stages. The task records its status and key findings outside of any one agent’s context so that other agents or engineers can pick up the work. Engineers can follow the work in Slack or the Regression Workflow UI, add context, and review proposed changes. After a fix is deployed, an agent checks whether the performance has recovered to its original state before resolving the task.",
+      "id": "p36",
+      "zh": "当它的一个配置的性能警报时,后退工作流程开启了一个任务,由代理人员接起并跨出这些阶段.这项任务记录了它的地位和在任何一种代理人背景之外的关键调查结果,以便其他代理人或工程师能够接取工作。工程师可以跟踪Slack的作品 或回溯工作流程UI,添加上下文,并审查提议的改动。在固定装置部署后,代理商在解决任务之前检查性能是否恢复到原来的状态.",
+      "en": "When one of its configured performance alerts fires, the Regression Workflow opens a task that agents pick up and move across these stages. The task records its status and key findings outside of any one agent’s context so that other agents or engineers can pick up the work. Engineers can follow the work in Slack or the Regression Workflow UI, add context, and review proposed changes. After a fix is deployed, an agent checks whether the performance has recovered to its original state before resolving the task."
+    },
+    {
+      "kind": "list",
+      "text": "DetectedSystem",
+      "id": "p37",
+      "zh": "检测系统",
+      "en": "DetectedSystem"
+    },
+    {
+      "kind": "list",
+      "text": "Find root causeAgent",
+      "id": "p38",
+      "zh": "查找根源代理",
+      "en": "Find root causeAgent"
+    },
+    {
+      "kind": "list",
+      "text": "Propose fixAgent",
+      "id": "p39",
+      "zh": "推荐修正",
+      "en": "Propose fixAgent"
+    },
+    {
+      "kind": "list",
+      "text": "Review & deployEngineer",
+      "id": "p40",
+      "zh": "审查和部署工程师( P)",
+      "en": "Review & deployEngineer"
+    },
+    {
+      "kind": "list",
+      "text": "Verify recoveryAgent",
+      "id": "p41",
+      "zh": "验证回收代理商",
+      "en": "Verify recoveryAgent"
+    },
+    {
+      "kind": "list",
+      "text": "Resolved",
+      "id": "p42",
+      "zh": "已决定",
+      "en": "Resolved"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Active stage: Detected",
+      "id": "p43",
+      "zh": "活动阶段 :检测到",
+      "en": "Active stage: Detected"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Regression Workflow’s steps include finding the root cause, proposing a fix, reviewing and deploying, and verifying recovery.",
+      "id": "p44",
+      "zh": "回归工作流程的步骤包括找到根源,提出一个固定,审查和部署,并核查恢复情况。",
+      "en": "The Regression Workflow’s steps include finding the root cause, proposing a fix, reviewing and deploying, and verifying recovery."
+    },
+    {
+      "kind": "heading",
+      "text": "Agents find the root cause",
+      "id": "p45",
+      "zh": "智能体们找到根源",
+      "en": "Agents find the root cause"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Finding the root cause (or causes) is the first major step in the workflow. The agent starts by figuring out which metrics got worse, when they started to change, and which service requests were affected. The perf-forensics skill gives Codex access to the tools our performance engineers use and a playbook for working through those questions.",
+      "id": "p46",
+      "zh": "找到根源(或原因)是工作流程中的第一个重大步骤。毒剂开始 找出哪一个标准变得更糟,当他们开始改变的时候,以及哪些服务要求受到影响。perf-forensics技能使Codex能够使用我们的表演工程师使用的工具和一本游戏手册,通过这些问题开展工作.",
+      "en": "Finding the root cause (or causes) is the first major step in the workflow. The agent starts by figuring out which metrics got worse, when they started to change, and which service requests were affected. The perf-forensics skill gives Codex access to the tools our performance engineers use and a playbook for working through those questions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An alert fires when a metric crosses a threshold, but the regression may have started hours earlier. The agent looks back through the data to find when the metric first got worse. It then compares groups of requests: did similar requests actually get slower, or were we serving more requests that were already slow? Those findings point to different causes.",
+      "id": "p47",
+      "zh": "当一个公尺超过一个阈值时,即发生警报起火,但回归可能早在几小时前就开始了毒剂通过数据回望,发现当度量值第一次变差时.然后,它比较了各类请求:同样的请求实际上变慢了,或者我们是在满足已经很慢的要求吗?这些调查结果指出了不同的原因。",
+      "en": "An alert fires when a metric crosses a threshold, but the regression may have started hours earlier. The agent looks back through the data to find when the metric first got worse. It then compares groups of requests: did similar requests actually get slower, or were we serving more requests that were already slow? Those findings point to different causes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Once it knows when and where to look, the agent examines deployments and feature flag changes, then reads the relevant code. It checks when a change actually reached the affected requests and uses logs or traces to test whether the code could explain what happened.",
+      "id": "p48",
+      "zh": "一旦它知道何时何地找代理人检查部署和特征标记的改变,然后读取相关的代码。它检查更改何时实际到达受影响的请求,并使用日志或痕迹来测试代码是否能够解释发生的事情.",
+      "en": "Once it knows when and where to look, the agent examines deployments and feature flag changes, then reads the relevant code. It checks when a change actually reached the affected requests and uses logs or traces to test whether the code could explain what happened."
+    },
+    {
+      "kind": "heading",
+      "text": "Adversarial review strengthens the diagnosis",
+      "id": "p49",
+      "zh": "负面审查加强诊断",
+      "en": "Adversarial review strengthens the diagnosis"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Early on, agents sometimes stopped at the first plausible explanation they found, and some of those diagnoses turned out to be wrong. To catch these mistakes, we added an adversarial review: a separate Codex session that tries to disprove the proposed diagnosis. The reviewer rechecks the assumptions and tests counterfactuals. If a rollout caused the slowdown, did similar requests that weren’t exposed stay healthy? If the suspected change was rolled back, did the affected metric recover?",
+      "id": "p50",
+      "zh": "早点智能体们有时在他们发现的第一个合理解释时停下来,其中一些诊断结果是错误的。为了抓住这些错误我们增加了一个对抗性审查:一个单独的Codex会话,试图反驳提议的诊断。审查者重新检查假设和测试反事实。如果推出 导致减速,类似要求是否未暴露为健康?如果怀疑的改变被卷回,受影响的度量衡恢复了吗?",
+      "en": "Early on, agents sometimes stopped at the first plausible explanation they found, and some of those diagnoses turned out to be wrong. To catch these mistakes, we added an adversarial review: a separate Codex session that tries to disprove the proposed diagnosis. The reviewer rechecks the assumptions and tests counterfactuals. If a rollout caused the slowdown, did similar requests that weren’t exposed stay healthy? If the suspected change was rolled back, did the affected metric recover?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In one investigation, an agent traced failing ChatGPT conversations to errors in image downloads and marked the cause as found. The Codex reviewer noticed that the internal service responsible for locating files had already recovered while image requests were still failing. The diagnosis did not explain the continuing failures, so the AI reviewer reopened the investigation and recorded what still needed to be established.",
+      "id": "p51",
+      "zh": "在一次调查中一个代理追踪失败的 ChatGPT 对话到图像下载出错, 并标记找到的原因 。Codex审查员注意到,负责查找文件的内部部门在图像请求仍然失败时已经恢复.诊断并没有解释持续失败的原因,因此,AI审查员重新开始了调查,并记录了仍需确定的内容.",
+      "en": "In one investigation, an agent traced failing ChatGPT conversations to errors in image downloads and marked the cause as found. The Codex reviewer noticed that the internal service responsible for locating files had already recovered while image requests were still failing. The diagnosis did not explain the continuing failures, so the AI reviewer reopened the investigation and recorded what still needed to be established."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ve had success breaking larger jobs into focused Codex turns. In a manual review of 100 root cause suggestions, we graded 70% as accurate, with 30% needing further refinement or not fully establishing causality. In the Regression Workflow, different turns investigate regressions, challenge diagnoses, and propose fixes to increase accuracy numbers through checks and balances.",
+      "id": "p52",
+      "zh": "我们成功突破了更多工作,在对100个根源建议进行人工审查时,我们分了70%的准确度30%需要进一步完善或没有充分确定因果关系。在倒退的工作流中,不同的转折 调查回归,挑战诊断,并提出解决办法,通过制衡增加准确数字。",
+      "en": "We’ve had success breaking larger jobs into focused Codex turns. In a manual review of 100 root cause suggestions, we graded 70% as accurate, with 30% needing further refinement or not fully establishing causality. In the Regression Workflow, different turns investigate regressions, challenge diagnoses, and propose fixes to increase accuracy numbers through checks and balances."
+    },
+    {
+      "kind": "heading",
+      "text": "Fixing the regression is the hard part",
+      "id": "p53",
+      "zh": "修复回归是困难的部分",
+      "en": "Fixing the regression is the hard part"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Once the diagnosis passes adversarial review, the workflow asks Codex to implement a fix and open a pull request. An engineer reviews the PR and decides whether to merge it. We’ve put a significant amount of work into making this handoff as easy as possible. Each task has a report with an automatically generated summary of the regression, its impact, the root cause, and the proposed fix. We’ve tuned these summaries to be easy to scan, including metrics time series, CPU flame graphs, and traces to help engineers quickly understand the findings and inspect the evidence. Engineers can edit the PR directly or use the diagnosis to write their own fix. If they leave comments on the PR, the workflow wakes an agent to address them.",
+      "id": "p54",
+      "zh": "一旦诊断通过对抗性审查工作流程要求 Codex 执行一个固定并打开一个拉取请求。工程师审查公关,决定是否将其合并.我们已投入大量工作, 以尽可能容易地完成这项工作。每项任务都有一份自动生成回归摘要的报告,它的影响,根本原因,和提议的固定。我们调制这些摘要以方便扫描,包括衡量时间序列,CPU 火焰图,和追踪 帮助工程师快速理解 发现和检查证据。工程师可以直接编辑PR或者利用诊断来写出自己的固定.如果他们在公关上留下评论工作流程会唤醒一个代理来处理它们。",
+      "en": "Once the diagnosis passes adversarial review, the workflow asks Codex to implement a fix and open a pull request. An engineer reviews the PR and decides whether to merge it. We’ve put a significant amount of work into making this handoff as easy as possible. Each task has a report with an automatically generated summary of the regression, its impact, the root cause, and the proposed fix. We’ve tuned these summaries to be easy to scan, including metrics time series, CPU flame graphs, and traces to help engineers quickly understand the findings and inspect the evidence. Engineers can edit the PR directly or use the diagnosis to write their own fix. If they leave comments on the PR, the workflow wakes an agent to address them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An example task report for a regression shows key details, root cause, and proposed fix.",
+      "id": "p55",
+      "zh": "关于回归的一个实例任务报告显示了关键细节,根源,并提议修补。",
+      "en": "An example task report for a regression shows key details, root cause, and proposed fix."
+    },
+    {
+      "kind": "paragraph",
+      "text": "After an engineer deploys the fix, the workflow wakes an agent to check whether performance has returned to its earlier baseline. If it has, the agent marks the task as resolved. If performance has only partially recovered, the agent resolves the original regression and opens a new task for the remaining slowdown, which may have a different cause. If there’s no improvement, the agent records what happened and sends the regression back for investigation.",
+      "id": "p56",
+      "zh": "在工程师部署固定装置后工作流程提醒代理人检查业绩是否恢复到先前的基线。如果有的话代理标记任务已解决。如果表现只有部分恢复,代理解决了最初的回归 并为剩下的减速开启了一个新的任务,可能有一个不同的原因。如果没有改善,智能体记录了发生的事 并将回归情况发回调查室",
+      "en": "After an engineer deploys the fix, the workflow wakes an agent to check whether performance has returned to its earlier baseline. If it has, the agent marks the task as resolved. If performance has only partially recovered, the agent resolves the original regression and opens a new task for the remaining slowdown, which may have a different cause. If there’s no improvement, the agent records what happened and sends the regression back for investigation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Getting fixes right has been harder than finding the cause. For example, we’ve seen cases where the agent-proposed changes are more complicated than necessary or introduce new issues. Similar to the root cause step, we added an adversarial review of each proposed fix to check whether they address the root cause and help catch bugs or unintended consequences. Some fixes also require higher level architectural decisions. For example, adding a cache might improve performance but introduce stale data. Changes like these benefit from guidance from an engineer who knows the service and can weigh the tradeoffs.",
+      "id": "p57",
+      "zh": "纠正错误比找到原因更难。譬如说.我们曾经看到过一些由代理人提出的改变比必要的更复杂或提出新问题的情况。和根源步骤相似我们增加了一个对抗性的审查 每一个拟议的固定 检查它们是否解决了根源 并帮助捕虫 或意外的后果。有些修补还需要更高层次的建筑决策.譬如说.添加缓存可能改善性能,但引入了陈旧的数据。这样的变化得益于一位熟悉服务并能权衡权衡权衡的工程师的指导.",
+      "en": "Getting fixes right has been harder than finding the cause. For example, we’ve seen cases where the agent-proposed changes are more complicated than necessary or introduce new issues. Similar to the root cause step, we added an adversarial review of each proposed fix to check whether they address the root cause and help catch bugs or unintended consequences. Some fixes also require higher level architectural decisions. For example, adding a cache might improve performance but introduce stale data. Changes like these benefit from guidance from an engineer who knows the service and can weigh the tradeoffs."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re building an evaluation and improvement loop using these cases. By comparing the fixes agents propose with the changes engineers ultimately merge, we can better understand where proposals fall short, build evals, and improve the workflow. We’re also working on using synthetic performance tests so agents can measure proposed fixes and revise them before asking an engineer for review. We’re also exploring how agents could use our other agentic review tools to identify low-risk changes and eventually ship those fixes without a human in the loop.",
+      "id": "p58",
+      "zh": "我们正利用这些案例建立评估和改进的循环。通过比较修正剂 和最终合并的工程师提出的改变,我们更能理解提案的不足之处,建造精华,并改进工作流程。我们还在努力使用合成性能测试, 以便物剂在要求工程师审查前,我们还在探索代理人如何使用其他代理审查工具识别低风险变化,",
+      "en": "We’re building an evaluation and improvement loop using these cases. By comparing the fixes agents propose with the changes engineers ultimately merge, we can better understand where proposals fall short, build evals, and improve the workflow. We’re also working on using synthetic performance tests so agents can measure proposed fixes and revise them before asking an engineer for review. We’re also exploring how agents could use our other agentic review tools to identify low-risk changes and eventually ship those fixes without a human in the loop."
+    },
+    {
+      "kind": "heading",
+      "text": "What we learned",
+      "id": "p59",
+      "zh": "我们学到的",
+      "en": "What we learned"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Building and running the Performance Factory has taught us a lot about developing and operating agent workflows in production. Here are some lessons for teams building their own agentic workflows.",
+      "id": "p60",
+      "zh": "建设和运营\"性能工厂\",教了我们很多关于生产开发与运营代理工作流程的知识.以下是团队建立自己的代理工作流程的一些经验教训.",
+      "en": "Building and running the Performance Factory has taught us a lot about developing and operating agent workflows in production. Here are some lessons for teams building their own agentic workflows."
+    },
+    {
+      "kind": "heading",
+      "text": "Protect engineers’ attention",
+      "id": "p61",
+      "zh": "保护工程师的注意力",
+      "en": "Protect engineers’ attention"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The raw output from a Codex investigation can be a wall of text that’s hard to parse. It takes effort to figure out what the agent is claiming and track down the graphs to see whether the data backs it up. We want engineers to spend their attention on decisions rather than reconstructing the agent’s work.",
+      "id": "p62",
+      "zh": "Codex调查的原始输出可能是一堵难以解析的文字墙.要找出代理商的主张 并追踪图表 才能了解数据是否支持它我们希望工程师们把注意力用在决策上,而不是重建代理人的工作上.",
+      "en": "The raw output from a Codex investigation can be a wall of text that’s hard to parse. It takes effort to figure out what the agent is claiming and track down the graphs to see whether the data backs it up. We want engineers to spend their attention on decisions rather than reconstructing the agent’s work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Agents can investigate more regressions than a team has time to read about. Our first version gave engineers a UI full of findings, but someone still had to decide which information mattered. One regression can also appear as several incidents across alerts, monitors, and channels. The workflow now links related incidents, groups them by the metrics teams care about, and ranks their estimated impact. Engineers can focus on adding context, weighing tradeoffs, and deciding what to ship.",
+      "id": "p63",
+      "zh": "智能体可以调查更多的回归 而不是一个团队有时间阅读。我们的第一个版本给了工程师一个充满发现的UI,但还是得有人来决定 哪些信息很重要一次倒退也可以作为几次跨越警报的事件出现,监视器,还有频道工作流程现在将相关事件联系起来,把他们按衡量团队关心的,并排列其估计影响。工程师可以专注于增加上下文,权衡权衡,并且决定什么是船。",
+      "en": "Agents can investigate more regressions than a team has time to read about. Our first version gave engineers a UI full of findings, but someone still had to decide which information mattered. One regression can also appear as several incidents across alerts, monitors, and channels. The workflow now links related incidents, groups them by the metrics teams care about, and ranks their estimated impact. Engineers can focus on adding context, weighing tradeoffs, and deciding what to ship."
+    },
+    {
+      "kind": "heading",
+      "text": "Evaluate changes to your agents",
+      "id": "p64",
+      "zh": "评估您的代理商的更改",
+      "en": "Evaluate changes to your agents"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Updating an investigation skill or upgrading the model can make the agent better at diagnosing some cases and worse at others, so we need to test their impact before updating them. We test two things separately: 1) how well the agent investigates and 2) how useful its summaries are to engineers.",
+      "id": "p65",
+      "zh": "更新调查技能或更新模型可以使代理人更好地诊断一些案件,而更糟糕的是另一些案件,因此,我们需要测试它们的影响,然后更新它们。我们分别测试两样东西:1) 代理人如何调查,2) 其摘要对工程师如何有用.",
+      "en": "Updating an investigation skill or upgrading the model can make the agent better at diagnosing some cases and worse at others, so we need to test their impact before updating them. We test two things separately: 1) how well the agent investigates and 2) how useful its summaries are to engineers."
+    },
+    {
+      "kind": "heading",
+      "text": "Evaluating investigations",
+      "id": "p66",
+      "zh": "评估调查",
+      "en": "Evaluating investigations"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For investigations, we backtest against past production incidents. We turn those incidents into a suite of test cases we can rerun when we change the skill. A Codex agent attempts to investigate and resolve the incident, and we compare the agent’s behavior to the actual past resolution data. Each case starts with a fresh Codex investigator and the original signal, stripped of details that might give away the answer.",
+      "id": "p67",
+      "zh": "对于调查,我们回击过去的生产事件。我们把这些事件变成一套测试案例,当我们改变技能时,我们可以重审。一个Codex智能体试图调查并解决事件,并且我们比较了代理的行为 与过去的实际分辨率数据。每个案子都以新的Codex调查员 和原始信号开始详细信息被删除 可能会给出答案。",
+      "en": "For investigations, we backtest against past production incidents. We turn those incidents into a suite of test cases we can rerun when we change the skill. A Codex agent attempts to investigate and resolve the incident, and we compare the agent’s behavior to the actual past resolution data. Each case starts with a fresh Codex investigator and the original signal, stripped of details that might give away the answer."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Historical tests need care. Metrics and traces expire, while evidence collected after recovery can give away the cause. A test is only useful if we understand what evidence the investigator could see. The agent can inspect code and query production telemetry within set limits. It cannot use saved memories (notes from earlier investigations), read the incident writeup, or see results from previous runs. We also inspect its transcript afterward for information that might have spoiled the test.",
+      "id": "p68",
+      "zh": "历史测试需要注意。度量和分量已满,而在复原后收集的证据可以释放出原因。如果我们知道调查员能看到什么证据 测试才有用代理人可以在设定的限度内检查代码并查询生产遥测.它不能使用所保存的记忆(早期调查的说明),阅读事件记录,或看到以往运行的结果。我们还检查其记录 之后的信息 可能会破坏测试。",
+      "en": "Historical tests need care. Metrics and traces expire, while evidence collected after recovery can give away the cause. A test is only useful if we understand what evidence the investigator could see. The agent can inspect code and query production telemetry within set limits. It cannot use saved memories (notes from earlier investigations), read the incident writeup, or see results from previous runs. We also inspect its transcript afterward for information that might have spoiled the test."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We score when the problem began, how large it was, and which requests were affected. We also evaluate how the agent uses evidence to rank possible causes and explain what remains uncertain. An agent can get the timing right and still blame the wrong deployment, so we score those separately.",
+      "id": "p69",
+      "zh": "当问题开始的时候,我们得分这么大的,以及哪些请求受到影响。我们还评估代理人如何利用证据来划分可能的原因,并解释哪些原因仍然不确定。一个智能体可以把时机对准 并且仍然责备错误的部署所以,我们得分 分别。",
+      "en": "We score when the problem began, how large it was, and which requests were affected. We also evaluate how the agent uses evidence to rank possible causes and explain what remains uncertain. An agent can get the timing right and still blame the wrong deployment, so we score those separately."
+    },
+    {
+      "kind": "heading",
+      "text": "Evaluating agent-to-engineer handoffs",
+      "id": "p70",
+      "zh": "评价代理对工程师的交割",
+      "en": "Evaluating agent-to-engineer handoffs"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We evaluate task summaries using snapshots of saved tasks. These make particularly good backtests because summarization does not depend on external metrics or traces that expire. A separate grader checks whether an engineer unfamiliar with the system can understand what happened and why it matters, whether useful charts were kept, and whether the proposed next step is supported by the evidence.",
+      "id": "p71",
+      "zh": "我们利用节省下来的任务的快照来评价任务摘要。这些反比测试特别好,因为总结并不取决于过期的外部衡量标准或痕迹。一个单独的分级员 检查一个不熟悉系统的工程师 能否理解发生了什么 为什么会重要是否保存了有用的图表,以及提议的下一步是否得到证据的支持。",
+      "en": "We evaluate task summaries using snapshots of saved tasks. These make particularly good backtests because summarization does not depend on external metrics or traces that expire. A separate grader checks whether an engineer unfamiliar with the system can understand what happened and why it matters, whether useful charts were kept, and whether the proposed next step is supported by the evidence."
+    },
+    {
+      "kind": "heading",
+      "text": "Turn recurring failures into self-repair",
+      "id": "p72",
+      "zh": "将一再发生的故障转化为自修",
+      "en": "Turn recurring failures into self-repair"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Lastly, our agents need monitoring just as much as the services they investigate. A broken profiler or a missing permission can keep an agent from verifying what caused a slowdown. Those failures can be hard to spot in the final report, so we run an agent every day to look through messages and logs from recent runs for tool failures and access errors.",
+      "id": "p73",
+      "zh": "终于,我们的智能体需要监控 就像他们调查的服务一样断开的剖析器或缺失的许可可以阻止代理验证导致减速的原因.这些失败很难在最后报告中发现,因此,我们每天运行一个代理 查看消息和日志 从最近运行 工具失败和访问错误。",
+      "en": "Lastly, our agents need monitoring just as much as the services they investigate. A broken profiler or a missing permission can keep an agent from verifying what caused a slowdown. Those failures can be hard to spot in the final report, so we run an agent every day to look through messages and logs from recent runs for tool failures and access errors."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We use the Performance Factory to self-repair and fix the problems this check uncovers. When the same tool error blocks several investigations, the agent creates a task to fix it. If the cause is clear, an agent proposes a fix, and an engineer reviews the change and decides whether to merge it. After merging changes like this, we also use evals to check whether agents can get past the step that previously blocked them.",
+      "id": "p74",
+      "zh": "我们利用表演工厂进行自我修复 并解决这次检查发现的问题当同一个工具错误 阻碍一些调查,代理者创建一个任务来修复它。若因缘相明.代理提出一个固定,和工程师审查修改 并决定是否合并。在合并了这样的变化之后,我们还用Evals来检查 智能体们能否通过之前阻挡他们的步骤",
+      "en": "We use the Performance Factory to self-repair and fix the problems this check uncovers. When the same tool error blocks several investigations, the agent creates a task to fix it. If the cause is clear, an agent proposes a fix, and an engineer reviews the change and decides whether to merge it. After merging changes like this, we also use evals to check whether agents can get past the step that previously blocked them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Regression Workflow is just one instance of the agent factory pattern that moves tasks through explicit states. Agents advance the task when more work is ready; separate reviewers challenge the conclusions; engineers step in when the next decision requires judgment. Other workflows can reuse the same machinery with different states, instructions, and events.",
+      "id": "p75",
+      "zh": "后退工作流程只是代理工厂模式中通过明确状态来移动任务的一个实例.更多的工作准备就绪时,代理人推动这项工作;独立的审查人员对结论提出质疑;工程师在下个决定需要判断时介入.其他工作流程可以重复使用具有不同状态的同一种机械,指示,和事件。",
+      "en": "The Regression Workflow is just one instance of the agent factory pattern that moves tasks through explicit states. Agents advance the task when more work is ready; separate reviewers challenge the conclusions; engineers step in when the next decision requires judgment. Other workflows can reuse the same machinery with different states, instructions, and events."
+    },
+    {
+      "kind": "paragraph",
+      "text": "From one workflow to many. The Performance Factory can coordinate agents across workflows, with agents in one workflow creating tasks for another.",
+      "id": "p76",
+      "zh": "从一个工作流程到很多工作流程。业绩工厂可以协调跨工作流程的代理商,在一个工作流程中代理为另一个工作生成任务。",
+      "en": "From one workflow to many. The Performance Factory can coordinate agents across workflows, with agents in one workflow creating tasks for another."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Currently, our Regression Workflow starts when an alert fires. However, we’re working on more proactive ways for the Performance Factory to find slowdowns and optimizations even when no alert fires. We want agents to use the large amount of fine-grained performance data we already collect to spot regressions our alerts miss or discover optimizations. By comparing different kinds of data (batches of CPU and memory profiles, heap dumps, and request traces across releases), an agent might notice a small increase in CPU for a given request. It can then open a task in the Regression Workflow to trace the increase to its cause, implement a fix, and open a PR for an engineer to review.",
+      "id": "p77",
+      "zh": "目前,我们的后退 工作流程开始 当警报起火。不过,即便没有警示性火灾, 我们仍在研究更主动的方法, 让性能工厂发现减速和优化。我们希望智能体们使用我们已经收集的大量精细性能数据 来发现我们的警报丢失或发现优化。通过比较不同种类的数据(batches of CPU和内存剖面,堆积如山的垃圾场,并索取释放时的痕迹,代理人可能会注意到对特定请求的CPU小幅增加.它可以打开一个任务 在倒退工作流 追踪增加的原因,执行一个固定,打开公关供工程师审查",
+      "en": "Currently, our Regression Workflow starts when an alert fires. However, we’re working on more proactive ways for the Performance Factory to find slowdowns and optimizations even when no alert fires. We want agents to use the large amount of fine-grained performance data we already collect to spot regressions our alerts miss or discover optimizations. By comparing different kinds of data (batches of CPU and memory profiles, heap dumps, and request traces across releases), an agent might notice a small increase in CPU for a given request. It can then open a task in the Regression Workflow to trace the increase to its cause, implement a fix, and open a PR for an engineer to review."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In cases where we already know what to look for, we’re working to encode known signals into more Performance Factory workflows. Our service rightsizing skill, for example, helps agents spot autoscaling settings that keep more replicas running than a service needs. When we learn to recognize a pattern like that, we want to build and regularly run a workflow for it across all our services, constantly optimizing in a rapidly changing environment. With the Performance Factory, what an engineer learns from one slowdown can shape how we investigate and fix the next one, even months later in a different service.",
+      "id": "p78",
+      "zh": "在我们已经知道要寻找什么的情况下我们正在努力将已知的信号编码成更多的性能工厂工作流程。我们的服务 正确技能,例如,帮助代理员发现自动缩放设置,使更多的复制件运行于服务需要.当我们学会识别这样的模式时,我们想为它建立并定期运行一个工作流程 贯穿于我们所有的服务,在迅速变化的环境中不断优化。与表演厂,一个工程师从一个减速中学到什么 能够决定我们如何调查和修复下一个减速,几个月后,在不同的服务。",
+      "en": "In cases where we already know what to look for, we’re working to encode known signals into more Performance Factory workflows. Our service rightsizing skill, for example, helps agents spot autoscaling settings that keep more replicas running than a service needs. When we learn to recognize a pattern like that, we want to build and regularly run a workflow for it across all our services, constantly optimizing in a rapidly changing environment. With the Performance Factory, what an engineer learns from one slowdown can shape how we investigate and fix the next one, even months later in a different service."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Next time you’re using ChatGPT and notice a slowdown, there’s a good chance the Performance Factory is already figuring out why. Today, the bottleneck may be waiting for an engineer to review and merge the fix. We’re already exploring whether agents can do this themselves. As product development keeps accelerating with Codex, performance systems need to become increasingly autonomous and self-improving to keep up. Codex already helps us build ChatGPT faster. Now it’s helping us keep ChatGPT fast.",
+      "id": "p79",
+      "zh": "下次你用ChatGPT 发现减速,表现工厂已经知道原因了。今天,我们...瓶颈可能正在等待工程师审查并合并固定装置。我们已经在探索智能体们自己能否做到这一点。随着产品开发与Codex的不断加速,业绩系统需要越来越自主和自我改进,以跟上步伐。Codex已经帮助我们更快地建造了ChatGPT.现在它正在帮助我们保持ChatGPT的速度.",
+      "en": "Next time you’re using ChatGPT and notice a slowdown, there’s a good chance the Performance Factory is already figuring out why. Today, the bottleneck may be waiting for an engineer to review and merge the fix. We’re already exploring whether agents can do this themselves. As product development keeps accelerating with Codex, performance systems need to become increasingly autonomous and self-improving to keep up. Codex already helps us build ChatGPT faster. Now it’s helping us keep ChatGPT fast."
+    },
+    {
+      "kind": "heading",
+      "text": "Authors",
+      "id": "p80",
+      "zh": "作者数",
+      "en": "Authors"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Okay Zed, Cyrus Forbes",
+      "id": "p81",
+      "zh": "好吧,赛德,赛勒斯·福布斯",
+      "en": "Okay Zed, Cyrus Forbes"
+    },
+    {
+      "kind": "heading",
+      "text": "Acknowledgements",
+      "id": "p82",
+      "zh": "鸣谢",
+      "en": "Acknowledgements"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Special thanks to the team that built the Performance Factory, as well as our post contributors Brendan Gregg, Pieter Hooimeijer, Nick Cooper, and Louis Brandy.",
+      "id": "p83",
+      "zh": "特别感谢建设表演厂的团队,以及我们的邮政投稿人布伦丹·格雷格,彼得·胡米耶尔,尼克・库珀和路易·白兰地。",
+      "en": "Special thanks to the team that built the Performance Factory, as well as our post contributors Brendan Gregg, Pieter Hooimeijer, Nick Cooper, and Louis Brandy."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p4",
+      "zh": "在表演厂,我们的工程师定义了重复性工作的工作流程,并为执行这些工作的Codex代理员写出指示.特别是,后退工作流程在性能警报起火时打开任务.一个智能体调查减速记录其在这项任务中的调查结果,并提议一个固定的 工程师审查。部署后,另一代理负责检查性能是否恢复到基线。",
+      "en": "In the Performance Factory, our engineers define workflows for recurring jobs and write instructions for the Codex agents that carry them out. In particular, the Regression Workflow opens a task when a performance alert fires."
+    },
+    {
+      "paragraphId": "p11",
+      "zh": "3个P-4可再利用的技能。要进一步自动化,我们以共同的技能 抓住了我们的表演团队的调查过程 被称为法学院。",
+      "en": "3. Reusable skills."
+    },
+    {
+      "paragraphId": "p16",
+      "zh": "⁇ 四.人类的代理。随着我们添加和完善 与perf相关的 Codex 技能,如perf-forensics,我们开始觉得我们警报和Codex之间有代理关系警报会响起,一个工程师会用正确的技术 把它复制并粘入Codex中然后把发现贴回Slack",
+      "en": "4. The human proxy."
+    },
+    {
+      "paragraphId": "p18",
+      "zh": "6 (韩语).工厂我们建造了性能工厂 运行端到端的性能工程工作流程。它跟踪每个执行中的任务接下来需要什么,并在该步骤准备就绪时指定一个代理.每项任务都保持其状态和结论,因此,工作可以在代理和工程师之间传递,并在代码审查或部署后恢复.对于一个倒退,这项工作首先调查警报,最后核查生产中的恢复情况。",
+      "en": "6. The factory."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "d473094b8fc24f3d34d1f65f4c59b0667da05638419402b25219bce92882ccba"
 }

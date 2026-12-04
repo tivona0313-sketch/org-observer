@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-c342853d324ffd162b14",
+  "url": "https://openai.com/business/customer-stories/netomi-2026",
+  "sourceTitle": "Netomi unlocks the agentic web for the enterprise",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:35:50.118166+00:00",
+  "fetchedAt": "2026-12-04T03:35:52.439921+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/netomi-2026/",
+  "language": "en",
+  "originalTitle": "Netomi unlocks the agentic web for the enterprise",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "id": "p1",
+      "zh": "Netomi的代理数字体验工作室利用OpenAI的前沿智能,在每一个客户探索时塑造出一个品牌的数字世界.",
+      "en": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Startup",
+      "id": "p2",
+      "zh": "公司规模 :启动",
+      "en": "Company size: Startup"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: North America",
+      "id": "p3",
+      "zh": "地区 :北美",
+      "en": "Region: North America"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Technology",
+      "id": "p4",
+      "zh": "工业:技术",
+      "en": "Industry: Technology"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: API",
+      "id": "p5",
+      "zh": "产品:API 互联网档案馆的存檔,存档日期2013-12-02.",
+      "en": "Products: API"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For global enterprises, serving millions of customers has required a division of labor. Marketing, commerce, and service each own part of the relationship and measure success against their goals. When enterprises first used AI to interact with customers, they gave it a familiar role in that structure: the chatbot became a support agent.",
+      "id": "p6",
+      "zh": "对于全球企业,为数百万客户服务需要分工。营销,商业,并按目标衡量成功与否。当企业首次使用AI与客户互动时,他们给了它一个熟悉的角色 在这个结构中:聊天员成为了支持代理。",
+      "en": "For global enterprises, serving millions of customers has required a division of labor. Marketing, commerce, and service each own part of the relationship and measure success against their goals. When enterprises first used AI to interact with customers, they gave it a familiar role in that structure: the chatbot became a support agent."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An enterprise can convene specialists across the business to recognize when pursuing one team’s goals for a customer could harm the broader relationship. However, exercising that collective judgment for millions of customers exceeds the capacity of human teams. Building on its work to scale agentic systems for global enterprises, Netomi set out to bring that judgment to every customer relationship, using frontier reasoning to weigh trade-offs and act in real time.",
+      "id": "p7",
+      "zh": "企业可以召集整个企业的专家,在为客户追求一个团队的目标可能会损害更广泛的关系时认识到这一点。不过,对数以百万计的客户行使这种集体判断,超过了人类团队的能力。在其扩大全球企业代理系统的工作基础上,Netomi打算把这种判断带到每个客户关系中,利用边疆推理来权衡权衡权衡,实时行动.",
+      "en": "An enterprise can convene specialists across the business to recognize when pursuing one team’s goals for a customer could harm the broader relationship. However, exercising that collective judgment for millions of customers exceeds the capacity of human teams. Building on its work to scale agentic systems for global enterprises, Netomi set out to bring that judgment to every customer relationship, using frontier reasoning to weigh trade-offs and act in real time."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Netomi ⁠ saw websites and apps as the most consequential place to apply that judgment. Yet existing tools required digital teams to design customer journeys in advance: the paths customers could take, how products and services appeared, and where basic personalization rules could be applied. Those decisions multiply with every customer circumstance teams must anticipate.",
+      "id": "p8",
+      "zh": "Netomi将网站和应用程序视为适用该判决的最必然地点。然而,现有的工具需要数字小组事先设计客户行程:顾客可以走的路,产品和服务是如何出现的,以及可适用基本个性化规则的地方。这些决定与每个客户情况小组必须预料的相乘而后行。",
+      "en": "Netomi ⁠ saw websites and apps as the most consequential place to apply that judgment. Yet existing tools required digital teams to design customer journeys in advance: the paths customers could take, how products and services appeared, and where basic personalization rules could be applied. Those decisions multiply with every customer circumstance teams must anticipate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Attempting to leverage frontier intelligence to shape digital experiences posed technical challenges. Netomi needed to develop a system for reasoning across the whole experience as customers explored, quickly enough to shape what appears in real time and at a cost enterprises could sustain across billions of visits. This work led Netomi to build its Agentic Digital Experience (ADX) Studio using OpenAI models.",
+      "id": "p9",
+      "zh": "试图利用前沿情报来塑造数字经验是技术挑战。Netomi需要开发一个系统,以了解客户探索的整个经验,企业能够维持数十亿次的访问,而且能够迅速塑造实时和以成本衡量的事物。这项工作使Netomi使用OpenAI模型来建立其代理数字体验(ADX)工作室.",
+      "en": "Attempting to leverage frontier intelligence to shape digital experiences posed technical challenges. Netomi needed to develop a system for reasoning across the whole experience as customers explored, quickly enough to shape what appears in real time and at a cost enterprises could sustain across billions of visits. This work led Netomi to build its Agentic Digital Experience (ADX) Studio using OpenAI models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Netomi’s ambition with OpenAI is to enable enterprise superintelligence, where the collective judgment of a business shapes the entire customer relationship.”",
+      "id": "p10",
+      "zh": "\" Netomi与OpenAI的雄心壮志是使企业能够拥有超级智能,企业的集体判断决定了整个客户关系。”",
+      "en": "“Netomi’s ambition with OpenAI is to enable enterprise superintelligence, where the collective judgment of a business shapes the entire customer relationship.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Puneet Mehta, Founder and CEO, Netomi",
+      "id": "p11",
+      "zh": "- 普内特·梅塔,创始人兼首席执行官尼多米语Name",
+      "en": "—Puneet Mehta, Founder and CEO, Netomi"
+    },
+    {
+      "kind": "heading",
+      "text": "Bringing OpenAI’s frontier intelligence to a brand’s digital world",
+      "id": "p12",
+      "zh": "将OpenAI的前沿智能带入品牌的数字世界",
+      "en": "Bringing OpenAI’s frontier intelligence to a brand’s digital world"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Netomi’s vision is for a brand’s prebuilt pages to become a digital world that takes shape as visitors navigate. Netomi developed ADX Studio to bring that vision to global enterprises’ digital experiences. It combines three technical breakthroughs developed by Netomi: stream-based agentic systems, graph-structured digital world models, and primed reasoning.",
+      "id": "p13",
+      "zh": "Netomi的愿景是让品牌预建的网页成为数字世界,随着游客的导航而成形.Netomi开发了ADX工作室,将这一愿景带到全球企业的数字经验中去。它结合了由Netomi开发出的三个技术突破:基于流的代理系统,图表结构化的数字世界模型,和初步的推理。",
+      "en": "Netomi’s vision is for a brand’s prebuilt pages to become a digital world that takes shape as visitors navigate. Netomi developed ADX Studio to bring that vision to global enterprises’ digital experiences. It combines three technical breakthroughs developed by Netomi: stream-based agentic systems, graph-structured digital world models, and primed reasoning."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Frontier AI opens the possibility of transforming the entire relationship between a company and its customers. Intelligence that once responded at isolated moments can now shape the experience continuously,” said Nikunj Handa, Head of Product, OpenAI API.",
+      "id": "p14",
+      "zh": "“Frontier AI打开了改变公司与客户之间整个关系的可能性。尼昆杰·汉达(Nikunj Handa)说,产品主管,OpenAI API (英语).",
+      "en": "“Frontier AI opens the possibility of transforming the entire relationship between a company and its customers. Intelligence that once responded at isolated moments can now shape the experience continuously,” said Nikunj Handa, Head of Product, OpenAI API."
+    },
+    {
+      "kind": "paragraph",
+      "text": "He adds, “Netomi’s technical breakthroughs now make it possible for enterprises to bring OpenAI’s frontier intelligence to their whole digital experience within the constraints of the web.”",
+      "id": "p15",
+      "zh": "他补充说,“Netomi的技术突破让企业有可能在网络的限制下将OpenAI的前沿情报带入他们的全部数字经验。 ”",
+      "en": "He adds, “Netomi’s technical breakthroughs now make it possible for enterprises to bring OpenAI’s frontier intelligence to their whole digital experience within the constraints of the web.”"
+    },
+    {
+      "kind": "heading",
+      "text": "Giving enterprises control over their customers’ digital experience",
+      "id": "p16",
+      "zh": "赋予企业对其客户数字经验的控制权",
+      "en": "Giving enterprises control over their customers’ digital experience"
+    },
+    {
+      "kind": "paragraph",
+      "text": "ADX Studio lets enterprises operate their entire digital presence as one intelligent system, continuously adapting to each customer under the brand’s direction.",
+      "id": "p17",
+      "zh": "ADX Studio允许企业将整个数字存在作为一个智能系统运行,在品牌的指导下,不断适应每个客户。",
+      "en": "ADX Studio lets enterprises operate their entire digital presence as one intelligent system, continuously adapting to each customer under the brand’s direction."
+    },
+    {
+      "kind": "paragraph",
+      "text": "During a visit, Netomi ingests signals from customer data, in-session behavior, and real-world conditions. These can include purchase history, dwell time, and changes in product availability. In moments of ambiguity, Netomi can surface inline conversational elements called “micro-elicits” for explicit feedback.",
+      "id": "p18",
+      "zh": "在一次访问中,Netomi从客户数据中摄取信号,会期行为,和现实世界的条件。这些可以包括购买历史,永居其中,以及产品供应的变化。在模棱两可的时刻Netomi可以表面内线性对话要素,称为“微型-电子数据”,以获得明确的反馈。",
+      "en": "During a visit, Netomi ingests signals from customer data, in-session behavior, and real-world conditions. These can include purchase history, dwell time, and changes in product availability. In moments of ambiguity, Netomi can surface inline conversational elements called “micro-elicits” for explicit feedback."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Netomi reasons across those signals in light of enterprise objectives, drawing on approved assets to render the best experience within the brand’s policies. As customers weigh products, Netomi can assemble a side-by-side comparison, give greater prominence to the attributes they keep exploring, and de-emphasize information they repeatedly pass over.",
+      "id": "p19",
+      "zh": "从企业目标来看这些信号的Netomi理由,* 利用核定资产,在品牌政策中提供最佳经验。当顾客重度产品,Netomi可以组装一个侧相比较,更加突出他们不断探索的属性,并不再强调他们反复传递的信息。",
+      "en": "Netomi reasons across those signals in light of enterprise objectives, drawing on approved assets to render the best experience within the brand’s policies. As customers weigh products, Netomi can assemble a side-by-side comparison, give greater prominence to the attributes they keep exploring, and de-emphasize information they repeatedly pass over."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Multi-objective optimization weighs each decision’s expected impact across business functions. To grow customer lifetime value, Netomi weighs a promotion’s potential for repeat purchases against the risk of higher returns when deciding who sees it.",
+      "id": "p20",
+      "zh": "多目标优化权衡了每个决定对业务职能的预期影响。为了提高客户的寿命价值Netomi在决定谁看时,将重复采购的晋升潜力与高回报风险加以权衡。",
+      "en": "Multi-objective optimization weighs each decision’s expected impact across business functions. To grow customer lifetime value, Netomi weighs a promotion’s potential for repeat purchases against the risk of higher returns when deciding who sees it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Through Cortex, Netomi’s AI interface, teams use natural language to investigate performance, request changes, and explore recommended improvements. Observability and analytics show how the experience adapted and how customers responded.",
+      "id": "p21",
+      "zh": "通过Cortex,Netomi的AI接口,团队使用自然语言来调查表现,请求更改,并探讨建议的改进。观察和分析显示经验是如何适应的,以及客户是如何作出反应的。",
+      "en": "Through Cortex, Netomi’s AI interface, teams use natural language to investigate performance, request changes, and explore recommended improvements. Observability and analytics show how the experience adapted and how customers responded."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Experience Simulator tests changes before deployment, comparing how experiences adapt to synthetic audiences with different histories, goals, and circumstances. Teams can use results to refine changes and plan live experiments.",
+      "id": "p22",
+      "zh": "经验模拟测试在部署前有所改变,比较经验如何适应不同历史的合成受众,目标,和情况。团队可以利用成果来细化变化并计划现场实验.",
+      "en": "Experience Simulator tests changes before deployment, comparing how experiences adapt to synthetic audiences with different histories, goals, and circumstances. Teams can use results to refine changes and plan live experiments."
+    },
+    {
+      "kind": "heading",
+      "text": "Responding to customer signals in real time",
+      "id": "p23",
+      "zh": "实时响应客户信号",
+      "en": "Responding to customer signals in real time"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Netomi’s first breakthrough is its stream-based AI architecture.",
+      "id": "p24",
+      "zh": "Netomi的第一个突破是其以流为主的AI架构.",
+      "en": "Netomi’s first breakthrough is its stream-based AI architecture."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Turn-based AI is task-oriented. Customer messages and system responses unfold in a linear sequence of turns. A digital experience, however, is a multidimensional environment. Every element occupies a position in space, relative to every other element. A change in the prominence, placement, or behavior of one element reshapes how the customer perceives and interacts with the experience as a whole.",
+      "id": "p25",
+      "zh": "以转动为主的AI面向任务.客户信息和系统响应以线性转折顺序展开.一个数字体验,不过,是一个多层面的环境。每个元素在太空中占有一个位置,相对于所有其他要素。一个显著的改变,安置时间,或某一要素的行为重塑了客户对整体经验的看法和互动.",
+      "en": "Turn-based AI is task-oriented. Customer messages and system responses unfold in a linear sequence of turns. A digital experience, however, is a multidimensional environment. Every element occupies a position in space, relative to every other element. A change in the prominence, placement, or behavior of one element reshapes how the customer perceives and interacts with the experience as a whole."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To account for these interdependencies, Netomi developed a stream-based AI architecture that responds to a continuous flow of interaction and situational events. As a customer explores, the runtime tracks which elements are visible, how they are arranged, and how the customer interacts with them. That evolving view allows the runtime to apply prepared reasoning and use OpenAI models for deeper reasoning. Netomi uses that understanding to decide whether and how to adapt content, offers, and layout together, guided by the customer’s evolving circumstances and the enterprise’s objectives.",
+      "id": "p26",
+      "zh": "为了说明这些相互依存关系,Netomi开发了以流为主的AI架构,以响应互动和情境事件的持续流.作为顾客的探索,显示元素的运行时间轨迹,他们是如何安排的,以及顾客如何与他们互动。这种不断发展的视图允许运行时间应用已准备好的推理,并使用OpenAI模型来进行更深层次的推理.Netomi利用这种理解来决定是否以及如何修改内容,提议,和布局在一起,以客户不断变化的情况和企业的目标为指导。",
+      "en": "To account for these interdependencies, Netomi developed a stream-based AI architecture that responds to a continuous flow of interaction and situational events. As a customer explores, the runtime tracks which elements are visible, how they are arranged, and how the customer interacts with them. That evolving view allows the runtime to apply prepared reasoning and use OpenAI models for deeper reasoning. Netomi uses that understanding to decide whether and how to adapt content, offers, and layout together, guided by the customer’s evolving circumstances and the enterprise’s objectives."
+    },
+    {
+      "kind": "heading",
+      "text": "Preparing brand context for live reasoning",
+      "id": "p27",
+      "zh": "为现场推理准备品牌背景",
+      "en": "Preparing brand context for live reasoning"
+    },
+    {
+      "kind": "paragraph",
+      "text": "That architecture draws on Netomi’s second breakthrough: a graph-structured digital world model. The model represents a brand’s digital presence, with products, content assets, policies, and actions as distinct nodes. It can span millions of nodes and tens of millions of connections, capturing which content describes each product, which actions customers can take, and which policies govern them.",
+      "id": "p28",
+      "zh": "这一架构借鉴了Netomi的第二次突破:一个由图表结构组成的数字世界模型.这个模型代表着一个品牌的数字存在,与产品,内容资产,政策,和行动作为不同的节点。它可以跨越数百万个节点和上千万个连接点,捕捉哪些内容描述每个产品,顾客可以采取的行动,以及管理他们的是什么政策。",
+      "en": "That architecture draws on Netomi’s second breakthrough: a graph-structured digital world model. The model represents a brand’s digital presence, with products, content assets, policies, and actions as distinct nodes. It can span millions of nodes and tens of millions of connections, capturing which content describes each product, which actions customers can take, and which policies govern them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Netomi’s third breakthrough, primed reasoning, builds on that model. Before a customer arrives, Netomi uses OpenAI models to reason through how the brand’s products, content, policies, and actions fit together, storing those conclusions in the digital world model. During a visit, the runtime applies prior reasoning as signals arrive and focuses live reasoning on what has changed. A background layer tracks changing conditions and checks for new information when a decision depends on it.",
+      "id": "p29",
+      "zh": "Netomi的第三次突破,初步的推理,以这个模式为基础。在顾客到来之前Netomi使用OpenAI模型通过品牌产品如何解释,内容,政策,和行动相互配合,把这些结论储存在数字世界模型中。在一次访问中,随着信号的到来,运行时间应用了前置推理,并将现场推理的重点放在已经改变的事物上.一个背景层跟踪不断变化的条件,并在决定取决于时检查新信息.",
+      "en": "Netomi’s third breakthrough, primed reasoning, builds on that model. Before a customer arrives, Netomi uses OpenAI models to reason through how the brand’s products, content, policies, and actions fit together, storing those conclusions in the digital world model. During a visit, the runtime applies prior reasoning as signals arrive and focuses live reasoning on what has changed. A background layer tracks changing conditions and checks for new information when a decision depends on it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Puneet Mehta, founder of Netomi, said: “Waymo maps the city before the customer’s first ride. We map the brand’s digital presence before the customer’s first visit.”",
+      "id": "p30",
+      "zh": "普内特·梅赫塔,Netomi的创始人,说:“Waymo在顾客第一次乘车前绘制了城市地图。在客户首次访问之前, 我们先绘制该品牌的数字存在地图。",
+      "en": "Puneet Mehta, founder of Netomi, said: “Waymo maps the city before the customer’s first ride. We map the brand’s digital presence before the customer’s first visit.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "A self-driving car maps roads and traffic rules before a trip, then responds to live signals such as a pedestrian entering a crosswalk. Netomi works similarly: for example, it can map a beauty brand’s lipstick shades, holiday content, and pickup policies before a shopper visits.",
+      "id": "p31",
+      "zh": "旅行前的自驾车 描绘出道路和交通规则然后响应现场信号,如行人进入横道。Netomi同样认为:例如,它可以映射出一个美容品牌的口红荫影,节日内容,和皮卡 之前,一个跳跃的来访。",
+      "en": "A self-driving car maps roads and traffic rules before a trip, then responds to live signals such as a pedestrian entering a crosswalk. Netomi works similarly: for example, it can map a beauty brand’s lipstick shades, holiday content, and pickup policies before a shopper visits."
+    },
+    {
+      "kind": "paragraph",
+      "text": "During the visit, the signals include New Year’s Eve being three days away, the shopper’s saved preference for matte finishes, and the shopper viewing two red lipsticks. Netomi combines those signals with its prepared understanding of the brand to feature a red-lip holiday look and prioritize matte shades available for delivery or pickup before the holiday.",
+      "id": "p32",
+      "zh": "在访问期间,这些信号包括去除夕夜三天后,跳跃者节省了对Matte完成的偏好,和 ⁇ 取出两个红口红。Netomi将这些信号与它对该品牌的预想理解结合起来,以展示出红灯节的外观,并优先排列可供交付或取走的成熟遮荫物。节日。",
+      "en": "During the visit, the signals include New Year’s Eve being three days away, the shopper’s saved preference for matte finishes, and the shopper viewing two red lipsticks. Netomi combines those signals with its prepared understanding of the brand to feature a red-lip holiday look and prioritize matte shades available for delivery or pickup before the holiday."
+    },
+    {
+      "kind": "heading",
+      "text": "Bringing voice and interactive elements to websites and apps",
+      "id": "p33",
+      "zh": "将语音和互动元素带入网站和应用程序",
+      "en": "Bringing voice and interactive elements to websites and apps"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Alongside this reasoning architecture, ADX Studio uses GPT‑Live to support spoken exchanges directly within a brand’s digital experience. OpenAI’s Intelligent UI can render interactive elements so customers can evaluate options and make selections within the page as Netomi adapts the broader experience.",
+      "id": "p34",
+      "zh": "除了这个推理架构,ADX Studio使用GPT-Live在品牌数字体验中直接支持口语交流.OpenAI的智能UI可以渲染交互元素,使客户能够评价选项,并在网页内进行选择,因为Netomi适应了更广泛的经验.",
+      "en": "Alongside this reasoning architecture, ADX Studio uses GPT‑Live to support spoken exchanges directly within a brand’s digital experience. OpenAI’s Intelligent UI can render interactive elements so customers can evaluate options and make selections within the page as Netomi adapts the broader experience."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Netomi envisions recommending new interface elements that reflect a brand’s values, voice, and visual identity. Over time, enterprises could authorize real-time generation and rendering within the same brand policies and runtime controls, without advance review.",
+      "id": "p35",
+      "zh": "Netomi设想推荐反映品牌价值的新界面要素,声音,和视觉身份。随着时间的推移,企业可以在相同的品牌政策和运行时间控制范围内授权实时生成和渲染,未经事先审查。",
+      "en": "Netomi envisions recommending new interface elements that reflect a brand’s values, voice, and visual identity. Over time, enterprises could authorize real-time generation and rendering within the same brand policies and runtime controls, without advance review."
+    },
+    {
+      "kind": "heading",
+      "text": "A blueprint for the agentic web",
+      "id": "p36",
+      "zh": "代理网络的蓝图",
+      "en": "A blueprint for the agentic web"
+    },
+    {
+      "kind": "paragraph",
+      "text": "With these breakthroughs, Netomi brings OpenAI’s intelligence to entire digital experiences within the web’s latency and cost constraints. Netomi offers enterprises a blueprint for exercising collective judgment and acting on it across millions of customer relationships in real time.",
+      "id": "p37",
+      "zh": "有了这些突破Netomi将OpenAI的智能带入网络内所有的数字体验,Netomi为企业提供了一个蓝图,用于在数百万客户关系中进行集体判断并对此采取行动。",
+      "en": "With these breakthroughs, Netomi brings OpenAI’s intelligence to entire digital experiences within the web’s latency and cost constraints. Netomi offers enterprises a blueprint for exercising collective judgment and acting on it across millions of customer relationships in real time."
+    },
+    {
+      "kind": "heading",
+      "text": "OpenAI <3 startups",
+      "id": "p38",
+      "zh": "OpenAI < 3 启动",
+      "en": "OpenAI <3 startups"
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p39",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p40",
+      "zh": "产品更新,实用指南,即将到来的事件,还有更多。",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p7",
+      "zh": "企业可以召集整个企业的专家,在为客户追求一个团队的目标可能会损害更广泛的关系时认识到这一点。不过,对数以百万计的客户行使这种集体判断,超过了人类团队的能力。",
+      "en": "An enterprise can convene specialists across the business to recognize when pursuing one team’s goals for a customer could harm the broader relationship. However, exercising that collective judgment for millions of customers exceeds the capacity of human teams."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "试图利用前沿情报来塑造数字经验是技术挑战。Netomi需要开发一个系统,以了解客户探索的整个经验,企业能够维持数十亿次的访问,而且能够迅速塑造实时和以成本衡量的事物。",
+      "en": "Attempting to leverage frontier intelligence to shape digital experiences posed technical challenges. Netomi needed to develop a system for reasoning across the whole experience as customers explored, quickly enough to shape what appears in real time and at a cost enterprises could sustain across billions of visits."
+    },
+    {
+      "paragraphId": "p10",
+      "zh": "\" Netomi与OpenAI的雄心壮志是使企业能够拥有超级智能,企业的集体判断决定了整个客户关系。”",
+      "en": "“Netomi’s ambition with OpenAI is to enable enterprise superintelligence, where the collective judgment of a business shapes the entire customer relationship.”"
+    },
+    {
+      "paragraphId": "p13",
+      "zh": "Netomi的愿景是让品牌预建的网页成为数字世界,随着游客的导航而成形.Netomi开发了ADX工作室,将这一愿景带到全球企业的数字经验中去。它结合了由Netomi开发出的三个技术突破:基于流的代理系统,图表结构化的数字世界模型,和初步的推理。",
+      "en": "Netomi’s vision is for a brand’s prebuilt pages to become a digital world that takes shape as visitors navigate. Netomi developed ADX Studio to bring that vision to global enterprises’ digital experiences."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "86029788f9f231e74340f333bea3a6ac1cf3931997ac6c6222ff9cbe6c91c2e5"
+}

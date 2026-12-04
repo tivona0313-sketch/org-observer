@@ -3,8 +3,165 @@
   "id": "rss-60f3c7381bc61eae5e3d",
   "url": "https://openai.com/index/the-kings-trust-and-openai",
   "sourceTitle": "The King’s Trust and OpenAI launch £1m partnership",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.126691+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.168600+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:38:46.008300+00:00",
+  "fetchedAt": "2026-12-04T03:38:48.334617+00:00",
+  "finalURL": "https://openai.com/index/the-kings-trust-and-openai/",
+  "language": "en",
+  "originalTitle": "The King’s Trust and OpenAI launch £1m partnership",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "The new partnership will help young people build AI skills for the future workforce, prioritizing those not in education or employment.",
+      "id": "p1",
+      "zh": "新的伙伴关系将帮助年轻人为未来的劳动力培养人工智能技能,优先考虑那些没有受教育或就业的人。",
+      "en": "The new partnership will help young people build AI skills for the future workforce, prioritizing those not in education or employment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The King’s Trust⁠ has announced a major partnership with OpenAI designed to help up to 25,000 young people build AI skills for work, prioritizing those not in education, employment or training.",
+      "id": "p2",
+      "zh": "King's Trust -- -- 宣布与OpenAI建立重大伙伴关系,旨在帮助多达25,000名年轻人为工作建立AI技能,优先考虑那些没有受教育的人,就业或培训。",
+      "en": "The King’s Trust⁠ has announced a major partnership with OpenAI designed to help up to 25,000 young people build AI skills for work, prioritizing those not in education, employment or training."
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI is making a £1m donation to the youth charity to support this work.",
+      "id": "p3",
+      "zh": "OpenAI正向青年慈善机构提供100万英镑的捐款,以支持这项工作.",
+      "en": "OpenAI is making a £1m donation to the youth charity to support this work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This is part of a wider program of nationally recognized AI qualifications that The Trust will launch in the coming months, designed to help young people stay ahead of a changing labor market.",
+      "id": "p4",
+      "zh": "这是国家承认的AI资格的更广泛方案的一部分,信托基金将在今后几个月内启动。旨在帮助年轻人在不断变化的劳动力市场上走在前面。",
+      "en": "This is part of a wider program of nationally recognized AI qualifications that The Trust will launch in the coming months, designed to help young people stay ahead of a changing labor market."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The announcement comes as The King’s Trust marks its 50th year and looks to the future, helping ensure young people are supported to succeed in an increasingly AI-enabled world.",
+      "id": "p5",
+      "zh": "国王的委托书已经是50年了 并且展望未来* 帮助确保年轻人在日益增强AI驱动力的世界中取得成功。",
+      "en": "The announcement comes as The King’s Trust marks its 50th year and looks to the future, helping ensure young people are supported to succeed in an increasingly AI-enabled world."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The King’s Trust and OpenAI have launched a £1 million partnership to help young people across the UK build AI skills for work, prioritizing those who are not in education, employment or training (NEET). The program aims to support up to 25,000 young people over the next 18 months, helping them develop practical skills and confidence to move toward education and employment in an AI-enabled economy.",
+      "id": "p6",
+      "zh": "国王信托基金和OpenAI发起了100万英镑的伙伴关系,帮助全英国的年轻人建立AI的工作技能,优先考虑未受教育者,就业或培训(NEET)。该方案旨在在今后18个月中向25 000名青年提供支助,帮助他们发展实用技能和信心,以便在AI带动的经济中向教育和就业迈进。",
+      "en": "The King’s Trust and OpenAI have launched a £1 million partnership to help young people across the UK build AI skills for work, prioritizing those who are not in education, employment or training (NEET). The program aims to support up to 25,000 young people over the next 18 months, helping them develop practical skills and confidence to move toward education and employment in an AI-enabled economy."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The program will help address a gap in young people’s experience of AI while responding to their appetite to learn. The Open University’s Business Barometer 2026 ⁠ found that 68% of 16–24-year-olds surveyed who were not in education, employment or training would be willing to train or upskill to improve their job prospects.",
+      "id": "p7",
+      "zh": "该方案将帮助解决年轻人在AI经验方面的空白,同时满足他们学习的胃口。开放大学商业晴雨表2026 发现,68%的16至24岁被调查的人没有接受教育,就业或培训将愿意培训或提高技能,以改善他们的工作前景。",
+      "en": "The program will help address a gap in young people’s experience of AI while responding to their appetite to learn. The Open University’s Business Barometer 2026 ⁠ found that 68% of 16–24-year-olds surveyed who were not in education, employment or training would be willing to train or upskill to improve their job prospects."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The partnership will help prepare young people for the opportunities and challenges of a rapidly changing world of work by combining opportunities to learn AI skills with recognized qualifications and practical experience. It forms part of a wider program of nationally recognized AI qualifications being developed by The King’s Trust, designed to equip young people with the skills employers need as AI transforms the world of work.",
+      "id": "p8",
+      "zh": "伙伴关系将帮助青年人做好准备,迎接迅速变化的工作世界所带来的机遇和挑战,将学习AI技能的机会与学习AI技能的机会结合起来。获得承认的资格和实际经验。它构成国王信托基金正在开发的更广泛的国家承认的AI资格方案的一部分。旨在为年轻人提供雇主所需要的技能,因为人工智能改变了工作场所。",
+      "en": "The partnership will help prepare young people for the opportunities and challenges of a rapidly changing world of work by combining opportunities to learn AI skills with recognized qualifications and practical experience. It forms part of a wider program of nationally recognized AI qualifications being developed by The King’s Trust, designed to equip young people with the skills employers need as AI transforms the world of work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Working with employers, AI specialists and young people, The King’s Trust is exploring the skills young people will need in a world of work where AI is becoming part of everyday life, and how these can complement the employability skills already embedded across its programs.",
+      "id": "p9",
+      "zh": "与雇主合作,AI专家和年轻人,国王信托基金正在探索年轻人在工作世界中需要的技能,在这个世界中,AI正在成为日常生活的一部分,以及这些技术如何补充已经贯穿其各项方案的就业技能。",
+      "en": "Working with employers, AI specialists and young people, The King’s Trust is exploring the skills young people will need in a world of work where AI is becoming part of everyday life, and how these can complement the employability skills already embedded across its programs."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Building on a 50-year legacy of supporting more than 1.3 million young people, The King’s Trust wants to ensure the next generation gains the skills and confidence needed to thrive in an AI-enabled economy.",
+      "id": "p10",
+      "zh": "在支助130多万青年人的50年遗产基础上再接再厉,国王信托基金希望确保下一代获得在AI带动的经济中蓬勃发展所需的技能和信心。",
+      "en": "Building on a 50-year legacy of supporting more than 1.3 million young people, The King’s Trust wants to ensure the next generation gains the skills and confidence needed to thrive in an AI-enabled economy."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ahead of the final report of the independent Young People and Work review, the Rt Hon Alan Milburn welcomed the partnership, reflecting on the shared ambition to improve young people’s opportunities to learn and earn.",
+      "id": "p11",
+      "zh": "在独立青年与工作审查的最后报告之前,Alan Milburn阁下欢迎这种伙伴关系,反思改善年轻人学习和挣取收入机会的共同抱负。",
+      "en": "Ahead of the final report of the independent Young People and Work review, the Rt Hon Alan Milburn welcomed the partnership, reflecting on the shared ambition to improve young people’s opportunities to learn and earn."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Young people deserve to be equipped for a changing world of work, with the skills and confidence to make the most of it. AI will bring disruption as well as opportunity, so it is vital that young people get a fair share of the opportunity and don’t bear the cost of the disruption.”",
+      "id": "p12",
+      "zh": "“青年人应当为不断变化的工作世界做好准备,以技能和信心 来发挥它。AI会带来干扰和机会,年轻人必须公平分享机会,",
+      "en": "“Young people deserve to be equipped for a changing world of work, with the skills and confidence to make the most of it. AI will bring disruption as well as opportunity, so it is vital that young people get a fair share of the opportunity and don’t bear the cost of the disruption.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Rt Hon Alan Milburn",
+      "id": "p13",
+      "zh": "-艾伦·米尔本阁下",
+      "en": "—Rt Hon Alan Milburn"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For OpenAI, the partnership forms part of a broader commitment to helping young people develop the skills and confidence to benefit from AI. It builds on wider efforts to make practical AI learning more accessible, including through OpenAI Academy, which provides free learning resources for students, job-seekers and other learners.",
+      "id": "p14",
+      "zh": "对于OpenAI,伙伴关系构成一项更广泛的承诺的一部分,即帮助青年发展从大赦国际中受益的技能和信心。它以更广泛的努力为基础,使实用的AI学习更容易获得,包括通过OpenAI学院,向学生提供免费学习资源;求职者和其他学习者。",
+      "en": "For OpenAI, the partnership forms part of a broader commitment to helping young people develop the skills and confidence to benefit from AI. It builds on wider efforts to make practical AI learning more accessible, including through OpenAI Academy, which provides free learning resources for students, job-seekers and other learners."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“AI has the potential to create enormous opportunities for young people, but only if they have the chance to develop the skills and confidence to use it. We want young people to shape the future, not be shaped by it. Through this partnership with OpenAI, we’ll help thousands of young people build practical AI skills, gain recognized qualifications and prepare for a world of work that is changing rapidly. We’re incredibly grateful for OpenAI’s support as we help the next generation unlock the opportunities of the AI era.”",
+      "id": "p15",
+      "zh": "“大赦国际有可能为青年人创造巨大机会,但只有他们有机会 发展技能和信心使用它。我们希望年轻人 塑造未来,不是被它塑造的。通过与OpenAI的这种伙伴关系,我们将会帮助成千上万的年轻人建立实用的AI技能,获得公认的资格,为迅速变化的工作世界做好准备。我们非常感激OpenAI在帮助下一代打开AI时代的机会时所提供的支持。",
+      "en": "“AI has the potential to create enormous opportunities for young people, but only if they have the chance to develop the skills and confidence to use it. We want young people to shape the future, not be shaped by it. Through this partnership with OpenAI, we’ll help thousands of young people build practical AI skills, gain recognized qualifications and prepare for a world of work that is changing rapidly. We’re incredibly grateful for OpenAI’s support as we help the next generation unlock the opportunities of the AI era.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Jonathan Townsend, UK Chief Executive, The King’s Trust",
+      "id": "p16",
+      "zh": "- 约纳森·汤森,英国行政长官,国王的信托",
+      "en": "—Jonathan Townsend, UK Chief Executive, The King’s Trust"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Young people who are out of education or work deserve a real foothold in the AI economy. We’re committing £1 million and our AI expertise to help The King’s Trust reach up to 25,000 young people with practical skills, recognized learning and support toward education and employment. We’re excited about the talent this can unlock. Our ambition is for young people facing the greatest barriers to have a real chance to shape, and benefit from, an AI-powered future.”",
+      "id": "p17",
+      "zh": "“没有受教育或工作的年轻人在AI经济中应该有一个真正的立足点。我们承诺投入100万英镑和我们的AI专才,帮助国王信托会帮助多达25,000名有实际技能的年轻人,承认学习和支持教育和就业。我们为这能解锁的才华感到兴奋。我们的雄心壮志是让面临最大障碍的年轻人真正有机会塑造自己,并从中受益,“一个由大赦国际推动的未来。”",
+      "en": "“Young people who are out of education or work deserve a real foothold in the AI economy. We’re committing £1 million and our AI expertise to help The King’s Trust reach up to 25,000 young people with practical skills, recognized learning and support toward education and employment. We’re excited about the talent this can unlock. Our ambition is for young people facing the greatest barriers to have a real chance to shape, and benefit from, an AI-powered future.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Tom Duff Gordon, VP & Head EMEA Policy, OpenAI",
+      "id": "p18",
+      "zh": "- 汤姆·多夫·戈登,VP和EMEA政策负责人,开放AI",
+      "en": "—Tom Duff Gordon, VP & Head EMEA Policy, OpenAI"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p2",
+      "zh": "King's Trust -- -- 宣布与OpenAI建立重大伙伴关系,旨在帮助多达25,000名年轻人为工作建立AI技能,优先考虑那些没有受教育的人,就业或培训。",
+      "en": "The King’s Trust⁠ has announced a major partnership with OpenAI designed to help up to 25,000 young people build AI skills for work, prioritizing those not in education, employment or training."
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "国王信托基金和OpenAI发起了100万英镑的伙伴关系,帮助全英国的年轻人建立AI的工作技能,优先考虑未受教育者,就业或培训(NEET)。该方案旨在在今后18个月中向25 000名青年提供支助,帮助他们发展实用技能和信心,以便在AI带动的经济中向教育和就业迈进。",
+      "en": "The King’s Trust and OpenAI have launched a £1 million partnership to help young people across the UK build AI skills for work, prioritizing those who are not in education, employment or training (NEET). The program aims to support up to 25,000 young people over the next 18 months, helping them develop practical skills and confidence to move toward education and employment in an AI-enabled economy."
+    },
+    {
+      "paragraphId": "p8",
+      "zh": "伙伴关系将帮助青年人做好准备,迎接迅速变化的工作世界所带来的机遇和挑战,将学习AI技能的机会与学习AI技能的机会结合起来。获得承认的资格和实际经验。",
+      "en": "The partnership will help prepare young people for the opportunities and challenges of a rapidly changing world of work by combining opportunities to learn AI skills with recognized qualifications and practical experience. It forms part of a wider program of nationally recognized AI qualifications being developed by The King’s Trust, designed to equip young people with the skills employers need as AI transforms the world of work."
+    },
+    {
+      "paragraphId": "p10",
+      "zh": "在支助130多万青年人的50年遗产基础上再接再厉,国王信托基金希望确保下一代获得在AI带动的经济中蓬勃发展所需的技能和信心。",
+      "en": "Building on a 50-year legacy of supporting more than 1.3 million young people, The King’s Trust wants to ensure the next generation gains the skills and confidence needed to thrive in an AI-enabled economy."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "3435a504601d65b4e04c8f85a4fec1a365fc5a65670376e52b617849ac817e17"
 }

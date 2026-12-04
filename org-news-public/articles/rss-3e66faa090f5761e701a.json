@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-3e66faa090f5761e701a",
+  "url": "https://openai.com/business/customer-stories/pillsbury",
+  "sourceTitle": "Pillsbury is rethinking access to its collective legal knowledge",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:34:52.112045+00:00",
+  "fetchedAt": "2026-12-04T03:34:54.593324+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/pillsbury/",
+  "language": "en",
+  "originalTitle": "Pillsbury is rethinking access to its collective legal knowledge",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "id": "p1",
+      "zh": "AI首席官员Oz Benamram解释AI如何帮助律师利用该公司以前的工作,同时将法律判决掌握在他们手中。",
+      "en": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Enterprise",
+      "id": "p2",
+      "zh": "公司规模 :企业",
+      "en": "Company size: Enterprise"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: North America",
+      "id": "p3",
+      "zh": "地区 :北美",
+      "en": "Region: North America"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Services",
+      "id": "p4",
+      "zh": "工业:服务",
+      "en": "Industry: Services"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: ChatGPT",
+      "id": "p5",
+      "zh": "产品:聊天游戏",
+      "en": "Products: ChatGPT"
+    },
+    {
+      "kind": "paragraph",
+      "text": "How did Pillsbury word a particular provision in comparable M&A deals over the past five years? For Chief AI Officer Oz Benamram, that question illustrates the potential of AI to make the firm’s accumulated knowledge easier for lawyers to use.",
+      "id": "p6",
+      "zh": "过去五年里,Pillsbury如何在可比的并购中说出一项特定条款?奥兹·贝纳拉姆首席情报官这个问题表明大赦国际有可能使律师们更容易利用公司积累的知识。",
+      "en": "How did Pillsbury word a particular provision in comparable M&A deals over the past five years? For Chief AI Officer Oz Benamram, that question illustrates the potential of AI to make the firm’s accumulated knowledge easier for lawyers to use."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Pillsbury Winthrop Shaw Pittman LLP advises clients on business and regulatory matters across industries including energy, financial services, real estate, and technology. Benamram’s ambition is to help its lawyers bring relevant prior work into the decisions they make for clients.",
+      "id": "p7",
+      "zh": "Pillsbury Winthrop Shaw Pittman LLP就包括能源在内的行业的商业和监管事项向客户提供建议,金融服务,房地产,与技术有关的问题。Benamram的雄心是帮助其律师将相关的前期工作纳入他们为客户所做的决定中。",
+      "en": "Pillsbury Winthrop Shaw Pittman LLP advises clients on business and regulatory matters across industries including energy, financial services, real estate, and technology. Benamram’s ambition is to help its lawyers bring relevant prior work into the decisions they make for clients."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“What are the processes? What are the resources you need, and how do we work better to do more than we did yesterday? AI is a big part of that.”",
+      "id": "p8",
+      "zh": "“有哪些进程?你需要什么资源?我们如何比昨天做得更好?大赦国际是其中的一大部分。”",
+      "en": "“What are the processes? What are the resources you need, and how do we work better to do more than we did yesterday? AI is a big part of that.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Oz Benamram, Chief AI Officer, Pillsbury",
+      "id": "p9",
+      "zh": "奥兹·贝纳拉姆首席情报官,皮尔斯伯里",
+      "en": "Oz Benamram, Chief AI Officer, Pillsbury"
+    },
+    {
+      "kind": "heading",
+      "text": "Bringing prior deal work into view",
+      "id": "p10",
+      "zh": "将前期交易工作引入到视图中",
+      "en": "Bringing prior deal work into view"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Pillsbury uses ChatGPT Enterprise. Benamram’s M&A example points to a more specific ambition: finding relevant agreements and comparing how the firm has addressed a provision before.",
+      "id": "p11",
+      "zh": "皮尔斯伯里使用ChatGPT Entertainment(英语:ChatGPT Entertainment).Benamram的合并和收购例子说明了更具体的雄心:寻找相关协议,并比较公司以前处理某项条款的方式。",
+      "en": "Pillsbury uses ChatGPT Enterprise. Benamram’s M&A example points to a more specific ambition: finding relevant agreements and comparing how the firm has addressed a provision before."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We used to say that AI can do today what a lawyer had to do yesterday. But that's only describing the evolutionary part of AI,” explains Oz Benamram, Chief AI Officer at Pillsbury. “The revolutionary part of AI is that those things nobody was able to do before, we can do together now.”",
+      "id": "p12",
+      "zh": "“我们曾经说过,大赦国际今天可以做律师昨天必须做的事。但这只是描述AI的进化部分,\"解释Oz Benamram,Pillsbury的首席情报官“大赦国际的革命部分是,以前没有人能够做那些事情,我们现在可以一起行动。”",
+      "en": "“We used to say that AI can do today what a lawyer had to do yesterday. But that's only describing the evolutionary part of AI,” explains Oz Benamram, Chief AI Officer at Pillsbury. “The revolutionary part of AI is that those things nobody was able to do before, we can do together now.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals. AI would find matters matching the lawyer’s criteria from a much richer dataset than the firm might have had access to in the past, compare the relevant provisions, and surface the most common wording. That would give the lawyer strong prior examples to consider when deciding what fits a new matter.",
+      "id": "p13",
+      "zh": "以Benamram为例,律师可以问Pillsbury如何处理过去类似交易中的某项条款。AI会发现一些与律师标准相匹配的事项,它们来自一个比公司过去可能获得的更丰富的数据集,比较有关规定,并显示最常见的措辞。这将使律师在决定何种情况适合新事项时能够考虑先前的有力例子。",
+      "en": "In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals. AI would find matters matching the lawyer’s criteria from a much richer dataset than the firm might have had access to in the past, compare the relevant provisions, and surface the most common wording. That would give the lawyer strong prior examples to consider when deciding what fits a new matter."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“That's the most exciting and sophisticated use of AI today,” Benamram says. “It gives every lawyer access to the firm's collective knowledge, which is precisely what clients come to us for.”",
+      "id": "p14",
+      "zh": "Benamram说:“这是今天对AI最激动人心和最复杂的使用,”“它使每一个律师都能了解公司的集体知识,这正是客户来找我们的目的。”",
+      "en": "“That's the most exciting and sophisticated use of AI today,” Benamram says. “It gives every lawyer access to the firm's collective knowledge, which is precisely what clients come to us for.”"
+    },
+    {
+      "kind": "heading",
+      "text": "Building trust with judgment",
+      "id": "p15",
+      "zh": "以判断建立信任",
+      "en": "Building trust with judgment"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For Benamram, the value of distilled evidence is that it helps lawyers think. In the provision example, comparing past wording would give a lawyer material to consider when deciding what fits a new matter. Access to a source helps a lawyer check an answer; it does not by itself establish that the answer is accurate.",
+      "id": "p16",
+      "zh": "对于贝南拉姆,提炼出的证据的价值在于它能帮助律师思考.在条文的例子中,比较过去的措辞将提供一个律师材料,供在决定什么适合新事项时考虑。获得信息来源有助于律师检查答案;它本身并不确定答案是准确的。",
+      "en": "For Benamram, the value of distilled evidence is that it helps lawyers think. In the provision example, comparing past wording would give a lawyer material to consider when deciding what fits a new matter. Access to a source helps a lawyer check an answer; it does not by itself establish that the answer is accurate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Our AI tools anchor every answer in the source,” he says. “If you can see where it came from and the context around it, you can trust that information.”",
+      "id": "p17",
+      "zh": "他说,“我们的AI工具把每个答案都放在源头。”“如果你能看清它来自何处及其周围的背景,您可以信任这些信息。”",
+      "en": "“Our AI tools anchor every answer in the source,” he says. “If you can see where it came from and the context around it, you can trust that information.”"
+    },
+    {
+      "kind": "heading",
+      "text": "Leadership lessons",
+      "id": "p18",
+      "zh": "领导才能课程",
+      "en": "Leadership lessons"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Benamram’s advice for adoption starts with helping people understand the change and making sure clients experience the benefit.",
+      "id": "p19",
+      "zh": "Benamram的领养建议始于帮助人们理解变化,并确保客户体验好处。",
+      "en": "Benamram’s advice for adoption starts with helping people understand the change and making sure clients experience the benefit."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Explain the change to lawyers. “Any transformation is difficult, especially when people are good at what they do,” Benamram explains. “So you need to explain why the future is going to be better.”",
+      "id": "p20",
+      "zh": "向律师解释这个变化。“任何转变都是困难的,尤其当人们擅长他们的行为时,“所以你需要解释为什么未来会更好。”",
+      "en": "Explain the change to lawyers. “Any transformation is difficult, especially when people are good at what they do,” Benamram explains. “So you need to explain why the future is going to be better.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Follow adoption through to the client experience. “Make sure the clients really feel the results,” Benamram suggests. “That they understand what we give them is better, faster, and a more delightful experience.”",
+      "id": "p21",
+      "zh": "跟踪领养情况,了解客户的经验。Benamram建议“确保客户真正感受到结果”。他们知道我们所赐他们的是更好的,快点和更加愉快的经历。”",
+      "en": "Follow adoption through to the client experience. “Make sure the clients really feel the results,” Benamram suggests. “That they understand what we give them is better, faster, and a more delightful experience.”"
+    },
+    {
+      "kind": "heading",
+      "text": "What’s next",
+      "id": "p22",
+      "zh": "接下来是什么?",
+      "en": "What’s next"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Benamram’s longer-term ambition is to rethink the M&A process itself, extending beyond finding and comparing prior work.",
+      "id": "p23",
+      "zh": "Benamram更长远的雄心是重新思考并购过程本身,除了寻找和比较以前的工作外,还有其他工作。",
+      "en": "Benamram’s longer-term ambition is to rethink the M&A process itself, extending beyond finding and comparing prior work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The pace of change and the capabilities are really astonishing,” Benamram says. “The systems keep getting better.”",
+      "id": "p24",
+      "zh": "Benamram说,“变化的速度和能力确实令人吃惊。”“系统不断改善。”",
+      "en": "“The pace of change and the capabilities are really astonishing,” Benamram says. “The systems keep getting better.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "He frames that as a direction for the future. “It’s not yet, ‘let’s reinvent the way we do M&A,’” he says. “But that’s where I think we’re headed.”",
+      "id": "p25",
+      "zh": "他把这描绘成未来的方向\" 还没有,他说,“让我们重新塑造我们做并购的方式。”“但我认为我们正往那里去。 ”",
+      "en": "He frames that as a direction for the future. “It’s not yet, ‘let’s reinvent the way we do M&A,’” he says. “But that’s where I think we’re headed.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“This transformation is exciting because we're inventing the future together with our clients, our lawyers, and our technology partners.”",
+      "id": "p26",
+      "zh": "“这种转变令人兴奋,因为我们正与我们的客户一起创造未来,我们的律师,以及我们的技术伙伴。”",
+      "en": "“This transformation is exciting because we're inventing the future together with our clients, our lawyers, and our technology partners.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Oz Benamram, Chief AI Officer, Pillsbury",
+      "id": "p27",
+      "zh": "- 欧兹·贝南拉姆,首席情报官,皮尔斯伯里",
+      "en": "—Oz Benamram, Chief AI Officer, Pillsbury"
+    },
+    {
+      "kind": "heading",
+      "text": "Join the new era of work",
+      "id": "p28",
+      "zh": "加入新的工作时代",
+      "en": "Join the new era of work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More than 1 million businesses around the world are achieving meaningful results with OpenAI.",
+      "id": "p29",
+      "zh": "世界各地有100多万家企业在OpenAI公司取得了有意义的成果.",
+      "en": "More than 1 million businesses around the world are achieving meaningful results with OpenAI."
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p30",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p31",
+      "zh": "产品更新,实用指南,即将到来的事件,还有更多。",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    },
+    {
+      "kind": "heading",
+      "text": "Keep reading",
+      "id": "p32",
+      "zh": "继续读",
+      "en": "Keep reading"
+    },
+    {
+      "kind": "paragraph",
+      "text": "How law firm Gilbert + Tobin governs and scales AI with OpenAI",
+      "id": "p33",
+      "zh": "律师事务所 Gilbert + Tobin 如何与 OpenAI 管理和规模化AI",
+      "en": "How law firm Gilbert + Tobin governs and scales AI with OpenAI"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "AI首席官员Oz Benamram解释AI如何帮助律师利用该公司以前的工作,同时将法律判决掌握在他们手中。",
+      "en": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "过去五年里,Pillsbury如何在可比的并购中说出一项特定条款?奥兹·贝纳拉姆首席情报官这个问题表明大赦国际有可能使律师们更容易利用公司积累的知识。",
+      "en": "How did Pillsbury word a particular provision in comparable M&A deals over the past five years? For Chief AI Officer Oz Benamram, that question illustrates the potential of AI to make the firm’s accumulated knowledge easier for lawyers to use."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "Pillsbury Winthrop Shaw Pittman LLP就包括能源在内的行业的商业和监管事项向客户提供建议,金融服务,房地产,与技术有关的问题。Benamram的雄心是帮助其律师将相关的前期工作纳入他们为客户所做的决定中。",
+      "en": "Pillsbury Winthrop Shaw Pittman LLP advises clients on business and regulatory matters across industries including energy, financial services, real estate, and technology. Benamram’s ambition is to help its lawyers bring relevant prior work into the decisions they make for clients."
+    },
+    {
+      "paragraphId": "p14",
+      "zh": "Benamram说:“这是今天对AI最激动人心和最复杂的使用,”“它使每一个律师都能了解公司的集体知识,这正是客户来找我们的目的。”",
+      "en": "“That's the most exciting and sophisticated use of AI today,” Benamram says. “It gives every lawyer access to the firm's collective knowledge, which is precisely what clients come to us for.”"
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "24b424f5a14f542632d1577abfc14f0fd51bc7d9dad1686e6e0e670fd3f62abf"
+}

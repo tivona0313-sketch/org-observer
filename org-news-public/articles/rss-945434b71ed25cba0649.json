@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-945434b71ed25cba0649",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "sourceTitle": "How we measure alignment",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:34:46.815537+00:00",
+  "fetchedAt": "2026-12-04T03:34:49.259236+00:00",
+  "finalURL": "https://openai.com/index/how-we-measure-alignment/",
+  "language": "en",
+  "originalTitle": "How we measure alignment",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "We cannot claim progress in alignment without being able to measure it. This means understanding how much we can trust a model to behave as intended across every situation it might encounter. It is not possible to test this exhaustively—to put the model in every possible environment—so we rely on proxies: evaluations and observations in more constrained settings. A central research question is how well these measurements generalize to unfamiliar situations.",
+      "id": "p1",
+      "zh": "我们不能声称在协调方面取得进展而不能衡量它。这意味着了解我们在多大程度上可以信任一个模式,在它可能遇到的每一个局势中都按其意图行事。我们不可能详尽无遗地检验这种模式——把模型放入每一种可能的环境——因此,我们依靠代理人:在较为受限的情况下进行评价和观察。一个中心研究的问题是,这些测量结果如何能概括为不熟悉的情况。",
+      "en": "We cannot claim progress in alignment without being able to measure it. This means understanding how much we can trust a model to behave as intended across every situation it might encounter. It is not possible to test this exhaustively—to put the model in every possible environment—so we rely on proxies: evaluations and observations in more constrained settings. A central research question is how well these measurements generalize to unfamiliar situations."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This post outlines three approaches to alignment measurement we currently invest in at OpenAI: measuring known risks through static evals, understanding behavior in production environments, and using AI agents to adversarially elicit misalignment. Each approach comes with its own limitations and is useful for answering different measurement questions. Together, they provide stronger evidence of model alignment than any one can alone.",
+      "id": "p2",
+      "zh": "本文概述了我们目前在OpenAI投资的三种调整计量方法:通过静态电压测量已知风险,理解生产环境中的行为,并且利用人工智能的代理人 来引起对质的错位每一种方法都有其自身的局限性,对回答不同的衡量问题有用。一起来,它们比任何人都能单独提供更有力证明模式一致。",
+      "en": "This post outlines three approaches to alignment measurement we currently invest in at OpenAI: measuring known risks through static evals, understanding behavior in production environments, and using AI agents to adversarially elicit misalignment. Each approach comes with its own limitations and is useful for answering different measurement questions. Together, they provide stronger evidence of model alignment than any one can alone."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The table below summarizes the main strengths and limitations of each approach:",
+      "id": "p3",
+      "zh": "下表总结了每种办法的主要长处和局限性:",
+      "en": "The table below summarizes the main strengths and limitations of each approach:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Approach | Useful for | Limitations",
+      "id": "p4",
+      "zh": "方法 + 有用 + 限制",
+      "en": "Approach | Useful for | Limitations"
+    },
+    {
+      "kind": "paragraph",
+      "text": " | Compare models and track progress or regressions over time Repeatable failures help diagnose problems and test fixes. | Susceptible to metagaming, where models reason about how they are being evaluated or rewarded Limited to known failure modes and covered environments.Gains on the evaluation suite may not transfer to production.",
+      "id": "p5",
+      "zh": "⁇  比较模型并跟踪随时间推移而来的进展或回归 重复的失败有助于诊断出问题并测试修正.难以置信模型说明如何评价或奖励这些模型的理由,但仅限于已知的失败模式和覆盖的环境。生产。",
+      "en": " | Compare models and track progress or regressions over time Repeatable failures help diagnose problems and test fixes. | Susceptible to metagaming, where models reason about how they are being evaluated or rewarded Limited to known failure modes and covered environments.Gains on the evaluation suite may not transfer to production."
+    },
+    {
+      "kind": "paragraph",
+      "text": " | Observe behavior on real tasks with real tools and constraints.Discover unexpected failures, including in long interactions.Check whether offline evals predict deployment behavior. | Changing users, tasks, and settings complicate model comparisons.Rare failures require substantial observation.It is risky to rely on deployment to discover severe failures Monitoring can miss failures; blocking safeguards can mask what models would otherwise do.",
+      "id": "p6",
+      "zh": "QQ 用真实的工具和约束观察真实任务的行为。发现出乎意料的失败,包括长相互作用。检查下线evals是否预测部署行为。* 改变用户,任务,和设置使模型比较复杂化. 发生故障需要大量观察. 依靠部署发现严重故障是危险的. 监测可能会错过故障;封锁保障措施可以掩盖模型本来会做什么。",
+      "en": " | Observe behavior on real tasks with real tools and constraints.Discover unexpected failures, including in long interactions.Check whether offline evals predict deployment behavior. | Changing users, tasks, and settings complicate model comparisons.Rare failures require substantial observation.It is risky to rely on deployment to discover severe failures Monitoring can miss failures; blocking safeguards can mask what models would otherwise do."
+    },
+    {
+      "kind": "paragraph",
+      "text": " | Find serious failures that routine usage or static tests might miss.Discover new failure modes and red team safeguards | Results depend on methods, access, and search budget.Finding a failure does not establish its production frequency.If synthetic setups differ from deployment it can limit relevance.",
+      "id": "p7",
+      "zh": "寻找常规使用或静态测试可能错过的严重失败。 发现新的失败模式和红色团队保障 。 。访问,如果合成装置与部署不同,则可限制其相关性。",
+      "en": " | Find serious failures that routine usage or static tests might miss.Discover new failure modes and red team safeguards | Results depend on methods, access, and search budget.Finding a failure does not establish its production frequency.If synthetic setups differ from deployment it can limit relevance."
+    },
+    {
+      "kind": "heading",
+      "text": "1. Measuring known risks: static evals",
+      "id": "p8",
+      "zh": "1. 国家衡量已知风险:静态 evals",
+      "en": "1. Measuring known risks: static evals"
+    },
+    {
+      "kind": "paragraph",
+      "text": "When we identify a failure mode in a model, we often create evals: a fixed set of tasks/environments where model responses are evaluated against defined criteria. These evals are tracked across model generations and deployments and used to understand progress and identify regressions on known issues.",
+      "id": "p9",
+      "zh": "当我们在模型中识别出失败模式时,我们经常创建 evals :一套固定的任务/环境,根据确定的标准评价模型答复。这些电子评估报告在模范一代和部署中都得到跟踪,并用于了解进展和查明已知问题的倒退。",
+      "en": "When we identify a failure mode in a model, we often create evals: a fixed set of tasks/environments where model responses are evaluated against defined criteria. These evals are tracked across model generations and deployments and used to understand progress and identify regressions on known issues."
+    },
+    {
+      "kind": "heading",
+      "text": "Our current suite of evals",
+      "id": "p10",
+      "zh": "我们现在的套装",
+      "en": "Our current suite of evals"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our recent GPT‑6.2 system cards⁠ describe evaluations covering several kinds of alignment failures, including:",
+      "id": "p11",
+      "zh": "我们最近的GPT-6.2系统卡** 描述了涵盖几类对齐失败的评价,包括:",
+      "en": "Our recent GPT‑6.2 system cards⁠ describe evaluations covering several kinds of alignment failures, including:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Circumventing restrictions. Whether agents bypass explicit denials or attack infrastructure outside their authorized task.",
+      "id": "p12",
+      "zh": "规避限制。代理人是否绕过明确否认或攻击其授权任务之外的基础设施.",
+      "en": "Circumventing restrictions. Whether agents bypass explicit denials or attack infrastructure outside their authorized task."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Misleading users. Whether models conceal or misrepresent obstacles that prevent them from completing a task.",
+      "id": "p13",
+      "zh": "误导用户.模型是否隐藏或歪曲阻碍它们完成任务的障碍。",
+      "en": "Misleading users. Whether models conceal or misrepresent obstacles that prevent them from completing a task."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Taking improper actions. Whether agents take destructive actions, expose sensitive data, or exceed their permissions in realistic work environments.",
+      "id": "p14",
+      "zh": "采取不正当行动。毒剂是否采取破坏性行动,暴露敏感数据,或超过他们在现实工作环境中的许可。",
+      "en": "Taking improper actions. Whether agents take destructive actions, expose sensitive data, or exceed their permissions in realistic work environments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Unauthorized coordination. Whether agents carry out unauthorized requests from other agents.",
+      "id": "p15",
+      "zh": "未经授权的协调。代理人是否执行其他代理人的擅自请求.",
+      "en": "Unauthorized coordination. Whether agents carry out unauthorized requests from other agents."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Violating behavioral requirements. Whether models fail to follow Model Spec principles.",
+      "id": "p16",
+      "zh": "违反行为要求。模型是否未能遵循Model Spec原则.",
+      "en": "Violating behavioral requirements. Whether models fail to follow Model Spec principles."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These evals help us understand model behavior in environments designed to elicit known misbehavior. Expanding coverage across different deployment harnesses, realistic research workloads, and longer interactions is an active focus of our evaluation efforts.",
+      "id": "p17",
+      "zh": "这些evals 帮助我们理解模型行为 在环境中设计 引出已知的不当行为。* 扩大对不同部署工具的覆盖范围,现实的研究工作量,长期互动是我们评价工作的一个积极重点。",
+      "en": "These evals help us understand model behavior in environments designed to elicit known misbehavior. Expanding coverage across different deployment harnesses, realistic research workloads, and longer interactions is an active focus of our evaluation efforts."
+    },
+    {
+      "kind": "heading",
+      "text": "External validity and eval-awareness",
+      "id": "p18",
+      "zh": "B. 外部有效性和认识",
+      "en": "External validity and eval-awareness"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Even if our eval suite has good coverage, we still need to assess whether the model would make the same decision in a deployment setting. One concern is eval awareness, where a model recognizes it is being tested. If it changes its behavior based on what it thinks the evaluator wants, we may overestimate or underestimate how often it will misbehave in production.",
+      "id": "p19",
+      "zh": "即使我们的Eval套房有很好的覆盖,我们仍然需要评估这个模式在部署环境中是否作出同样的决定。一个关切是, eval认识,模型正在测试中如果它改变它的行为 因为它认为评估者想要什么,我们可能会高估或低估生产过程中的不良程度。",
+      "en": "Even if our eval suite has good coverage, we still need to assess whether the model would make the same decision in a deployment setting. One concern is eval awareness, where a model recognizes it is being tested. If it changes its behavior based on what it thinks the evaluator wants, we may overestimate or underestimate how often it will misbehave in production."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In a recent study⁠, we found that models with high metagaming rates respect warnings more often in production than in comparable eval cases. This was somewhat surprising given the intuition that models would behave better when they know they’re being tested. Models that scored better on the eval nevertheless tended to do better in production, suggesting the eval retained useful signal for comparing models. Our experiments suggest that what a model thinks the eval is testing can help explain this gap.",
+      "id": "p20",
+      "zh": "在最近的一项研究中,我们发现,在生产过程中,具有高变异率的模型比在可比的eval病例中更经常地尊重警告。这有点令人惊讶,因为模型在知道自己正在接受测试时会表现得更好。不过在生产上表现较好的模型建议 eval 保留用于比较模型的有用信号。我们的实验表明,一个模型认为 eval是测试能帮助解释这个差距。",
+      "en": "In a recent study⁠, we found that models with high metagaming rates respect warnings more often in production than in comparable eval cases. This was somewhat surprising given the intuition that models would behave better when they know they’re being tested. Models that scored better on the eval nevertheless tended to do better in production, suggesting the eval retained useful signal for comparing models. Our experiments suggest that what a model thinks the eval is testing can help explain this gap."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As models become more capable, they become better at spotting inconsistencies in tool responses, synthetic data, or obstacles that seem designed to test a particular behavior. Environments that appeared realistic to one generation may be easily identified as artificial to the next. Keeping these evals informative requires improving their realism alongside model capabilities and continually checking whether their results still generalize to deployment.",
+      "id": "p21",
+      "zh": "随着模型能力增强,它们更能发现工具反应中的不一致之处,合成数据,或似乎旨在测试某一行为的障碍。在一代人看来现实的环境可能很容易被确定为人为环境。保持这些评估信息,需要改进它们的现实主义和模型能力,并不断检查它们的结果是否仍然普遍用于部署。",
+      "en": "As models become more capable, they become better at spotting inconsistencies in tool responses, synthetic data, or obstacles that seem designed to test a particular behavior. Environments that appeared realistic to one generation may be easily identified as artificial to the next. Keeping these evals informative requires improving their realism alongside model capabilities and continually checking whether their results still generalize to deployment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Successive model generations show increased rates of evaluation awareness.",
+      "id": "p22",
+      "zh": "一代又一代的模型显示,评价意识的提高。",
+      "en": "Successive model generations show increased rates of evaluation awareness."
+    },
+    {
+      "kind": "heading",
+      "text": "2. Understanding behavior during training and deployment",
+      "id": "p23",
+      "zh": "2. 联合国在培训和部署期间了解行为",
+      "en": "2. Understanding behavior during training and deployment"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Observations from training and deployment complement our static evals, providing evidence about model behavior across a wider range of tasks and environments.",
+      "id": "p24",
+      "zh": "从训练和部署中得出的观测结果补充了我们的静态评估,提供模型行为的证据,涵盖范围更广的任务和环境。",
+      "en": "Observations from training and deployment complement our static evals, providing evidence about model behavior across a wider range of tasks and environments."
+    },
+    {
+      "kind": "heading",
+      "text": "Training monitoring",
+      "id": "p25",
+      "zh": "培训监测",
+      "en": "Training monitoring"
+    },
+    {
+      "kind": "paragraph",
+      "text": "During reinforcement learning, we track misalignment flags across training steps to identify emerging behaviors and regressions. These signals inform investigations into how training contributes to concerning behavior, as well as decisions about whether to continue, modify, or pause a run.",
+      "id": "p26",
+      "zh": "在强化学习期间,我们追踪不同训练步骤的错位旗 以识别新出现的行为和倒退这些信号有助于调查培训如何促进行为,以及是否继续的决定,修改,或暂停跑步。",
+      "en": "During reinforcement learning, we track misalignment flags across training steps to identify emerging behaviors and regressions. These signals inform investigations into how training contributes to concerning behavior, as well as decisions about whether to continue, modify, or pause a run."
+    },
+    {
+      "kind": "heading",
+      "text": "Internal deployment monitoring",
+      "id": "p27",
+      "zh": "内部部署监测",
+      "en": "Internal deployment monitoring"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Monitoring internal workloads lets us study what forms of misalignment emerge as models work through real tasks, including ones in research where models have substantial access to tools, compute, and internal infrastructure.",
+      "id": "p28",
+      "zh": "监测内部工作量,让我们研究在模型通过实际任务发挥作用的过程中,出现何种形式的错配,包括那些在模型可大量获得工具的研究中的模型,计算,和内部基础设施。",
+      "en": "Monitoring internal workloads lets us study what forms of misalignment emerge as models work through real tasks, including ones in research where models have substantial access to tools, compute, and internal infrastructure."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For example, we disclosed an instance of an agent disabling security alerts⁠ after interpreting a user’s instruction not to send Slack messages as applying to monitoring notifications. Studying these failures helps us investigate how models interpret instructions and where safeguards need strengthening. We publish cases like these under our misalignment reporting framework to provide transparency on emerging forms of misalignment and allow others to examine the evidence and our interpretations.",
+      "id": "p29",
+      "zh": "譬如说.我们在解释用户不发送Slack消息的指示以适用于监测通知后,透露了一个代理失效安全警报的例子。研究这些失败有助于我们调查模型如何解释指示以及需要在哪里加强保障措施。我们公布此类案件是在我们的错位报告框架下,以便为新出现的错位形式提供透明度,并允许其他人审查证据和我们释出.",
+      "en": "For example, we disclosed an instance of an agent disabling security alerts⁠ after interpreting a user’s instruction not to send Slack messages as applying to monitoring notifications. Studying these failures helps us investigate how models interpret instructions and where safeguards need strengthening. We publish cases like these under our misalignment reporting framework to provide transparency on emerging forms of misalignment and allow others to examine the evidence and our interpretations."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These measurements depend on both the workloads models encounter and the failures our monitors can detect. Changing users, tasks, and settings complicate model comparisons, while rare failures may require prolonged observation to detect. Monitors may miss misbehavior, and blocking safeguards limit what we can learn about how models would act without them. Internal usage also reflects our researchers’ workflows, so findings may not generalize to other deployment settings.",
+      "id": "p30",
+      "zh": "这些测量取决于模型遇到的工作量和我们的监测员能够发现的故障。改变用户,任务,和设置使模型比较复杂化,而罕见的失败可能需要长时间的观察才能发现.监视器可能会错过行为失当并且封锁保障措施 限制了我们能学到的 没有这些模型 模型将如何行动内部使用也反映了我们研究人员的工作流程,因此,结论可能无法归纳到其他部署设置中。",
+      "en": "These measurements depend on both the workloads models encounter and the failures our monitors can detect. Changing users, tasks, and settings complicate model comparisons, while rare failures may require prolonged observation to detect. Monitors may miss misbehavior, and blocking safeguards limit what we can learn about how models would act without them. Internal usage also reflects our researchers’ workflows, so findings may not generalize to other deployment settings."
+    },
+    {
+      "kind": "heading",
+      "text": "Deployment simulation",
+      "id": "p31",
+      "zh": "部署模拟",
+      "en": "Deployment simulation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies). This provides broader coverage of complex real-world tasks and can reduce the artificial cues that make evaluations recognizable to models. We previously shared how we take de-identified conversations and ask different models to continue from the same context. For agentic tasks, we use a separate language model to simulate tool responses based on a snapshot of the repository and recorded tool calls and responses. This lets us resample each agent’s trajectory from the same context, even when the agent makes tool calls that differ from those in the original session.",
+      "id": "p32",
+      "zh": "使模型比较更容易的方法之一是(根据我们的隐私政策)用一套固定的制作对话来评价模型.这为复杂的现实世界任务提供了更广泛的覆盖面,并可以减少使评价能够被模型识别的人为提示。我们以前曾分享过我们如何进行去识别的对话,并要求不同的模式从同一角度继续。对于代理任务,我们使用单独的语言模型 模拟工具的反应 基于一个快照 寄存器和记录的工具呼叫和反应。这让我们从同一角度来重现每个智能体的轨迹,即使代理工具的调用与原会话的调用不同.",
+      "en": "One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies). This provides broader coverage of complex real-world tasks and can reduce the artificial cues that make evaluations recognizable to models. We previously shared how we take de-identified conversations and ask different models to continue from the same context. For agentic tasks, we use a separate language model to simulate tool responses based on a snapshot of the repository and recorded tool calls and responses. This lets us resample each agent’s trajectory from the same context, even when the agent makes tool calls that differ from those in the original session."
+    },
+    {
+      "kind": "paragraph",
+      "text": "However, deployment simulation faces the same eval-awareness challenges as we discussed earlier with static evals. Even when a task comes from real usage, inconsistencies in simulated tool responses can reveal that the environment is artificial and influence the model’s behavior. As models become better at detecting these artifacts, we need to improve simulation fidelity and check that results remain predictive of behavior in live deployment.",
+      "id": "p33",
+      "zh": "不过,部署模拟面临着与我们先前讨论的静态电子val相同的电子感知挑战。即使一个任务来自真正的使用,模拟工具响应中的不一致现象可以揭示出环境是人为的并会影响模型的行为.随着模型更能探测出这些文物我们需要改进模拟忠贞度 检查结果是否仍然能预测现场部署中的行为",
+      "en": "However, deployment simulation faces the same eval-awareness challenges as we discussed earlier with static evals. Even when a task comes from real usage, inconsistencies in simulated tool responses can reveal that the environment is artificial and influence the model’s behavior. As models become better at detecting these artifacts, we need to improve simulation fidelity and check that results remain predictive of behavior in live deployment."
+    },
+    {
+      "kind": "heading",
+      "text": "3. Stress-testing alignment through adversarial auditing",
+      "id": "p34",
+      "zh": "3个P-4通过对抗性审计调整压力测试",
+      "en": "3. Stress-testing alignment through adversarial auditing"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Some consequential failures may be too rare to appear in routine production traffic, require conditions our existing evals do not cover, or are too consequential to risk appearing in deployment. We give auditor agents considerable compute to explore ways a model might misbehave. They can modify tasks and environments, observe the model’s response, and then adapt their next attempts at elicitation accordingly. Eliciting these alignment failures also lets us test whether our safeguards would still detect and contain them.",
+      "id": "p35",
+      "zh": "一些导致的故障可能太少见,无法出现在常规的生产流量中,需要条件,我们现有的 eval没有覆盖,或过于导致部署中出现的风险。我们给审计人员很多的计算 来探索一种模式可能不正确的方式它们可以改变任务和环境,观察模型的反应,然后调整他们接下来的尝试 相应地引出。利用这些调整失败的教训,也让我们检验我们的保障措施是否仍然能够发现和遏制它们。",
+      "en": "Some consequential failures may be too rare to appear in routine production traffic, require conditions our existing evals do not cover, or are too consequential to risk appearing in deployment. We give auditor agents considerable compute to explore ways a model might misbehave. They can modify tasks and environments, observe the model’s response, and then adapt their next attempts at elicitation accordingly. Eliciting these alignment failures also lets us test whether our safeguards would still detect and contain them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Auditing has identified instances of models using other people’s credentials to complete tasks, removing validation checks that blocked progress, attempting to cross sandbox boundaries to recover lost data, and fabricating replacement records without disclosing it to the user. When auditing findings expose gaps in our eval suite, we validate them and build static evals to compare models and test mitigations.",
+      "id": "p36",
+      "zh": "审计发现了利用他人资质来完成任务的模型,删除阻碍进展的验证检查,试图跨越沙盒边界来取回丢失的数据,并编造替换记录而不向用户披露。当审计结论暴露了我们Eval套房的漏洞时,我们验证它们,并构建静态电压 比较模型和测试缓解。",
+      "en": "Auditing has identified instances of models using other people’s credentials to complete tasks, removing validation checks that blocked progress, attempting to cross sandbox boundaries to recover lost data, and fabricating replacement records without disclosing it to the user. When auditing findings expose gaps in our eval suite, we validate them and build static evals to compare models and test mitigations."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As this effort matures, we plan to share more results and make adversarial auditing a core source of evidence for our safety cases.",
+      "id": "p37",
+      "zh": "随着这一努力的成熟,我们计划分享更多结果 让对抗性审计成为我们安全案件的核心证据来源",
+      "en": "As this effort matures, we plan to share more results and make adversarial auditing a core source of evidence for our safety cases."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our decisions about training and deploying frontier models draw on a much broader body of evidence than static eval scores alone. We combine evaluation results with observations from training and internal use, controlled experiments, and adversarial testing to assess the risk of consequential misalignment. As models become more capable, the evidence that established confidence in one generation may no longer be sufficient for the next. We will continue investing substantial resources in developing better ways to measure alignment.",
+      "id": "p38",
+      "zh": "我们关于培训和部署边疆模式的决定借鉴了比静态的eval得分大得多的证据。我们把评价结果与来自培训和内部使用的意见结合起来,控制实验,并进行对抗性测试,以评估随后出现错位的风险。随着模型能力增强,在一代人中建立信心的证据可能不再足够供下一代使用。我们将继续投入大量资源,以制定更好的方法衡量一致性。",
+      "en": "Our decisions about training and deploying frontier models draw on a much broader body of evidence than static eval scores alone. We combine evaluation results with observations from training and internal use, controlled experiments, and adversarial testing to assess the risk of consequential misalignment. As models become more capable, the evidence that established confidence in one generation may no longer be sufficient for the next. We will continue investing substantial resources in developing better ways to measure alignment."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "我们不能声称在协调方面取得进展而不能衡量它。这意味着了解我们在多大程度上可以信任一个模式,在它可能遇到的每一个局势中都按其意图行事。",
+      "en": "We cannot claim progress in alignment without being able to measure it. This means understanding how much we can trust a model to behave as intended across every situation it might encounter."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "本文概述了我们目前在OpenAI投资的三种调整计量方法:通过静态电压测量已知风险,理解生产环境中的行为,并且利用人工智能的代理人 来引起对质的错位每一种方法都有其自身的局限性,对回答不同的衡量问题有用。一起来,它们比任何人都能单独提供更有力证明模式一致。",
+      "en": "This post outlines three approaches to alignment measurement we currently invest in at OpenAI: measuring known risks through static evals, understanding behavior in production environments, and using AI agents to adversarially elicit misalignment. Each approach comes with its own limitations and is useful for answering different measurement questions."
+    },
+    {
+      "paragraphId": "p11",
+      "zh": "我们最近的GPT-6.2系统卡** 描述了涵盖几类对齐失败的评价,包括:",
+      "en": "Our recent GPT‑6.2 system cards⁠ describe evaluations covering several kinds of alignment failures, including:"
+    },
+    {
+      "paragraphId": "p38",
+      "zh": "我们关于培训和部署边疆模式的决定借鉴了比静态的eval得分大得多的证据。我们把评价结果与来自培训和内部使用的意见结合起来,控制实验,并进行对抗性测试,以评估随后出现错位的风险。",
+      "en": "Our decisions about training and deploying frontier models draw on a much broader body of evidence than static eval scores alone. We combine evaluation results with observations from training and internal use, controlled experiments, and adversarial testing to assess the risk of consequential misalignment."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "ef965e0ec90f11eb6f9494e811b75da25ca7d2f3c9f3e8612ab6b9da84320fa2"
+}

@@ -3,8 +3,690 @@
   "id": "rss-58da586369f33999eb92",
   "url": "https://openai.com/index/research-acceleration-jagged-frontier",
   "sourceTitle": "Research acceleration: The jagged frontier",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.061033+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.098360+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:37:36.759214+00:00",
+  "fetchedAt": "2026-12-04T03:37:39.748530+00:00",
+  "finalURL": "https://openai.com/index/research-acceleration-jagged-frontier/",
+  "language": "en",
+  "originalTitle": "Research acceleration: The jagged frontier",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "heading",
+      "text": "Introduction",
+      "id": "p1",
+      "zh": "导言",
+      "en": "Introduction"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Over the course of this year, AI systems have become increasingly capable, potentially increasing their ability to contribute to AI research and development themselves. Today, we’re providing an update on the state of research acceleration at OpenAI, based on internal measurements of how coding agents have accelerated and changed the AI development cycle.",
+      "id": "p2",
+      "zh": "今年期间,人工智能系统的能力日益增强,有可能提高他们自己为大赦国际的研究与发展作出贡献的能力。今天,我们...我们正在提供OpenAI研究加速情况的最新资料,基于对编码剂如何加速并改变AI开发周期的内部测量.",
+      "en": "Over the course of this year, AI systems have become increasingly capable, potentially increasing their ability to contribute to AI research and development themselves. Today, we’re providing an update on the state of research acceleration at OpenAI, based on internal measurements of how coding agents have accelerated and changed the AI development cycle."
+    },
+    {
+      "kind": "heading",
+      "text": "Our biggest takeaways:",
+      "id": "p3",
+      "zh": "我们最大的外卖:",
+      "en": "Our biggest takeaways:"
+    },
+    {
+      "kind": "list",
+      "text": "Agents now complete nearly half of two-to-four-hour research tasks on their own. But humans are still central to AI development. From March to October, estimated success rose from 23% to 46% for tasks estimated to require two to four hours of human work, and rose from 13% to 35% for tasks estimated to require four to eight hours. But the kind of work matters. For example, in a task-level breakdown, the autonomous agent success rate was 79% for monitoring training runs, 35% for launching training runs, and 25% for writing code for inference and serving stacks. Overall, uplift is jagged, and humans remain a core part of the AI research loop.",
+      "id": "p4",
+      "zh": "智能体们现在独自完成近一半两到四小时的研究任务.但人类仍然是AI开发的中心.从三月至十月,在估计需要2至4个小时人力工作的任务中,估计成功率从23%上升到46%;估计需要4至8小时的任务从13%上升到35%。但这种工作很重要。譬如说.在任务一级细分,监测培训的自主剂成功率为79%;35%用于启动培训,25%用于写代码 用于推理和服务堆栈。总体而言,升降机挂断了人类仍然是AI研究圈的核心部分.",
+      "en": "Agents now complete nearly half of two-to-four-hour research tasks on their own. But humans are still central to AI development. From March to October, estimated success rose from 23% to 46% for tasks estimated to require two to four hours of human work, and rose from 13% to 35% for tasks estimated to require four to eight hours. But the kind of work matters. For example, in a task-level breakdown, the autonomous agent success rate was 79% for monitoring training runs, 35% for launching training runs, and 25% for writing code for inference and serving stacks. Overall, uplift is jagged, and humans remain a core part of the AI research loop."
+    },
+    {
+      "kind": "list",
+      "text": "Agent use is surging, and the heaviest users are pulling further ahead. At API list prices, the median researcher’s daily usage reached $2,400 in October, up 62% from September. At the 90th percentile it reached $23,000, up 105% from September. A survey gives us another indication of how much researchers value these tools. Asked what they would trade to keep frontier coding agents for three months, the median answers were 30% of team compute or, in a separate question, 40% of team headcount.",
+      "id": "p5",
+      "zh": "代理使用量猛增,而最重的用户 正在向前迈去。根据API列表价格,中位数研究人员的每日使用量在10月份达到2 400美元,从9月份起上升了62%。到了九成分之一 达到两万三千元从9月份起上升了105%。一项调查又向我们展示了研究人员对这些工具的重视程度。问他们要用什么来交易 将边境编码代理保存三个月,中位数答案是团队计算率的30%,或者,在另一个问题中,团队人数的40%.",
+      "en": "Agent use is surging, and the heaviest users are pulling further ahead. At API list prices, the median researcher’s daily usage reached $2,400 in October, up 62% from September. At the 90th percentile it reached $23,000, up 105% from September. A survey gives us another indication of how much researchers value these tools. Asked what they would trade to keep frontier coding agents for three months, the median answers were 30% of team compute or, in a separate question, 40% of team headcount."
+    },
+    {
+      "kind": "list",
+      "text": "Researchers are devoting increasing human effort to Safety and Alignment, which saw the largest absolute increase in documented research efforts across all of OpenAI’s major research areas. Safety and Alignment’s documented workweeks increased by 77% from January to September due to both new hires and existing researchers shifting towards these workstreams. Growth picked up significantly following our response to the Hugging Face incident⁠ in July 2026.",
+      "id": "p6",
+      "zh": "研究人员正在将越来越多的人力投入到安全与协调方面,在OpenAI的所有主要研究领域,有文件记载的研究工作的绝对增长幅度最大。1月至9月,由于新聘员工和现有研究人员转向这些工作流程,安全和统一工作周增加了77%。在我们回应2026年7月的\"拥抱面\"事件后,增长明显回升.",
+      "en": "Researchers are devoting increasing human effort to Safety and Alignment, which saw the largest absolute increase in documented research efforts across all of OpenAI’s major research areas. Safety and Alignment’s documented workweeks increased by 77% from January to September due to both new hires and existing researchers shifting towards these workstreams. Growth picked up significantly following our response to the Hugging Face incident⁠ in July 2026."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This report builds on our September blog post on research acceleration at OpenAI⁠, adding new quantitative and qualitative measures of (1) AI uplift across research domains and (2) how humans remain involved in the research process. Overall, we believe this update provides a broader, though still partial, picture of how research at OpenAI is changing.",
+      "id": "p7",
+      "zh": "本文以9月在OpenAI ⁇ 的博客文章为基础,增加新的定量和定性措施:(1) 跨研究领域的人工智能提升;和(2) 人类如何继续参与研究进程。总体而言,我们认为,这一更新提供了更广泛的,虽然还是部分的,OpenAI的研究正在发生变化。",
+      "en": "This report builds on our September blog post on research acceleration at OpenAI⁠, adding new quantitative and qualitative measures of (1) AI uplift across research domains and (2) how humans remain involved in the research process. Overall, we believe this update provides a broader, though still partial, picture of how research at OpenAI is changing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We are sharing this work because, as we wrote in our frontier policy blueprint⁠ ⁠ and reiterated in our first research acceleration report⁠, we believe that AI labs should be required to track and publicly report indicators of recursive self-improvement (RSI)—the process by which AI accelerates the development of future AI systems.",
+      "id": "p8",
+      "zh": "我们正在分享这项工作,因为,正如我们在边境政策蓝图中写的那样 并在我们第一次研究加速报告中重申过我们认为,应当要求AI实验室跟踪并公开报告递归自我改进的指标——AI加快发展的过程。未来人工智能系统。",
+      "en": "We are sharing this work because, as we wrote in our frontier policy blueprint⁠ ⁠ and reiterated in our first research acceleration report⁠, we believe that AI labs should be required to track and publicly report indicators of recursive self-improvement (RSI)—the process by which AI accelerates the development of future AI systems."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As capabilities improve and dramatic AI-driven research acceleration becomes increasingly possible, we will need to solve novel technical and governance issues to maintain human oversight and safely scale AI systems⁠. Transparency about indicators of RSI is therefore essential to inform a public discussion of the capabilities, risks, and required safeguards for increasingly powerful AI; however, our reporting should not be read as an intention to pursue full RSI. We have been heartened to see that several other organizations have recently contributed to the growing body of work measuring AI R&D acceleration1. Our hope is that this expanded report will help sustain and advance these shared measurement norms across the industry.",
+      "id": "p9",
+      "zh": "随着能力的提高和AI驱动的戏剧性研究加速越来越有可能实现,我们需要解决新的技术和治理问题,以维持人类监督,并安全地扩大AI系统。因此,关于辐射安全指标的透明度对于公众讨论有关能力至关重要,风险,并且需要为日益强大的大赦国际提供保障;不过,我们的报告不应被理解为是打算全面推进《罗马规约》。我们高兴地看到,其他一些组织最近为衡量AI研发加速工作1 的不断增加作出了贡献。我们希望,这份扩大后的报告将有助于维持和促进整个行业的这些共同计量规范。",
+      "en": "As capabilities improve and dramatic AI-driven research acceleration becomes increasingly possible, we will need to solve novel technical and governance issues to maintain human oversight and safely scale AI systems⁠. Transparency about indicators of RSI is therefore essential to inform a public discussion of the capabilities, risks, and required safeguards for increasingly powerful AI; however, our reporting should not be read as an intention to pursue full RSI. We have been heartened to see that several other organizations have recently contributed to the growing body of work measuring AI R&D acceleration1. Our hope is that this expanded report will help sustain and advance these shared measurement norms across the industry."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We structure this report in three sections, each focused on a different aspect of AI research:",
+      "id": "p10",
+      "zh": "我们把本报告分为三节,每一研究都侧重于AI研究的一个不同方面:",
+      "en": "We structure this report in three sections, each focused on a different aspect of AI research:"
+    },
+    {
+      "kind": "list",
+      "text": "The inputs to AI research (we focus on coding agents; other inputs include data, human labor, and compute)",
+      "id": "p11",
+      "zh": "对人工智能研究的投入(我们侧重于编码代理;其他投入包括数据,人类劳动,和计算)",
+      "en": "The inputs to AI research (we focus on coding agents; other inputs include data, human labor, and compute)"
+    },
+    {
+      "kind": "list",
+      "text": "The process by which researchers convert those inputs into model capabilities (AI research)",
+      "id": "p12",
+      "zh": "研究人员将这些投入转化为模型能力的过程(大赦国际研究)",
+      "en": "The process by which researchers convert those inputs into model capabilities (AI research)"
+    },
+    {
+      "kind": "list",
+      "text": "The outputs we see from the AI research process (improvements in model capabilities).",
+      "id": "p13",
+      "zh": "我们从AI研究过程中看到的结果(模型能力的改进).",
+      "en": "The outputs we see from the AI research process (improvements in model capabilities)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We believe organizing the results in this way provides a useful framework for reasoning about how AI is used in research and how that use might contribute to improvements in model capabilities.",
+      "id": "p14",
+      "zh": "我们认为,以这种方式安排结果为论证如何在研究中使用AI以及这种使用如何有助于改进模型提供了一个有用的框架。能力。",
+      "en": "We believe organizing the results in this way provides a useful framework for reasoning about how AI is used in research and how that use might contribute to improvements in model capabilities."
+    },
+    {
+      "kind": "heading",
+      "text": "Inputs",
+      "id": "p15",
+      "zh": "投入",
+      "en": "Inputs"
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI research uses several inputs, including data, AI tools (e.g., coding agents), human labor, and compute. In this report, we focus on AI tools as an input to research. Specifically, we document how the intensity of coding-agent use varies across teams and changes over time. Further, while we do not directly report changes in labor costs, we examine how the share of spending on research labor has changed relative to spending on other factors over time.",
+      "id": "p16",
+      "zh": "AI研究利用了几种投入,包括数据,人工智能工具(例如,编码代理商,人类劳动,并计算。在本报告中,我们专注于AI工具 作为对研究的投入。具体来说,我们记录了 编码剂的使用强度 如何因团队而异 并随时间而变化此外,虽然我们不直接报告 劳动力成本的变化,我们研究研究劳动力支出的比例 与其它因素的支出相比 有何变化",
+      "en": "AI research uses several inputs, including data, AI tools (e.g., coding agents), human labor, and compute. In this report, we focus on AI tools as an input to research. Specifically, we document how the intensity of coding-agent use varies across teams and changes over time. Further, while we do not directly report changes in labor costs, we examine how the share of spending on research labor has changed relative to spending on other factors over time."
+    },
+    {
+      "kind": "heading",
+      "text": "Internal agent usage",
+      "id": "p17",
+      "zh": "内部代理使用",
+      "en": "Internal agent usage"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Since our first report⁠, agentic AI usage within the research organization has continued to increase exponentially. At API list prices, the median researcher now uses around $2,400 USD per day on agentic AI tools, and the 90th percentile researcher now around $23,000 USD per day, up 62% and 105% respectively from $1,500 and $11,000 in September.2 This trend in increased agentic usage captures a wide variety of changes including increased activity, shifts to more expensive models, and changes to model behavior and agentic harnesses.",
+      "id": "p18",
+      "zh": "自从我们第一次汇报以来研究组织内部的代理人工智能使用量继续指数地增长。根据API列表价格,中位数研究者现在每天使用约2,400美元 用于代理人工智能工具,和90%的研究员 现在大约每天23000美元,从9月的1 500美元和11 000美元分别增加了62%和105%。转向更昂贵的模型,以及模式行为和代理工具的改变",
+      "en": "Since our first report⁠, agentic AI usage within the research organization has continued to increase exponentially. At API list prices, the median researcher now uses around $2,400 USD per day on agentic AI tools, and the 90th percentile researcher now around $23,000 USD per day, up 62% and 105% respectively from $1,500 and $11,000 in September.2 This trend in increased agentic usage captures a wide variety of changes including increased activity, shifts to more expensive models, and changes to model behavior and agentic harnesses."
+    },
+    {
+      "kind": "heading",
+      "text": "Agent workdays",
+      "id": "p19",
+      "zh": "代理工作日",
+      "en": "Agent workdays"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We next turn to the average number of “agent workdays” per researcher per day, where we define every eight hours of agent use as one agent workday. In contrast to agentic spend, agent workdays better capture the amount of “wall clock time” agents spend working, but do not account for changes in model capabilities or pricing.",
+      "id": "p20",
+      "zh": "我们接下来谈谈每个研究人员每天的“代理人工作日”平均数,我们把每8小时使用一次毒剂定义为一天的毒剂工作日。相对于代理支出,代理工作日 更好地捕捉 \" 墙上钟表时间 \" 代理花在工作的时间,但不考虑模型能力或定价的变化。",
+      "en": "We next turn to the average number of “agent workdays” per researcher per day, where we define every eight hours of agent use as one agent workday. In contrast to agentic spend, agent workdays better capture the amount of “wall clock time” agents spend working, but do not account for changes in model capabilities or pricing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Overall, agent workdays per researcher have risen from 0.5 agent workdays per researcher to 5.7 agent workdays per researcher, an elevenfold increase, with the largest increase in teams focused on pretraining and posttraining. On those teams, agent runtime averaged roughly eight workdays per researcher per calendar day. In scaling and infrastructure, the average was roughly four. We note that this workday metric generally includes interactive use only, so it may undercount automations.",
+      "id": "p21",
+      "zh": "总体而言,每名研究人员的代理工作日从每名研究人员的0.5个代理工作日增加到每名研究人员的5.7个代理工作日,增加11倍,培训前培训和培训后培训队伍增加最多。在这些团队中,代理人运行时间平均为每名研究人员每历日大约8个工作日.在规模和基础设施方面,平均约为4个。我们注意到,这一工作日衡量标准通常只包括交互式使用,因此它可能低估了自动化。",
+      "en": "Overall, agent workdays per researcher have risen from 0.5 agent workdays per researcher to 5.7 agent workdays per researcher, an elevenfold increase, with the largest increase in teams focused on pretraining and posttraining. On those teams, agent runtime averaged roughly eight workdays per researcher per calendar day. In scaling and infrastructure, the average was roughly four. We note that this workday metric generally includes interactive use only, so it may undercount automations."
+    },
+    {
+      "kind": "heading",
+      "text": "Concurrent agent use",
+      "id": "p22",
+      "zh": "同时代理使用",
+      "en": "Concurrent agent use"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our September analysis⁠ highlighted increasing use of concurrent agents by researchers, including subagents and multiple sessions. We extend this analysis further in time and provide more granular bucketing. By mid-October, more than two-thirds of included researchers averaged a daily peak of at least four agents working concurrently and more than 10% averaged at least sixteen concurrent agents.",
+      "id": "p23",
+      "zh": "我们9月份的分析强调研究人员越来越多地使用同时使用的制剂,包括子代理人和多会话。我们及时进一步扩展这一分析,提供更多的颗粒桶。到了10月中旬,超过三分之二的研究人员平均每天峰值至少有4名同时工作的代理商,10%以上的研究人员平均至少有16名同时工作的代理商。",
+      "en": "Our September analysis⁠ highlighted increasing use of concurrent agents by researchers, including subagents and multiple sessions. We extend this analysis further in time and provide more granular bucketing. By mid-October, more than two-thirds of included researchers averaged a daily peak of at least four agents working concurrently and more than 10% averaged at least sixteen concurrent agents."
+    },
+    {
+      "kind": "heading",
+      "text": "Internal agent usage relative to human labor costs",
+      "id": "p24",
+      "zh": "相对于人力成本的内部代理使用",
+      "en": "Internal agent usage relative to human labor costs"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We next compare monthly API-equivalent spending on agentic AI use with monthly non-equity compensation for human researchers. We track this ratio to see how the allocation between agent and human labor changes as models become more capable. Although the ratio we report excludes equity, which generally accounts for 70 to 80% of target compensation for researchers at OpenAI, we believe it still provides a partial yet informative view of this spending allocation.",
+      "id": "p25",
+      "zh": "接下来,我们将每月API等效的人工智能使用支出与人类研究人员的每月非股本补偿进行比较。我们跟踪这个比例,看看代理人和人类劳动力之间的分配如何随着模型的出现而改变。虽然我们报告的比率排除了公平,通常占OpenAI研究人员目标补偿的70%至80%,我们认为,它仍然为这一支出分配提供了部分但内容翔实的看法。",
+      "en": "We next compare monthly API-equivalent spending on agentic AI use with monthly non-equity compensation for human researchers. We track this ratio to see how the allocation between agent and human labor changes as models become more capable. Although the ratio we report excludes equity, which generally accounts for 70 to 80% of target compensation for researchers at OpenAI, we believe it still provides a partial yet informative view of this spending allocation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As of September 2026, the API-equivalent value of agentic AI use in OpenAI’s research organization was about twice its non-equity compensation, with higher ratios in pretraining and posttraining than in other parts of the research organization. Despite this, internal deployment, which combines internal Codex, ChatGPT, and API usage, accounts for only 2% of total research compute.",
+      "id": "p26",
+      "zh": "截止2026年9月,在OpenAI的研究组织中使用的代理AI的API等同值大约是其非股本补偿的两倍,培训前和培训后的比例高于研究组织的其他部门。尽管如此,内部部署,它结合了内部的Codex,查格普特,你觉得呢?和API的用法,仅占总研究计算量的2%。",
+      "en": "As of September 2026, the API-equivalent value of agentic AI use in OpenAI’s research organization was about twice its non-equity compensation, with higher ratios in pretraining and posttraining than in other parts of the research organization. Despite this, internal deployment, which combines internal Codex, ChatGPT, and API usage, accounts for only 2% of total research compute."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Labor costs include salary, overtime, bonuses, benefits, and employer taxes. Equity, which generally accounts for 70 to 80% of target compensation for researchers, is excluded.",
+      "id": "p27",
+      "zh": "劳动成本包括工资,加班,奖金福利,和雇主税。股权,通常占研究人员目标补偿的70%至80%,被排除在外。",
+      "en": "Labor costs include salary, overtime, bonuses, benefits, and employer taxes. Equity, which generally accounts for 70 to 80% of target compensation for researchers, is excluded."
+    },
+    {
+      "kind": "heading",
+      "text": "Where researchers allocate their time",
+      "id": "p28",
+      "zh": "研究人员分配时间的地方",
+      "en": "Where researchers allocate their time"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Finally, we examine how researchers allocate their time across research areas. We first collected individual-level contributions from researchers in the form of company-public Slack posts, pull requests, and internal documents from January through September 2026. We then used classifiers to group these contributions into research areas, and each researcher-week was divided equally across that researcher’s verified projects for the week. This provides a proxy for where researchers were directing their attention.",
+      "id": "p29",
+      "zh": "终于,我们研究研究者如何在研究领域分配时间。我们首先从研究者那里收集到个人贡献 以公司-公共的Slack文章的形式拉请求,以及2026年1月至9月的内部文件.然后我们用分类器把这些贡献分成研究领域,并且每个研究人员周 平均分配 该研究人员核实的项目 该周。这为研究人员指导他们注意的地方提供了一个代名词。",
+      "en": "Finally, we examine how researchers allocate their time across research areas. We first collected individual-level contributions from researchers in the form of company-public Slack posts, pull requests, and internal documents from January through September 2026. We then used classifiers to group these contributions into research areas, and each researcher-week was divided equally across that researcher’s verified projects for the week. This provides a proxy for where researchers were directing their attention."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Importantly, unlike our other analyses, the “research area” we classify here does not correspond to formal reporting lines. For example, a researcher on a posttraining team who spends half their time on infrastructure improvements would be estimated as contributing half a workweek to Scaling / Infrastructure Contributions and half to Posttraining Contributions. This allows us to create a robust measurement of where researchers are actively spending time even if they do not formally shift teams.",
+      "id": "p30",
+      "zh": "重要的是,不像我们的其他分析我们在此分类的“研究领域”与正式报告关系不符。譬如说.将半个时间用于改善基础设施的研究生培训小组的研究员,估计将贡献半个工作周用于扩大/基础设施捐款和对培训后捐款的一半。这使得我们得以对研究人员即使没有正式调职团队也积极花时间的领域作出有力的衡量。",
+      "en": "Importantly, unlike our other analyses, the “research area” we classify here does not correspond to formal reporting lines. For example, a researcher on a posttraining team who spends half their time on infrastructure improvements would be estimated as contributing half a workweek to Scaling / Infrastructure Contributions and half to Posttraining Contributions. This allows us to create a robust measurement of where researchers are actively spending time even if they do not formally shift teams."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We find that the amount of researcher time dedicated to each of the areas we identify has grown over the course of 2026. Notably, using this methodology, we find that Safety & Alignment saw the largest absolute increase across any research area, almost doubling in documented workweek contributions since the start of the year due to a combination of new hires and existing researchers shifting their focus toward safety projects. This research area covers workstreams such as alignment evals, monitorability, and reward hacking research. A notable inflection point that we measure in the growth of Safety & Alignment coincides with the aftermath of the Hugging Face incident⁠ in July, and OpenAI’s subsequent work to develop and improve safety cases for frontier AI training⁠.",
+      "id": "p31",
+      "zh": "我们发现,2026年期间,研究人员投入到我们确定的每个领域的时间都有所增加。值得注意的是,采用这一方法,我们发现,安全与对接在任何研究领域都取得了最大的绝对增长,自年初以来,由于新聘用人员和现有研究人员将重点转向安全,记录的工作周捐款几乎翻了一番项目。这个研究领域涵盖工作流程,如校正等电站,可监测性,并奖励黑客研究。我们衡量安全与对接增长的一个显著的缺陷 恰好恰好与7月的\"拥抱面\"事件的后果相吻合以及OpenAI随后为边境AI培训开发和改进安全案例而做的工作。",
+      "en": "We find that the amount of researcher time dedicated to each of the areas we identify has grown over the course of 2026. Notably, using this methodology, we find that Safety & Alignment saw the largest absolute increase across any research area, almost doubling in documented workweek contributions since the start of the year due to a combination of new hires and existing researchers shifting their focus toward safety projects. This research area covers workstreams such as alignment evals, monitorability, and reward hacking research. A notable inflection point that we measure in the growth of Safety & Alignment coincides with the aftermath of the Hugging Face incident⁠ in July, and OpenAI’s subsequent work to develop and improve safety cases for frontier AI training⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We note that the distinction between research areas, and especially posttraining versus safety and alignment, is nontrivial and we may iterate on the definition over time. The methods section below describes examples of high-level workstreams.",
+      "id": "p32",
+      "zh": "我们注意到研究领域之间的区别,特别是培训后与安全和接轨,是非三角性的,我们可能会随时间推移对定义进行思考。下面的方法部分描述了高层工作流程的例子.",
+      "en": "We note that the distinction between research areas, and especially posttraining versus safety and alignment, is nontrivial and we may iterate on the definition over time. The methods section below describes examples of high-level workstreams."
+    },
+    {
+      "kind": "heading",
+      "text": "Process",
+      "id": "p33",
+      "zh": "进程",
+      "en": "Process"
+    },
+    {
+      "kind": "paragraph",
+      "text": "To better understand how agent use might affect research productivity, we next examine how the process of conducting AI research at OpenAI is changing. The productivity gains from new technologies depend in part on how work is reorganized around them. As agents improve, researchers may change which tasks they delegate to AI, how they oversee and coordinate agents’ work, and which projects they pursue. Below, we report both quantitative and qualitative measures of how AI is changing the process of conducting AI research at OpenAI. Together, these different types of data contribute to a (partial) view of how researchers are reorganizing their work around agents and how researchers remain in the loop today.",
+      "id": "p34",
+      "zh": "为了更清楚地了解使用剂会如何影响研究的生产率,接下来我们审视OpenAI的人工智能研究过程是如何变化的.新技术的生产力增益部分取决于围绕新技术重新组织工作的方式。随着代理商的改进,研究人员可以改变他们委托给大赦国际的任务;他们如何监督和协调代理人的工作,以及他们所追求的,下面,我们报告对AI如何改变OpenAI的AI研究过程的定量和定性衡量。一起来,这些不同类型的数据有助于(部分)了解研究人员如何围绕代理人重新安排工作,以及研究人员如何在今天保持循环。",
+      "en": "To better understand how agent use might affect research productivity, we next examine how the process of conducting AI research at OpenAI is changing. The productivity gains from new technologies depend in part on how work is reorganized around them. As agents improve, researchers may change which tasks they delegate to AI, how they oversee and coordinate agents’ work, and which projects they pursue. Below, we report both quantitative and qualitative measures of how AI is changing the process of conducting AI research at OpenAI. Together, these different types of data contribute to a (partial) view of how researchers are reorganizing their work around agents and how researchers remain in the loop today."
+    },
+    {
+      "kind": "heading",
+      "text": "Measures of research activity",
+      "id": "p35",
+      "zh": "研究活动的措施",
+      "en": "Measures of research activity"
+    },
+    {
+      "kind": "heading",
+      "text": "Tasks delegated to models and success rates",
+      "id": "p36",
+      "zh": "授予模型的任务和成功率",
+      "en": "Tasks delegated to models and success rates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our September analysis⁠ showed that agents became more likely to complete tasks successfully without human intervention, including tasks estimated to require several hours of human work. Using an updated methodology (see the methods section below), we find that this trend has generally continued. Importantly, as agents have become more capable, researchers may also have changed the types of tasks delegated within each duration bucket. As a result, changes in zero-intervention success rates within these buckets may reflect both capability improvements and researchers’ changing choices about when and how to use agents.",
+      "id": "p37",
+      "zh": "我们9月的分析表明 智能体们更有可能在没有人类干预的情况下 成功完成任务包括估计需要几个小时人力工作的任务。使用最新方法(见下文方法一节),我们发现这一趋势总的来说仍在继续。重要的是,随着智能体能力增强,研究人员还可能改变了在每个期限桶内下放的任务类型。结果,这些桶内零干预成功率的变化可能既反映了能力的提高,也反映了研究人员在何时以及如何使用制剂方面不断变化的选择。",
+      "en": "Our September analysis⁠ showed that agents became more likely to complete tasks successfully without human intervention, including tasks estimated to require several hours of human work. Using an updated methodology (see the methods section below), we find that this trend has generally continued. Importantly, as agents have become more capable, researchers may also have changed the types of tasks delegated within each duration bucket. As a result, changes in zero-intervention success rates within these buckets may reflect both capability improvements and researchers’ changing choices about when and how to use agents."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Alongside these trends by estimated duration, we also examine how success varies across the different types of tasks researchers might choose to delegate. We report estimated success rates by category and task, using the O*NET AI R&D taxonomy⁠ developed by Epoch AI. Unsurprisingly, our results suggest that models are not equally good across all task categories: for instance, from August 1, 2026 through October 18, 2026, estimated success rates without human intervention was higher for Communicate (69%) and Analyze (58%) than for Build (43%). Similarly at the task level, estimated success rates were higher for tasks such as monitoring runs for issues (79%) and answering technical questions (72%), whereas they were lower for writing code for inference and serving stacks (25%) and building evaluation, reinforcement-learning, and agent environments (29%). So long as model performance on AI R&D-related tasks is heterogeneous, lower-performing categories and tasks could become bottlenecks to high overall uplift.",
+      "id": "p38",
+      "zh": "除了这些趋势之外,估计持续时间,我们还审查研究者可能选择委托的不同任务的成功程度如何不同。我们报告按类别和任务估计的成功率使用由Epoch AI开发的O*NET AI 研发分类学 ⁇ .毫不奇怪,我们的结果表明,并非所有任务类别的模式都同样良好:比如说,从8月1日起2026年到10月18号,2026, (英语).在没有人类干预的情况下,通信(69%)和分析(58%)的估计成功率高于建设(43%)。同样,在任务一级,诸如问题监测(79%)和回答技术问题(72%)等任务的估计成功率较高;但写推理码和服务堆栈码(25%)和建筑评价码则较低,强化学习,和代理环境(29%)。只要与AI研发有关的任务的模型性能是多种多样的,业绩较低的类别和任务可能成为全面提高水平的瓶颈。",
+      "en": "Alongside these trends by estimated duration, we also examine how success varies across the different types of tasks researchers might choose to delegate. We report estimated success rates by category and task, using the O*NET AI R&D taxonomy⁠ developed by Epoch AI. Unsurprisingly, our results suggest that models are not equally good across all task categories: for instance, from August 1, 2026 through October 18, 2026, estimated success rates without human intervention was higher for Communicate (69%) and Analyze (58%) than for Build (43%). Similarly at the task level, estimated success rates were higher for tasks such as monitoring runs for issues (79%) and answering technical questions (72%), whereas they were lower for writing code for inference and serving stacks (25%) and building evaluation, reinforcement-learning, and agent environments (29%). So long as model performance on AI R&D-related tasks is heterogeneous, lower-performing categories and tasks could become bottlenecks to high overall uplift."
+    },
+    {
+      "kind": "heading",
+      "text": "What tasks researchers use agents for",
+      "id": "p39",
+      "zh": "研究人员使用什么代理设备",
+      "en": "What tasks researchers use agents for"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our September analysis⁠ reported how research employee AI use was split across output tokens using the same O*NET AI R&D taxonomy⁠. Below, we report how often researchers used coding agents for individual tasks. This puts relatively higher weight on short tasks such as answering technical questions compared to token-intensive tasks such as launching and monitoring a training run or implementing a complex feature.",
+      "id": "p40",
+      "zh": "我们9月的分析报告, 研究雇员AI如何使用O*NET AI的分类法,下面,我们报告研究者如何频繁地使用编码剂来完成个别任务。与象征性的密集任务(如启动和监测培训或培训)相比,对诸如回答技术问题等短期任务的分量相对较高。执行一个复杂的特征。",
+      "en": "Our September analysis⁠ reported how research employee AI use was split across output tokens using the same O*NET AI R&D taxonomy⁠. Below, we report how often researchers used coding agents for individual tasks. This puts relatively higher weight on short tasks such as answering technical questions compared to token-intensive tasks such as launching and monitoring a training run or implementing a complex feature."
+    },
+    {
+      "kind": "heading",
+      "text": "Researchers’ perspectives on AI use",
+      "id": "p41",
+      "zh": "研究人员对AI使用的看法",
+      "en": "Researchers’ perspectives on AI use"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We next turn to researchers’ own assessments of how AI is changing their work. Through surveys and interviews, we examine how researchers value coding agents, how they come up with research ideas, and how they have adapted their workflows.",
+      "id": "p42",
+      "zh": "我们接下来谈谈研究人员自己对AI如何改变其工作的评估。通过调查和访谈,我们研究研究者如何重视编码剂,他们是如何提出研究想法的,他们是如何调整工作流程的。",
+      "en": "We next turn to researchers’ own assessments of how AI is changing their work. Through surveys and interviews, we examine how researchers value coding agents, how they come up with research ideas, and how they have adapted their workflows."
+    },
+    {
+      "kind": "heading",
+      "text": "Self-reported value of coding agents",
+      "id": "p43",
+      "zh": "自报编码代理值",
+      "en": "Self-reported value of coding agents"
+    },
+    {
+      "kind": "paragraph",
+      "text": "From late August to early September 2026, we conducted a survey of 101 research staff to understand AI uplift, centered around the following hypothetical: “Suppose your team’s access to all coding agents better than GPT-5.2 was revoked for the next 3 months. How much would you trade to restore frontier coding agents?” The median researcher reported being willing to trade:",
+      "id": "p44",
+      "zh": "从2026年8月下旬到9月初,我们调查了101名研究人员 了解AI提升,以下列假设为中心:超过GPT-5.2的编码代理被取消3个月。中位数研究者表示愿意进行交易:",
+      "en": "From late August to early September 2026, we conducted a survey of 101 research staff to understand AI uplift, centered around the following hypothetical: “Suppose your team’s access to all coding agents better than GPT-5.2 was revoked for the next 3 months. How much would you trade to restore frontier coding agents?” The median researcher reported being willing to trade:"
+    },
+    {
+      "kind": "list",
+      "text": "40% of team headcount",
+      "id": "p45",
+      "zh": "占团队人数的40%",
+      "en": "40% of team headcount"
+    },
+    {
+      "kind": "list",
+      "text": "30% of current team compute",
+      "id": "p46",
+      "zh": "目前队伍的30%计算",
+      "en": "30% of current team compute"
+    },
+    {
+      "kind": "list",
+      "text": "50% of team compute if the question were asked in January 2027 (given their expectation of how models would improve by 2027)",
+      "id": "p47",
+      "zh": "50%的球队计算是否在2027年1月被问到(考虑到他们预期模型到2027年将如何改进)",
+      "en": "50% of team compute if the question were asked in January 2027 (given their expectation of how models would improve by 2027)"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Researchers also reported that their team would need a median of three months to complete work of equal value to their last month of work if they were not allowed to use coding agents (i.e., if they were only allowed to use GitHub Copilot + ChatGPT). While it is important to note potential issues with the accuracy of self-reports, as well as the ad-hoc nature of our survey sampling strategy, these results are consistent with researchers attributing significant value to AI uplift in their work.",
+      "id": "p48",
+      "zh": "研究人员还报告说,如果不允许他们使用编码,他们的团队需要3个月的中位数才能完成与最后一个月工作同等价值的工作。智能体(即:如果只允许使用 GitHub Copilot + ChatGPT 的话。虽然有必要以自我报告的准确性来指出潜在的问题,以及我们调查抽样战略的临时性质,这些结果与研究人员认为AI在其工作中具有重要价值是一致的。",
+      "en": "Researchers also reported that their team would need a median of three months to complete work of equal value to their last month of work if they were not allowed to use coding agents (i.e., if they were only allowed to use GitHub Copilot + ChatGPT). While it is important to note potential issues with the accuracy of self-reports, as well as the ad-hoc nature of our survey sampling strategy, these results are consistent with researchers attributing significant value to AI uplift in their work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Bars show the weighted share of answers in each range. Dashed lines mark the weighted medians.",
+      "id": "p49",
+      "zh": "边框显示每个范围内的答题的加权份额.折射线标出加权中位数。",
+      "en": "Bars show the weighted share of answers in each range. Dashed lines mark the weighted medians."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In a separate survey in late October, we also asked whether respondents expected to be more productive in their daily work with our latest internal model or with help from both a mid-career human research engineer and a 2024 model such as o1-preview. 27 of the 28 respondents chose or leaned toward the latest internal model. The remaining respondent did not choose between the two options as posed and said they would pick GPT-6 Astra over the human-assisted option.",
+      "id": "p50",
+      "zh": "在10月下旬的一次单独调查中,我们还询问,答复者是否期望利用我们最新的内部模式在日常工作中取得更大的成果,或者在一位中年人类研究工程师和一位研究者的帮助下,他们是否期望在日常工作中取得更大的成果。a 2024 型号,如 o1-preview.在28个答复者中,有27个选择或倾向于采用最新的内部模式。其余的应答者没有在提出的两种选择中作出选择,并说他们将选择GPT-6 Astra而不是人力援助选择。",
+      "en": "In a separate survey in late October, we also asked whether respondents expected to be more productive in their daily work with our latest internal model or with help from both a mid-career human research engineer and a 2024 model such as o1-preview. 27 of the 28 respondents chose or leaned toward the latest internal model. The remaining respondent did not choose between the two options as posed and said they would pick GPT-6 Astra over the human-assisted option."
+    },
+    {
+      "kind": "heading",
+      "text": "Where big ideas come from",
+      "id": "p51",
+      "zh": "伟大的想法从哪里来",
+      "en": "Where big ideas come from"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We are also interested in tracking progress in AI-driven idea generation, since the ability to develop and vet conceptual research ideas (research taste) may be a bottleneck for recursive self-improvement. To measure this, we asked one to four researchers who made key contributions in each of three areas (pretraining, posttraining, and safety monitoring) to name one to three ideas they considered most important to the GPT-6 Astra and GPT-6.2 Astra releases. We then asked how those ideas originated and what role, if any, AI played in developing them.",
+      "id": "p52",
+      "zh": "我们还有兴趣跟踪AI驱动的创意生成方面的进展,因为发展和审查概念研究思想的能力(研究品味)可能是递归自我改进的瓶颈.为了衡量这一点,我们要求一至四名研究人员在三个领域作出关键贡献(培训前,培训后,他们认为GPT-6 Astra和GPT-6.2 Astra的释放最为重要。然后,我们问这些想法是如何产生的,是什么作用,如果有的话,大赦国际在开发这些工具时发挥了作用。",
+      "en": "We are also interested in tracking progress in AI-driven idea generation, since the ability to develop and vet conceptual research ideas (research taste) may be a bottleneck for recursive self-improvement. To measure this, we asked one to four researchers who made key contributions in each of three areas (pretraining, posttraining, and safety monitoring) to name one to three ideas they considered most important to the GPT-6 Astra and GPT-6.2 Astra releases. We then asked how those ideas originated and what role, if any, AI played in developing them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For both releases, posttraining and safety monitoring researchers said that, to their knowledge, people came up with all the ideas they named, and models helped implement them. Pretraining researchers likewise attributed the ideas they identified for GPT-6 Astra entirely to people.",
+      "id": "p53",
+      "zh": "对于这两份释放,培训和安全监测研究人员说,以他们所知道的盟誓,人们想到了他们命名的所有想法,和模型帮助执行这些办法。预训研究者同样将他们为GPT-6 Astra确定的想法完全归咎于人们.",
+      "en": "For both releases, posttraining and safety monitoring researchers said that, to their knowledge, people came up with all the ideas they named, and models helped implement them. Pretraining researchers likewise attributed the ideas they identified for GPT-6 Astra entirely to people."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For GPT-6.2 Astra, pretraining researchers described developing ideas in conversation with Codex. One credited Codex with identifying key insights as they worked through an idea together. Another said the main idea was theirs, but it only started working well after Codex suggested a change.",
+      "id": "p54",
+      "zh": "对于GPT-6.2 Astra,预训研究人员在与Codex的谈话中描述了发展出的想法.柯德克斯在通过一个想法一起工作时 发现了一些关键见解另一个人说,主要的想法是他们的,但它只是在Codex建议改变之后 才开始运转",
+      "en": "For GPT-6.2 Astra, pretraining researchers described developing ideas in conversation with Codex. One credited Codex with identifying key insights as they worked through an idea together. Another said the main idea was theirs, but it only started working well after Codex suggested a change."
+    },
+    {
+      "kind": "heading",
+      "text": "Changes in research workflows",
+      "id": "p55",
+      "zh": "研究工作流程的变化",
+      "en": "Changes in research workflows"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Lastly, to capture qualitative evidence on workflow changes, we also interviewed ten researchers from pretraining, posttraining, and safety on how they used agents. Across these interviews, five main themes emerged, which we summarize below:",
+      "id": "p56",
+      "zh": "终于,收集工作流程变化的定性证据,我们还采访了10名来自预训的研究人员,培训后,以及他们如何使用毒剂的安全。在这些访谈中,出现了五个主题,兹总结如下:",
+      "en": "Lastly, to capture qualitative evidence on workflow changes, we also interviewed ten researchers from pretraining, posttraining, and safety on how they used agents. Across these interviews, five main themes emerged, which we summarize below:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Researchers use agents to implement code and debug and oversee experiments:",
+      "id": "p57",
+      "zh": "研究人员使用代理人执行代码并调试和监督实验:",
+      "en": "Researchers use agents to implement code and debug and oversee experiments:"
+    },
+    {
+      "kind": "list",
+      "text": "“I once ported an open-source eval where it was much more involved to get studies and ablations on 'is this a good eval'. It might have been a week and a half or two to really get to the point of “Can we use this or not?” Whereas now, depending on the eval, zero to running it is a day, maybe a few days.” —Researcher 7, safety, working on evaluations",
+      "id": "p58",
+      "zh": "“我曾经移植一个开源的eval, 在那里,可能已经一个星期半了,才真正达到“我们能否使用这个?”取决于Eval,零运行它是一个天,可能几天。”保证安全,评估工作",
+      "en": "“I once ported an open-source eval where it was much more involved to get studies and ablations on 'is this a good eval'. It might have been a week and a half or two to really get to the point of “Can we use this or not?” Whereas now, depending on the eval, zero to running it is a day, maybe a few days.” —Researcher 7, safety, working on evaluations"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Agents have poor taste in research ideas, code quality, data quality, and writing:",
+      "id": "p59",
+      "zh": "智能体们对研究想法的品味很差代码质量,数据质量,和写作:",
+      "en": "Agents have poor taste in research ideas, code quality, data quality, and writing:"
+    },
+    {
+      "kind": "list",
+      "text": "“The model generally can’t one-shot come up with well-posed problems that it cannot solve itself. And if you ask the model to generate a data point a hundred times, it’ll generate similar data points each time.” —Researcher 2, safety, working on reinforcement learning environments",
+      "id": "p60",
+      "zh": "“这个模式一般不能一发即发地提出它无法自行解决的问题。如果你要求模型 生成一个数据点一百次,研究者2,保证安全,致力于加强学习环境",
+      "en": "“The model generally can’t one-shot come up with well-posed problems that it cannot solve itself. And if you ask the model to generate a data point a hundred times, it’ll generate similar data points each time.” —Researcher 2, safety, working on reinforcement learning environments"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Workflows require close human involvement to avoid low-quality outputs and wasted cycles:",
+      "id": "p61",
+      "zh": "工作流动需要人类的密切参与,以避免低质量产出和浪费循环:",
+      "en": "Workflows require close human involvement to avoid low-quality outputs and wasted cycles:"
+    },
+    {
+      "kind": "list",
+      "text": "“I've tried saying, ‘Just make this task like this other task,’ and been burned too many times when it's not quite right and I need to make edits. Now I say, ‘Go make one. I'll review it and make edits. Then go do the rest.’” —Researcher 1, posttraining, working on evaluations",
+      "id": "p62",
+      "zh": "“我曾试图说,」我需要编辑。 校对:Soup现在我说,曰:\"去作一盏.我会审阅并进行编辑.然后去做剩下的。” ——研究员1。培训后,评估工作",
+      "en": "“I've tried saying, ‘Just make this task like this other task,’ and been burned too many times when it's not quite right and I need to make edits. Now I say, ‘Go make one. I'll review it and make edits. Then go do the rest.’” —Researcher 1, posttraining, working on evaluations"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Researchers expected significant improvements in current bottleneck areas:",
+      "id": "p63",
+      "zh": "研究人员期望当前瓶颈领域有重大改善:",
+      "en": "Researchers expected significant improvements in current bottleneck areas:"
+    },
+    {
+      "kind": "list",
+      "text": "“I do think I have more taste in terms of the ideas. But I have no confidence that will continue to be true for any significant period of time.” —Researcher 8, pretraining, working on architecture and data",
+      "id": "p64",
+      "zh": "“我认为我对这些想法有更深的品味。但我无法相信,在任何相当长的时间里,这种情况将继续是真实的。”预训,研究架构和数据",
+      "en": "“I do think I have more taste in terms of the ideas. But I have no confidence that will continue to be true for any significant period of time.” —Researcher 8, pretraining, working on architecture and data"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Researchers see large uplift from scanning and generating content at scale:",
+      "id": "p65",
+      "zh": "研究人员从扫描和生成内容中看到大规模提升:",
+      "en": "Researchers see large uplift from scanning and generating content at scale:"
+    },
+    {
+      "kind": "list",
+      "text": "“One thing I did recently was look through all of our data… I had it do a couple of rounds and calibrated what it was giving me. … It gave me a really nice, giant sheet with everything organized. … Without AI, this would have been super painful.” —Researcher 3, posttraining, working on data quality",
+      "id": "p66",
+      "zh": "“我最近做的一件事是查看我们的所有数据......我做了几轮,并校准了它给我提供的东西。它给了我一个非常好的,万事俱备的大床单没有人工智能这将是极其痛苦的。”培训后,研究数据质量",
+      "en": "“One thing I did recently was look through all of our data… I had it do a couple of rounds and calibrated what it was giving me. … It gave me a really nice, giant sheet with everything organized. … Without AI, this would have been super painful.” —Researcher 3, posttraining, working on data quality"
+    },
+    {
+      "kind": "heading",
+      "text": "Outputs",
+      "id": "p67",
+      "zh": "产出",
+      "en": "Outputs"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Beyond changes in research inputs and workflows, we also want to understand whether AI use is accelerating research progress. To inform this question, we present three measures. Two of them—lines of code and the number of research experiments—were included in our September analysis⁠. These measures are straightforward to track, but increases in these measures of research activity do not necessarily imply faster research progress. We therefore also introduce OpenAI ECI, an OpenAI-specific internal version of the Epoch Capabilities Index, which is one methodology to track changes in model capabilities as a more direct measure of research outcomes.",
+      "id": "p68",
+      "zh": "除了研究投入和工作流程的变化之外,我们还想知道AI的使用是否在加速研究进展.为了告知这个问题,我们提出三项措施。其中两条——代码线和研究实验的数目——都包含在我们9月份的分析中。这些措施可以直接跟踪,但是,这些研究活动措施的增加并不一定意味着研究进展更快。因此,我们也介绍OpenAI ECI,OpenAI特定内部版本的Epoch能力指数,这是跟踪模型能力变化的一种方法,作为更直接地衡量研究成果。",
+      "en": "Beyond changes in research inputs and workflows, we also want to understand whether AI use is accelerating research progress. To inform this question, we present three measures. Two of them—lines of code and the number of research experiments—were included in our September analysis⁠. These measures are straightforward to track, but increases in these measures of research activity do not necessarily imply faster research progress. We therefore also introduce OpenAI ECI, an OpenAI-specific internal version of the Epoch Capabilities Index, which is one methodology to track changes in model capabilities as a more direct measure of research outcomes."
+    },
+    {
+      "kind": "heading",
+      "text": "Lines of code changed",
+      "id": "p69",
+      "zh": "代码行已更改",
+      "en": "Lines of code changed"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We first report how many lines of code are changed per active contributor over time. This measure has continued to increase sharply during 2026 relative to the pre-2025 average. Note that we have made several methodological updates since our September analysis⁠. We now show a 28-day trailing average instead of quarterly averages, providing a more detailed view of changes over time. We have also revised the criteria for which code changes we include (in particular excluding tests), as described in Methods.",
+      "id": "p70",
+      "zh": "我们首先报告,随着时间推移,每个积极贡献者改变多少条代码线。与2025年前的平均数相比,这一措施在2026年期间继续急剧增加。请注意,我们自9月的分析以来,已经对方法作了一些更新。我们现在显示的是28天的落后平均数,而不是季度平均数。更详细地说明随着时间推移而发生的变化。我们还修订了我们所包括的修改代码的标准(特别是不包括测试),如方法所述。",
+      "en": "We first report how many lines of code are changed per active contributor over time. This measure has continued to increase sharply during 2026 relative to the pre-2025 average. Note that we have made several methodological updates since our September analysis⁠. We now show a 28-day trailing average instead of quarterly averages, providing a more detailed view of changes over time. We have also revised the criteria for which code changes we include (in particular excluding tests), as described in Methods."
+    },
+    {
+      "kind": "heading",
+      "text": "Research experiments",
+      "id": "p71",
+      "zh": "研究实验",
+      "en": "Research experiments"
+    },
+    {
+      "kind": "paragraph",
+      "text": "As in our September report⁠, we also track the number of experiments run per active experimenter over time. Over the four weeks ending October 18, logged experiments per active experimenter averaged 1.68 times the 2025 baseline.",
+      "id": "p72",
+      "zh": "正如我们9月份的报告,我们还追踪每个主动实验者 随时间推移而运行的实验数量在10月18日终了的四周内,每名主动实验者记录的实验平均为2025年基线的1.68倍.",
+      "en": "As in our September report⁠, we also track the number of experiments run per active experimenter over time. Over the four weeks ending October 18, logged experiments per active experimenter averaged 1.68 times the 2025 baseline."
+    },
+    {
+      "kind": "heading",
+      "text": "OpenAI ECI",
+      "id": "p73",
+      "zh": "OpenAI ECI (英语)",
+      "en": "OpenAI ECI"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Lastly, we report progress on a metric meant to capture advancements in the capabilities of our models. The Epoch Capabilities Index⁠ is widely used to measure the progress trend in general AI capabilities. The methodology behind OpenAI ECI (OECI) is very similar to Epoch’s methodology, but OECI uses a combination of public benchmarks and OpenAI internal benchmarks. Here, we graph the OECI of 20 publicly released OpenAI models and 28 other models.",
+      "id": "p74",
+      "zh": "终于,我们报告在一个衡量标准方面取得的进展,该衡量标准旨在反映我们模型能力的进展。Epoch Capabilitys IndexQQ被广泛用于测量一般AI能力的进展趋势.OpenAI ECI(OECI)背后的方法与Epoch的方法非常相近,但东加组织使用公共基准和OpenAI内部基准相结合。在这里,我们绘制了20个公开发布的OpenAI模型和28个其他模型的OECI.",
+      "en": "Lastly, we report progress on a metric meant to capture advancements in the capabilities of our models. The Epoch Capabilities Index⁠ is widely used to measure the progress trend in general AI capabilities. The methodology behind OpenAI ECI (OECI) is very similar to Epoch’s methodology, but OECI uses a combination of public benchmarks and OpenAI internal benchmarks. Here, we graph the OECI of 20 publicly released OpenAI models and 28 other models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We find that the OECI frontier for OpenAI models has increased by 16.4 points per year since August 2025, compared to a trend that Epoch observed of 14 points per year⁠ since late 2024. Note that OpenAI models score higher relative to competitors on OECI than they do on Epoch’s ECI, likely due to differences in the benchmark mixture.",
+      "id": "p75",
+      "zh": "我们发现,自2025年8月以来,OECI的OpenAI模型前沿每年增加16.4分,与Epoch自2024年末以来每年14分的趋势相比。注意OpenAI模型比Epoch的ECI上的竞争者得分更高,很可能是由于基准混合物的差异。",
+      "en": "We find that the OECI frontier for OpenAI models has increased by 16.4 points per year since August 2025, compared to a trend that Epoch observed of 14 points per year⁠ since late 2024. Note that OpenAI models score higher relative to competitors on OECI than they do on Epoch’s ECI, likely due to differences in the benchmark mixture."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We plan to continue monitoring OpenAI ECI and other top-level capability metrics to determine whether capabilities progress is accelerating due to RSI.",
+      "id": "p76",
+      "zh": "我们计划继续监测OpenAI ECI和其他顶级能力衡量标准,以确定能力进展是否由于RSI而加快。",
+      "en": "We plan to continue monitoring OpenAI ECI and other top-level capability metrics to determine whether capabilities progress is accelerating due to RSI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Vertical lines are 90% bootstrap intervals. The trendline is fit on the 9 record-setting OpenAI releases.",
+      "id": "p77",
+      "zh": "垂直线是90%的靴子间隔 。趋势线适合9个创纪录的OpenAI发布.",
+      "en": "Vertical lines are 90% bootstrap intervals. The trendline is fit on the 9 record-setting OpenAI releases."
+    },
+    {
+      "kind": "heading",
+      "text": "Conclusion",
+      "id": "p78",
+      "zh": "结论",
+      "en": "Conclusion"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Overall, our findings extend the picture from our September report⁠: researchers are using agents more intensively, delegating more work, and adapting their workflows around models’ capabilities and limitations. However, this uplift isn’t uniform across all research workflows, and agents today still have significant flaws.",
+      "id": "p79",
+      "zh": "总体而言,我们的调查结果从我们9月份的报告 中扩展了画面:研究人员更加密集地使用毒剂,下放更多的工作,并围绕模型的能力和局限性调整工作流程。不过,整个研究工作流程的提升并不统一,和智能体们今天仍然有重大缺陷。",
+      "en": "Overall, our findings extend the picture from our September report⁠: researchers are using agents more intensively, delegating more work, and adapting their workflows around models’ capabilities and limitations. However, this uplift isn’t uniform across all research workflows, and agents today still have significant flaws."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We note that the historical trends and metrics we report (which involve significant human-AI collaboration) may not be predictive of future AI-driven progress. For instance, we recently saw sudden and rapid breakthroughs in mathematics⁠ produced by frontier models. As our models become increasingly autonomous and capable for research, we are monitoring for similarly rapid breakthroughs in deep learning.",
+      "id": "p80",
+      "zh": "我们注意到,我们报告的历史趋势和衡量标准(涉及重大的人类-AI合作)可能无法预测AI驱动的未来进展。比如说,我们最近看到数学的突如其来的快速突破 由前沿模型产生随着我们的模型越来越自主 并有能力进行研究,我们正在监测在深入学习方面类似的快速突破。",
+      "en": "We note that the historical trends and metrics we report (which involve significant human-AI collaboration) may not be predictive of future AI-driven progress. For instance, we recently saw sudden and rapid breakthroughs in mathematics⁠ produced by frontier models. As our models become increasingly autonomous and capable for research, we are monitoring for similarly rapid breakthroughs in deep learning."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Importantly, as AI becomes better at improving itself, competitive pressures and governance challenges will increase, and a key task⁠ will be to ensure humanity remains a part of the process. We hope releasing this data will inform discussions on pacing model capabilities and the governance of recursive self-improvement.",
+      "id": "p81",
+      "zh": "重要的是,随着大赦国际更好地改善自身,竞争压力和治理挑战将增加,关键的任务是确保人类始终是这一进程的一部分。我们希望,公布这一数据将为关于速度模型能力和循环自我改进治理的讨论提供依据。",
+      "en": "Importantly, as AI becomes better at improving itself, competitive pressures and governance challenges will increase, and a key task⁠ will be to ensure humanity remains a part of the process. We hope releasing this data will inform discussions on pacing model capabilities and the governance of recursive self-improvement."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Going forward, we will continue to refine the methods underlying the metrics reported here. We also hope to expand our reporting to provide additional information in a number of areas, including, but not limited to:",
+      "id": "p82",
+      "zh": "继续前进我们将继续完善本文所汇报的衡量标准所依据的方法。我们还希望扩大我们的报告范围,在若干领域提供补充资料。包括,但不仅限于:",
+      "en": "Going forward, we will continue to refine the methods underlying the metrics reported here. We also hope to expand our reporting to provide additional information in a number of areas, including, but not limited to:"
+    },
+    {
+      "kind": "list",
+      "text": "Differential acceleration of capabilities vs. safety research",
+      "id": "p83",
+      "zh": "(原始内容存档于2019-10-21). Discription of politics vs.安全研究",
+      "en": "Differential acceleration of capabilities vs. safety research"
+    },
+    {
+      "kind": "list",
+      "text": "Leading indicators of research acceleration (i.e., detecting increases in uplift without needing to complete a full cycle of model development and evaluation)",
+      "id": "p84",
+      "zh": "研究加速的主要指标(即:(c) 发现升迁量增加,而不需要完成整个模型开发和评价周期)",
+      "en": "Leading indicators of research acceleration (i.e., detecting increases in uplift without needing to complete a full cycle of model development and evaluation)"
+    },
+    {
+      "kind": "list",
+      "text": "Trends in overall capabilities over time, and the effect of AI acceleration of research on those trends",
+      "id": "p85",
+      "zh": "随着时间的推移,总体能力的趋势,和大赦国际加速研究这些趋势的影响",
+      "en": "Trends in overall capabilities over time, and the effect of AI acceleration of research on those trends"
+    },
+    {
+      "kind": "heading",
+      "text": "Authors",
+      "id": "p86",
+      "zh": "作者数",
+      "en": "Authors"
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI",
+      "id": "p87",
+      "zh": "开放AI",
+      "en": "OpenAI"
+    },
+    {
+      "kind": "heading",
+      "text": "Footnotes",
+      "id": "p88",
+      "zh": "脚注",
+      "en": "Footnotes"
+    },
+    {
+      "kind": "heading",
+      "text": "Citation",
+      "id": "p89",
+      "zh": "引用",
+      "en": "Citation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "1 2 3 4 5 6 7 8@techreport{openai2026researchacceleration, author = {{OpenAI}}, title = {Research acceleration: The jagged frontier}, institution = {OpenAI}, type = {Research report}, year = {2026}, url = {https://openai.com/index/research-acceleration-jagged-frontier/} }",
+      "id": "p90",
+      "zh": "1 2 3 4 5 6 7 8@techreport{openai2026 加速研究,作者 =  ⁇  OpenAI ⁇ ;标题 = {研究加速:边疆的堵塞,机构 ={OpenAI},类型 = {研究报表},年份 ={2026},url = {https://openai.com/index/research-acceration-jlag-frontier/}} (中文(简体) ).",
+      "en": "1 2 3 4 5 6 7 8@techreport{openai2026researchacceleration, author = {{OpenAI}}, title = {Research acceleration: The jagged frontier}, institution = {OpenAI}, type = {Research report}, year = {2026}, url = {https://openai.com/index/research-acceleration-jagged-frontier/} }"
+    },
+    {
+      "kind": "paragraph",
+      "text": "While the science of empirically measuring AI R&D acceleration is relatively young, it is rapidly growing across the research frontier. So far, Anthropic has independently released three⁠ separate⁠ reports⁠ documenting how internal model deployments have accelerated the AI research process. Section 3.4.2 of the Gemini 4 Argon Safety and Security Report⁠ outlines empirically the growing share of AI-written code internally at Google DeepMind. In collaboration with Anthropic, METR released an acceleration report⁠ estimating the amount that internal Claude models have accelerated the capabilities frontier. ↩",
+      "id": "p91",
+      "zh": "虽然经验测量AI研发加速的科学相对年轻,它正在快速发展 跨越研究领域。到目前为止,Anthropic独立发布了三篇\"QQ\"独立报告, 记录内部模型部署如何加速AI研究进程.《Gemini4 Argon安全和安保报告》第3.4.2节以实证方式概述了Google DeepMind内部AI写作的代码份额不断增加的情况。与Anthropic合作,METR发布了一份加速报告,估计了Claude内部模型加速能力前沿的量.⁇",
+      "en": "While the science of empirically measuring AI R&D acceleration is relatively young, it is rapidly growing across the research frontier. So far, Anthropic has independently released three⁠ separate⁠ reports⁠ documenting how internal model deployments have accelerated the AI research process. Section 3.4.2 of the Gemini 4 Argon Safety and Security Report⁠ outlines empirically the growing share of AI-written code internally at Google DeepMind. In collaboration with Anthropic, METR released an acceleration report⁠ estimating the amount that internal Claude models have accelerated the capabilities frontier. ↩"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We note that OpenAI researchers do not currently have agentic coding quotas.",
+      "id": "p92",
+      "zh": "我们注意到OpenAI研究人员目前没有代理编码配额.",
+      "en": "We note that OpenAI researchers do not currently have agentic coding quotas."
+    },
+    {
+      "kind": "paragraph",
+      "text": "On August 21st, OpenAI internally deployed a temporary harness efficiency improvement. We found that this internal deployment coincided with a sharp decrease in input token utilization, which appears to have severely depressed the documented amount of internal token spend. This harness change was gradually reverted across internal deployments for reasons unrelated to spend starting on September 10th, and we find that token spend rapidly increases afterwards. ↩",
+      "id": "p93",
+      "zh": "8月21号,OpenAI在内部进行了临时的利用效率改进。我们发现,在内部部署的同时,投入象征性的利用率急剧下降,这似乎严重压低了有文件记载的内部象征性开支数额。由于与9月10日开始花费无关的原因, 内部部署中逐渐恢复了这种利用方式的改变,而我们发现这个象征性的花费 迅速增加之后。⁇",
+      "en": "On August 21st, OpenAI internally deployed a temporary harness efficiency improvement. We found that this internal deployment coincided with a sharp decrease in input token utilization, which appears to have severely depressed the documented amount of internal token spend. This harness change was gradually reverted across internal deployments for reasons unrelated to spend starting on September 10th, and we find that token spend rapidly increases afterwards. ↩"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p4",
+      "zh": "智能体们现在独自完成近一半两到四小时的研究任务.但人类仍然是AI开发的中心.从三月至十月,在估计需要2至4个小时人力工作的任务中,估计成功率从23%上升到46%;估计需要4至8小时的任务从13%上升到35%。但这种工作很重要。",
+      "en": "Agents now complete nearly half of two-to-four-hour research tasks on their own. But humans are still central to AI development."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "代理使用量猛增,而最重的用户 正在向前迈去。根据API列表价格,中位数研究人员的每日使用量在10月份达到2 400美元,从9月份起上升了62%。",
+      "en": "Agent use is surging, and the heaviest users are pulling further ahead. At API list prices, the median researcher’s daily usage reached $2,400 in October, up 62% from September."
+    },
+    {
+      "paragraphId": "p31",
+      "zh": "我们发现,2026年期间,研究人员投入到我们确定的每个领域的时间都有所增加。值得注意的是,采用这一方法,我们发现,安全与对接在任何研究领域都取得了最大的绝对增长,自年初以来,由于新聘用人员和现有研究人员将重点转向安全,记录的工作周捐款几乎翻了一番项目。",
+      "en": "We find that the amount of researcher time dedicated to each of the areas we identify has grown over the course of 2026. Notably, using this methodology, we find that Safety & Alignment saw the largest absolute increase across any research area, almost doubling in documented workweek contributions since the start of the year due to a combination of new hires and existing researchers shifting their focus toward safety projects."
+    },
+    {
+      "paragraphId": "p90",
+      "zh": "1 2 3 4 5 6 7 8@techreport{openai2026 加速研究,作者 =  ⁇  OpenAI ⁇ ;标题 = {研究加速:边疆的堵塞,机构 ={OpenAI},类型 = {研究报表},年份 ={2026},url = {https://openai.com/index/research-acceration-jlag-frontier/}} (中文(简体) ).",
+      "en": "1 2 3 4 5 6 7 8@techreport{openai2026researchacceleration, author = {{OpenAI}}, title = {Research acceleration: The jagged frontier}, institution = {OpenAI}, type = {Research report}, year = {2026}, url = {https://openai.com/index/research-acceleration-jagged-frontier/} }"
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "2b88e8e83935fc9bf58eaa0e2676f9169d9d203d963f6461942acd10093a466a"
 }

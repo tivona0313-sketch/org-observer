@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-20T11:13:07.212381+00:00",
+  "updatedAt": "2026-12-04T03:41:36.907295+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,243 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-4346a676d698d15a2edc": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "sourceTitle": "Introducing mid-conversation instructions in the Gemini API",
+      "contentHash": "b8ca723da03e1644f25e208a136ecd105d5002bd4d5b134d2e6bcc2dc7fdaa28",
+      "fetchedAt": "2026-12-04T03:34:32.869930+00:00"
+    },
+    "rss-b609acd62fea23332e1a": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "sourceTitle": "The latest AI news we announced in November 2026",
+      "contentHash": "db90e867e00dff55e7313a97c0eed11524c8a000f361411ed66457f66186109e",
+      "fetchedAt": "2026-12-04T03:34:32.944554+00:00"
+    },
+    "rss-2ea956b89775aa4a05c9": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "sourceTitle": "Introducing MedGemma 2: our most advanced open model for healthcare",
+      "contentHash": "def49698866f47acf4844d5e5cff6bf843dd176df1513c1651410eeb568bc0a7",
+      "fetchedAt": "2026-12-04T03:34:32.420748+00:00"
+    },
+    "rss-f72d1d40936600152823": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "sourceTitle": "3 Gemini holiday trends — and prompts to try",
+      "contentHash": "675d72d247891103d8eec6ffb055efde407737a6d0edb8ed9cc6f253954f8533",
+      "fetchedAt": "2026-12-04T03:34:32.549485+00:00"
+    },
+    "rss-0852e11e180c877cfc00": {
+      "status": "ready",
+      "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+      "sourceTitle": "Stay ahead of culture with YouTube Insights.",
+      "contentHash": "9e85d29873d6b9ccfb873428f23b4ba09b3a7376f1b19a8213f462c578361b76",
+      "fetchedAt": "2026-12-04T03:34:44.400609+00:00"
+    },
+    "rss-945434b71ed25cba0649": {
+      "status": "ready",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "sourceTitle": "How we measure alignment",
+      "contentHash": "ef965e0ec90f11eb6f9494e811b75da25ca7d2f3c9f3e8612ab6b9da84320fa2",
+      "fetchedAt": "2026-12-04T03:34:49.259236+00:00"
+    },
+    "rss-4cb875fa8c036c79f5f0": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "sourceTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "contentHash": "10423742c316dc0204f5c0effe1ba67ddfdca87a1b6542f294d207f736f0234f",
+      "fetchedAt": "2026-12-04T03:34:54.030831+00:00"
+    },
+    "rss-3e66faa090f5761e701a": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "sourceTitle": "Pillsbury is rethinking access to its collective legal knowledge",
+      "contentHash": "24b424f5a14f542632d1577abfc14f0fd51bc7d9dad1686e6e0e670fd3f62abf",
+      "fetchedAt": "2026-12-04T03:34:54.593324+00:00"
+    },
+    "rss-8914fd3ef0b5b92c8744": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "sourceTitle": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "contentHash": "963579b50e8a903c810a8677ecb5d6e9c133c5f2acc2666b3809a817a45b4873",
+      "fetchedAt": "2026-12-04T03:35:06.179442+00:00"
+    },
+    "rss-d75d27e44fe63040f902": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+      "sourceTitle": "See what 14 builders are making with Gemini 4 models",
+      "contentHash": "f8b70d460b3f2167db64117a0c377165f689ed320737cb1e601018bc885feb84",
+      "fetchedAt": "2026-12-04T03:35:07.862263+00:00"
+    },
+    "rss-e97a78d5cce1946162fa": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+      "sourceTitle": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+      "contentHash": "8ca36aad1f62641fe9c7b0630281e80f63c8f5ace10af78470235be35849e6e4",
+      "fetchedAt": "2026-12-04T03:35:09.605411+00:00"
+    },
+    "rss-b29cd02dde08de0185eb": {
+      "status": "ready",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "sourceTitle": "The demand for frontier intelligence",
+      "contentHash": "c547ac8f270d8c2cc64b9b1829ac8e561ad1c3751ad452982ddd86d393ea8b64",
+      "fetchedAt": "2026-12-04T03:35:17.766211+00:00"
+    },
+    "rss-1e64b36b869d8d72f4a2": {
+      "status": "ready",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "sourceTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "contentHash": "3d032df8bff02cc307af405a926611c2ffd514e89be78b6de76583a23455e798",
+      "fetchedAt": "2026-12-04T03:35:19.612898+00:00"
+    },
+    "rss-b0b0d8a03e09294cc39e": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "sourceTitle": "Momentic builds software tests that adapt as products change",
+      "contentHash": "a80e3495ef04fc6ba480f9c398bbc33b3ab623654ae7f81799aced820b7d5e1a",
+      "fetchedAt": "2026-12-04T03:35:32.926117+00:00"
+    },
+    "rss-aefb1c9234289f7ff7c5": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "sourceTitle": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "contentHash": "bf40c6ee75ba14300da5d477f07ade5726bc573a6866292c79325880c5ab4772",
+      "fetchedAt": "2026-12-04T03:35:36.932426+00:00"
+    },
+    "rss-ed4b49109d16c92fc6d8": {
+      "status": "ready",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+      "sourceTitle": "4 artists debut works from our first Dataland residency",
+      "contentHash": "7152ba4f1894f26d700fc0891243e290de6b904a269634fd282129fcf4728247",
+      "fetchedAt": "2026-12-04T03:35:37.517260+00:00"
+    },
+    "rss-0578a492dd719d534746": {
+      "status": "ready",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "sourceTitle": "OpenAI and AWS expand partnership at re:Invent",
+      "contentHash": "6d608679c16997685b05d3f4d74311f416a952b78ea5a4790dd796fb84458bdc",
+      "fetchedAt": "2026-12-04T03:35:37.513340+00:00"
+    },
+    "rss-c342853d324ffd162b14": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "sourceTitle": "Netomi unlocks the agentic web for the enterprise",
+      "contentHash": "86029788f9f231e74340f333bea3a6ac1cf3931997ac6c6222ff9cbe6c91c2e5",
+      "fetchedAt": "2026-12-04T03:35:52.439921+00:00"
+    },
+    "rss-ed36a6f663ddfbb00cf6": {
+      "status": "ready",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "sourceTitle": "People must remain in control of the future",
+      "contentHash": "29a526f42aa344020a45da57ccfa3a77f958eea8ee91909b4310364d899981d3",
+      "fetchedAt": "2026-12-04T03:35:54.568516+00:00"
+    },
+    "rss-e724fb2f2e5608d5b589": {
+      "status": "ready",
+      "url": "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
+      "sourceTitle": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+      "contentHash": "0b16ee3fd01c1c0bcad5e880c6807ab6cc39b79a592c46ae64f7d74655b5c1ed",
+      "fetchedAt": "2026-12-04T03:36:01.264031+00:00"
+    },
+    "rss-ac2f786b30f6d45772c4": {
+      "status": "ready",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "sourceTitle": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "contentHash": "c02accd4b307820a82fb2932cbce92117016c600f22126d14c40de7c938e5876",
+      "fetchedAt": "2026-12-04T03:35:59.125273+00:00"
+    },
+    "rss-a3c9028eefd69cfd15ff": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "sourceTitle": "Clay helps sales teams win with Codex and ChatGPT",
+      "contentHash": "0091642807d9d6fe24fe22ce8707be822715ada2e0716c2b901c1350ca528c9c",
+      "fetchedAt": "2026-12-04T03:36:02.426187+00:00"
+    },
+    "rss-89a905d5eae9fa3ef5a8": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "sourceTitle": "How iFood scales coding agents across 15,000 repositories",
+      "contentHash": "ecc1b724d780fc28159916054eac8b31bbd8be3c95ddc0d77c0d739f166b387e",
+      "fetchedAt": "2026-12-04T03:36:11.067931+00:00"
+    },
+    "rss-7e14b56be67443085907": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "sourceTitle": "How Intentful uses dots to make more time for growth",
+      "contentHash": "e5c8e34e8be2a688b9a81328d4d9fe2a22234ef5a4e4d813efc3d83d5e3e815a",
+      "fetchedAt": "2026-12-04T03:36:12.087246+00:00"
+    },
+    "rss-7b9e1527ad48bc879bf0": {
+      "status": "ready",
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "sourceTitle": "Introducing Muse in the UK: A Personal AI Agent You Control",
+      "contentHash": "1fa80976e05f282133f1641a41182ea585610e539263f9a98c6098a5ce7929a0",
+      "fetchedAt": "2026-12-04T03:36:22.162650+00:00"
+    },
+    "rss-00b157b41f1fc84a3aeb": {
+      "status": "ready",
+      "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
+      "sourceTitle": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+      "contentHash": "423e0b6f28c72f1c6c0304b74c0bc9dd6f231cb962559641728d6c69eb716586",
+      "fetchedAt": "2026-12-04T03:36:32.851603+00:00"
+    },
+    "rss-10878202550bbbf922d1": {
+      "status": "unavailable",
+      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "sourceTitle": "Connected intelligence for in-house legal",
+      "error": "insufficient_body"
+    },
+    "rss-1259b534687dd8b31711": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "sourceTitle": "Richpanel helps companies automate 50% of support in 30 days",
+      "contentHash": "3ad4daf89775411d26b25148f021b7aedf5d8d5cddfb6f860bdfe2b55fe9547f",
+      "fetchedAt": "2026-12-04T03:36:39.134919+00:00"
+    },
+    "rss-7eab091a475df40e9bbf": {
+      "status": "ready",
+      "url": "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/",
+      "sourceTitle": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
+      "contentHash": "214e258d8c490200dcaf8b0ea13ba0cb1cac0d039a80c04154a483b1467e28cf",
+      "fetchedAt": "2026-12-04T03:36:50.924358+00:00"
+    },
+    "rss-1a10f1676d46fc01a909": {
+      "status": "ready",
+      "url": "https://openai.com/index/perplexity-and-intelligence",
+      "sourceTitle": "Perplexity and Intelligence",
+      "contentHash": "3de63e98a7eed0dd0647a50843d4d2c6f5e702077226e8e905a74ccd8cd05a06",
+      "fetchedAt": "2026-12-04T03:36:48.271490+00:00"
+    },
+    "rss-7ad44f990f0c53ef2e2a": {
+      "status": "ready",
+      "url": "https://openai.com/index/combatting-adversarial-distillation",
+      "sourceTitle": "Combatting adversarial distillation",
+      "contentHash": "f52909dd8c565a68ff576a4b81d720d5d93d6c75d944976ea85319c3ce1d3da4",
+      "fetchedAt": "2026-12-04T03:36:48.982360+00:00"
+    },
+    "rss-8145fefb47ff1ca9fa55": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/hebbia",
+      "sourceTitle": "Hebbia sees improvements in financial research with GPT-6 Astra",
+      "contentHash": "dc2671ce0ce719ecbd186c04093b017eeb9df8184dc4c9985d7137a51b3c9563",
+      "fetchedAt": "2026-12-04T03:36:50.235740+00:00"
+    },
+    "rss-c1a2af93db54bfcf7c21": {
+      "status": "ready",
+      "url": "https://openai.com/index/introducing-medchembench",
+      "sourceTitle": "Can AI help scientists identify promising drug candidates?",
+      "contentHash": "bdb15ed873815bd5b548dbe94b98ceb97b15524c235faa8d618c426b6973e7ae",
+      "fetchedAt": "2026-12-04T03:37:01.918595+00:00"
+    },
+    "rss-585b84b1937546daaf84": {
+      "status": "ready",
+      "url": "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/",
+      "sourceTitle": "Advancing Science Together: Highlights From the Open Source AI for Science Summit",
+      "contentHash": "b99b1fc988989986239b83119f2f4cad6cb03010267f515328c345ac6d2b008c",
+      "fetchedAt": "2026-12-04T03:37:10.001397+00:00"
     },
     "rss-63610b904de29506452a": {
       "status": "ready",
@@ -129,22 +366,23 @@
       "fetchedAt": "2026-11-19T22:58:07.181924+00:00"
     },
     "rss-9342dbf934e428aa00c1": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
       "sourceTitle": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "error": "http_403"
+      "contentHash": "d473094b8fc24f3d34d1f65f4c59b0667da05638419402b25219bce92882ccba",
+      "fetchedAt": "2026-12-04T03:37:09.521589+00:00"
     },
     "rss-17b7a2b39f098895a220": {
       "status": "unavailable",
       "url": "https://openai.com/business/learn/pr-scans-demo",
       "sourceTitle": "See PR scans in action",
-      "error": "http_403"
+      "error": "insufficient_body"
     },
     "rss-82fe289fe466dcc1d4f7": {
       "status": "unavailable",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
       "sourceTitle": "Explore the Codex Security Plugin",
-      "error": "http_403"
+      "error": "insufficient_body"
     },
     "rss-93cf5219423968c027a9": {
       "status": "ready",
@@ -161,10 +399,11 @@
       "fetchedAt": "2026-11-18T17:17:09.229601+00:00"
     },
     "rss-68ddb817fe4001c0fc7b": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/advancing-chip-design-with-our-models",
       "sourceTitle": "Advancing chip design with OpenAI models",
-      "error": "http_403"
+      "contentHash": "3b08c1e5df1b3635ba7c9f80f3627f60a4736aee47aa4ea522227496a598936a",
+      "fetchedAt": "2026-12-04T03:37:23.422139+00:00"
     },
     "rss-eefdd1b06d858e276d0e": {
       "status": "ready",
@@ -195,34 +434,39 @@
       "fetchedAt": "2026-11-18T23:00:41.271016+00:00"
     },
     "rss-184d931227f2504de1a3": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/the-silent-consensus",
       "sourceTitle": "The Silent Consensus",
-      "error": "http_403"
+      "contentHash": "5ab745f04b6e17968deb733beebdf2c6828e3fc1d6764dff3e0e2b97a9d25d21",
+      "fetchedAt": "2026-12-04T03:37:23.471640+00:00"
     },
     "rss-99be0c0a7e074380d1a5": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/managing-frontier-ai-risk",
       "sourceTitle": "Managing frontier AI risk: From training to deployment",
-      "error": "http_403"
+      "contentHash": "130059b2345b0d86f1cd834cdcc15843bb9fc14d55991b0ffba68e9c229e3435",
+      "fetchedAt": "2026-12-04T03:37:24.729489+00:00"
     },
     "rss-58da586369f33999eb92": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/research-acceleration-jagged-frontier",
       "sourceTitle": "Research acceleration: The jagged frontier",
-      "error": "http_403"
+      "contentHash": "2b88e8e83935fc9bf58eaa0e2676f9169d9d203d963f6461942acd10093a466a",
+      "fetchedAt": "2026-12-04T03:37:39.748530+00:00"
     },
     "rss-53d809d7420a3923e8ba": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/business/customer-stories/sumitomo-life",
       "sourceTitle": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "error": "http_403"
+      "contentHash": "9f9a111f21a391755f8cca448f346df933ba90d59a0f61dc9858cf4a23ffae52",
+      "fetchedAt": "2026-12-04T03:37:58.716629+00:00"
     },
     "rss-0e7f690aa4ff229bd2e8": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
       "sourceTitle": "Strengthening NATO and allied cyber defenses with AI",
-      "error": "http_403"
+      "contentHash": "0dc6eb03f5d16d004396e16b4b9d920b83d576f1a5a4511ac7bc987d3bc6ac1c",
+      "fetchedAt": "2026-12-04T03:38:01.360607+00:00"
     },
     "rss-ac3cfd0cc9d0d9918b01": {
       "status": "ready",
@@ -267,10 +511,11 @@
       "fetchedAt": "2026-11-17T17:15:08.296757+00:00"
     },
     "rss-3b3be741a87f5e2153e6": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/introducing-openai-for-chile",
       "sourceTitle": "Introducing OpenAI for Chile",
-      "error": "http_403"
+      "contentHash": "6ec24d5ca2657c361b5bb0ee63c7cced6b3bd3e72fd2502b5a4bbb10e88dd0f0",
+      "fetchedAt": "2026-12-04T03:38:01.534530+00:00"
     },
     "rss-fc8988f3e7d340bc0f40": {
       "status": "ready",
@@ -287,16 +532,18 @@
       "fetchedAt": "2026-11-17T23:02:47.156227+00:00"
     },
     "rss-3047d7657748ea760feb": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/introducing-chatgpt-for-sales",
       "sourceTitle": "Introducing ChatGPT for Sales",
-      "error": "http_403"
+      "contentHash": "604d65b993ce47b1a4af91763479171ef2cb2015bb5402020f20e2dcecf5cb51",
+      "fetchedAt": "2026-12-04T03:38:13.842850+00:00"
     },
     "rss-b43ef08ac3ed4f7af6f4": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/astra-law-6-2",
       "sourceTitle": "Astra for Law leads in legal intelligence",
-      "error": "http_403"
+      "contentHash": "9f69e5abb8c790e39b8705c84a8074dc44d3d5efe7c5f686d5e714f653e79c52",
+      "fetchedAt": "2026-12-04T03:38:13.979218+00:00"
     },
     "rss-3212e751c4906b22aa1b": {
       "status": "ready",
@@ -327,10 +574,11 @@
       "fetchedAt": "2026-11-16T11:32:39.672769+00:00"
     },
     "rss-ff7833693fa2a06713dc": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/lvmh-media-division-partnership",
       "sourceTitle": "LVMH’s Media Division announces strategic partnership with OpenAI",
-      "error": "http_403"
+      "contentHash": "0cafa54e8444ceddd943c91c5f4886c7f1d1f70fa3b71e6cd10dd69ab0310058",
+      "fetchedAt": "2026-12-04T03:38:16.972082+00:00"
     },
     "rss-ed8a714b90bf2d22a579": {
       "status": "ready",
@@ -368,40 +616,46 @@
       "fetchedAt": "2026-11-16T17:23:42.630260+00:00"
     },
     "rss-2d7a5d6b20fff3cd431e": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
       "sourceTitle": "Broadening access to AI for scientists",
-      "error": "http_403"
+      "contentHash": "d8cff7610f9a9af7f9aacc3c27d79c42e59b8671c538085e4752c083efb27abd",
+      "fetchedAt": "2026-12-04T03:38:29.364706+00:00"
     },
     "rss-d91fd06de7b8771ee8ad": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/science-at-the-frontier",
       "sourceTitle": "Science at the Frontier: How scientists use ChatGPT",
-      "error": "http_403"
+      "contentHash": "cc3f1ed37d3e67c25f0f1896d2cc76e83b291c14b464d9d7dbe9393256e121f2",
+      "fetchedAt": "2026-12-04T03:38:31.516249+00:00"
     },
     "rss-21b4758ab52123ac78ff": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
       "sourceTitle": "Advancing computer-use agents for healthcare teams",
-      "error": "http_403"
+      "contentHash": "57bf2f39b8f28e3217dbd6f0d0dac5b7e1f741912919e08b077facdf01278774",
+      "fetchedAt": "2026-12-04T03:38:33.776082+00:00"
     },
     "rss-21e886491b30cfff0403": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
       "sourceTitle": "More ways to move care forward with ChatGPT for Healthcare",
-      "error": "http_403"
+      "contentHash": "db1dc25d4671b49ee88f75064b601df54c1fd9587c16d774102bee3ed1874759",
+      "fetchedAt": "2026-12-04T03:38:41.903892+00:00"
     },
     "rss-60f3c7381bc61eae5e3d": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/the-kings-trust-and-openai",
       "sourceTitle": "The King’s Trust and OpenAI launch £1m partnership",
-      "error": "http_403"
+      "contentHash": "3435a504601d65b4e04c8f85a4fec1a365fc5a65670376e52b617849ac817e17",
+      "fetchedAt": "2026-12-04T03:38:48.334617+00:00"
     },
     "rss-9fe6d2ae73e55f52b807": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
       "sourceTitle": "Our first phase of embedded assessments",
-      "error": "http_403"
+      "contentHash": "27daaf070703da6ff470955a3507f4c2bcb8daf7686b53e5f1ce31898c3f8a0d",
+      "fetchedAt": "2026-12-04T03:38:49.681074+00:00"
     },
     "rss-025d8baefe51f5051ea2": {
       "status": "ready",
@@ -425,22 +679,24 @@
       "fetchedAt": "2026-11-16T22:57:03.435244+00:00"
     },
     "rss-b82b64ef90f76e66fb00": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/business/customer-stories/revolut",
       "sourceTitle": "How Revolut raises ambition without lowering the bar",
-      "error": "http_403"
+      "contentHash": "b01b1c4b920f4e1079899bd7e94d0a7070d2d17aea119f69d44b6a0f80b98dc2",
+      "fetchedAt": "2026-12-04T03:38:57.432749+00:00"
     },
     "rss-2e8f421d2ee2a3dfd36b": {
-      "status": "unavailable",
+      "status": "translation_pending",
       "url": "https://openai.com/index/step-toward-defining-the-standard-model",
       "sourceTitle": "A step toward defining the Standard Model on a lattice",
-      "error": "http_403"
+      "error": "translation_output_limit"
     },
     "rss-33b95c2112c46efd0955": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/our-new-blog-for-science",
       "sourceTitle": "Our new blog for science",
-      "error": "http_403"
+      "contentHash": "c8f31f7c3aef67df1a060e933d856e7a713058bf26a0713f25c476c0da082c83",
+      "fetchedAt": "2026-12-04T03:39:12.405981+00:00"
     },
     "rss-d2a87e2f3ff3ae0e50e6": {
       "status": "ready",
@@ -450,10 +706,11 @@
       "fetchedAt": "2026-11-13T17:03:48.830785+00:00"
     },
     "rss-7d4d71d056da02862d0b": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/introducing-chatgpt-wallet",
       "sourceTitle": "Introducing ChatGPT Wallet",
-      "error": "http_403"
+      "contentHash": "312fc9ea238b1e72ebb15e35cc741aed9b1a73760697c50b3e6b768b6f45069e",
+      "fetchedAt": "2026-12-04T03:39:22.568950+00:00"
     },
     "rss-bbe3a29059d49789b8f9": {
       "status": "ready",
@@ -463,10 +720,11 @@
       "fetchedAt": "2026-11-13T22:53:43.359856+00:00"
     },
     "rss-a99dfdd20d85acbbb850": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/business/customer-stories/shield",
       "sourceTitle": "Shield helps technicians hand off legacy portal work with OpenAI",
-      "error": "http_403"
+      "contentHash": "e693db1dc337314c97b307baa572b1bbb871cc1de58bbd094e13effe5202463c",
+      "fetchedAt": "2026-12-04T03:39:36.359155+00:00"
     },
     "rss-65b96c238445cdedc96b": {
       "status": "ready",
@@ -476,10 +734,11 @@
       "fetchedAt": "2026-11-11T05:10:22.032395+00:00"
     },
     "rss-d7c1da8cb7dc41da688b": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/children-first-declaration",
       "sourceTitle": "Supporting research on AI and children’s safety",
-      "error": "http_403"
+      "contentHash": "ce57568d8e94cf456fd31e9614a3ee28ed59f6e9013c13c887205e0835218ac0",
+      "fetchedAt": "2026-12-04T03:39:37.709146+00:00"
     },
     "rss-29da70c6592fc36fa6ae": {
       "status": "ready",
@@ -530,16 +789,18 @@
       "fetchedAt": "2026-11-12T22:56:32.437772+00:00"
     },
     "rss-a491aa90d650ab2bf91e": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/amplitude",
       "sourceTitle": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "error": "http_403"
+      "contentHash": "9cd7e12de171ea00338b683bb2ac124db8f3d722d298351604b72ecf042e66ac",
+      "fetchedAt": "2026-12-04T03:40:07.261503+00:00"
     },
     "rss-67672a694e389b29af55": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/business/customer-stories/amplitude",
       "sourceTitle": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "error": "http_403"
+      "contentHash": "9cd7e12de171ea00338b683bb2ac124db8f3d722d298351604b72ecf042e66ac",
+      "fetchedAt": "2026-12-04T03:40:07.192664+00:00"
     },
     "rss-e09fad6dcc25f1ba697c": {
       "status": "ready",
@@ -577,16 +838,18 @@
       "fetchedAt": "2026-11-11T23:00:18.245752+00:00"
     },
     "rss-55ff14dc4213127df72a": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/jiostar-vijay-seshadri",
       "sourceTitle": "JioStar’s chief architect on AI discovery at 500M-user scale",
-      "error": "http_403"
+      "contentHash": "f302a478ec22065008871a3a95b93f07fb99f23c276ac42da8877fad05ac0394",
+      "fetchedAt": "2026-12-04T03:40:10.056031+00:00"
     },
     "rss-69d4d9d74efa01629a6c": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/closing-ai-guidance-gap-education",
       "sourceTitle": "Closing the AI guidance gap in education",
-      "error": "http_403"
+      "contentHash": "51a9fa27205716fb76e5d0f4e7786b31b9f20a6c79a9f5bb01430d7876da242d",
+      "fetchedAt": "2026-12-04T03:40:22.429734+00:00"
     },
     "rss-28c6d3cdb92b83f182ea": {
       "status": "ready",
@@ -631,16 +894,18 @@
       "fetchedAt": "2026-11-10T17:00:50.729953+00:00"
     },
     "rss-0f0020abcf733229d29f": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
       "sourceTitle": "Helping caregivers use AI in everyday life",
-      "error": "http_403"
+      "contentHash": "261cfd79a58fe0b79f86bf37995b325548ff200d2045b180032ab5a2cafd6a64",
+      "fetchedAt": "2026-12-04T03:40:26.228301+00:00"
     },
     "rss-f3fc54cd1d78c100d666": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/ai-effect-on-freelance-work",
       "sourceTitle": "Work at the Frontier: AI’s effect on freelance work",
-      "error": "http_403"
+      "contentHash": "eb4b54a7c82ca166b278f537ae6929878f3d2a2c5eb25da0bd2daae42583cc6c",
+      "fetchedAt": "2026-12-04T03:40:30.356298+00:00"
     },
     "rss-fafff4292c09fd9370c5": {
       "status": "ready",
@@ -657,16 +922,18 @@
       "fetchedAt": "2026-11-10T22:53:01.570104+00:00"
     },
     "rss-9092d5eb66f29547408d": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/singapore-airlines-travel-work",
       "sourceTitle": "Singapore Airlines elevates travel & work with OpenAI technology",
-      "error": "http_403"
+      "contentHash": "13fd1dcc68c7c156ff44c8e7a0ae95598780a510e6dab2f49e67d6cbbe609571",
+      "fetchedAt": "2026-12-04T03:40:30.933252+00:00"
     },
     "rss-37e4452e64c861cffe83": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/cogent-security",
       "sourceTitle": "Cogent and OpenAI build cyber defense factories for enterprises",
-      "error": "http_403"
+      "contentHash": "b5c740a505bbcc2ecc53612aaa3ba8d4e8f266494bdbbd9900c387ca49aa0660",
+      "fetchedAt": "2026-12-04T03:40:36.855741+00:00"
     },
     "rss-f116c1896a2161e2c2d9": {
       "status": "ready",
@@ -711,16 +978,18 @@
       "fetchedAt": "2026-11-11T05:10:24.798808+00:00"
     },
     "rss-a0a44ed09dc9a1089b4e": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/partnering-with-hacktron",
       "sourceTitle": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-      "error": "http_403"
+      "contentHash": "9b3069cd2a428daa18e8e220210876808d4aaa47ae6d7446676b8f0c0e0e2eac",
+      "fetchedAt": "2026-12-04T03:40:37.631712+00:00"
     },
     "rss-5f721228af3682c2417b": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
       "sourceTitle": "Measuring how AI agents handle everyday wet-lab science",
-      "error": "http_403"
+      "contentHash": "2a7e8a330783d3eba8121c76f7fce4c0c3379b6b2f3ebfc6c92d939601cf1816",
+      "fetchedAt": "2026-12-04T03:40:48.497099+00:00"
     },
     "rss-25fa4dd18ec78a48a923": {
       "status": "ready",
@@ -765,28 +1034,32 @@
       "fetchedAt": "2026-11-05T22:56:22.801571+00:00"
     },
     "rss-14e90e72d3401ddf817f": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/introducing-gpt-6-cyber",
       "sourceTitle": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-      "error": "http_403"
+      "contentHash": "668f0f14ebe42085f38f583b2e4da1816d44a268e2425a7045d68cabc2658fdb",
+      "fetchedAt": "2026-12-04T03:40:47.859793+00:00"
     },
     "rss-616c68177b707eae60eb": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/australian-universities-ai-native-graduates",
       "sourceTitle": "Australian universities are creating AI-native graduates",
-      "error": "http_403"
+      "contentHash": "822215207415361da2c485d3c2eabf9be680858499cba2903d4bfe290b880cfe",
+      "fetchedAt": "2026-12-04T03:40:55.643642+00:00"
     },
     "rss-db9792e954d447010915": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/merge-builds-with-openai",
       "sourceTitle": "Merge builds product and business tools with OpenAI technology",
-      "error": "http_403"
+      "contentHash": "f73d009f5d7bc46089c91520f3c7cf69c09f7bd321572e9735ecd0512dd65660",
+      "fetchedAt": "2026-12-04T03:40:57.200447+00:00"
     },
     "rss-a8e215d1c3fca63aee0f": {
-      "status": "unavailable",
+      "status": "ready",
       "url": "https://openai.com/index/franklin-templeton",
       "sourceTitle": "Franklin Templeton uses OpenAI to support investment research",
-      "error": "http_403"
+      "contentHash": "dfb1eee1fdff5c3a9870acedf66746f323e1fb8e672a5935c5570b8b32b6c69b",
+      "fetchedAt": "2026-12-04T03:41:14.353411+00:00"
     },
     "rss-ebcb473680819ed5ad4c": {
       "status": "ready",

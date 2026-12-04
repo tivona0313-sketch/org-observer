@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-8914fd3ef0b5b92c8744",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+  "sourceTitle": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:35:02.836276+00:00",
+  "fetchedAt": "2026-12-04T03:35:06.179442+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+  "language": "en",
+  "originalTitle": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+  "author": "Bo Li",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Today we're announcing Gemini 4 Live and Gemini 4 Live Translate. Building on the capabilities of Gemini 3.8 Live and Gemini 3.5 Live Translate, these new models deliver even faster and more natural real-time interactions.",
+      "id": "p1",
+      "zh": "今天我们宣布Gemini4 Live和Gemini4 Live Translate.利用Gemini 3.8 Live和Gemini 3.5 Live Translate这些新模式提供更快,更自然的实时互动.",
+      "en": "Today we're announcing Gemini 4 Live and Gemini 4 Live Translate. Building on the capabilities of Gemini 3.8 Live and Gemini 3.5 Live Translate, these new models deliver even faster and more natural real-time interactions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This generation cuts latency sharply, making real-time conversations and live speech translation feel more immediate. We’ve also added more than 2,000 preset voices for developers in Google AI Studio and the Gemini Live API. Each model is tailored to a different real-time need:",
+      "id": "p2",
+      "zh": "这代人大大缩短了潜伏期使实时交谈和现场语音翻译感觉更加即时.在Google AI Studio和Gemini现场API中,每个模型都适应不同的实时需要:",
+      "en": "This generation cuts latency sharply, making real-time conversations and live speech translation feel more immediate. We’ve also added more than 2,000 preset voices for developers in Google AI Studio and the Gemini Live API. Each model is tailored to a different real-time need:"
+    },
+    {
+      "kind": "list",
+      "text": "Gemini 4 Live: Cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning for more reliable task completion. It also adds custom voice replication and proactive video for developers, and real-time visual responses.",
+      "id": "p3",
+      "zh": "Gemini4活:与Gemini3.8 Live相比,3x以上缩短了首发音频的时间,具有可选的高思维水平,能为更可靠的任务完成而改进多步推理.它还为开发者增加了定制的语音复制和主动的视频,和实时的视觉反应。",
+      "en": "Gemini 4 Live: Cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning for more reliable task completion. It also adds custom voice replication and proactive video for developers, and real-time visual responses."
+    },
+    {
+      "kind": "list",
+      "text": "Gemini 4 Live Translate: Cuts initial live translation start time nearly in half across more than 70 languages, with higher overall translation accuracy, and automatic echo reduction for clearer playback on speakers and wearables.",
+      "id": "p4",
+      "zh": "Gemini4 Live翻译:将70多种语言的初始实时翻译开始时间缩短近一半,总体翻译精度较高,并自动减少回声,以更清晰地回放扬声器和可穿戴物。",
+      "en": "Gemini 4 Live Translate: Cuts initial live translation start time nearly in half across more than 70 languages, with higher overall translation accuracy, and automatic echo reduction for clearer playback on speakers and wearables."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Both models are rolling out in Google AI Studio and the Gemini Live API. They are coming soon to Gemini for business and our newly announced intelligent eyewear with Gemini built-in. Gemini 4 Live is already available in Antigravity and the Gemini app, and is rolling out in Search. Gemini 4 Live Translate is rolling out in Google Translate and Google Meet.",
+      "id": "p5",
+      "zh": "这两个模型都在Google AI Studio和GeminiLive API中推出.他们马上就要来Gemini了 我们刚宣布的Gemini内置的智能眼罩Gemini4 Live已经可以在Antigravity和Gemini应用中找到,在搜索中展开。Gemini4 Live Translate在Google Translate和Google Meet推出.",
+      "en": "Both models are rolling out in Google AI Studio and the Gemini Live API. They are coming soon to Gemini for business and our newly announced intelligent eyewear with Gemini built-in. Gemini 4 Live is already available in Antigravity and the Gemini app, and is rolling out in Search. Gemini 4 Live Translate is rolling out in Google Translate and Google Meet."
+    },
+    {
+      "kind": "heading",
+      "text": "Faster, higher-quality conversations",
+      "id": "p6",
+      "zh": "快点高质量对话",
+      "en": "Faster, higher-quality conversations"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Voice agents usually force a tradeoff. Fast models struggle with complex requests, while smarter models leave callers waiting in awkward silence — or listening to repetitive fillers — while they look up an order, check a policy, or coordinate a booking.",
+      "id": "p7",
+      "zh": "语音代理通常强迫权衡.快速模型与复杂的要求相抗争,聪明的模特儿会让呼叫者在尴尬的沉默中等待 或听重复的填充者 一边寻找命令,检查一个政策,或协调预订。",
+      "en": "Voice agents usually force a tradeoff. Fast models struggle with complex requests, while smarter models leave callers waiting in awkward silence — or listening to repetitive fillers — while they look up an order, check a policy, or coordinate a booking."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini 4 Live bridges this gap by pairing speed with strong reasoning and task competition. It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds (from over a second in our previous generation). Plus, developers can also now adjust their thinking levels to match the situation, keeping responses faster for simple turns and turning up thinking levels for harder tasks. When a request requires multi-step tool calls behind the scenes, the model acknowledges the user right away and keeps the conversation moving more naturally while completing the work in parallel. At high thinking, Gemini 4 Live sits on the Pareto frontier of speed and reasoning quality. It reaches a 79.6% Tau Voice v2 score (up from 65.1% on Gemini 3.8 Live), so agents can finish complex tasks reliably without slowing down the conversation.",
+      "id": "p8",
+      "zh": "Gemini4 Live通过将速度与强烈的推理和任务竞争相配来弥补这一差距.它比Gemini快三分之三点八将初始延迟缩短到0.39秒(从我们上一代超过一秒)。还有...开发人员现在还可以调整他们的思维水平,以适应情况,保持快速的响应 简单的转弯, 并打开思维水平 为更困难的任务。当一个请求需要多步工具 呼叫幕后,模式立即确认用户,使对话更自然地进行,同时完成工作。{\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}在高思潮的时候Gemini4 Live坐落在速度和推理质量的帕雷托前沿.它达到了79.6% Tau Voice v2的分数(比Gemini3.8 Live上的65.1%有所增加),这样智能体们就可以可靠地完成复杂的任务,而不会减缓对话.",
+      "en": "Gemini 4 Live bridges this gap by pairing speed with strong reasoning and task competition. It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds (from over a second in our previous generation). Plus, developers can also now adjust their thinking levels to match the situation, keeping responses faster for simple turns and turning up thinking levels for harder tasks. When a request requires multi-step tool calls behind the scenes, the model acknowledges the user right away and keeps the conversation moving more naturally while completing the work in parallel. At high thinking, Gemini 4 Live sits on the Pareto frontier of speed and reasoning quality. It reaches a 79.6% Tau Voice v2 score (up from 65.1% on Gemini 3.8 Live), so agents can finish complex tasks reliably without slowing down the conversation."
+    },
+    {
+      "kind": "heading",
+      "text": "Smoother translation, at the pace of live conversation",
+      "id": "p9",
+      "zh": "更平滑的翻译,以现场对话的速度进行",
+      "en": "Smoother translation, at the pace of live conversation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini 4 Live Translate brings accurate, live speech translation even closer to the rhythm of everyday conversation. Building on our previous model, Gemini 4 Live Translate cuts initial translation latency nearly in half. By reducing wait times from over three seconds to under two seconds, it allows listeners to easily stay in step with the speaker.",
+      "id": "p10",
+      "zh": "Gemini4 生命翻译带 准确,现场语音翻译甚至更接近于日常对话的节奏.根据我们之前的模型,Gemini4 Live Translate剪接了初译期近一半.通过把等待时间从3秒多缩短到2秒以下,它使听众可以轻松地与扬声器保持同步.",
+      "en": "Gemini 4 Live Translate brings accurate, live speech translation even closer to the rhythm of everyday conversation. Building on our previous model, Gemini 4 Live Translate cuts initial translation latency nearly in half. By reducing wait times from over three seconds to under two seconds, it allows listeners to easily stay in step with the speaker."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Great live translation is more than just about speed, it's about balancing three things at once: getting the words right, sounding natural, and keeping pace as someone speaks. Achieving this in real time is a difficult technical challenge that usually forces a tradeoff between speed and quality. To see how leading streaming models handle these tradeoffs, we ran automated benchmarks across 1,500 speech segments spanning 12 language pairs from FLORAS, ACL 60/60, and MCIF.",
+      "id": "p11",
+      "zh": "伟大的活口翻译不仅仅是速度就是要同时平衡三件事:说对了听起来很自然,并跟上别人说话的速度。实时实现这一点是一项困难的技术挑战,通常迫使速度和质量相互取舍。要看看领先的流体模型如何处理这些取舍,我们用自动基准 覆盖了1500个语音部分 跨越了12个语言对 来自FLORAS,ACL 60/60, (英语).和监监委。",
+      "en": "Great live translation is more than just about speed, it's about balancing three things at once: getting the words right, sounding natural, and keeping pace as someone speaks. Achieving this in real time is a difficult technical challenge that usually forces a tradeoff between speed and quality. To see how leading streaming models handle these tradeoffs, we ran automated benchmarks across 1,500 speech segments spanning 12 language pairs from FLORAS, ACL 60/60, and MCIF."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Across these benchmarks, Gemini 4 Live Translate sits on the pareto frontier of translation quality and latency among evaluated models - with the fastest start time, natural voice quality, the highest speaker similarity, and consistent voice output.",
+      "id": "p12",
+      "zh": "在这些基准中,Gemini4 Live Translate坐落在被评价的模型中翻译质量和耐久性的一线——开机时间最快,自然的语音质量,至高无上的声音,和一致的语音输出。",
+      "en": "Across these benchmarks, Gemini 4 Live Translate sits on the pareto frontier of translation quality and latency among evaluated models - with the fastest start time, natural voice quality, the highest speaker similarity, and consistent voice output."
+    },
+    {
+      "kind": "paragraph",
+      "text": "How to read the metrics: S2S AutoMQM scores translation accuracy and fluency. For voice quality, UTMOSv2 measures naturalness, WavLM Similarity measures how closely the output matches the original speaker's voice, and WavLM Consistency checks for mid-session voice drift. For latency, Start Offset is the initial wait before translation begins, and S2S YAAL is the ongoing word-level lag behind the speaker.",
+      "id": "p13",
+      "zh": "如何阅读衡量标准:S2S AutoMQM评分翻译精度和流利度.对于语音质量来说,UTMOSv2测量自然性,WavLM 相似度测量输出与原发音的相近程度,和WavLM一致性检查 中会话语音漂移。对于延迟,开始偏移是翻译开始前的初始等待,和S2S YAAL是持续的词层落后于扬声器.",
+      "en": "How to read the metrics: S2S AutoMQM scores translation accuracy and fluency. For voice quality, UTMOSv2 measures naturalness, WavLM Similarity measures how closely the output matches the original speaker's voice, and WavLM Consistency checks for mid-session voice drift. For latency, Start Offset is the initial wait before translation begins, and S2S YAAL is the ongoing word-level lag behind the speaker."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini 4 Live Translate starts fastest among evaluated models while delivering near-top translation quality.",
+      "id": "p14",
+      "zh": "Gemini4 Live Translate在评价模型中起步最快,同时提供近顶级翻译质量.",
+      "en": "Gemini 4 Live Translate starts fastest among evaluated models while delivering near-top translation quality."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini 4 Live Translate balances high translation quality with low mid-session lag.",
+      "id": "p15",
+      "zh": "Gemini4 Live Translate平衡高翻译质量并低会中后期.",
+      "en": "Gemini 4 Live Translate balances high translation quality with low mid-session lag."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini 4 Live Translate improves overall translation accuracy, including on pairs with significantly different sentence structures like English and Hindi, where differences in word order can make translation tricky.",
+      "id": "p16",
+      "zh": "Gemini4 Live Translate 提高了整体翻译精度,包括英语和印地语等有显著不同句子结构的对子,语言顺序的差异可以使翻译变得棘手。",
+      "en": "Gemini 4 Live Translate improves overall translation accuracy, including on pairs with significantly different sentence structures like English and Hindi, where differences in word order can make translation tricky."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Hear how Gemini 4 Live Translate translates everyday English into Hindi in the Google Translate app.",
+      "id": "p17",
+      "zh": "听听Gemini4 Live Translate如何在Google Translate的app中将日常英语翻译为印地语.",
+      "en": "Hear how Gemini 4 Live Translate translates everyday English into Hindi in the Google Translate app."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Live translation is also more reliable when you're listening out loud or having a face-to-face conversation. Improved echo handling helps keep the model from picking up and re-translating its own speaker audio, making hands-free use smoother on phones and our recently announced intelligent eyewear.",
+      "id": "p18",
+      "zh": "现场翻译在大声收听或面对面交谈时,也比较可靠.改进的回声处理有助于阻止模型接收和再翻译自己的扬声器音频,手机和我们最近公布的智能眼衣上 使用更平滑的手。",
+      "en": "Live translation is also more reliable when you're listening out loud or having a face-to-face conversation. Improved echo handling helps keep the model from picking up and re-translating its own speaker audio, making hands-free use smoother on phones and our recently announced intelligent eyewear."
+    },
+    {
+      "kind": "heading",
+      "text": "Richer voice libraries with more than 2,000 expressive voices",
+      "id": "p19",
+      "zh": "拥有超过2000个表达式声音的更丰富的语音库",
+      "en": "Richer voice libraries with more than 2,000 expressive voices"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For developers in Google AI Studio and the Gemini Live API, we're bringing more than 2,000 production-ready voices to both Gemini 4 Live and Gemini 4 Live Translate. Developers can browse and select a preset voice in AI Studio — or specify one directly in the API — to fit the style and tone of their product",
+      "id": "p20",
+      "zh": "对于Google AI Studio和Gemini活API的开发者,我们给Gemini4号现场和Gemini4号现场翻译 带来了两千多个制作准备好的声音开发者可以在 AI Studio 中浏览并选择一个预设的声音——或者在 API 中直接指定一个,以适应其产品的风格和语气.",
+      "en": "For developers in Google AI Studio and the Gemini Live API, we're bringing more than 2,000 production-ready voices to both Gemini 4 Live and Gemini 4 Live Translate. Developers can browse and select a preset voice in AI Studio — or specify one directly in the API — to fit the style and tone of their product"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For teams building with Gemini 4 Live who have a signature brand voice, custom voice replication is also available to Tier 3 projects in the Gemini API, backed by verbal consent verification and safety guardrails.",
+      "id": "p21",
+      "zh": "对于团队与Gemini4 Live 具有签名品牌声音的团队,GeminiAPI中的第三级项目也可使用自定义语音复制,以口头同意的核查和安全护栏为后盾。",
+      "en": "For teams building with Gemini 4 Live who have a signature brand voice, custom voice replication is also available to Tier 3 projects in the Gemini API, backed by verbal consent verification and safety guardrails."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Browse and audition over 2,000 expressive voices in Google AI Studio.",
+      "id": "p22",
+      "zh": "在Google AI Studio浏览并试听超过2000个表达式声音.",
+      "en": "Browse and audition over 2,000 expressive voices in Google AI Studio."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the Gemini app, Gemini 4 Live also brings new voices with local accents from the U.S., U.K., India, Indonesia, South Korea, and Brazil. Users can switch voices directly in the Gemini voice picker to converse in a voice that sounds closer to home.",
+      "id": "p23",
+      "zh": "在Gemini应用中,Gemini4 Live也带来了来自美国的有当地口音的新声音,英国,印度,印度尼西亚,韩国和巴西,美国。用户可以在Gemini取声器中直接切换出声音,以在声音更接近家的声音中进行交会.",
+      "en": "In the Gemini app, Gemini 4 Live also brings new voices with local accents from the U.S., U.K., India, Indonesia, South Korea, and Brazil. Users can switch voices directly in the Gemini voice picker to converse in a voice that sounds closer to home."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Try out new voices in the Gemini app and pick the voice that speaks to you.",
+      "id": "p24",
+      "zh": "试出Gemini应用中的新声音 并选择和你说话的声音。",
+      "en": "Try out new voices in the Gemini app and pick the voice that speaks to you."
+    },
+    {
+      "kind": "heading",
+      "text": "Smarter voice agents that see the world and speak up when it changes",
+      "id": "p25",
+      "zh": "更聪明的声音代理,看到世界 当它改变,大声说话",
+      "en": "Smarter voice agents that see the world and speak up when it changes"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Natural conversation extends to vision. With proactive video, Gemini 4 Live can analyze a live camera or screen feed and speak up when the scene changes. Available via a toggle in Google AI Studio and in preview in the Gemini Live API, it lets developers build real-time assistants that can step in at the right moment without waiting to be asked.",
+      "id": "p26",
+      "zh": "自然对话延伸到了视觉.以主动的视频,Gemini4 Live可以分析一个活相机或屏幕提供饲料,并在场景改变时大声说话.在Google AI Studio和GeminiLive API的预览中通过一个切入器提供,它可以让开发者建立实时的助手,这些助手可以在不等待询问的正确时刻介入.",
+      "en": "Natural conversation extends to vision. With proactive video, Gemini 4 Live can analyze a live camera or screen feed and speak up when the scene changes. Available via a toggle in Google AI Studio and in preview in the Gemini Live API, it lets developers build real-time assistants that can step in at the right moment without waiting to be asked."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This is critical for Aira, whose Aira Explorer app connects people who are blind or have low vision with trained human visual interpreters over live video. Aira is testing a proactive video prototype with trusted testers alongside its human team. It follows a live camera feed and calls out new details as they enter the frame without requiring re-prompts.",
+      "id": "p27",
+      "zh": "这对Aira很重要其Aira Explorer应用将盲人或视力低的人与经过训练的人类视觉翻译连结在现场视频上.Aira正在测试一个主动的视频原型,配有可信赖的测试人员与它的人类团队.它跟随一个现场摄像头的摄像头,在进入帧时呼出新的细节,而不需要再进行回放.",
+      "en": "This is critical for Aira, whose Aira Explorer app connects people who are blind or have low vision with trained human visual interpreters over live video. Aira is testing a proactive video prototype with trusted testers alongside its human team. It follows a live camera feed and calls out new details as they enter the frame without requiring re-prompts."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Aira's proactive video prototype describes surroundings, spots a dropped cloth, and identifies clothing as each enters the frame.",
+      "id": "p28",
+      "zh": "Aira的主动视频原型 描述了周围环境,斑点一滴布,并标明衣物各入相框。",
+      "en": "Aira's proactive video prototype describes surroundings, spots a dropped cloth, and identifies clothing as each enters the frame."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With proactive video in Google AI Studio, the agent stays quiet while you work and speaks up when visual guidance helps.",
+      "id": "p29",
+      "zh": "在Google AI Studio的主动视频中,智能体在工作时保持安静,在视觉指导有帮助时大声说话。",
+      "en": "With proactive video in Google AI Studio, the agent stays quiet while you work and speaks up when visual guidance helps."
+    },
+    {
+      "kind": "paragraph",
+      "text": "When proactive video is enabled, Gemini 4 Live achieves industry-leading performance on public benchmarks designed to evaluate when to speak without unnecessary interruptions. OmniInteract tests the model's ability to use Q&A-style interactions about incoming streaming video. While ProactiveVideoQA tests instruction-following-based moment retrieval. On both benchmarks, Gemini 4 Live leads among reported scores of streaming-capable systems.",
+      "id": "p30",
+      "zh": "当启用主动视频时,Gemini4 Live在公共基准上实现了行业领先的绩效,这些基准旨在评价何时说话而不出现不必要的中断.OmniInteract测试了该模型使用QQA-风格的关于来电流视频的交互能力.同时主动VideoQA测试基于跟随指令的瞬间检索.在这两个基准上,Gemini4在报道的数十个流能系统中领先.",
+      "en": "When proactive video is enabled, Gemini 4 Live achieves industry-leading performance on public benchmarks designed to evaluate when to speak without unnecessary interruptions. OmniInteract tests the model's ability to use Q&A-style interactions about incoming streaming video. While ProactiveVideoQA tests instruction-following-based moment retrieval. On both benchmarks, Gemini 4 Live leads among reported scores of streaming-capable systems."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This benchmark measures video proactivity during user-agent dialog. We evaluate this on the production API following the paper’s protocol and official scoring pipeline. Competitor scores are taken as reported in the original OmniInteract paper.",
+      "id": "p31",
+      "zh": "这个基准衡量用户-代理对话期间的视频主动性 。我们根据文件协议和官方评分程序来评价API的生产。竞争对手的分数按OmniInteract原始论文所报道的来取.",
+      "en": "This benchmark measures video proactivity during user-agent dialog. We evaluate this on the production API following the paper’s protocol and official scoring pipeline. Competitor scores are taken as reported in the original OmniInteract paper."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This benchmark measures proactive video understanding across a variety of domains. We evaluate on the WEB and EGO subsets, which represent 82.7% of turns in the full dataset; other subsets are omitted due to their compliance restrictions. Similar to other reported methodologies, we synthesize audio for the text prompts to simulate audio-visual streaming input and run against the production API. Competitor scores are as reported in their respective blog posts.",
+      "id": "p32",
+      "zh": "该基准衡量对各个领域的主动视频了解。我们评估WEB和EGO子集,占完整数据集转折的82.7%;其他子集因遵守限制而略去.与其他所报告的方法相类似,我们合成音频 用于文本提示 模拟视听流媒体输入 运行与制作API。竞争对手的分数与他们各自的博客文章相同。",
+      "en": "This benchmark measures proactive video understanding across a variety of domains. We evaluate on the WEB and EGO subsets, which represent 82.7% of turns in the full dataset; other subsets are omitted due to their compliance restrictions. Similar to other reported methodologies, we synthesize audio for the text prompts to simulate audio-visual streaming input and run against the production API. Competitor scores are as reported in their respective blog posts."
+    },
+    {
+      "kind": "heading",
+      "text": "Bring live audio across Google",
+      "id": "p33",
+      "zh": "将现场音频带过谷歌",
+      "en": "Bring live audio across Google"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In Search Live, Gemini 4 Live brings multimodal output to voice conversations. Rolling out globally over the coming weeks, this update will provide glanceable visual responses generated in real time alongside the audio response. The on-screen text and visuals are tailored based on the user’s question so they can quickly reference helpful information, like product comparisons, local results, or step-by-step instructions, while continuing their back-and-forth conversation and exploring helpful links to the web.",
+      "id": "p34",
+      "zh": "在\"寻找生活\"中,Gemini4 Live为语音对话带来了多模式输出.未来几周在全球展开,这一更新将在音频响应的同时提供实时生成的可视可视可视的可视反应.屏幕上的文字和视觉是根据用户的问题量身定制的,以便他们能够迅速参考有用的信息,如产品比较,地方成果,或逐一指示,同时继续他们的后与后的对话,并探索与网络的有益链接.",
+      "en": "In Search Live, Gemini 4 Live brings multimodal output to voice conversations. Rolling out globally over the coming weeks, this update will provide glanceable visual responses generated in real time alongside the audio response. The on-screen text and visuals are tailored based on the user’s question so they can quickly reference helpful information, like product comparisons, local results, or step-by-step instructions, while continuing their back-and-forth conversation and exploring helpful links to the web."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ask questions out loud with Search Live and get a real-time audio response paired with visual responses on screen.",
+      "id": "p35",
+      "zh": "用Search Live大声发问,并获得实时音频响应与屏幕上的视觉响应对接.",
+      "en": "Ask questions out loud with Search Live and get a real-time audio response paired with visual responses on screen."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In Antigravity, Gemini 4 Live powers native voice mode across the desktop app and CLI. This allows developers to brainstorm ideas, kick off multi-file tasks, and debug issues entirely hands free. Because conversation stays responsive while agents work in the background, you can hear live progress updates, interrupt mid-task to steer, and verbally approve routine steps. High-impact actions, meanwhile, still require a click. Developers can also add the same real-time voice layer to their own agents with the Gemini Live API.",
+      "id": "p36",
+      "zh": "在反重力,Gemini4 Live将本地语音模式横跨桌面应用和CLI.这使得开发者可以集思广益,启动多文件任务,并调试 完全免费的手。因为当智能体在幕后工作时 谈话总是有反应您可以听到实时进度更新,中断中途任务引导,并口头批准常规步骤。影响大的行动,同时,仍然需要点击。开发者还可以用GeminiLive API在自己的代理上添加相同的实时语音层.",
+      "en": "In Antigravity, Gemini 4 Live powers native voice mode across the desktop app and CLI. This allows developers to brainstorm ideas, kick off multi-file tasks, and debug issues entirely hands free. Because conversation stays responsive while agents work in the background, you can hear live progress updates, interrupt mid-task to steer, and verbally approve routine steps. High-impact actions, meanwhile, still require a click. Developers can also add the same real-time voice layer to their own agents with the Gemini Live API."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini 4 Live and Gemini 4 Live Translate also come together on our new intelligent eyewear with Gemini built-in, launching December 10. Gemini 4 Live enables on-demand camera-and-voice assistance when you ask about the world around you, like checking your calendar against an event poster or adding an item to your grocery list. Gemini 4 Live Translate brings fast, high-quality translations to the eyewear. Whether you're listening to a vendor at a market in Seoul or following a local tour guide in another language, you can hear what's being said translated in real time, hands-free.",
+      "id": "p37",
+      "zh": "Gemini4号 双子相机4号 异形相机 双子同机 双相机也和双子相通12月10日发射Gemini4 Live可以提供点播相机和语音协助 当你问周围的世界,比如检查您的日历 与事件海报 或者在您的杂货列表中添加一个项目。Gemini4 活地翻译带来快活高品质地翻译到眼衣.无论是在首尔的市场里听一个小贩的歌 还是跟随当地导游用另一种语言你能听到有人实时翻译的话,手无寸铁。",
+      "en": "Gemini 4 Live and Gemini 4 Live Translate also come together on our new intelligent eyewear with Gemini built-in, launching December 10. Gemini 4 Live enables on-demand camera-and-voice assistance when you ask about the world around you, like checking your calendar against an event poster or adding an item to your grocery list. Gemini 4 Live Translate brings fast, high-quality translations to the eyewear. Whether you're listening to a vendor at a market in Seoul or following a local tour guide in another language, you can hear what's being said translated in real time, hands-free."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Hands-free camera and voice assistance using Gemini 4 Live on intelligent eyewear.",
+      "id": "p38",
+      "zh": "使用Gemini4 Live在智能眼衣上的无手相机和语音辅助.",
+      "en": "Hands-free camera and voice assistance using Gemini 4 Live on intelligent eyewear."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Real-time face-to-face speech translation on intelligent eyewear powered by Gemini 4 Live Translate.",
+      "id": "p39",
+      "zh": "由Gemini4 Live Translate提供智能眼衣的实时面对面语音翻译.",
+      "en": "Real-time face-to-face speech translation on intelligent eyewear powered by Gemini 4 Live Translate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini 4 Live Translate is also upgrading live speech translation across Google Translate and Google Meet. In the Google Translate app on Android and iOS worldwide, listeners can pair any headphones to hear live speech translated across more than 70 languages in nearly half the time — with more natural, everyday phrasing. In Google Meet, eligible Google AI subscribers and eligible Workspace customers get lower-latency, more accurate speech translation directly inside multilingual calls, helping global teams collaborate without losing the flow of conversation.",
+      "id": "p40",
+      "zh": "Gemini4 Live Translate也在提升Google Translate和Google Meet的现场语音翻译.在全球Android和iOS上的Google Translate应用软件中,听者可以搭配任何耳机,在近一半的时间里听到70多种语言的现场语音翻译——更自然地,日常措辞。在Google Meet中,符合资格的谷歌AI用户和符合资格的Workspace客户获得较低纬度,更精确的语音翻译 直接在多语种电话,帮助全球团队在不失去对话时进行合作。",
+      "en": "Gemini 4 Live Translate is also upgrading live speech translation across Google Translate and Google Meet. In the Google Translate app on Android and iOS worldwide, listeners can pair any headphones to hear live speech translated across more than 70 languages in nearly half the time — with more natural, everyday phrasing. In Google Meet, eligible Google AI subscribers and eligible Workspace customers get lower-latency, more accurate speech translation directly inside multilingual calls, helping global teams collaborate without losing the flow of conversation."
+    },
+    {
+      "kind": "heading",
+      "text": "Building with Gemini 4 Live and Live Translate: early results from partners and developers",
+      "id": "p41",
+      "zh": "与Gemini4 Live and Live Translate一起建造:合作伙伴和开发者的早期结果",
+      "en": "Building with Gemini 4 Live and Live Translate: early results from partners and developers"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Through the Gemini Live API and Gemini for business, real-time voice and telephony platforms — including LiveKit, Agora, and Stream — make it straightforward to connect low-latency voice agents and live speech translation to existing phone lines, web apps, and live video streams.",
+      "id": "p42",
+      "zh": "通过Gemini直播API和Gemini的生意,实时语音和电话平台——包括LiveKit,亚高拉,和流——使低频语音代理和现场语音翻译与现有电话线路连接起来,网络应用程序,和现场视频流。",
+      "en": "Through the Gemini Live API and Gemini for business, real-time voice and telephony platforms — including LiveKit, Agora, and Stream — make it straightforward to connect low-latency voice agents and live speech translation to existing phone lines, web apps, and live video streams."
+    },
+    {
+      "kind": "paragraph",
+      "text": "See what developers are saying about building with Gemini 4 Live and Gemini 4 Live Translate.",
+      "id": "p43",
+      "zh": "看看开发商在说什么 与Gemini4 Live和Gemini4 Live Translate一起建造。",
+      "en": "See what developers are saying about building with Gemini 4 Live and Gemini 4 Live Translate."
+    },
+    {
+      "kind": "heading",
+      "text": "Safer building at scale",
+      "id": "p44",
+      "zh": "规模的更安全的建筑",
+      "en": "Safer building at scale"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Every audio stream from Gemini 4 Live and Gemini 4 Live Translate carries an imperceptible SynthID watermark so AI-generated speech stays detectable. For more details on evaluations, custom voice safeguards, and safety testing, review the model card.",
+      "id": "p45",
+      "zh": "来自Gemini4 Live和Gemini4 Live Translate的每条音频流都搭载了无法识别的合成器水印,因此AI生成的语音仍然可以被探测出.关于评价的更详细情况,习惯语音保障,(c) 安全测试,检讨模版卡片.",
+      "en": "Every audio stream from Gemini 4 Live and Gemini 4 Live Translate carries an imperceptible SynthID watermark so AI-generated speech stays detectable. For more details on evaluations, custom voice safeguards, and safety testing, review the model card."
+    },
+    {
+      "kind": "heading",
+      "text": "Start using our latest Gemini Audio models",
+      "id": "p46",
+      "zh": "开始使用我们最新的Gemini音频模型",
+      "en": "Start using our latest Gemini Audio models"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini 4 Live is rolling out starting today:",
+      "id": "p47",
+      "zh": "Gemini4号线今日开通:",
+      "en": "Gemini 4 Live is rolling out starting today:"
+    },
+    {
+      "kind": "list",
+      "text": "For everyone: In Gemini Live in the Gemini app, Search Live, and intelligent eyewear (available for pre-order now, on shelves on December 10).",
+      "id": "p48",
+      "zh": "对大家来说:在双子星应用的双子星直播中搜索现场,和智慧的眼衣(现可供预购),在12月10日的货架上。",
+      "en": "For everyone: In Gemini Live in the Gemini app, Search Live, and intelligent eyewear (available for pre-order now, on shelves on December 10)."
+    },
+    {
+      "kind": "list",
+      "text": "For developers: In preview in Antigravity, Google AI Studio, and the Gemini Live API. Custom voice replication is available to Tier 3 projects in the Gemini API.",
+      "id": "p49",
+      "zh": "对于开发者:在Antigravity预览中,谷歌AI工作室,还有Gemini直播APIGeminiAPI中的第三级项目可以使用自定义语音复制.",
+      "en": "For developers: In preview in Antigravity, Google AI Studio, and the Gemini Live API. Custom voice replication is available to Tier 3 projects in the Gemini API."
+    },
+    {
+      "kind": "list",
+      "text": "For enterprises: Coming soon in Gemini for business via API.",
+      "id": "p50",
+      "zh": "对于企业:很快通过API来到Gemini做生意.",
+      "en": "For enterprises: Coming soon in Gemini for business via API."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini 4 Live Translate is rolling out starting today:",
+      "id": "p51",
+      "zh": "Gemini4 Live Translate从今天开始推出:",
+      "en": "Gemini 4 Live Translate is rolling out starting today:"
+    },
+    {
+      "kind": "list",
+      "text": "For everyone: Globally in the Google Translate app on Android and iOS (works with any headphones), on intelligent eyewear (launching initially in the U.S. and Korea), and in Google Meet speech translation for eligible Google AI subscribers.",
+      "id": "p52",
+      "zh": "对大家来说:在Android和iOS的Google Translate应用软件(使用任何耳机的工作)中,在智能眼衣(最初在美国发射).韩国),以及Google中符合资格的Google AI用户的语音翻译。",
+      "en": "For everyone: Globally in the Google Translate app on Android and iOS (works with any headphones), on intelligent eyewear (launching initially in the U.S. and Korea), and in Google Meet speech translation for eligible Google AI subscribers."
+    },
+    {
+      "kind": "list",
+      "text": "For developers: Via the Gemini Live API and in Google AI Studio.",
+      "id": "p53",
+      "zh": "对于开发者:通过Gemini活API和Google AI Studio.",
+      "en": "For developers: Via the Gemini Live API and in Google AI Studio."
+    },
+    {
+      "kind": "list",
+      "text": "For enterprises: Coming soon in Gemini for business via API, and in Google Meet speech translation for eligible Workspace subscribers.",
+      "id": "p54",
+      "zh": "对于企业:很快通过API来到Gemini做生意,在Google为符合条件的工作空间用户提供语音翻译。",
+      "en": "For enterprises: Coming soon in Gemini for business via API, and in Google Meet speech translation for eligible Workspace subscribers."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "今天我们宣布Gemini4 Live和Gemini4 Live Translate.利用Gemini 3.8 Live和Gemini 3.5 Live Translate这些新模式提供更快,更自然的实时互动.",
+      "en": "Today we're announcing Gemini 4 Live and Gemini 4 Live Translate. Building on the capabilities of Gemini 3.8 Live and Gemini 3.5 Live Translate, these new models deliver even faster and more natural real-time interactions."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "Gemini4 Live翻译:将70多种语言的初始实时翻译开始时间缩短近一半,总体翻译精度较高,并自动减少回声,以更清晰地回放扬声器和可穿戴物。",
+      "en": "Gemini 4 Live Translate: Cuts initial live translation start time nearly in half across more than 70 languages, with higher overall translation accuracy, and automatic echo reduction for clearer playback on speakers and wearables."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "这两个模型都在Google AI Studio和GeminiLive API中推出.他们马上就要来Gemini了 我们刚宣布的Gemini内置的智能眼罩Gemini4 Live已经可以在Antigravity和Gemini应用中找到,在搜索中展开。Gemini4 Live Translate在Google Translate和Google Meet推出.",
+      "en": "Both models are rolling out in Google AI Studio and the Gemini Live API. They are coming soon to Gemini for business and our newly announced intelligent eyewear with Gemini built-in."
+    },
+    {
+      "paragraphId": "p10",
+      "zh": "Gemini4 生命翻译带 准确,现场语音翻译甚至更接近于日常对话的节奏.根据我们之前的模型,Gemini4 Live Translate剪接了初译期近一半.通过把等待时间从3秒多缩短到2秒以下,它使听众可以轻松地与扬声器保持同步.",
+      "en": "Gemini 4 Live Translate brings accurate, live speech translation even closer to the rhythm of everyday conversation. Building on our previous model, Gemini 4 Live Translate cuts initial translation latency nearly in half."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "963579b50e8a903c810a8677ecb5d6e9c133c5f2acc2666b3809a817a45b4873"
+}

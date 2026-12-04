@@ -3,8 +3,368 @@
   "id": "rss-53d809d7420a3923e8ba",
   "url": "https://openai.com/business/customer-stories/sumitomo-life",
   "sourceTitle": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.060311+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.095633+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:37:56.475713+00:00",
+  "fetchedAt": "2026-12-04T03:37:58.716629+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/sumitomo-life/",
+  "language": "en",
+  "originalTitle": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Planning teams use ChatGPT to research overseas insurers and prepare proposals. Investment teams use it to draft code for risk analysis.",
+      "id": "p1",
+      "zh": "规划团队使用ChatGPT研究海外保险公司并编写提案.投资团队用它来起草风险分析守则.",
+      "en": "Planning teams use ChatGPT to research overseas insurers and prepare proposals. Investment teams use it to draft code for risk analysis."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Enterprise",
+      "id": "p2",
+      "zh": "公司规模 :企业",
+      "en": "Company size: Enterprise"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: Asia-Pacific & Oceania",
+      "id": "p3",
+      "zh": "地区 :亚太和大洋洲",
+      "en": "Region: Asia-Pacific & Oceania"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Finance",
+      "id": "p4",
+      "zh": "工业:财务",
+      "en": "Industry: Finance"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: ChatGPT",
+      "id": "p5",
+      "zh": "产品:聊天游戏",
+      "en": "Products: ChatGPT"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Results",
+      "id": "p6",
+      "zh": "结果",
+      "en": "Results"
+    },
+    {
+      "kind": "paragraph",
+      "text": "80%+",
+      "id": "p7",
+      "zh": "80 ⁇ .",
+      "en": "80%+"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Weekly usage rate for ChatGPT Enterprise",
+      "id": "p8",
+      "zh": "ChatGPT 企业的每周使用率",
+      "en": "Weekly usage rate for ChatGPT Enterprise"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Results",
+      "id": "p9",
+      "zh": "结果",
+      "en": "Results"
+    },
+    {
+      "kind": "paragraph",
+      "text": "524%",
+      "id": "p10",
+      "zh": "524% (单位:千美元)",
+      "en": "524%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Average estimated ROI among employees using ChatGPT at least 101 times a month",
+      "id": "p11",
+      "zh": "使用ChatGPT的雇员平均每月至少101次",
+      "en": "Average estimated ROI among employees using ChatGPT at least 101 times a month"
+    },
+    {
+      "kind": "paragraph",
+      "text": "ROI estimates are based on employee-reported time savings; overall estimated ROI is 203%.",
+      "id": "p12",
+      "zh": "ROI的估计数是根据雇员报告的节省时间计算的;总体估计罗列为203%。",
+      "en": "ROI estimates are based on employee-reported time savings; overall estimated ROI is 203%."
+    },
+    {
+      "kind": "paragraph",
+      "text": "When Sumitomo Life’s planning teams prepare proposals for senior management, ChatGPT Enterprise helps them review source material and organize their findings. They combine those findings with firsthand information and draw on their expertise to decide what to recommend. Teams in accounting and finance also use ChatGPT for research and analysis.",
+      "id": "p13",
+      "zh": "当秀友生活计划小组为高层管理人员准备提案时,ChatGPT Entertainment帮助他们审查源材料并组织他们的调查结果.他们将这些调查结果同第一手资料结合起来,并利用他们的专门知识来决定建议什么。会计和财务方面的团队也使用ChatGPT进行研究和分析.",
+      "en": "When Sumitomo Life’s planning teams prepare proposals for senior management, ChatGPT Enterprise helps them review source material and organize their findings. They combine those findings with firsthand information and draw on their expertise to decide what to recommend. Teams in accounting and finance also use ChatGPT for research and analysis."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Japanese life insurer’s executives and managers were among the first to use ChatGPT. Their example and the president’s encouragement helped more employees try it in their own work.",
+      "id": "p14",
+      "zh": "日本人寿保险公司的高管和经理是最早使用ChatGPT的.他们的榜样和总统的鼓励帮助更多员工在自己的工作中尝试.",
+      "en": "The Japanese life insurer’s executives and managers were among the first to use ChatGPT. Their example and the president’s encouragement helped more employees try it in their own work."
+    },
+    {
+      "kind": "heading",
+      "text": "From a pilot to a wider rollout",
+      "id": "p15",
+      "zh": "从飞行员到更广泛的推出",
+      "en": "From a pilot to a wider rollout"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sumitomo Life began using generative AI at work in 2023. At first, employees mainly asked questions in chat. As they tested general-purpose AI tools, ChatGPT stood out for its range. They could use deep research to explore a question across sources and bring ChatGPT into work they were already doing in Word, PowerPoint, and Excel.",
+      "id": "p16",
+      "zh": "2023年生平在工作时开始使用基因AI.刚开始员工主要在聊天时提问.当他们测试通用AI工具时,ChatGPT在射程上表现突出.他们可以利用深入的研究 探索一个跨来源的问题 并让ChatGPT进入他们已经在Word中做的工作,PowerPoint, 电源点,和克塞尔。",
+      "en": "Sumitomo Life began using generative AI at work in 2023. At first, employees mainly asked questions in chat. As they tested general-purpose AI tools, ChatGPT stood out for its range. They could use deep research to explore a question across sources and bring ChatGPT into work they were already doing in Word, PowerPoint, and Excel."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In 2025, about 100 to 150 people, including executives and members of planning teams, piloted ChatGPT Business. In June 2026, the company moved to ChatGPT Enterprise. In planning a rollout to thousands of employees, the insurer weighed output quality, how well ChatGPT fit different kinds of work, and the security requirements of a financial institution.",
+      "id": "p17",
+      "zh": "在2025年时,大约100到150人包括执行人员和规划小组成员,试办ChatGPT业务.2026年6月,任相国.公司搬到了ChatGPT企业。在计划推出 数千名员工,保险人权衡了产出质量,ChatGPT如何适合不同种类的工作,和金融机构的安全要求。",
+      "en": "In 2025, about 100 to 150 people, including executives and members of planning teams, piloted ChatGPT Business. In June 2026, the company moved to ChatGPT Enterprise. In planning a rollout to thousands of employees, the insurer weighed output quality, how well ChatGPT fit different kinds of work, and the security requirements of a financial institution."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sumitomo Life worked with OpenAI to assess ChatGPT Enterprise against the insurer’s security standards. The review covered how Sumitomo Life could manage workspace access and feature permissions, along with OpenAI’s policy of excluding business data from model training by default. The insurer continues to decide how employees can use ChatGPT based on the information they handle and the systems they connect to.",
+      "id": "p18",
+      "zh": "Sumitomo Life与OpenAI合作,根据保险商的安全标准评估了ChatGPT Enterprise.审查内容包括Sumitomo Life如何管理工作空间访问和功能权限,以及OpenAI关于默认将商业数据排除在模式培训之外的政策。保险商继续根据员工处理的信息和他们连接的系统,决定员工如何使用ChatGPT.",
+      "en": "Sumitomo Life worked with OpenAI to assess ChatGPT Enterprise against the insurer’s security standards. The review covered how Sumitomo Life could manage workspace access and feature permissions, along with OpenAI’s policy of excluding business data from model training by default. The insurer continues to decide how employees can use ChatGPT based on the information they handle and the systems they connect to."
+    },
+    {
+      "kind": "heading",
+      "text": "Writing code and preparing proposals",
+      "id": "p19",
+      "zh": "编写代码和编写提案",
+      "en": "Writing code and preparing proposals"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sumitomo Life’s investment teams use statistical analysis to forecast returns and assess risks such as price swings. ChatGPT helps analysts draft the code for that work, reducing the amount they need to write themselves.",
+      "id": "p20",
+      "zh": "Sumitomo Life的投资团队使用统计分析来预测回报并评估价格波动等风险.ChatGPT帮助分析员为这项工作起草代码,减少他们需要自己写作的金额。",
+      "en": "Sumitomo Life’s investment teams use statistical analysis to forecast returns and assess risks such as price swings. ChatGPT helps analysts draft the code for that work, reducing the amount they need to write themselves."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Planning teams use ChatGPT to track developments at other Japanese insurers and find examples from overseas. They use that research to strengthen proposals for senior management.",
+      "id": "p21",
+      "zh": "规划团队使用ChatGPT来跟踪其他日本保险公司的发展并寻找海外的例子.他们利用这项研究来加强对高级管理层的建议。",
+      "en": "Planning teams use ChatGPT to track developments at other Japanese insurers and find examples from overseas. They use that research to strengthen proposals for senior management."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Planning teams supplement public sources with firsthand information from people familiar with the work. They use projects in ChatGPT to keep the material together with related chats, files, and custom instructions.",
+      "id": "p22",
+      "zh": "规划小组通过熟悉工作的人提供的第一手资料来补充公共来源。他们利用ChatGPT中的项目 将材料和相关的聊天放在一起文档,和定制指令。",
+      "en": "Planning teams supplement public sources with firsthand information from people familiar with the work. They use projects in ChatGPT to keep the material together with related chats, files, and custom instructions."
+    },
+    {
+      "kind": "heading",
+      "text": "The president leads by example",
+      "id": "p23",
+      "zh": "总统以身作则",
+      "en": "The president leads by example"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sumitomo Life’s president began using AI during the ChatGPT Business pilot. In management meetings and on the company’s internal portal, the president regularly encouraged employees to put it to work.",
+      "id": "p24",
+      "zh": "Sumitomo Life的总裁在ChatGPT商业试点期间开始使用AI.在管理层会议和公司内部门户上,总统经常鼓励雇员把它投入工作。",
+      "en": "Sumitomo Life’s president began using AI during the ChatGPT Business pilot. In management meetings and on the company’s internal portal, the president regularly encouraged employees to put it to work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Kakeru Tateyama, a senior member of Sumitomo Life’s planning department, saw how that example shaped adoption. “When senior leaders don’t understand a new technology, it can be hard to get it off the ground,” he says. “Here, our executives and managers were among the first to use it. They saw for themselves what it could do. I think that made it easier for everyone else to start using it.”",
+      "id": "p25",
+      "zh": "田山开国Sumitomo Life计划部的资深成员,观察了这个例子如何形成收养。\" 当高级领导人不理解新技术时,他说,要把它从地上拆开可能很难。”“这里,我们的主管和经理是第一个使用它的人。他们亲眼看到了它能做的我认为这让其他人更容易开始使用它。”",
+      "en": "Kakeru Tateyama, a senior member of Sumitomo Life’s planning department, saw how that example shaped adoption. “When senior leaders don’t understand a new technology, it can be hard to get it off the ground,” he says. “Here, our executives and managers were among the first to use it. They saw for themselves what it could do. I think that made it easier for everyone else to start using it.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Since the initial training, OpenAI has shared examples of how organizations around the world use ChatGPT. The teams discuss which approaches fit Sumitomo Life’s priorities and assess new features as they become available.",
+      "id": "p26",
+      "zh": "从初训起,OpenAI分享了世界各地组织如何使用ChatGPT的例子.这些小组讨论哪些方法符合Sumitomo Life的优先事项,并评估现有新特点。",
+      "en": "Since the initial training, OpenAI has shared examples of how organizations around the world use ChatGPT. The teams discuss which approaches fit Sumitomo Life’s priorities and assess new features as they become available."
+    },
+    {
+      "kind": "heading",
+      "text": "How usage relates to return on investment",
+      "id": "p27",
+      "zh": "使用与投资收益的关系",
+      "en": "How usage relates to return on investment"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sumitomo Life tracks how often employees use ChatGPT Enterprise and estimates the return on that investment.",
+      "id": "p28",
+      "zh": "Sumitomo Life跟踪员工使用ChatGPT Entertainment的频率,并估计该投资的回报.",
+      "en": "Sumitomo Life tracks how often employees use ChatGPT Enterprise and estimates the return on that investment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Weekly usage of ChatGPT Enterprise is over 80%.",
+      "id": "p29",
+      "zh": "ChatGPT企业的每周使用率已超过80%.",
+      "en": "Weekly usage of ChatGPT Enterprise is over 80%."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Estimated ROI averaged 524% for employees who used ChatGPT at least 101 times a month.",
+      "id": "p30",
+      "zh": "对于每月至少使用ChatGPT101次的雇员,估计ROI平均为524%.",
+      "en": "Estimated ROI averaged 524% for employees who used ChatGPT at least 101 times a month."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This estimate is based on employee-reported time savings; the overall estimated ROI is 203%.",
+      "id": "p31",
+      "zh": "这一估计数是根据雇员报告的节省时间计算的;估计总的ROI为203%。",
+      "en": "This estimate is based on employee-reported time savings; the overall estimated ROI is 203%."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The insurer looks beyond the number of accounts it has issued. Its quarterly survey asks employees how often they use ChatGPT, which steps in their work they use it for, and whether they use it with colleagues.",
+      "id": "p32",
+      "zh": "保险商的视线超出了其开立的账户数量.其季度调查询问员工使用ChatGPT的频率,他们用它来完成他们的工作,他们是否和同事一起使用过?",
+      "en": "The insurer looks beyond the number of accounts it has issued. Its quarterly survey asks employees how often they use ChatGPT, which steps in their work they use it for, and whether they use it with colleagues."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Estimated ROI based on employee-reported time savings. 524% applies only to employees using ChatGPT 101+ times per month; overall estimated ROI is 203%.",
+      "id": "p33",
+      "zh": "根据雇员报告的节省时间估算的ROI。524%只适用于每月使用ChatGPT 101+次的雇员;总体估计罗列为203%。",
+      "en": "Estimated ROI based on employee-reported time savings. 524% applies only to employees using ChatGPT 101+ times per month; overall estimated ROI is 203%."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sumitomo Life used employee-reported time savings to estimate ROI for different levels of ChatGPT use. The estimates were higher among more frequent users. ROI averaged 55% for 8 to 15 uses per month, 231% for 16 to 30, and 524% for 101 or more. The overall average was 203%.",
+      "id": "p34",
+      "zh": "Sumitomo Life使用员工报告的时间节省来估计ChatGPT的不同使用水平的ROI.在更频繁的用户中,估计数较高。ROI平均每月有55%用于8至15种用途,16至30岁占231%,101岁或以上者占524%。总体平均数为203%。",
+      "en": "Sumitomo Life used employee-reported time savings to estimate ROI for different levels of ChatGPT use. The estimates were higher among more frequent users. ROI averaged 55% for 8 to 15 uses per month, 231% for 16 to 30, and 524% for 101 or more. The overall average was 203%."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Employees are also beginning to take on work they previously lacked the time or specialist skills to tackle. For Sumitomo Life, that broadens what each person can contribute, even where the benefit is harder to capture in hours saved.",
+      "id": "p35",
+      "zh": "雇员也开始从事工作,他们以前没有时间或专门技能来处理。对于杉间生来说,拓宽了每个人所能作出的贡献,即使是在节省的几个小时内 福利也更难得到的地方",
+      "en": "Employees are also beginning to take on work they previously lacked the time or specialist skills to tackle. For Sumitomo Life, that broadens what each person can contribute, even where the benefit is harder to capture in hours saved."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Masakazu Obi, a deputy general manager in the planning department, sees a larger opportunity in changing how the work itself gets done. “If we take our existing ways of working for granted, we won’t get the full benefit of AI,” he says. “The question is whether we can change the processes themselves. As we introduce AI, we’re also working to change those processes over the long term.”",
+      "id": "p36",
+      "zh": "相克祖·奥比规划部一名副总经理;在改变工作本身的完成方式方面,看到了一个更大的机会。“如果我们认为我们现有的工作方式是理所当然的,我们不会得到AI的全部好处,“问题是,我们是否能够改变进程本身。当我们介绍AI时,我们还在努力改变这些长期进程。",
+      "en": "Masakazu Obi, a deputy general manager in the planning department, sees a larger opportunity in changing how the work itself gets done. “If we take our existing ways of working for granted, we won’t get the full benefit of AI,” he says. “The question is whether we can change the processes themselves. As we introduce AI, we’re also working to change those processes over the long term.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sumitomo Life plans to start expanding AI use to more employees in the second half of fiscal 2026. For each role, it will identify which tasks AI can handle, where employees can work alongside it, and which responsibilities people should keep.",
+      "id": "p37",
+      "zh": "生平计划在2026年财政下半期开始将AI的使用范围扩大到更多的员工.对于每个角色,它将确定AI能够处理哪些任务,员工可以一起工作,以及人们应该履行的责任。",
+      "en": "Sumitomo Life plans to start expanding AI use to more employees in the second half of fiscal 2026. For each role, it will identify which tasks AI can handle, where employees can work alongside it, and which responsibilities people should keep."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Over the longer term, the insurer is considering AI for more specialized work, including underwriting and claims payments. It plans to explore new technologies and services with OpenAI as it redesigns workflows with AI in mind.",
+      "id": "p38",
+      "zh": "从长远来看,保险商正在考虑AI更专业的工作,包括承销和索赔付款。它计划与OpenAI一起探索新技术和服务,在设计工作流程时考虑到AI.",
+      "en": "Over the longer term, the insurer is considering AI for more specialized work, including underwriting and claims payments. It plans to explore new technologies and services with OpenAI as it redesigns workflows with AI in mind."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The goal is to give employees more time to talk with customers. Sumitomo Life sees those conversations as part of its commitment to the well-being of both customers and employees.",
+      "id": "p39",
+      "zh": "目的是给员工更多的时间与客户交谈.Sumitomo Life认为这些对话是其对客户和雇员福祉的承诺的一部分。",
+      "en": "The goal is to give employees more time to talk with customers. Sumitomo Life sees those conversations as part of its commitment to the well-being of both customers and employees."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“For us, the value of insurance is the peace of mind it brings to our customers and to society. There’s something only people can offer, and it comes from talking with our customers and understanding how they feel.”",
+      "id": "p40",
+      "zh": "“对于我们来说,保险的价值是它给我们的客户和社会带来的平静。只有人们能提供一些东西,它来自与我们的顾客交谈和理解他们的感受。”",
+      "en": "“For us, the value of insurance is the peace of mind it brings to our customers and to society. There’s something only people can offer, and it comes from talking with our customers and understanding how they feel.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Kuniaki Nakagawa, Manager, AI Strategy Task Force, Sumitomo Life",
+      "id": "p41",
+      "zh": "-中川宽一经理,AI 战略工作队,杉友生活组织",
+      "en": "—Kuniaki Nakagawa, Manager, AI Strategy Task Force, Sumitomo Life"
+    },
+    {
+      "kind": "heading",
+      "text": "Join the new era of work",
+      "id": "p42",
+      "zh": "加入新的工作时代",
+      "en": "Join the new era of work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More than 1 million businesses around the world are achieving meaningful results with OpenAI.",
+      "id": "p43",
+      "zh": "世界各地有100多万家企业在OpenAI公司取得了有意义的成果.",
+      "en": "More than 1 million businesses around the world are achieving meaningful results with OpenAI."
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p44",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p45",
+      "zh": "产品更新,实用指南,即将到来的事件,还有更多。",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    },
+    {
+      "kind": "heading",
+      "text": "Keep reading",
+      "id": "p46",
+      "zh": "继续读",
+      "en": "Keep reading"
+    },
+    {
+      "kind": "paragraph",
+      "text": "How Itaú is building generative AI for its entire customer base",
+      "id": "p47",
+      "zh": "Itaú如何为整个客户群建立基因AI",
+      "en": "How Itaú is building generative AI for its entire customer base"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p13",
+      "zh": "当秀友生活计划小组为高层管理人员准备提案时,ChatGPT Entertainment帮助他们审查源材料并组织他们的调查结果.他们将这些调查结果同第一手资料结合起来,并利用他们的专门知识来决定建议什么。会计和财务方面的团队也使用ChatGPT进行研究和分析.",
+      "en": "When Sumitomo Life’s planning teams prepare proposals for senior management, ChatGPT Enterprise helps them review source material and organize their findings. They combine those findings with firsthand information and draw on their expertise to decide what to recommend."
+    },
+    {
+      "paragraphId": "p14",
+      "zh": "日本人寿保险公司的高管和经理是最早使用ChatGPT的.他们的榜样和总统的鼓励帮助更多员工在自己的工作中尝试.",
+      "en": "The Japanese life insurer’s executives and managers were among the first to use ChatGPT. Their example and the president’s encouragement helped more employees try it in their own work."
+    },
+    {
+      "paragraphId": "p16",
+      "zh": "2023年生平在工作时开始使用基因AI.刚开始员工主要在聊天时提问.当他们测试通用AI工具时,ChatGPT在射程上表现突出.他们可以利用深入的研究 探索一个跨来源的问题 并让ChatGPT进入他们已经在Word中做的工作,PowerPoint, 电源点,和克塞尔。",
+      "en": "Sumitomo Life began using generative AI at work in 2023. At first, employees mainly asked questions in chat."
+    },
+    {
+      "paragraphId": "p17",
+      "zh": "在2025年时,大约100到150人包括执行人员和规划小组成员,试办ChatGPT业务.2026年6月,任相国.公司搬到了ChatGPT企业。在计划推出 数千名员工,保险人权衡了产出质量,ChatGPT如何适合不同种类的工作,和金融机构的安全要求。",
+      "en": "In 2025, about 100 to 150 people, including executives and members of planning teams, piloted ChatGPT Business. In June 2026, the company moved to ChatGPT Enterprise."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "9f9a111f21a391755f8cca448f346df933ba90d59a0f61dc9858cf4a23ffae52"
 }

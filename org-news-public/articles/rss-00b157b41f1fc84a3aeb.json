@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-00b157b41f1fc84a3aeb",
+  "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
+  "sourceTitle": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:36:24.652243+00:00",
+  "fetchedAt": "2026-12-04T03:36:32.851603+00:00",
+  "finalURL": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
+  "language": "en",
+  "originalTitle": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+  "author": "bettya",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Muse, Meta’s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps you already use, from your email and calendar to the retailer apps you shop on. Handing tasks to an AI agent is new for most of us, and we know it’s an act of trust. That’s why we’ve designed Muse so you stay in control at every step. Here’s how.",
+      "id": "p1",
+      "zh": "缪斯,Meta的个人AI代理商,现在,联合王国的成年人可以使用。把它当做是帮手 工作堆积起来,就像追取退款一样续订汽车保险或维持校历。为了完成这些工作,你可以将Muse连接到你已经使用的应用程序上,从您的电子邮件和日历到零售商 应用您购买。将任务交给人工智能智能体对我们大多数人来说都是新鲜事,我们知道这是一种信任行为。因此我们设计了Muse,情况是这样的。",
+      "en": "Muse, Meta’s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps you already use, from your email and calendar to the retailer apps you shop on. Handing tasks to an AI agent is new for most of us, and we know it’s an act of trust. That’s why we’ve designed Muse so you stay in control at every step. Here’s how."
+    },
+    {
+      "kind": "heading",
+      "text": "Muse Asks You to Approve Anything Important",
+      "id": "p2",
+      "zh": "缪斯要求您批准任何重要的事情",
+      "en": "Muse Asks You to Approve Anything Important"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Once you’ve decided what Muse is connected to and what you want it to do, with your oversight, it can handle tasks like searching, comparing and planning for you. But before it does anything like sending an email or buying something, it shows you exactly what it’s about to do and waits for your go-ahead. A separate security agent checks Muse’s actions and the information it sends out against the permissions you’ve granted. You can also choose how often it checks in with you in Settings.",
+      "id": "p3",
+      "zh": "一旦你决定了Muse与什么有关 以及你想要它做什么,在你的监督下,它可以处理诸如搜索之类的任务,比较和计划你。但是,在它做任何事情 像发送电子邮件或买东西,并等待你的前进。Muse的举动和消息与你所批准的许可相违背。您也可以选择在设置中与您联系的频率 。",
+      "en": "Once you’ve decided what Muse is connected to and what you want it to do, with your oversight, it can handle tasks like searching, comparing and planning for you. But before it does anything like sending an email or buying something, it shows you exactly what it’s about to do and waits for your go-ahead. A separate security agent checks Muse’s actions and the information it sends out against the permissions you’ve granted. You can also choose how often it checks in with you in Settings."
+    },
+    {
+      "kind": "heading",
+      "text": "You Decide What It Can Access – and for How Long",
+      "id": "p4",
+      "zh": "你决定它能获取什么 以及多长",
+      "en": "You Decide What It Can Access – and for How Long"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Muse only works with the apps and services you choose to connect it to, and you control the access it gets. For example, you can let it read your email without allowing it to send anything. When you connect an app, Muse uses information from it to help with the tasks you give it: connecting your email lets Muse proactively review your email to let you know of anything important, not download your whole inbox – unless that’s what you ask it to do. And if your Muse asks for extra permissions, only grant the access you’re comfortable with.",
+      "id": "p5",
+      "zh": "Muse只和您选择连接的应用程序和服务合作,而你控制着它得到的进入。譬如说.你可以让它读取您的电子邮件,而不允许它发送任何信息。当你连接一个应用程序,Muse利用它的信息来帮助完成你所赋予的任务:连接您的电子邮件让Muse主动审查您的电子邮件, 让你知道任何重要的事情,除非这是你要求的。如果你的缪斯要求额外许可仅允许您随意使用。",
+      "en": "Muse only works with the apps and services you choose to connect it to, and you control the access it gets. For example, you can let it read your email without allowing it to send anything. When you connect an app, Muse uses information from it to help with the tasks you give it: connecting your email lets Muse proactively review your email to let you know of anything important, not download your whole inbox – unless that’s what you ask it to do. And if your Muse asks for extra permissions, only grant the access you’re comfortable with."
+    },
+    {
+      "kind": "paragraph",
+      "text": "When Muse needs your permission, the options depend on what you’ve asked it to do. Purchases need your approval every time. For other tasks, you can choose whether to allow Muse to take steps without asking each time and how long your permission lasts. Each yes covers only what you approved, and you can change or remove access, or disconnect a service, whenever you want.",
+      "id": "p6",
+      "zh": "当穆斯需要你的许可时选择取决于你要求它做什么。买东西每次都需要你的批准对于其他任务,您可以选择是否允许Muse采取步骤,而无需每次询问,以及您的许可持续多长时间。每一份都只包括你批准的东西并可以更改或删除访问权限,或断开服务,随时随地.",
+      "en": "When Muse needs your permission, the options depend on what you’ve asked it to do. Purchases need your approval every time. For other tasks, you can choose whether to allow Muse to take steps without asking each time and how long your permission lasts. Each yes covers only what you approved, and you can change or remove access, or disconnect a service, whenever you want."
+    },
+    {
+      "kind": "paragraph",
+      "text": "You can sign up to Muse using a new account, or sign up with your existing Meta account. Facebook, Instagram and Threads are connected automatically if you have your accounts in the same Accounts Center. Muse can use what you can already see on these apps to help you – like turning a recipe Reel you’ve saved into a shopping list. It can only see what you can see, you can manage your accounts at any time in the Accounts Centre.",
+      "id": "p7",
+      "zh": "你可以用一个新的账户 注册到Muse,或注册您的 Meta 账户。脸书,如果您的账户在同一账户中心, Instagram 和 Threads 将自动连接。Muse可以使用这些应用程序上已经看到的东西来帮助你 — — 比如将你保存的食谱Reel变成购物列表。它只能看见你所看到的您可以随时在账户中心管理您的账户。",
+      "en": "You can sign up to Muse using a new account, or sign up with your existing Meta account. Facebook, Instagram and Threads are connected automatically if you have your accounts in the same Accounts Center. Muse can use what you can already see on these apps to help you – like turning a recipe Reel you’ve saved into a shopping list. It can only see what you can see, you can manage your accounts at any time in the Accounts Centre."
+    },
+    {
+      "kind": "heading",
+      "text": "You Decide What It Remembers",
+      "id": "p8",
+      "zh": "你决定它记得什么",
+      "en": "You Decide What It Remembers"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Muse remembers what matters to you, so you don’t have to repeat yourself. You can see and edit what it remembers at any time, tell it to forget a topic or a person, or reset Muse to delete all your Muse data and start again.",
+      "id": "p9",
+      "zh": "缪斯记得对你很重要的事因此,你不必重复。你可以随时看到和编辑它记忆中的东西,让它忘记一个话题或一个人,或重置 Muse 以删除您的所有 Muse 数据并重新开始 。",
+      "en": "Muse remembers what matters to you, so you don’t have to repeat yourself. You can see and edit what it remembers at any time, tell it to forget a topic or a person, or reset Muse to delete all your Muse data and start again."
+    },
+    {
+      "kind": "heading",
+      "text": "You Can See Everything It’s Doing",
+      "id": "p10",
+      "zh": "你可以看到它所做的一切",
+      "en": "You Can See Everything It’s Doing"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Muse keeps a full record of everything it has done and plans to do next, along with every permission you’ve approved. When it’s using the web for you, you can watch it work and take over at any point. You can also ask your Muse what it’s doing and what it can access. Ultimately, you stay in control — you tell your Muse what actions to take, what permissions it has and review its output.",
+      "id": "p11",
+      "zh": "Muse对它所做的一切 以及下一步的计划 都保持了完整的记录以及你批准的所有许可。当它为您使用网络时,你可以看它的工作 并在任何时间接管。您也可以询问您的 Muse 正在做什么, 以及它能获取什么 。最终你一直控制着 告诉你的缪斯要做什么它拥有什么权限并审查其产出。",
+      "en": "Muse keeps a full record of everything it has done and plans to do next, along with every permission you’ve approved. When it’s using the web for you, you can watch it work and take over at any point. You can also ask your Muse what it’s doing and what it can access. Ultimately, you stay in control — you tell your Muse what actions to take, what permissions it has and review its output."
+    },
+    {
+      "kind": "heading",
+      "text": "Passwords and Payment Methods",
+      "id": "p12",
+      "zh": "密码和支付方法",
+      "en": "Passwords and Payment Methods"
+    },
+    {
+      "kind": "paragraph",
+      "text": "When you connect an app or service, credentials such as usernames and passwords are stored in a secure credentials store. Muse can use the Secure Credentials Store to complete an authorised action without the AI model seeing your password. If you connect your email, Muse also ignores one-time codes and password-reset links.",
+      "id": "p13",
+      "zh": "当你连接一个应用或服务,用户名和密码等证书存储在安全的证书存储所.Muse可以使用安全身份存储器完成一个授权动作,而无需AI模型看到您的密码.如果你连接你的电子邮件,Muse也忽略了一次性代码和密码重置链接.",
+      "en": "When you connect an app or service, credentials such as usernames and passwords are stored in a secure credentials store. Muse can use the Secure Credentials Store to complete an authorised action without the AI model seeing your password. If you connect your email, Muse also ignores one-time codes and password-reset links."
+    },
+    {
+      "kind": "heading",
+      "text": "What Meta Does, and Doesn’t Do, with Your Data",
+      "id": "p14",
+      "zh": "何为Meta does,而不这样做,使用您的数据",
+      "en": "What Meta Does, and Doesn’t Do, with Your Data"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Your conversations with Muse, and the information it keeps for you, aren’t shared with Meta’s advertising systems. You also choose whether your interactions with Muse are used to develop and improve Meta’s AI. This setting is on when you start, and you can turn it off at any time in Settings under Data controls. If you leave it on, we remove certain details, like names, email addresses and phone numbers. We don’t use interactions containing your private messages, such as emails or Instagram Direct Messages, to develop and improve our AI models.",
+      "id": "p15",
+      "zh": "你和穆斯的谈话还有它留给你的信息与Meta的广告系统不相通。您还选择您与 Muse 的交互是否用于开发并改进 Meta 的 AI 。这个设定是在你开始的时候,您可以在数据控制下的设置中随时关闭它。如果你把它开着,我们删除一些细节,像名字一样,电子邮件地址和电话号码。我们不使用互动 包含您的私人信息,例如电子邮件或Instagram直接信件,开发和改进我们的人工智能模型。",
+      "en": "Your conversations with Muse, and the information it keeps for you, aren’t shared with Meta’s advertising systems. You also choose whether your interactions with Muse are used to develop and improve Meta’s AI. This setting is on when you start, and you can turn it off at any time in Settings under Data controls. If you leave it on, we remove certain details, like names, email addresses and phone numbers. We don’t use interactions containing your private messages, such as emails or Instagram Direct Messages, to develop and improve our AI models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Muse may also encounter information about people who don’t use it. For example, a calendar invite or email you’ve connected might include someone else’s name or details. When we process information about people who don’t use Muse from external sources, we don’t link it to any Meta account, and we don’t store it in a way that allows Meta to reasonably identify which information belongs to a particular person. You can read more in our Help Centre guide.",
+      "id": "p16",
+      "zh": "Muse也可能遇到不使用它的人的信息。譬如说.您所连接的日历邀请或电子邮件可能包含他人的姓名或细节 。当我们处理关于不使用来自外部来源的Muse的人的信息时,我们不把它和任何Meta账户联系起来,我们不会以让Meta能够合理识别哪些信息属于某个人的方式储存信息。您可以在帮助中心指南中读取更多信息。",
+      "en": "Muse may also encounter information about people who don’t use it. For example, a calendar invite or email you’ve connected might include someone else’s name or details. When we process information about people who don’t use Muse from external sources, we don’t link it to any Meta account, and we don’t store it in a way that allows Meta to reasonably identify which information belongs to a particular person. You can read more in our Help Centre guide."
+    },
+    {
+      "kind": "heading",
+      "text": "Your Quick Muse Check-up",
+      "id": "p17",
+      "zh": "您的快速 Muse 检查",
+      "en": "Your Quick Muse Check-up"
+    },
+    {
+      "kind": "list",
+      "text": "Check your connections and disconnect any you don’t need.",
+      "id": "p18",
+      "zh": "检查您的连接并断开任何您不需要的连接 。",
+      "en": "Check your connections and disconnect any you don’t need."
+    },
+    {
+      "kind": "list",
+      "text": "Choose when Muse asks for your approval.",
+      "id": "p19",
+      "zh": "选择 Muse 何时请求您的批准 。",
+      "en": "Choose when Muse asks for your approval."
+    },
+    {
+      "kind": "list",
+      "text": "Ask your Muse what it has access to.",
+      "id": "p20",
+      "zh": "问问你的缪斯能接触到什么",
+      "en": "Ask your Muse what it has access to."
+    },
+    {
+      "kind": "list",
+      "text": "Decide on AI training in Settings, under Data controls.",
+      "id": "p21",
+      "zh": "决定设置中的人工智能培训,在数据控制下。",
+      "en": "Decide on AI training in Settings, under Data controls."
+    },
+    {
+      "kind": "list",
+      "text": "Review its memory and edit anything you’d rather it didn’t keep.",
+      "id": "p22",
+      "zh": "并编辑任何你不愿保存的东西。",
+      "en": "Review its memory and edit anything you’d rather it didn’t keep."
+    },
+    {
+      "kind": "list",
+      "text": "Check its output.",
+      "id": "p23",
+      "zh": "检查它的输出 。",
+      "en": "Check its output."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ve engaged constructively with the appropriate regulatory authorities and will continue to do so. For more detail, read How We Built Safety Into Muse, How We Designed Muse and our Help Centre guide, How Muse handles your privacy, safety and security.",
+      "id": "p24",
+      "zh": "我们与相关监管部门进行了建设性接触,并将继续这样做。更详细地说,读我们如何建造安全进入Muse,我们如何设计Muse和我们的帮助中心指南,穆斯如何处理你的隐私,安全保卫。",
+      "en": "We’ve engaged constructively with the appropriate regulatory authorities and will continue to do so. For more detail, read How We Built Safety Into Muse, How We Designed Muse and our Help Centre guide, How Muse handles your privacy, safety and security."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "缪斯,Meta的个人AI代理商,现在,联合王国的成年人可以使用。把它当做是帮手 工作堆积起来,就像追取退款一样续订汽车保险或维持校历。",
+      "en": "Muse, Meta’s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "一旦你决定了Muse与什么有关 以及你想要它做什么,在你的监督下,它可以处理诸如搜索之类的任务,比较和计划你。但是,在它做任何事情 像发送电子邮件或买东西,并等待你的前进。",
+      "en": "Once you’ve decided what Muse is connected to and what you want it to do, with your oversight, it can handle tasks like searching, comparing and planning for you. But before it does anything like sending an email or buying something, it shows you exactly what it’s about to do and waits for your go-ahead."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "Muse只和您选择连接的应用程序和服务合作,而你控制着它得到的进入。譬如说.你可以让它读取您的电子邮件,而不允许它发送任何信息。",
+      "en": "Muse only works with the apps and services you choose to connect it to, and you control the access it gets. For example, you can let it read your email without allowing it to send anything."
+    },
+    {
+      "paragraphId": "p11",
+      "zh": "Muse对它所做的一切 以及下一步的计划 都保持了完整的记录以及你批准的所有许可。当它为您使用网络时,你可以看它的工作 并在任何时间接管。",
+      "en": "Muse keeps a full record of everything it has done and plans to do next, along with every permission you’ve approved. When it’s using the web for you, you can watch it work and take over at any point."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "423e0b6f28c72f1c6c0304b74c0bc9dd6f231cb962559641728d6c69eb716586"
+}

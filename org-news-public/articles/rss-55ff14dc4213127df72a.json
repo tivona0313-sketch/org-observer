@@ -3,8 +3,368 @@
   "id": "rss-55ff14dc4213127df72a",
   "url": "https://openai.com/index/jiostar-vijay-seshadri",
   "sourceTitle": "JioStar’s chief architect on AI discovery at 500M-user scale",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-19T22:58:08.196415+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-20T22:58:08.241243+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:40:07.700532+00:00",
+  "fetchedAt": "2026-12-04T03:40:10.056031+00:00",
+  "finalURL": "https://openai.com/index/jiostar-vijay-seshadri/",
+  "language": "en",
+  "originalTitle": "JioStar’s chief architect on AI discovery at 500M-user scale",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "A conversation with Vijay Seshadri, Chief Architect at JioStar.",
+      "id": "p1",
+      "zh": "和Vijay Seshadri的谈话焦星总建筑师.",
+      "en": "A conversation with Vijay Seshadri, Chief Architect at JioStar."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Enterprise",
+      "id": "p2",
+      "zh": "公司规模 :企业",
+      "en": "Company size: Enterprise"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: Asia-Pacific & Oceania",
+      "id": "p3",
+      "zh": "地区 :亚太和大洋洲",
+      "en": "Region: Asia-Pacific & Oceania"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Media, Entertainment & Sport",
+      "id": "p4",
+      "zh": "工业:媒体,娱乐和体育",
+      "en": "Industry: Media, Entertainment & Sport"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: API, Codex",
+      "id": "p5",
+      "zh": "产品:API, (英语).代码",
+      "en": "Products: API, Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our Executive Function series features perspectives from leaders driving transformation through AI.",
+      "id": "p6",
+      "zh": "我们的\"执行职能\"系列从领导者的角度出发,通过AI推动转型.",
+      "en": "Our Executive Function series features perspectives from leaders driving transformation through AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "JioStar operates entertainment and live-sports platforms used by more than 500 million consumers and has supported as many as 72.5 million concurrent live-sports viewers. At that scale, AI has to be fast, reliable, and ready for production.",
+      "id": "p7",
+      "zh": "JioStar运营有超过5亿消费者使用的娱乐和活体育平台,支持了多达7,250万同时期活体育观众.在这个规模上,AI必须快点,可靠、可靠,并准备生产。",
+      "en": "JioStar operates entertainment and live-sports platforms used by more than 500 million consumers and has supported as many as 72.5 million concurrent live-sports viewers. At that scale, AI has to be fast, reliable, and ready for production."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Using the OpenAI API, JioStar built a conversational video and cricket-stat discovery assistant into JioHotstar. Viewers can speak naturally to find movies and shows, historical highlights, live-match moments, or cricket statistics, with results returned through a visual, conversational experience.",
+      "id": "p8",
+      "zh": "使用 OpenAI API,焦星将对话视频和板球-stat发现助理建入焦浩特星.观众可以自然说话 寻找电影和节目,历史亮点,现场比赛时刻,或板球统计,有了结果,通过视觉返回,谈话经历。",
+      "en": "Using the OpenAI API, JioStar built a conversational video and cricket-stat discovery assistant into JioHotstar. Viewers can speak naturally to find movies and shows, historical highlights, live-match moments, or cricket statistics, with results returned through a visual, conversational experience."
+    },
+    {
+      "kind": "paragraph",
+      "text": "At OpenAI’s Executive Summit in Singapore, Sidharth Sharma, OpenAI’s Head of Go-to-Market for ASEAN, spoke with Vijay Seshadri—Chief Architect, JioStar, about building the experience for more than 15 languages in about eight weeks, and the lessons for leaders taking AI from demo to production.",
+      "id": "p9",
+      "zh": "在新加坡的OpenAI执行峰会上,西德哈斯·夏尔马OpenAI的东盟市场负责人,与Vijay Seshadri 首席建筑师谈话,朱星 朱星 朱星在大约8周内 创造超过15种语言的经验以及领导者从演示到制作的教训。",
+      "en": "At OpenAI’s Executive Summit in Singapore, Sidharth Sharma, OpenAI’s Head of Go-to-Market for ASEAN, spoke with Vijay Seshadri—Chief Architect, JioStar, about building the experience for more than 15 languages in about eight weeks, and the lessons for leaders taking AI from demo to production."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Content discovery has evolved very little in the past 25 years. Recommendations were the last major shift. Much of what followed has been an iteration of the same idea.",
+      "id": "p10",
+      "zh": "内容发现在过去25年中进展甚微.建议是最后一个重大转变。之后的大部分内容是重复同一想法。",
+      "en": "Content discovery has evolved very little in the past 25 years. Recommendations were the last major shift. Much of what followed has been an iteration of the same idea."
+    },
+    {
+      "kind": "paragraph",
+      "text": "But choosing what to watch is deeply personal. A person might say, “I’m feeling sad. Show me something that will cheer me up.” Even that simple request contains a lot of nuance. What kind of sad? What usually cheers that person up? Do they want comedy, comfort viewing or something completely distracting?",
+      "id": "p11",
+      "zh": "但是,选择看什么 是非常个人的。一个人可能会说,\" 我感到悲伤。让我看一些能让我高兴的东西。” 即使这一简单的要求也包含着许多细微的细微之处。什么样的悲哀?通常是什么让他高兴的?他们想要喜剧,舒适的取景还是什么 完全分散注意力?",
+      "en": "But choosing what to watch is deeply personal. A person might say, “I’m feeling sad. Show me something that will cheer me up.” Even that simple request contains a lot of nuance. What kind of sad? What usually cheers that person up? Do they want comedy, comfort viewing or something completely distracting?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "A traditional recommendation system may struggle to understand that moment. Conversation gives the viewer a way to explain it. We call this a voice-visual interface.",
+      "id": "p12",
+      "zh": "传统的推荐制度可能难以理解这一时刻。相会相会使取取相者能作出解说.我们称之为语音-视觉界面。",
+      "en": "A traditional recommendation system may struggle to understand that moment. Conversation gives the viewer a way to explain it. We call this a voice-visual interface."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Content discovery is inherently visual, but combining those visual options with spoken preferences and conversation creates a powerful new paradigm.”",
+      "id": "p13",
+      "zh": "“有关的发现本质上是视觉的,但将这些视觉选择与口语偏好和对话相结合,创造了一个强大的新范式。”",
+      "en": "“Content discovery is inherently visual, but combining those visual options with spoken preferences and conversation creates a powerful new paradigm.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Vijay Seshadri, Chief Architect, JioStar",
+      "id": "p14",
+      "zh": "- 维杰·塞沙德里,总建筑师,⁇ 星",
+      "en": "—Vijay Seshadri, Chief Architect, JioStar"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Listen",
+      "id": "p15",
+      "zh": "听着",
+      "en": "Listen"
+    },
+    {
+      "kind": "heading",
+      "text": "How did you turn that idea into a product in time for a major cricket tournament?",
+      "id": "p16",
+      "zh": "你怎么把这个想法变成一个产品 及时为大型板球锦标赛?",
+      "en": "How did you turn that idea into a product in time for a major cricket tournament?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We began working through the concept in October and November, with a major cricket tournament coming in February. We had roughly two months and two very different audiences: entertainment viewers and cricket fans.",
+      "id": "p17",
+      "zh": "我们在10月和11月开始研究这一概念,大型板球锦标赛将于2月举行。我们有大约两个月 和两个非常不同的观众:娱乐观众和板球迷.",
+      "en": "We began working through the concept in October and November, with a major cricket tournament coming in February. We had roughly two months and two very different audiences: entertainment viewers and cricket fans."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An entertainment viewer might say, “It’s Friday evening—surprise me,” or describe a movie without knowing its title. Sports viewers may want a more specific update, like fall of wickets, a series of sixes, or the match in which a player scored a certain number of runs. Cricket experts may want statistics about every ball.",
+      "id": "p18",
+      "zh": "一个娱乐观众可能会说,\" 今天是星期五晚上——让我惊讶\",或者说一部电影的片名不详.体育观众可能想要一个更具体的最新消息,譬如树枝倒下,一系列的6个,或玩家打出一定数量的跑分的匹配.板球专家可能想要每个球的统计数字.",
+      "en": "An entertainment viewer might say, “It’s Friday evening—surprise me,” or describe a movie without knowing its title. Sports viewers may want a more specific update, like fall of wickets, a series of sixes, or the match in which a player scored a certain number of runs. Cricket experts may want statistics about every ball."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These are very different discovery problems. We worked on bringing entertainment, sports moments and detailed cricket statistics into one experience, across multiple languages, in a very short period.",
+      "id": "p19",
+      "zh": "这些都是非常不同的发现问题。我们努力的带来娱乐,运动时刻和详细的板球统计 在一个经验中,跨越多种语言,在很短的时间内。",
+      "en": "These are very different discovery problems. We worked on bringing entertainment, sports moments and detailed cricket statistics into one experience, across multiple languages, in a very short period."
+    },
+    {
+      "kind": "heading",
+      "text": "At JioStar’s scale, what tradeoffs shaped the technical design?",
+      "id": "p20",
+      "zh": "在焦星级上,技术设计的取舍是什么?",
+      "en": "At JioStar’s scale, what tradeoffs shaped the technical design?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Very early, we framed the problem as a three-way tradeoff among accuracy, latency, and cost. Every engineering decision had to balance all three at once.",
+      "id": "p21",
+      "zh": "这么早我们把问题定位为 准确性之间的三相取舍暂时的,和费用。每个工程决定必须同时平衡所有三个.",
+      "en": "Very early, we framed the problem as a three-way tradeoff among accuracy, latency, and cost. Every engineering decision had to balance all three at once."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Voice made that especially important. More than 60% of our users use voice rather than text: people prefer to say what they want to watch. The response still has to be relevant, fast, and economically viable at scale.",
+      "id": "p22",
+      "zh": "声音使这一点特别重要。超过60%的用户使用语音而不是文字:人们喜欢说他们想看的。对策仍然必须具有相关性,快点并具有规模的经济可行性。",
+      "en": "Voice made that especially important. More than 60% of our users use voice rather than text: people prefer to say what they want to watch. The response still has to be relevant, fast, and economically viable at scale."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“As much of a cliché as it may sound, the answer is evals, evals, and evals. If you are building an application like this for the first time, you will probably underestimate the importance of evals even if you think you are prepared.”",
+      "id": "p23",
+      "zh": "“尽管这听起来很陈词滥调,答案是 evals,埃瓦尔斯,和爱华斯。如果你是第一次建立这样的应用程序,即使你认为自己准备好了,你也可能低估了Evals的重要性。”",
+      "en": "“As much of a cliché as it may sound, the answer is evals, evals, and evals. If you are building an application like this for the first time, you will probably underestimate the importance of evals even if you think you are prepared.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Vijay Seshadri, Chief Architect, JioStar",
+      "id": "p24",
+      "zh": "- 维杰·塞沙德里,总建筑师,⁇ 星",
+      "en": "—Vijay Seshadri, Chief Architect, JioStar"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Listen",
+      "id": "p25",
+      "zh": "听着",
+      "en": "Listen"
+    },
+    {
+      "kind": "heading",
+      "text": "What does an effective evaluation system look like in production?",
+      "id": "p26",
+      "zh": "有效的评价制度在生产中是什么样子的?",
+      "en": "What does an effective evaluation system look like in production?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "I think about it in two parts: an evaluation framework and a validation layer. Before production, the evaluation framework should prompt changes. In production, a feedback loop should turn customer behavior and failures into new eval cases.",
+      "id": "p27",
+      "zh": "我分两部分考虑:一个评价框架和一个验证层。在制作前,评价框架应促进变革。在生产中,反馈循环应当将客户的行为和失败转化为新的eval案例.",
+      "en": "I think about it in two parts: an evaluation framework and a validation layer. Before production, the evaluation framework should prompt changes. In production, a feedback loop should turn customer behavior and failures into new eval cases."
+    },
+    {
+      "kind": "paragraph",
+      "text": "That flywheel can become self-amplified, but it is extremely difficult to get right.",
+      "id": "p28",
+      "zh": "飞轮可以自我放大,但很难说对了",
+      "en": "That flywheel can become self-amplified, but it is extremely difficult to get right."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Domain experts are essential. For sports-statistics evals, we worked with people such as sports-magazine editors who understood what serious fans might ask. You cannot begin with a prompt alone; you need to seed the system with deep human expertise.",
+      "id": "p29",
+      "zh": "领域专家是必不可少的。就体育统计学而言,我们和一些运动杂志编辑合作 他们了解严肃的粉丝们会问什么你不能只从一个提示开始;需要用深层次的人类专业知识来培养这个系统",
+      "en": "Domain experts are essential. For sports-statistics evals, we worked with people such as sports-magazine editors who understood what serious fans might ask. You cannot begin with a prompt alone; you need to seed the system with deep human expertise."
+    },
+    {
+      "kind": "heading",
+      "text": "How did a small team build and launch the experience in about eight weeks?",
+      "id": "p30",
+      "zh": "一个小团队如何在大约8周内积累并推出经验?.",
+      "en": "How did a small team build and launch the experience in about eight weeks?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "One thing we got right was the team. We started with a small team of data scientists and engineers around a clear problem statement. OpenAI’s forward-deployed engineers worked alongside us to further identify the few things we absolutely had to get right.",
+      "id": "p31",
+      "zh": "有一件事我们是对的 是团队。我们从一小队数据科学家和工程师开始 围绕着一个明确的问题说明。OpenAI的先发制人的工程师与我们一起工作,",
+      "en": "One thing we got right was the team. We started with a small team of data scientists and engineers around a clear problem statement. OpenAI’s forward-deployed engineers worked alongside us to further identify the few things we absolutely had to get right."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The first was scope. A voice or text interface lets users ask almost anything, so we began by deciding what the system should not answer. Guardrails came first.",
+      "id": "p32",
+      "zh": "第一个是范围。语音或文本接口让用户可以问几乎所有问题,因此,我们首先决定 系统不应该回答什么。护栏先到的",
+      "en": "The first was scope. A voice or text interface lets users ask almost anything, so we began by deciding what the system should not answer. Guardrails came first."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For evals, we began with a seed dataset and used models to expand it with more variation. We created what you might now call a maker-checker pattern: one model helped determine how to answer a question, while another acted as a validator—an LLM as judge—with a competing objective.",
+      "id": "p33",
+      "zh": "对于Evals来说,我们从一个种子数据集开始, 并用模型来扩展它 更多的变异。我创造了你们所称的造物主模式:一个模式帮助确定如何回答一个问题,而另一人则以相互竞争的目标充当了法官,而LLM则是法官。",
+      "en": "For evals, we began with a seed dataset and used models to expand it with more variation. We created what you might now call a maker-checker pattern: one model helped determine how to answer a question, while another acted as a validator—an LLM as judge—with a competing objective."
+    },
+    {
+      "kind": "paragraph",
+      "text": "That raised another question: who tests the judge? Designing the validator was itself an evaluation problem. Codex helped the team accelerate work such as generating eval cases and updating the system, but faster building did not remove the need for judgment and validation.",
+      "id": "p34",
+      "zh": "这引起了另一个问题:谁检验法官?设计验证器本身就是一个评价问题。Codex帮助团队加快工作,如生成eval案件并更新系统,但是,更快的建筑并没有消除判断和验证的必要性。",
+      "en": "That raised another question: who tests the judge? Designing the validator was itself an evaluation problem. Codex helped the team accelerate work such as generating eval cases and updating the system, but faster building did not remove the need for judgment and validation."
+    },
+    {
+      "kind": "heading",
+      "text": "Looking back, what would you do differently?",
+      "id": "p35",
+      "zh": "回想起来,你会怎么做不同?",
+      "en": "Looking back, what would you do differently?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "I would invest earlier in production monitoring for model efficacy.",
+      "id": "p36",
+      "zh": "我将更早地投资对模型效果进行生产监测.",
+      "en": "I would invest earlier in production monitoring for model efficacy."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Traditional infrastructure measures such as P99 latency remain important, but they are not enough. You also need to monitor model efficacy in production.",
+      "id": "p37",
+      "zh": "P99等传统基础设施措施仍然很重要,但他们还不够。您还需要监控模型在生产中的功效 。",
+      "en": "Traditional infrastructure measures such as P99 latency remain important, but they are not enough. You also need to monitor model efficacy in production."
+    },
+    {
+      "kind": "heading",
+      "text": "What should executives keep in mind as they move from AI experiments to production systems?",
+      "id": "p38",
+      "zh": "高管们在从AI实验转向生产系统的过程中应该牢记什么?",
+      "en": "What should executives keep in mind as they move from AI experiments to production systems?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "First, there is a large gap between what technology can do and the reality inside an enterprise. If your company has not matched every frontier-model announcement, you are not alone.",
+      "id": "p39",
+      "zh": "首先,技术所能做的和企业内部的现实之间有很大的差距。如果你的公司没有匹配 每一个前沿模型的公告,你不孤单。",
+      "en": "First, there is a large gap between what technology can do and the reality inside an enterprise. If your company has not matched every frontier-model announcement, you are not alone."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Second, keep focusing on outcomes rather than activity. It is easy to mistake visible motion for meaningful progress, particularly when companies emphasize input metrics. Lines of code generated, for example, do not tell you whether you created meaningful value.",
+      "id": "p40",
+      "zh": "第二,我们...继续注重成果而不是活动。要取得有意义的进展很容易弄错可见的运动,特别是当公司强调投入指标时。生成的代码行数,例如,不要告诉你你是否创造了有意义的价值。",
+      "en": "Second, keep focusing on outcomes rather than activity. It is easy to mistake visible motion for meaningful progress, particularly when companies emphasize input metrics. Lines of code generated, for example, do not tell you whether you created meaningful value."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“I see AI as a massive simplification hammer for the enterprise. If we do not use it to simplify business processes, workflows, and software-engineering systems, it will be a huge wasted opportunity.”",
+      "id": "p41",
+      "zh": "“我认为大赦国际是企业的大规模简化锤子。如果我们不用它来简化业务程序,工作流程,和软件工程系统,这将是一次巨大的浪费机会。”",
+      "en": "“I see AI as a massive simplification hammer for the enterprise. If we do not use it to simplify business processes, workflows, and software-engineering systems, it will be a huge wasted opportunity.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Vijay Seshadri, Chief Architect, JioStar",
+      "id": "p42",
+      "zh": "- 维杰·塞沙德里,总建筑师,⁇ 星",
+      "en": "—Vijay Seshadri, Chief Architect, JioStar"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Listen",
+      "id": "p43",
+      "zh": "听着",
+      "en": "Listen"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Finally, most enterprises underestimate the human skill and agency required. This cannot be only a generic skilling program. Leaders need people who can apply these tools with judgment. Give a strong engineer a tool like Codex and the impact can multiply; without the judgment to validate production systems, the risk multiplies too.",
+      "id": "p44",
+      "zh": "终于,大多数企业低估了所需的人类技能和机构。这不能仅仅是一个通用的技巧方案.领导人需要能够用判断力应用这些工具的人.给一个强大的工程师一个像 Codex 这样的工具, 并且撞击可以乘以;没有判断 验证生产系统,风险也倍增。",
+      "en": "Finally, most enterprises underestimate the human skill and agency required. This cannot be only a generic skilling program. Leaders need people who can apply these tools with judgment. Give a strong engineer a tool like Codex and the impact can multiply; without the judgment to validate production systems, the risk multiplies too."
+    },
+    {
+      "kind": "paragraph",
+      "text": "You have a rocket in your hands. Especially in production systems, you need validation and guardrails, and you need to give the keys to the right people.",
+      "id": "p45",
+      "zh": "你有火箭在你手中。尤其是在生产系统中,你需要验证 和护栏,你得把钥匙给合适的人",
+      "en": "You have a rocket in your hands. Especially in production systems, you need validation and guardrails, and you need to give the keys to the right people."
+    },
+    {
+      "kind": "heading",
+      "text": "Join the new era of work",
+      "id": "p46",
+      "zh": "加入新的工作时代",
+      "en": "Join the new era of work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More than 1 million businesses around the world are achieving meaningful results with OpenAI.",
+      "id": "p47",
+      "zh": "世界各地有100多万家企业在OpenAI公司取得了有意义的成果.",
+      "en": "More than 1 million businesses around the world are achieving meaningful results with OpenAI."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p7",
+      "zh": "JioStar运营有超过5亿消费者使用的娱乐和活体育平台,支持了多达7,250万同时期活体育观众.在这个规模上,AI必须快点,可靠、可靠,并准备生产。",
+      "en": "JioStar operates entertainment and live-sports platforms used by more than 500 million consumers and has supported as many as 72.5 million concurrent live-sports viewers. At that scale, AI has to be fast, reliable, and ready for production."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "在新加坡的OpenAI执行峰会上,西德哈斯·夏尔马OpenAI的东盟市场负责人,与Vijay Seshadri 首席建筑师谈话,朱星 朱星 朱星在大约8周内 创造超过15种语言的经验以及领导者从演示到制作的教训。",
+      "en": "At OpenAI’s Executive Summit in Singapore, Sidharth Sharma, OpenAI’s Head of Go-to-Market for ASEAN, spoke with Vijay Seshadri—Chief Architect, JioStar, about building the experience for more than 15 languages in about eight weeks, and the lessons for leaders taking AI from demo to production."
+    },
+    {
+      "paragraphId": "p10",
+      "zh": "内容发现在过去25年中进展甚微.建议是最后一个重大转变。之后的大部分内容是重复同一想法。",
+      "en": "Content discovery has evolved very little in the past 25 years. Recommendations were the last major shift."
+    },
+    {
+      "paragraphId": "p22",
+      "zh": "声音使这一点特别重要。超过60%的用户使用语音而不是文字:人们喜欢说他们想看的。",
+      "en": "Voice made that especially important. More than 60% of our users use voice rather than text: people prefer to say what they want to watch."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "f302a478ec22065008871a3a95b93f07fb99f23c276ac42da8877fad05ac0394"
 }

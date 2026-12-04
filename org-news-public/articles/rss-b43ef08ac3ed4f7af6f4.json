@@ -3,8 +3,389 @@
   "id": "rss-b43ef08ac3ed4f7af6f4",
   "url": "https://openai.com/index/astra-law-6-2",
   "sourceTitle": "Astra for Law leads in legal intelligence",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.066815+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.101687+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:38:11.098018+00:00",
+  "fetchedAt": "2026-12-04T03:38:13.979218+00:00",
+  "finalURL": "https://openai.com/index/astra-law-6-2/",
+  "language": "en",
+  "originalTitle": "Astra for Law leads in legal intelligence",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Our latest model configuration earned leading marks on multiple benchmarks. Every ChatGPT Enterprise customer can now request access.",
+      "id": "p1",
+      "zh": "我们最新的模型配置在多项基准上获得了领先的分数。每个ChatGPT企业客户现在都可以请求访问.",
+      "en": "Our latest model configuration earned leading marks on multiple benchmarks. Every ChatGPT Enterprise customer can now request access."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Today, we're releasing an updated Astra for Law that is state-of-the-art on Harvey LAB-AA and a top performer on Vals AI’s Legal Research Bench. We are also enabling all ChatGPT Enterprise customers to request access through the Trusted Access Program, including through the API.",
+      "id": "p2",
+      "zh": "今天,我们...我们正在发布最新的Astra for Law, 这是Harvey LAB-AA的一流的, 也是Vals AI 法律研究座堂的顶尖表演者。我们还使所有ChatGPT企业客户能够通过信任访问程序请求访问,包括通过API.",
+      "en": "Today, we're releasing an updated Astra for Law that is state-of-the-art on Harvey LAB-AA and a top performer on Vals AI’s Legal Research Bench. We are also enabling all ChatGPT Enterprise customers to request access through the Trusted Access Program, including through the API."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra for Law is a model configuration of GPT‑6.2 Astra ⁠, our latest, most powerful frontier model. It pairs GPT‑6.2 Astra with an expanded legal search index and instructions for researching a question, weighing the authorities, and writing the answer. Today’s configuration earned full credit on the LAB-AA tests nearly 40% more often than did the runner-up, GPT‑6.2 Astra.",
+      "id": "p3",
+      "zh": "Astra for Law是GPT6.2 Astra的模型配置,我们最近的,最强大的前沿模型。它将GPT'6.2 Astra与扩大的法律搜索指数和研究一个问题的指示联系起来,重审当局,写下答案今天的配置在LAB-AA测试中获得了完全的信用, 几乎比领先者多出40%,(原始内容存档于2019-10-21). GPT ⁇  6.2 Astra.",
+      "en": "Astra for Law is a model configuration of GPT‑6.2 Astra ⁠, our latest, most powerful frontier model. It pairs GPT‑6.2 Astra with an expanded legal search index and instructions for researching a question, weighing the authorities, and writing the answer. Today’s configuration earned full credit on the LAB-AA tests nearly 40% more often than did the runner-up, GPT‑6.2 Astra."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Since we introduced Astra for Law in September ⁠ to a small group of firms, including Cooley ⁠, Ropes & Gray ⁠, and Sullivan & Cromwell ⁠, our research team has made rapid innovations to improve its legal reasoning and expand its legal search index by over a third. On Vals AI’s Legal Research Bench ⁠, the share of research answers that passed every check rose from about 46% to 53.8% in less than two months.",
+      "id": "p4",
+      "zh": "自从9月我们把Astra介绍给一小批公司以来包括Cooley  ⁇ ,绳子和灰色 QQ,和沙利文和克伦威尔...我们的研究团队进行了迅速的革新,以改善其法律推理,并扩大其法律搜索指数的三分之一以上。在Vals AI的法律研究座席上,在不到两个月的时间里,通过每张支票的研究答复比例从大约46%上升到53.8%。",
+      "en": "Since we introduced Astra for Law in September ⁠ to a small group of firms, including Cooley ⁠, Ropes & Gray ⁠, and Sullivan & Cromwell ⁠, our research team has made rapid innovations to improve its legal reasoning and expand its legal search index by over a third. On Vals AI’s Legal Research Bench ⁠, the share of research answers that passed every check rose from about 46% to 53.8% in less than two months."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As the world grows more complex, lawyers occupy an increasingly important role. They shape nearly every system we rely on: they negotiate the agreements that move commerce, defend people’s rights in courts, and draft the laws we all live by. That’s why we’ve made law a research priority at OpenAI: to put the best intelligence in the hands of the best lawyers.",
+      "id": "p5",
+      "zh": "随着世界越来越复杂,律师的作用越来越重要。他们塑造了我们依赖的几乎每一个系统:他们谈判 协议移动商业,在法庭上维护人民的权利,并起草我们共同生活的法律。因此我们把法律作为OpenAI的研究重点:让最好的情报掌握在最好的律师手中",
+      "en": "As the world grows more complex, lawyers occupy an increasingly important role. They shape nearly every system we rely on: they negotiate the agreements that move commerce, defend people’s rights in courts, and draft the laws we all live by. That’s why we’ve made law a research priority at OpenAI: to put the best intelligence in the hands of the best lawyers."
+    },
+    {
+      "kind": "heading",
+      "text": "First in the Harvey LAB-AA",
+      "id": "p6",
+      "zh": "在哈维LAB -AA第一",
+      "en": "First in the Harvey LAB-AA"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Astra for Law 6.2 is a material improvement over prior Astra models across our benchmarks. It writes more comprehensive and better reasoned briefs that are preferred to those of GPT‑6 Astra nearly 90% of the time by our pairwise judges. Notably, this improvement in depth comes without regression to prior models’ accuracy—we continue to see Astra class models have some of the lowest hallucinations rates on LAB.”",
+      "id": "p7",
+      "zh": "“Astra for Law 6.2是对我们基准中以前的Astra模型的实质性改进。它写得更全面、更有道理的书状,值得注意的是,这种深度的改善没有回到以前的模型的准确性上——我们继续看到Astra类模型在LAB上有一些最低的幻觉率。",
+      "en": "“Astra for Law 6.2 is a material improvement over prior Astra models across our benchmarks. It writes more comprehensive and better reasoned briefs that are preferred to those of GPT‑6 Astra nearly 90% of the time by our pairwise judges. Notably, this improvement in depth comes without regression to prior models’ accuracy—we continue to see Astra class models have some of the lowest hallucinations rates on LAB.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Julio Pereyra, Head of Legal Research, Harvey",
+      "id": "p8",
+      "zh": "- 朱利奥·佩雷拉,法律研究主任,哈维",
+      "en": "—Julio Pereyra, Head of Legal Research, Harvey"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Harvey’s Legal Agent Benchmark (LAB) tests whether a model can take a legal assignment from start to finish. LAB-AA ⁠ is Artificial Analysis’s version of that test. It tests the models on 120 assignments developed by Harvey across 24 areas of law – everything from drafting deposition outlines to reviewing commercial leases to strategizing ownership changes in acquisitions. To earn full credit, an answer must meet every requirement of an assignment without hallucinating, i.e., making a material claim that is not supported by the source documents.",
+      "id": "p9",
+      "zh": "哈维的法律代理基准(LAB)测试一个模型是否能够从开始到完成一个法律任务.LAB-AA是人工分析测试的版本。它测试了哈维在24个法律领域制定的120项任务的模式,从起草证词大纲到审查商业租约到制订战略等所有内容。所有权在购置中的变化。为了获得全额的信贷,答案必须满足任务的所有要求 而不产生幻觉,也就是说,(a) 提出没有来源文件支持的材料性索赔。",
+      "en": "Harvey’s Legal Agent Benchmark (LAB) tests whether a model can take a legal assignment from start to finish. LAB-AA ⁠ is Artificial Analysis’s version of that test. It tests the models on 120 assignments developed by Harvey across 24 areas of law – everything from drafting deposition outlines to reviewing commercial leases to strategizing ownership changes in acquisitions. To earn full credit, an answer must meet every requirement of an assignment without hallucinating, i.e., making a material claim that is not supported by the source documents."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra for Law ranked first, earning full credit on 20.8% of assignments, ahead of GPT‑6.2 Astra at 15.0% and Muse Wonder Full at 13.1%.",
+      "id": "p10",
+      "zh": "Astra for Law 排名第一,获得20.8%任务的全部信贷;领先于GPT-6.2 Astra,占15.0%,Muse Wonder Full,占13.1%.",
+      "en": "Astra for Law ranked first, earning full credit on 20.8% of assignments, ahead of GPT‑6.2 Astra at 15.0% and Muse Wonder Full at 13.1%."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra for Law ranked first at 20.8%, earning full credit about 59% more often than Muse Wonder Full, the highest-scoring non-OpenAI model.",
+      "id": "p11",
+      "zh": "Astra for Law 排名第一,为20.8%,比Muse Wonder Full多59%的收入最高分的非OpenAI模式。",
+      "en": "Astra for Law ranked first at 20.8%, earning full credit about 59% more often than Muse Wonder Full, the highest-scoring non-OpenAI model."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An asterisk indicates no publicly available API.",
+      "id": "p12",
+      "zh": "星号表示没有公开的API.",
+      "en": "An asterisk indicates no publicly available API."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Source: Artificial Analysis.",
+      "id": "p13",
+      "zh": "资料来源:人工分析.",
+      "en": "Source: Artificial Analysis."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra for Law also earned that top score with 54% less output per assignment than the highest-scoring non-OpenAI model in the evaluation, averaging about 64,000 output tokens per assignment, compared with 139,000 for Muse Wonder Full. For legal teams paying by usage, this can mean the difference between staying within budget and blowing through it.",
+      "id": "p14",
+      "zh": "Astra for Law还获得了最高得分,与评价中得分最高的非开放AI模式相比,每项任务的产出少了54%,每项任务平均约64 000个产出令牌,而Muse Wonder Full则有13.9万人。对于按用途付费的法律团队,这可能意味着在预算范围内和吹过预算之间的区别。",
+      "en": "Astra for Law also earned that top score with 54% less output per assignment than the highest-scoring non-OpenAI model in the evaluation, averaging about 64,000 output tokens per assignment, compared with 139,000 for Muse Wonder Full. For legal teams paying by usage, this can mean the difference between staying within budget and blowing through it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Each dot is a model configuration. Higher means more assignments earned full credit; farther left means fewer output tokens, which include the text a model generates as it reasons and writes. Astra for Law averaged about 64,000 output tokens per assignment and earned full credit on 20.8%, compared with 139,000 and 13.1% for Muse Wonder Full. No configuration shown matched Astra for Law’s score using fewer output tokens.",
+      "id": "p15",
+      "zh": "每个点都是模型配置.较高数额意味着获得全额信贷的外派任务增加;左更远意味着输出符号减少,包括一个模型生成的文本,因为其原因和写作。Astra for Law平均每项任务约64 000个产出令牌,并获得20.8%的全额信贷;与Muse Wonder Full的139 000和13.1%相比。无法使用更少的输出符来匹配 Law 的分数 。",
+      "en": "Each dot is a model configuration. Higher means more assignments earned full credit; farther left means fewer output tokens, which include the text a model generates as it reasons and writes. Astra for Law averaged about 64,000 output tokens per assignment and earned full credit on 20.8%, compared with 139,000 and 13.1% for Muse Wonder Full. No configuration shown matched Astra for Law’s score using fewer output tokens."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The dotted line shows the Pareto frontier. Token counts are rounded to the nearest thousand.",
+      "id": "p16",
+      "zh": "被点行能出出帕雷托边疆.托肯数被四舍五入到最近的一千个.",
+      "en": "The dotted line shows the Pareto frontier. Token counts are rounded to the nearest thousand."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Source: Artificial Analysis.",
+      "id": "p17",
+      "zh": "资料来源:人工分析.",
+      "en": "Source: Artificial Analysis."
+    },
+    {
+      "kind": "heading",
+      "text": "95% fewer hallucinations per assignment than Claude Opus 5.5",
+      "id": "p18",
+      "zh": "每个任务比克洛德·奥普斯·5.5 少95%的幻觉",
+      "en": "95% fewer hallucinations per assignment than Claude Opus 5.5"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Hallucinations are unacceptable in legal work. A single invented citation can cost a lawyer a client’s trust, credibility in court, and a reputation built over years. That’s why reducing hallucinations has been a priority for Astra for Law. In Artificial Analysis’s latest LAB-AA comparison, Astra for Law tied (with GPT‑6) for the lowest rate of material hallucinations: 0.03 per assignment, compared with 0.59 for Claude Opus 5.5 (the next lowest non-OpenAI model). Notably, Astra for Law's performance on this eval included zero material hallucinations for tasks that met the all-pass criteria.",
+      "id": "p19",
+      "zh": "幻觉在法律工作中是不可接受的.单凭一个被发明的引用 就能赢得律师对客户的信任在法庭上的可信度,和多年来的名声。因此,减少幻觉一直是Astra for Law的优先事项。在人工分析的最新LAB-AA比较中,Astra for Law (与GPT ⁇ 6) 为最低物质幻觉率捆绑:每项任务0.03,与Claude·奥普斯5.5(次低的非开放AI型号)的0.59相比。值得注意的是,关于Law在这种eval上的表现,对于符合全程标准的任务,Astra包括零物质幻觉.",
+      "en": "Hallucinations are unacceptable in legal work. A single invented citation can cost a lawyer a client’s trust, credibility in court, and a reputation built over years. That’s why reducing hallucinations has been a priority for Astra for Law. In Artificial Analysis’s latest LAB-AA comparison, Astra for Law tied (with GPT‑6) for the lowest rate of material hallucinations: 0.03 per assignment, compared with 0.59 for Claude Opus 5.5 (the next lowest non-OpenAI model). Notably, Astra for Law's performance on this eval included zero material hallucinations for tasks that met the all-pass criteria."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra for Law averaged 0.03 material and 0.06 minor hallucinations per assignment. Claude Opus 5.5 averaged 0.59 material and 0.51 minor hallucinations per assignment, about 20 times as many material hallucinations and 8.5 times as many minor ones.",
+      "id": "p20",
+      "zh": "Astra for Law平均每项任务有0.03个材料和0.06个小幻觉。Claude Opus 5.5 每次任务平均有0.59个物质和0.51个小幻觉大约是物质幻觉的20倍 和小幻觉的8.5倍",
+      "en": "Astra for Law averaged 0.03 material and 0.06 minor hallucinations per assignment. Claude Opus 5.5 averaged 0.59 material and 0.51 minor hallucinations per assignment, about 20 times as many material hallucinations and 8.5 times as many minor ones."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Material errors can mislead readers on substantive points; minor errors are unlikely to affect legal interpretation. Only material errors affect the headline score. Grid-patterned bars indicate no publicly available API.",
+      "id": "p21",
+      "zh": "实质性错误可能在实质性问题上误导读者;小错误不太可能影响法律解释。只有物质出错影响头条分数.网格标出条表示没有公开的API.",
+      "en": "Material errors can mislead readers on substantive points; minor errors are unlikely to affect legal interpretation. Only material errors affect the headline score. Grid-patterned bars indicate no publicly available API."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Source: Artificial Analysis.",
+      "id": "p22",
+      "zh": "资料来源:人工分析.",
+      "en": "Source: Artificial Analysis."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Across the same 120 assignments, Artificial Analysis counted hallucinated claims that could mislead a reader on a substantive point. Astra for Law averaged 0.03 such errors per assignment, tied for the lowest rate in the comparison and roughly half the rate for regular GPT‑6.2 Astra (0.06).",
+      "id": "p23",
+      "zh": "在同一120项任务中,人工分析计有幻觉的说法,这些说法可能在实质问题上误导读者.Astra for Law, 平均每项任务有0.03起此类错误,在比较中,与最低比率挂钩,大约是GPT6.2 Astra(0.06)比率的一半。",
+      "en": "Across the same 120 assignments, Artificial Analysis counted hallucinated claims that could mislead a reader on a substantive point. Astra for Law averaged 0.03 such errors per assignment, tied for the lowest rate in the comparison and roughly half the rate for regular GPT‑6.2 Astra (0.06)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Every OpenAI configuration tested had fewer hallucinations than Claude Opus 5.5, the best non-OpenAI result on this measure. Opus 5.5 averaged 0.59 material hallucinations per assignment, about 20 times as many as Astra for Law.",
+      "id": "p24",
+      "zh": "每一个测试的OpenAI配置的幻觉都比克洛德·奥普斯·5.5少,这一措施是非开放AI的最好结果。Opus 5.5 每次任务平均有0.59个物质幻觉,大约20倍于Astra for Law。",
+      "en": "Every OpenAI configuration tested had fewer hallucinations than Claude Opus 5.5, the best non-OpenAI result on this measure. Opus 5.5 averaged 0.59 material hallucinations per assignment, about 20 times as many as Astra for Law."
+    },
+    {
+      "kind": "heading",
+      "text": "A top performer on the Vals AI Legal Research Bench",
+      "id": "p25",
+      "zh": "Vals AI法律研究组的顶尖表演者",
+      "en": "A top performer on the Vals AI Legal Research Bench"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We've made law a research priority at OpenAI, dedicating a team of researchers to accelerate innovation for frontier legal intelligence. One early measure of their progress comes from Vals AI’s Legal Research Bench ⁠, where practicing lawyers set questions about U.S. federal and state law. An answer has to cover every required point and pass the source checks. In September, Astra for Law earned full credit on about 46% of questions. In Vals AI’s November 16 evaluation, it earned full credit on 112 of 208 questions (53.8%), a gain of about eight percentage points in under two months. Across all questions, it earned 90.9% of the available points, including partial credit.",
+      "id": "p26",
+      "zh": "我们把法律作为OpenAI的研究重点专门安排一批研究人员加快前沿法律情报创新.他们进展的一个早期衡量标准来自Vals AI的法律研究座席。在那里执业律师对美国提出疑问。联邦和州法律。答案必须涵盖每个需要的点,并通过源码检查.九月时.Astra for Law在大约46%的问题上获得了全额信贷。在Vals AI的11月16日评价中,在208个问题中有112个问题(53.8%)获得全额信贷,在不到两个月的时间内增加约8个百分点。在所有的问题中收入占现有积分的90.9%,包括部分信贷。",
+      "en": "We've made law a research priority at OpenAI, dedicating a team of researchers to accelerate innovation for frontier legal intelligence. One early measure of their progress comes from Vals AI’s Legal Research Bench ⁠, where practicing lawyers set questions about U.S. federal and state law. An answer has to cover every required point and pass the source checks. In September, Astra for Law earned full credit on about 46% of questions. In Vals AI’s November 16 evaluation, it earned full credit on 112 of 208 questions (53.8%), a gain of about eight percentage points in under two months. Across all questions, it earned 90.9% of the available points, including partial credit."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In less than two months, the share of legal research questions on which Astra for Law earned full credit rose from about 46% to 53.8%, a gain of about eight percentage points.",
+      "id": "p27",
+      "zh": "在不到两个月的时间里Astra Law获得全额信贷的法律研究问题的比例从46%上升到53.8%;增加约8个百分点。",
+      "en": "In less than two months, the share of legal research questions on which Astra for Law earned full credit rose from about 46% to 53.8%, a gain of about eight percentage points."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Vals AI’s Legal Research Bench. The September release was evaluated in October, and its score is approximate. The latest result is from the November 16, 2026 evaluation.",
+      "id": "p28",
+      "zh": "Vals AI法律研究组。9月的释放在10月进行了评估,它的得分是大约的。最新结果来自11月16日2026评价.",
+      "en": "Vals AI’s Legal Research Bench. The September release was evaluated in October, and its score is approximate. The latest result is from the November 16, 2026 evaluation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Source: Vals AI.",
+      "id": "p29",
+      "zh": "资料来源:(原始内容存档于2018-03-21). Vals AI.",
+      "en": "Source: Vals AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra for Law (blue) sits in the small cluster of top performers on Vals AI’s Legal Research Bench.",
+      "id": "p30",
+      "zh": "Astra for Law(蓝色)坐落于Vals AI法律研究座堂的少数顶尖表演者.",
+      "en": "Astra for Law (blue) sits in the small cluster of top performers on Vals AI’s Legal Research Bench."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Weighted scores include partial credit; all-pass rates count answers that passed every check. The chart shows the 94-model launch comparison, with source values shown to one decimal place. Astra for Law uses the final November 16, 2026 evaluation.",
+      "id": "p31",
+      "zh": "加权分数包括部分分数;所有通行费都算在每张支票上该图显示了94型发射比较,的源值显示为小数点后一位。Astra for Law 使用最后的11月16日,2026评价.",
+      "en": "Weighted scores include partial credit; all-pass rates count answers that passed every check. The chart shows the 94-model launch comparison, with source values shown to one decimal place. Astra for Law uses the final November 16, 2026 evaluation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Source: Vals AI.",
+      "id": "p32",
+      "zh": "资料来源:(原始内容存档于2018-03-21). Vals AI.",
+      "en": "Source: Vals AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Building Astra for Law as a model configuration lets us stay on the bleeding edge of the frontier, in this case GPT‑6.2 Astra ⁠. On top of this foundation, we iteratively refine Astra for Law’s specific settings and instructions in response to practitioner feedback, teaching it how to reason and write like a seasoned lawyer. We also continuously hone its tools, such as the legal search index. Since September, we’ve grown the index by 34%, adding over 80 million new URLs, including across international jurisdictions such as the UK, Australia, and Canada. Today, the updated index spans over 310 million URLs and covers more than 99.9% of published U.S. precedential case law ⁠.",
+      "id": "p33",
+      "zh": "建设Astra for Law作为一个模型配置 让我们停留在流血的边缘边界,在本案中,GPT 6.2 Astra 。在这个地基之上,根据从业人员的反馈,我们反复改进Astra,以适应法律的具体设置和指示,教它如何理性和写作 像一个经验丰富的律师。我们也不断改进它的工具,例如法律搜索索引。从9月份起,我们的指数增长了34%,增加8 000多万个新的URL,包括跨越联合王国等国际司法管辖区,澳大利亚,以及加拿大,美国和加拿大。今天,我们...更新的指数跨度超过3.1亿个URL,覆盖超过99.9%的已出版的美国.司法判例。",
+      "en": "Building Astra for Law as a model configuration lets us stay on the bleeding edge of the frontier, in this case GPT‑6.2 Astra ⁠. On top of this foundation, we iteratively refine Astra for Law’s specific settings and instructions in response to practitioner feedback, teaching it how to reason and write like a seasoned lawyer. We also continuously hone its tools, such as the legal search index. Since September, we’ve grown the index by 34%, adding over 80 million new URLs, including across international jurisdictions such as the UK, Australia, and Canada. Today, the updated index spans over 310 million URLs and covers more than 99.9% of published U.S. precedential case law ⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The chart below shows how the model configuration takes advantage of both the speed of frontier innovation and builds on top of that the specific requirements that make it powerful for lawyers. On Harvey’s own Legal Agent Benchmark, GPT‑6 Astra met every requirement on 4.6% of assignments. GPT‑6.2 Astra tripled performance, completing 14.6% under the same conditions. With the legal configuration, that rose to 16.2%, completing 11% more questions than GPT‑6.2 Astra.",
+      "id": "p34",
+      "zh": "以下图表显示模型配置如何利用边疆创新的速度,并在此基础上扩大其具体要求。对律师很有帮助根据哈维自己的法律代理人基准,GPT ⁇ 6 Astra满足了4.6%任务的所有要求。GPT6.2 阿斯特拉的成绩翻了三倍在同样条件下完成14.6%。有了法律配置,升至16.2%,完成比GPT6.2 Astra多11%的问题.",
+      "en": "The chart below shows how the model configuration takes advantage of both the speed of frontier innovation and builds on top of that the specific requirements that make it powerful for lawyers. On Harvey’s own Legal Agent Benchmark, GPT‑6 Astra met every requirement on 4.6% of assignments. GPT‑6.2 Astra tripled performance, completing 14.6% under the same conditions. With the legal configuration, that rose to 16.2%, completing 11% more questions than GPT‑6.2 Astra."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This chart shows both the rate of development in frontier intelligence, as well as the impact of the model configuration. The full-credit rate more than tripled from GPT‑6 Astra to GPT‑6.2 Astra, then rose another 11% with the legal configuration. This test comes from Harvey’s own Legal Agent Benchmark (LAB), separate from the previously discussed LAB-AA.",
+      "id": "p35",
+      "zh": "这张图表显示了边境情报的发展速度,以及模型配置的影响.全额贷款率从GPT_6 Astra到GPT_6.2 Astra翻了三倍多。然后随着法律配置又上升了11%。这个测试来自哈维自己的法律代理人基准,与先前讨论的LAB-AA分开。",
+      "en": "This chart shows both the rate of development in frontier intelligence, as well as the impact of the model configuration. The full-credit rate more than tripled from GPT‑6 Astra to GPT‑6.2 Astra, then rose another 11% with the legal configuration. This test comes from Harvey’s own Legal Agent Benchmark (LAB), separate from the previously discussed LAB-AA."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Source: Harvey.",
+      "id": "p36",
+      "zh": "资料来源:哈维",
+      "en": "Source: Harvey."
+    },
+    {
+      "kind": "heading",
+      "text": "How lawyers are using Astra for Law",
+      "id": "p37",
+      "zh": "律师如何利用Astra为法律服务",
+      "en": "How lawyers are using Astra for Law"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We were grateful to preview early versions of Astra for Law, which were built with legal use-cases in mind. Across both litigation and transactional matters, the models demonstrated impressive research depth and sensitivity to authority. Even at this early stage, they felt like a significant step toward legal-focused AI that is carefully grounded in research that is both current and comprehensive.”",
+      "id": "p38",
+      "zh": "“我们感谢预览Astra for Law的早期版本,这是在合法使用的情况下建造的。在诉讼和交易事项方面,这些模型显示了令人印象深刻的研究深度和对权威的敏感性。即使在这么早的时候他们认为,这是朝着以法律为重点的大赦国际迈出的重要一步,它以当前和全面的研究为认真的基础。”",
+      "en": "“We were grateful to preview early versions of Astra for Law, which were built with legal use-cases in mind. Across both litigation and transactional matters, the models demonstrated impressive research depth and sensitivity to authority. Even at this early stage, they felt like a significant step toward legal-focused AI that is carefully grounded in research that is both current and comprehensive.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—John Savva, Partner at Sullivan & Cromwell",
+      "id": "p39",
+      "zh": "-约翰·萨夫瓦沙利文和克伦威尔的合伙人",
+      "en": "—John Savva, Partner at Sullivan & Cromwell"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The most interesting possibilities for Astra for Law are being shaped by the lawyers who are using it for their day-to-day work. Across law firm customers and OpenAI’s own legal team, early users are building references around their practice, inviting tougher challenges to their arguments, and finding new ways to respond to changing legislation.",
+      "id": "p40",
+      "zh": "Astra for Law最有趣的可能性是由律师塑造的,他们利用Astra从事日常工作。在律师事务所的客户和OpenAI自己的法律团队中,早期用户正在围绕他们的实践建立参考文献,让他们的争论更加艰难,并寻找新的方法应对不断变化的立法。",
+      "en": "The most interesting possibilities for Astra for Law are being shaped by the lawyers who are using it for their day-to-day work. Across law firm customers and OpenAI’s own legal team, early users are building references around their practice, inviting tougher challenges to their arguments, and finding new ways to respond to changing legislation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For example, early users at OpenAI are using Astra for Law to:",
+      "id": "p41",
+      "zh": "譬如说.OpenAI的早期用户正在使用 Astra for Law 来:",
+      "en": "For example, early users at OpenAI are using Astra for Law to:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Give your argument its strongest opponent. A common use for Astra for Law is as a sparring partner. A competition lawyer gives it a reading of a statute and asks it to argue the other side, drawing on legislative history, court decisions, and versions of the law in other languages.",
+      "id": "p42",
+      "zh": "让你的争论成为最强的对手Astra for Law 的一个常见用途是作为参赛搭档.竞争律师给它读了一部法规 要求它去争论对方根据立法史,法院判决,以及法律的其他语言版本。",
+      "en": "Give your argument its strongest opponent. A common use for Astra for Law is as a sparring partner. A competition lawyer gives it a reading of a statute and asks it to argue the other side, drawing on legislative history, court decisions, and versions of the law in other languages."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Find the line between a recommendation and a requirement. A policy lawyer looking at a proposed oversight bill wanted to know how much power an independent reviewer would have. If the reviewer called for a fix, would the developer have to make it? For questions like these, the lawyer puts a plain-English account of each obligation beside the bill’s exact words, so she can make fast judgment calls about which reading the text supports.",
+      "id": "p43",
+      "zh": "找出建议与要求之间的界线。一位研究拟议监督法案的政策律师想知道独立审查员会有多大权力。如果审查员要求修补开发商必须赶到吗?对于这样的问题,律师在法案具体内容之外, 给出了每笔债务的简单英文说明,这样她就可以快速判断 哪些读取文本支持。",
+      "en": "Find the line between a recommendation and a requirement. A policy lawyer looking at a proposed oversight bill wanted to know how much power an independent reviewer would have. If the reviewer called for a fix, would the developer have to make it? For questions like these, the lawyer puts a plain-English account of each obligation beside the bill’s exact words, so she can make fast judgment calls about which reading the text supports."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Start the first call with outside counsel on the hardest question. When the business is considering entering an unfamiliar industry, a product lawyer uses Astra for Law to map which rules would apply to the proposed activity. Instead of spending the first call asking for high-level advice, the lawyer can bring outside counsel what’s actually at issue.",
+      "id": "p44",
+      "zh": "与外聘律师就最难的问题开始第一次通话.当企业考虑进入一个不熟悉的行业时,产品律师使用Astra为法律绘制适用于拟议活动的规则图。而不是花第一个电话 要求高层的建议,律师可以请外部律师处理实际问题。",
+      "en": "Start the first call with outside counsel on the hardest question. When the business is considering entering an unfamiliar industry, a product lawyer uses Astra for Law to map which rules would apply to the proposed activity. Instead of spending the first call asking for high-level advice, the lawyer can bring outside counsel what’s actually at issue."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Turn a stack of policies into a workflow. A legal program manager used Astra for Law to turn regulatory procedures and company policy into a workflow for colleagues handling incoming cases, enabling them to automate when to ask for more information, when to close the case, and when to escalate it to a lawyer.",
+      "id": "p45",
+      "zh": "将一叠政策变成工作流程。一位法律程序管理员利用Astra为Law将监管程序和公司政策转化为处理新案件的同事的工作流程,让他们在要求更多信息时自动化,什么时候结案?什么时候才能升格为律师",
+      "en": "Turn a stack of policies into a workflow. A legal program manager used Astra for Law to turn regulatory procedures and company policy into a workflow for colleagues handling incoming cases, enabling them to automate when to ask for more information, when to close the case, and when to escalate it to a lawyer."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Build the guide you wish came with the statute. A competition lawyer paired Astra for Law with ChatGPT’s site-building tools to annotate legislation the team uses regularly. A colleague reading a provision can hover over a term for its definition, follow a link to the materials that explain it, and see what the team advised the last time that provision came up.",
+      "id": "p46",
+      "zh": "建造你希望的指南 与法规一起来。一名竞争律师将Astra for Law与ChatGPT的站点建设工具配对,以说明该小组经常使用的立法。读到一则条文的同事可以徘徊在它的定义上,跟着一个链接 材料解释它,看看小组上次提出这项规定时有何建议。",
+      "en": "Build the guide you wish came with the statute. A competition lawyer paired Astra for Law with ChatGPT’s site-building tools to annotate legislation the team uses regularly. A colleague reading a provision can hover over a term for its definition, follow a link to the materials that explain it, and see what the team advised the last time that provision came up."
+    },
+    {
+      "kind": "heading",
+      "text": "Bring Astra for Law to your practice",
+      "id": "p47",
+      "zh": "让Astra为法律而努力吧",
+      "en": "Bring Astra for Law to your practice"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Starting today, every ChatGPT Enterprise customer can request Astra for Law through the Trusted Access Program in the admin console. If your team already has access, select gpt-6.2-astra-lawin ChatGPT. Customers can also request API access to build Astra for Law into their own tools using this form ⁠.",
+      "id": "p48",
+      "zh": "从今天开始,每个 ChatGPT 企业客户都可以通过管理控制台的可信任访问程序请求Astra for Law.如果你的团队已经进入,选择 gpt-6.2-astra-lawin ChatGPT 。客户还可以请求API访问,使用此表QQ将Astra for Law构建为自己的工具.",
+      "en": "Starting today, every ChatGPT Enterprise customer can request Astra for Law through the Trusted Access Program in the admin console. If your team already has access, select gpt-6.2-astra-lawin ChatGPT. Customers can also request API access to build Astra for Law into their own tools using this form ⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The legal profession is at an inflection point. As technology changes what businesses can do and the world becomes increasingly complex and interconnected, lawyers have an unprecedented opportunity to shape how we make sense of the moment, not just for the businesses they advise but for all of us who live by the rules they help write.",
+      "id": "p49",
+      "zh": "法业正入入入相.随着技术改变企业的能力,世界变得越来越复杂和相互关联,律师们有一个前所未有的机会 来决定我们如何理解这个时刻,不仅是为了他们建议的企业 也是为了我们所有按他们帮助写作的规则生活的人",
+      "en": "The legal profession is at an inflection point. As technology changes what businesses can do and the world becomes increasingly complex and interconnected, lawyers have an unprecedented opportunity to shape how we make sense of the moment, not just for the businesses they advise but for all of us who live by the rules they help write."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We believe the best lawyers, equipped with the best intelligence, can meet that moment. We’re only at the beginning. We can’t wait to see where you take the profession.",
+      "id": "p50",
+      "zh": "我们相信最好的律师,拥有最好的情报,可以满足那一刻。我们才刚刚开始。我们迫不及待地想看看你从哪里来做这个职业。",
+      "en": "We believe the best lawyers, equipped with the best intelligence, can meet that moment. We’re only at the beginning. We can’t wait to see where you take the profession."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p3",
+      "zh": "Astra for Law是GPT6.2 Astra的模型配置,我们最近的,最强大的前沿模型。它将GPT'6.2 Astra与扩大的法律搜索指数和研究一个问题的指示联系起来,重审当局,写下答案今天的配置在LAB-AA测试中获得了完全的信用, 几乎比领先者多出40%,(原始内容存档于2019-10-21).",
+      "en": "Astra for Law is a model configuration of GPT‑6.2 Astra ⁠, our latest, most powerful frontier model. It pairs GPT‑6.2 Astra with an expanded legal search index and instructions for researching a question, weighing the authorities, and writing the answer."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "自从9月我们把Astra介绍给一小批公司以来包括Cooley  ⁇ ,绳子和灰色 QQ,和沙利文和克伦威尔...我们的研究团队进行了迅速的革新,以改善其法律推理,并扩大其法律搜索指数的三分之一以上。在Vals AI的法律研究座席上,在不到两个月的时间里,通过每张支票的研究答复比例从大约46%上升到53.8%。",
+      "en": "Since we introduced Astra for Law in September ⁠ to a small group of firms, including Cooley ⁠, Ropes & Gray ⁠, and Sullivan & Cromwell ⁠, our research team has made rapid innovations to improve its legal reasoning and expand its legal search index by over a third. On Vals AI’s Legal Research Bench ⁠, the share of research answers that passed every check rose from about 46% to 53.8% in less than two months."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "哈维的法律代理基准(LAB)测试一个模型是否能够从开始到完成一个法律任务.LAB-AA是人工分析测试的版本。它测试了哈维在24个法律领域制定的120项任务的模式,从起草证词大纲到审查商业租约到制订战略等所有内容。",
+      "en": "Harvey’s Legal Agent Benchmark (LAB) tests whether a model can take a legal assignment from start to finish. LAB-AA ⁠ is Artificial Analysis’s version of that test."
+    },
+    {
+      "paragraphId": "p26",
+      "zh": "我们把法律作为OpenAI的研究重点专门安排一批研究人员加快前沿法律情报创新.他们进展的一个早期衡量标准来自Vals AI的法律研究座席。在那里执业律师对美国提出疑问。",
+      "en": "We've made law a research priority at OpenAI, dedicating a team of researchers to accelerate innovation for frontier legal intelligence. One early measure of their progress comes from Vals AI’s Legal Research Bench ⁠, where practicing lawyers set questions about U.S. federal and state law."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "9f69e5abb8c790e39b8705c84a8074dc44d3d5efe7c5f686d5e714f653e79c52"
 }

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-0852e11e180c877cfc00",
+  "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+  "sourceTitle": "Stay ahead of culture with YouTube Insights.",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:34:42.510612+00:00",
+  "fetchedAt": "2026-12-04T03:34:44.400609+00:00",
+  "finalURL": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+  "language": "en",
+  "originalTitle": "Stay ahead of culture with YouTube Insights.",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Today, we’re introducing YouTube Insights — the evolution of Insights Finder — designed to give marketers a deeper understanding of what’s happening on YouTube.",
+      "id": "p1",
+      "zh": "今天,我们...我们正介绍YouTube Insights——Insights Finder的进化——旨在让营销者更深入地了解YouTube上发生的事情。",
+      "en": "Today, we’re introducing YouTube Insights — the evolution of Insights Finder — designed to give marketers a deeper understanding of what’s happening on YouTube."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With YouTube Insights, advertisers can:",
+      "id": "p2",
+      "zh": "与YouTube Insights, (YouTube Insights), 互联网档案馆的存檔,存档日期2011-12-02.广告商可以:",
+      "en": "With YouTube Insights, advertisers can:"
+    },
+    {
+      "kind": "list",
+      "text": "Spot breakout trends powered by Google AI: Track rising topics, videos, and cultural shifts as they happen, instead of reacting after they peak.",
+      "id": "p3",
+      "zh": "由Google AI提供动力的斑点突围趋势:追踪不断上升的主题,视频,以及文化变革,随着其发生,而不是在高峰期后作出反应。",
+      "en": "Spot breakout trends powered by Google AI: Track rising topics, videos, and cultural shifts as they happen, instead of reacting after they peak."
+    },
+    {
+      "kind": "list",
+      "text": "Tap into creator-led conversations: Uncover the voices shaping conversations, and discover the trending products creators are talking about.",
+      "id": "p4",
+      "zh": "输入由创建者主导的对话 :揭开影响对话的声音,并发现 趋势产品 创造者正在谈论。",
+      "en": "Tap into creator-led conversations: Uncover the voices shaping conversations, and discover the trending products creators are talking about."
+    },
+    {
+      "kind": "list",
+      "text": "Evaluate your brand presence across paid and organic (beta): Measure unique reach overlap, see your total view mix across YouTube, and track brand perception.",
+      "id": "p5",
+      "zh": "评价你的品牌在付费和有机(β):测量独有的接触范围重叠,看看你整个YouTube的全景并跟踪品牌感知。",
+      "en": "Evaluate your brand presence across paid and organic (beta): Measure unique reach overlap, see your total view mix across YouTube, and track brand perception."
+    },
+    {
+      "kind": "list",
+      "text": "Understand your core audiences: Go beyond basic demographics to explore viewer interests, personas, and what they watch on YouTube.",
+      "id": "p6",
+      "zh": "理解你的核心受众:超越基本的人口统计 探索观众的兴趣,一个人,因为,还有他们在YouTube上看到的",
+      "en": "Understand your core audiences: Go beyond basic demographics to explore viewer interests, personas, and what they watch on YouTube."
+    },
+    {
+      "kind": "paragraph",
+      "text": "YouTube Insights will start rolling out today to eligible advertisers and agencies.",
+      "id": "p7",
+      "zh": "YouTube Insights将在今天开始向符合条件的广告商和机构推出.",
+      "en": "YouTube Insights will start rolling out today to eligible advertisers and agencies."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "今天,我们...我们正介绍YouTube Insights——Insights Finder的进化——旨在让营销者更深入地了解YouTube上发生的事情。",
+      "en": "Today, we’re introducing YouTube Insights — the evolution of Insights Finder — designed to give marketers a deeper understanding of what’s happening on YouTube."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "由Google AI提供动力的斑点突围趋势:追踪不断上升的主题,视频,以及文化变革,随着其发生,而不是在高峰期后作出反应。",
+      "en": "Spot breakout trends powered by Google AI: Track rising topics, videos, and cultural shifts as they happen, instead of reacting after they peak."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "评价你的品牌在付费和有机(β):测量独有的接触范围重叠,看看你整个YouTube的全景并跟踪品牌感知。",
+      "en": "Evaluate your brand presence across paid and organic (beta): Measure unique reach overlap, see your total view mix across YouTube, and track brand perception."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "YouTube Insights将在今天开始向符合条件的广告商和机构推出.",
+      "en": "YouTube Insights will start rolling out today to eligible advertisers and agencies."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "9e85d29873d6b9ccfb873428f23b4ba09b3a7376f1b19a8213f462c578361b76"
+}

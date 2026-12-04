@@ -3,8 +3,235 @@
   "id": "rss-0f0020abcf733229d29f",
   "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
   "sourceTitle": "Helping caregivers use AI in everyday life",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-19T17:16:50.290350+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-20T17:16:50.349888+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:40:24.154499+00:00",
+  "fetchedAt": "2026-12-04T03:40:26.228301+00:00",
+  "finalURL": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life/",
+  "language": "en",
+  "originalTitle": "Helping caregivers use AI in everyday life",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "In collaboration with Caregiver Action Network, Alzheimer’s Association, and American Diabetes Association®, bringing free, hands-on ChatGPT workshops to five U.S. cities during National Family Caregivers Month.",
+      "id": "p1",
+      "zh": "与照料者行动网络合作,阿尔茨海默协会,和美国糖尿病协会*带来自由,(原始内容存档于2019-09-21). CHATGPT工作坊到美国5个.国家家庭护理月的城市。",
+      "en": "In collaboration with Caregiver Action Network, Alzheimer’s Association, and American Diabetes Association®, bringing free, hands-on ChatGPT workshops to five U.S. cities during National Family Caregivers Month."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Caregiving often means juggling schedules, keeping track of information, and finding support while balancing work and family life. During National Family Caregivers Month, we’re helping caregivers gain AI skills that can make some of those everyday tasks easier, giving them more time to focus on the people they care for.",
+      "id": "p2",
+      "zh": "照顾往往意味着杂耍的日程安排,跟踪信息,在兼顾工作与家庭生活的同时寻求支持。在全国家庭护理月,我们帮助照顾者获得人工智能技能,这些技能可以使一些日常任务更容易完成,给他们更多的时间 专注于他们关心的人。",
+      "en": "Caregiving often means juggling schedules, keeping track of information, and finding support while balancing work and family life. During National Family Caregivers Month, we’re helping caregivers gain AI skills that can make some of those everyday tasks easier, giving them more time to focus on the people they care for."
+    },
+    {
+      "kind": "paragraph",
+      "text": "On November 10, OpenAI Academy, in collaboration with Caregiver Action Network, Alzheimer’s Association, and American Diabetes Association®, is hosting the AI Skills Jam for Caregivers & Community Health: a free, in-person learning experience designed to help caregivers use ChatGPT confidently, safely, and practically. These nationwide events will bring together participants across five U.S. cities, including individual and family caregivers, caregiver support organizations, and people living with chronic or serious health conditions:",
+      "id": "p3",
+      "zh": "11月10号,OpenAI学院,与照料者行动网络合作,阿尔茨海默协会,和美国糖尿病协会*正在主办 \" 护理者和社区健康AI技能大会 \" :免费的,亲身学习经验,旨在帮助护理人员自信地使用ChatGPT,安全地说和实际上。这些全国性的活动将聚集美国五地的参与者.城市,包括个人和家庭照料者,照料者支助组织;长期或严重健康状况的人:",
+      "en": "On November 10, OpenAI Academy, in collaboration with Caregiver Action Network, Alzheimer’s Association, and American Diabetes Association®, is hosting the AI Skills Jam for Caregivers & Community Health: a free, in-person learning experience designed to help caregivers use ChatGPT confidently, safely, and practically. These nationwide events will bring together participants across five U.S. cities, including individual and family caregivers, caregiver support organizations, and people living with chronic or serious health conditions:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Oakland, California",
+      "id": "p4",
+      "zh": "奥克兰加利福尼亚州",
+      "en": "Oakland, California"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Tampa, Florida",
+      "id": "p5",
+      "zh": "谭帕,佛罗里达州",
+      "en": "Tampa, Florida"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Pittsburgh, Pennsylvania",
+      "id": "p6",
+      "zh": "匹兹堡,宾夕法尼亚州",
+      "en": "Pittsburgh, Pennsylvania"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Atlanta, Georgia",
+      "id": "p7",
+      "zh": "亚特兰大格鲁吉亚",
+      "en": "Atlanta, Georgia"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Detroit, Michigan",
+      "id": "p8",
+      "zh": "底特律密歇根州",
+      "en": "Detroit, Michigan"
+    },
+    {
+      "kind": "paragraph",
+      "text": "An OpenAI analysis estimates that more than 40 million weekly ChatGPT messages about healthcare in the U.S. ask about healthcare for someone else1. At the workshops, participants will explore how ChatGPT can help with resource navigation, peer support, and caregiver support, including how to:",
+      "id": "p9",
+      "zh": "OpenAI分析估计,在美国,每周有超过4000万条关于保健的ChatGPT消息.问别人的保健问题 1。在讲习班上,参与者将探索ChatGPT如何帮助资源导航,同伴支持,和照顾者的援助,包括如何:",
+      "en": "An OpenAI analysis estimates that more than 40 million weekly ChatGPT messages about healthcare in the U.S. ask about healthcare for someone else1. At the workshops, participants will explore how ChatGPT can help with resource navigation, peer support, and caregiver support, including how to:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "organize caregiver schedules and checklists",
+      "id": "p10",
+      "zh": "组织照料者时间表和清单",
+      "en": "organize caregiver schedules and checklists"
+    },
+    {
+      "kind": "paragraph",
+      "text": "turn trusted educational resources into plain-language materials",
+      "id": "p11",
+      "zh": "将可信赖的教育资源化为普通语言材料",
+      "en": "turn trusted educational resources into plain-language materials"
+    },
+    {
+      "kind": "paragraph",
+      "text": "find community resources",
+      "id": "p12",
+      "zh": "寻找社区资源",
+      "en": "find community resources"
+    },
+    {
+      "kind": "paragraph",
+      "text": "prepare support group discussion guides",
+      "id": "p13",
+      "zh": "编写支助小组讨论指南",
+      "en": "prepare support group discussion guides"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Participants will also learn how to use AI responsibly, including protecting personal information and understanding the limits of these tools. Participants will also learn when to consult healthcare professionals and how AI tools should complement, not replace, medical, legal, or financial advice.OpenAI facilitators and mentors will offer hands-on support throughout the workshops. No coding or technical background is required.",
+      "id": "p14",
+      "zh": "参与者还将学习如何负责任地使用大赦国际,包括保护个人信息和了解这些工具的局限性。参加者还将了解何时咨询保健专业人员,以及AI工具应如何补充,不替换,医疗,法律方面,OpenAI 主持人和导师将在整个讲习班期间提供实际支持。不需要编码或技术背景。",
+      "en": "Participants will also learn how to use AI responsibly, including protecting personal information and understanding the limits of these tools. Participants will also learn when to consult healthcare professionals and how AI tools should complement, not replace, medical, legal, or financial advice.OpenAI facilitators and mentors will offer hands-on support throughout the workshops. No coding or technical background is required."
+    },
+    {
+      "kind": "paragraph",
+      "text": "1 of 4",
+      "id": "p15",
+      "zh": "4个中的1个",
+      "en": "1 of 4"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“AI is a tool for people to have more control over their lives and their families' lives. For caregivers, that can mean less time organizing schedules and searching for information, and more time focused on the people they care for. By working with trusted community organizations, we’re helping caregivers build the skills and confidence to use these tools safely and practically.”",
+      "id": "p16",
+      "zh": "“大赦国际是人们对其生活和家庭生活有更大控制权的一个工具。对于照顾者来说,这可能意味着减少安排时间表和寻找信息的时间,更多的时间集中在他们关心的人身上。与值得信赖的社区组织合作,我们帮助照顾者建立安全和实际使用这些工具的技能和信心。",
+      "en": "“AI is a tool for people to have more control over their lives and their families' lives. For caregivers, that can mean less time organizing schedules and searching for information, and more time focused on the people they care for. By working with trusted community organizations, we’re helping caregivers build the skills and confidence to use these tools safely and practically.”"
+    },
+    {
+      "kind": "caption",
+      "text": "— Chris Lehane, OpenAI’s Chief Global Affairs Officer",
+      "id": "p17",
+      "zh": "- 克里斯·莱汉恩,OpenAI 全球事务主任",
+      "en": "— Chris Lehane, OpenAI’s Chief Global Affairs Officer"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Chris Lehane",
+      "id": "p18",
+      "zh": "克里斯·莱哈恩(英语:Chris Lehane)",
+      "en": "Chris Lehane"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Marvell Adams Jr.",
+      "id": "p19",
+      "zh": "小马维尔·亚当斯(Marvel Adams Jr.",
+      "en": "Marvell Adams Jr."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Katie Evans",
+      "id": "p20",
+      "zh": "凯蒂·埃文斯",
+      "en": "Katie Evans"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Charles “Chuck” Henderson",
+      "id": "p21",
+      "zh": "查尔斯·“查克”·亨德森",
+      "en": "Charles “Chuck” Henderson"
+    },
+    {
+      "kind": "list",
+      "text": "Chris Lehane",
+      "id": "p22",
+      "zh": "克里斯·莱哈恩(英语:Chris Lehane)",
+      "en": "Chris Lehane"
+    },
+    {
+      "kind": "list",
+      "text": "Marvell Adams Jr.",
+      "id": "p23",
+      "zh": "小马维尔·亚当斯(Marvel Adams Jr.",
+      "en": "Marvell Adams Jr."
+    },
+    {
+      "kind": "list",
+      "text": "Katie Evans",
+      "id": "p24",
+      "zh": "凯蒂·埃文斯",
+      "en": "Katie Evans"
+    },
+    {
+      "kind": "list",
+      "text": "Charles “Chuck” Henderson",
+      "id": "p25",
+      "zh": "查尔斯·“查克”·亨德森",
+      "en": "Charles “Chuck” Henderson"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Jam brings this learning into local communities, where caregivers can practice alongside peers and share the everyday challenges they hope these tools can help address. Our partners bring deep expertise and experience supporting people living with serious illness and their families. Their perspectives, together with those of caregivers themselves, will help connect the day’s learning to the needs of each community.",
+      "id": "p26",
+      "zh": "\"Jam\"将这种学习带入了当地社区,他们希望这些工具能够帮助解决日常挑战。我们的伙伴们为患有严重疾病的人及其家庭提供了丰富的专门知识和经验。他们的观点,与照顾者本身的照料者一起,帮助将日间学习与每个社区的需求联系起来。",
+      "en": "The Jam brings this learning into local communities, where caregivers can practice alongside peers and share the everyday challenges they hope these tools can help address. Our partners bring deep expertise and experience supporting people living with serious illness and their families. Their perspectives, together with those of caregivers themselves, will help connect the day’s learning to the needs of each community."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The AI Skills Jam is part of OpenAI Academy’s broader work to make AI practical and accessible to everyone. It builds on previous events we’ve hosted with nonprofits, small businesses, K–12 educators, and older adults.",
+      "id": "p27",
+      "zh": "AI技能锦标赛是OpenAI Academy更宽泛的工作之一,它以我们以前与非营利组织举办的活动为基础,小企业,K - 12 教育工作者,和老年人。",
+      "en": "The AI Skills Jam is part of OpenAI Academy’s broader work to make AI practical and accessible to everyone. It builds on previous events we’ve hosted with nonprofits, small businesses, K–12 educators, and older adults."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We are grateful to Caregiver Action Network, Alzheimer’s Association, American Diabetes Association®, and the caregivers and community health organizations joining us across the country. Their questions, ideas, and experiences will help shape future learning resources and ensure these tools are useful in the daily work of supporting others.",
+      "id": "p28",
+      "zh": "我们感谢护理者行动网络,阿尔茨海默协会,美国糖尿病协会以及护理者和社区保健组织与我们一起在全国各地开展工作。他们的问题,想法,经验将有助于塑造未来的学习资源,并确保这些工具在支持他人的日常工作中有用。",
+      "en": "We are grateful to Caregiver Action Network, Alzheimer’s Association, American Diabetes Association®, and the caregivers and community health organizations joining us across the country. Their questions, ideas, and experiences will help shape future learning resources and ensure these tools are useful in the daily work of supporting others."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p2",
+      "zh": "照顾往往意味着杂耍的日程安排,跟踪信息,在兼顾工作与家庭生活的同时寻求支持。在全国家庭护理月,我们帮助照顾者获得人工智能技能,这些技能可以使一些日常任务更容易完成,给他们更多的时间 专注于他们关心的人。",
+      "en": "Caregiving often means juggling schedules, keeping track of information, and finding support while balancing work and family life. During National Family Caregivers Month, we’re helping caregivers gain AI skills that can make some of those everyday tasks easier, giving them more time to focus on the people they care for."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "11月10号,OpenAI学院,与照料者行动网络合作,阿尔茨海默协会,和美国糖尿病协会*正在主办 \" 护理者和社区健康AI技能大会 \" :免费的,亲身学习经验,旨在帮助护理人员自信地使用ChatGPT,安全地说和实际上。这些全国性的活动将聚集美国五地的参与者.城市,包括个人和家庭照料者,照料者支助组织;长期或严重健康状况的人:",
+      "en": "On November 10, OpenAI Academy, in collaboration with Caregiver Action Network, Alzheimer’s Association, and American Diabetes Association®, is hosting the AI Skills Jam for Caregivers & Community Health: a free, in-person learning experience designed to help caregivers use ChatGPT confidently, safely, and practically. These nationwide events will bring together participants across five U.S. cities, including individual and family caregivers, caregiver support organizations, and people living with chronic or serious health conditions:"
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "OpenAI分析估计,在美国,每周有超过4000万条关于保健的ChatGPT消息.问别人的保健问题 1。在讲习班上,参与者将探索ChatGPT如何帮助资源导航,同伴支持,和照顾者的援助,包括如何:",
+      "en": "An OpenAI analysis estimates that more than 40 million weekly ChatGPT messages about healthcare in the U.S. ask about healthcare for someone else1. At the workshops, participants will explore how ChatGPT can help with resource navigation, peer support, and caregiver support, including how to:"
+    },
+    {
+      "paragraphId": "p16",
+      "zh": "“大赦国际是人们对其生活和家庭生活有更大控制权的一个工具。对于照顾者来说,这可能意味着减少安排时间表和寻找信息的时间,更多的时间集中在他们关心的人身上。",
+      "en": "“AI is a tool for people to have more control over their lives and their families' lives. For caregivers, that can mean less time organizing schedules and searching for information, and more time focused on the people they care for."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "261cfd79a58fe0b79f86bf37995b325548ff200d2045b180032ab5a2cafd6a64"
 }

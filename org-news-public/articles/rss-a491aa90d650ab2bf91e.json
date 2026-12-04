@@ -3,8 +3,368 @@
   "id": "rss-a491aa90d650ab2bf91e",
   "url": "https://openai.com/index/amplitude",
   "sourceTitle": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-19T17:16:50.212585+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-20T17:16:50.278848+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:40:03.655136+00:00",
+  "fetchedAt": "2026-12-04T03:40:07.261503+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/amplitude/",
+  "language": "en",
+  "originalTitle": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
+      "id": "p1",
+      "zh": "主要建造于OpenAI模型上,振幅的主动产品代理商挥起手来确定要建造什么,帮助团队船用编码代理更改,并衡量影响。",
+      "en": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: North America",
+      "id": "p2",
+      "zh": "地区 :北美",
+      "en": "Region: North America"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Technology",
+      "id": "p3",
+      "zh": "工业:技术",
+      "en": "Industry: Technology"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: Codex",
+      "id": "p4",
+      "zh": "产品:代码",
+      "en": "Products: Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Mid-market",
+      "id": "p5",
+      "zh": "公司规模 :中级市场",
+      "en": "Company size: Mid-market"
+    },
+    {
+      "kind": "paragraph",
+      "text": "160%",
+      "id": "p6",
+      "zh": "160% (单位:千美元)",
+      "en": "160%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Lift in agent engagement vs. control after one day",
+      "id": "p7",
+      "zh": "解除代理人订婚诉.一天后进行控制",
+      "en": "Lift in agent engagement vs. control after one day"
+    },
+    {
+      "kind": "paragraph",
+      "text": "1–2 days",
+      "id": "p8",
+      "zh": "1至2天时间",
+      "en": "1–2 days"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Estimated time to ship a product improvement with Wave",
+      "id": "p9",
+      "zh": "估计与Wave合作改进产品的时间",
+      "en": "Estimated time to ship a product improvement with Wave"
+    },
+    {
+      "kind": "paragraph",
+      "text": "51%",
+      "id": "p10",
+      "zh": "51%",
+      "en": "51%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Lower mean model cost per dispatch for GPT‑6.1 Sol in Amplitude’s Data Science Agent evaluation.",
+      "id": "p11",
+      "zh": "GPT-6.1 Sol在Amplitude的数据科学代理评估中,每次发送的平均模型成本较低。",
+      "en": "Lower mean model cost per dispatch for GPT‑6.1 Sol in Amplitude’s Data Science Agent evaluation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "$1.34",
+      "id": "p12",
+      "zh": "1.34 (美元)",
+      "en": "$1.34"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Model cost for GPT‑6.1 Sol in Amplitude’s Opportunity Investigator evaluation.",
+      "id": "p13",
+      "zh": "GPT-6.1 Sol在Amplitude机会调查员评价中的模型成本。",
+      "en": "Model cost for GPT‑6.1 Sol in Amplitude’s Opportunity Investigator evaluation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Amplitude has always helped teams see how people actually use their products. Its proactive product agent Wave⁠ helps teams turn those insights into shipped improvements. Amplitude describes Wave as roughly 80% powered by OpenAI models, including GPT‑6.1 Sol, GPT‑6 Luna, and GPT‑Image‑2.5 Flare. Wave turns product insights into implementation plans teams can ship to coding agents, including Codex, then measures the impact.",
+      "id": "p14",
+      "zh": "广度一直帮助团队看到人们如何实际使用自己的产品.其主动的产品代理Wave QQ帮助团队将这些见解转化为出品的改进.振幅描述波浪大约80%的动力 由OpenAI模型,包括GPT ⁇ 6.1 Sol,GPT ⁇ 6卢纳,(原始内容存档于2019-09-25) (英语). GPT'Image'2.5 Flare.波浪将产品洞察力转化为实施计划团队可以运送给编码代理商,包括Codex,然后测量影响。",
+      "en": "Amplitude has always helped teams see how people actually use their products. Its proactive product agent Wave⁠ helps teams turn those insights into shipped improvements. Amplitude describes Wave as roughly 80% powered by OpenAI models, including GPT‑6.1 Sol, GPT‑6 Luna, and GPT‑Image‑2.5 Flare. Wave turns product insights into implementation plans teams can ship to coding agents, including Codex, then measures the impact."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Amplitude estimates that Wave can help teams ship product improvements in 1–2 days, down from roughly a month.On Amplitude’s own homepage, Wave helped personalize suggestion cards, driving a 160% lift in card-driven sends.",
+      "id": "p15",
+      "zh": "广度估计波能帮助团队在1–2天后运送产品改进,大约一个月后。浪波帮助个性化的建议卡,在卡片驱动的发送中,驾驶了160%的升降机.",
+      "en": "Amplitude estimates that Wave can help teams ship product improvements in 1–2 days, down from roughly a month.On Amplitude’s own homepage, Wave helped personalize suggestion cards, driving a 160% lift in card-driven sends."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“AI can now find useful work we never thought to assign it. OpenAI’s models can investigate a problem, write and run code, and use the results to decide what to try next.”",
+      "id": "p16",
+      "zh": "“大赦国际现在可以找到我们从未考虑过的有益的工作。OpenAI的模型可以调查一个问题,写和运行代码,并用结果来决定下一步要尝试什么。”",
+      "en": "“AI can now find useful work we never thought to assign it. OpenAI’s models can investigate a problem, write and run code, and use the results to decide what to try next.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Spenser Skates, CEO, Amplitude",
+      "id": "p17",
+      "zh": "-斯彭塞·斯凯茨首席执行官,广度",
+      "en": "—Spenser Skates, CEO, Amplitude"
+    },
+    {
+      "kind": "heading",
+      "text": "From product data to shipped improvements",
+      "id": "p18",
+      "zh": "从产品数据到运出改进",
+      "en": "From product data to shipped improvements"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wave is Amplitude’s proactive product agent. Teams give it a product area and the goals and metrics they want to improve. Wave brings together Amplitude data, session replays, customer feedback, and code to identify and prioritize opportunities, develop solutions, and coordinate implementation with people and coding agents. It then tracks outcomes and uses those learnings to inform the next round of improvements.",
+      "id": "p19",
+      "zh": "波浪是振幅公司的主动产品代理商。团队给它一个产品领域,以及他们想要改进的目标和衡量标准.波浪汇集了振幅数据会话重播,顾客反馈,以及确定机会并确定其优先顺序的守则,制定解决办法,并与人和编码代理人协调执行。然后跟踪结果并利用这些学习为下一轮改进提供信息。",
+      "en": "Wave is Amplitude’s proactive product agent. Teams give it a product area and the goals and metrics they want to improve. Wave brings together Amplitude data, session replays, customer feedback, and code to identify and prioritize opportunities, develop solutions, and coordinate implementation with people and coding agents. It then tracks outcomes and uses those learnings to inform the next round of improvements."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Behind that workflow, Amplitude uses different OpenAI models for different tasks. GPT‑6.1 Sol supports the opportunity manager and deep investigations into code and data. GPT‑6 Luna handles frequent, lower-cost tasks such as scanning code and running small evaluation checks. GPT‑Image‑2.5 Flare generates product mockups using screenshots from session replays as visual references.",
+      "id": "p20",
+      "zh": "在工作流程的背后,振幅使用不同的OpenAI模型来完成不同的任务.GPT ⁇ 6.1 Sol支持机会管理器和对代码和数据的深入调查.GPT ⁇ 6 月花经常出手,承担扫描代码和运行小评价检查等成本更低的任务.GPT-Image-2.5 Flare 利用会话回放的截图来生成产品模型作为可视参考.",
+      "en": "Behind that workflow, Amplitude uses different OpenAI models for different tasks. GPT‑6.1 Sol supports the opportunity manager and deep investigations into code and data. GPT‑6 Luna handles frequent, lower-cost tasks such as scanning code and running small evaluation checks. GPT‑Image‑2.5 Flare generates product mockups using screenshots from session replays as visual references."
+    },
+    {
+      "kind": "paragraph",
+      "text": "When an opportunity is ready to build, teams can send it directly from Wave to coding agents, including Codex, with a technical plan and acceptance criteria to guide implementation.",
+      "id": "p21",
+      "zh": "当一个机会 准备好建立,团队可以直接从\"波\"发送到编码代理,包括Codex,附有技术计划和接受标准,以指导实施工作。",
+      "en": "When an opportunity is ready to build, teams can send it directly from Wave to coding agents, including Codex, with a technical plan and acceptance criteria to guide implementation."
+    },
+    {
+      "kind": "heading",
+      "text": "How Wave drove a 160% agent engagement lift",
+      "id": "p22",
+      "zh": "沃夫是如何驾驶160%的代理任务升降机的",
+      "en": "How Wave drove a 160% agent engagement lift"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The idea with Wave is you have a unified platform with agents that comb through massive amounts of session replays, analytics, and code to find opportunities to improve products,” explains Jacob Newman, Principal AI Product Manager at Amplitude.",
+      "id": "p23",
+      "zh": "\"Wave的主意是,你有一个统一的平台, 与代理 梳理大量的会话重播,分析,以及寻找改进产品机会的代码,“雅各·纽曼解释,Amplition公司首席AI产品经理。",
+      "en": "“The idea with Wave is you have a unified platform with agents that comb through massive amounts of session replays, analytics, and code to find opportunities to improve products,” explains Jacob Newman, Principal AI Product Manager at Amplitude."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Amplitude tested Wave on its own homepage, where generic suggestion cards were meant to help users start a conversation with an AI agent. Wave discovered that people often bypassed them: in a sample of 100 session replays, 80 users typed their own questions and only 12 selected a suggestion.",
+      "id": "p24",
+      "zh": "在自己的主页上测试了振幅波,其中通用建议卡的用意是帮助用户开始与AI代理的对话.波浪发现人们经常绕道他们:在100场复演的样本中,80个用户打出自己的问题,只有12个选择了一个建议.",
+      "en": "Amplitude tested Wave on its own homepage, where generic suggestion cards were meant to help users start a conversation with an AI agent. Wave discovered that people often bypassed them: in a sample of 100 session replays, 80 users typed their own questions and only 12 selected a suggestion."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wave proposed personalizing the cards using recent charts, dashboards, or the page a user had come from. It illustrated the change and produced a technical plan, including preserving free typing and showing generic suggestions when personalization context was unavailable. After a brief review, the team handed the work to a coding agent and A/B tested the change.",
+      "id": "p25",
+      "zh": "波浪提议用最近的图表 将卡片个性化,仪表板,或用户来自的页面。它说明了这一变化并制定了一项技术计划,包括保留免费打字和在没有个性化上下文时显示一般建议。经过简短的审查,团队将工作交给了编码代理,A/B测试了更改.",
+      "en": "Wave proposed personalizing the cards using recent charts, dashboards, or the page a user had come from. It illustrated the change and produced a technical plan, including preserving free typing and showing generic suggestions when personalization context was unavailable. After a brief review, the team handed the work to a coding agent and A/B tested the change."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the experiment readout Amplitude shared, messages sent through homepage suggestion cards increased 160% relative to control after one day. “It is a great example of how non-groundbreaking things that just get ignored can increase the adoption of features in unexpected ways.” explains Eric Carlson, Senior Principal AI Engineer at Amplitude.",
+      "id": "p26",
+      "zh": "在实验中,读取振幅共享,在一天后,通过主页建议卡发送的信息比控制增加了160%。“这是一个很好的例子,说明刚刚被忽略的非突破性的东西如何能够以出人意料的方式增加特征的采用。”(原始内容存档于2019-09-21) (英语). Amplition高级首席工程师.",
+      "en": "In the experiment readout Amplitude shared, messages sent through homepage suggestion cards increased 160% relative to control after one day. “It is a great example of how non-groundbreaking things that just get ignored can increase the adoption of features in unexpected ways.” explains Eric Carlson, Senior Principal AI Engineer at Amplitude."
+    },
+    {
+      "kind": "heading",
+      "text": "Choosing the right OpenAI model for each task",
+      "id": "p27",
+      "zh": "为每项任务选择正确的 OpenAI 模式",
+      "en": "Choosing the right OpenAI model for each task"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Wave’s tasks place different demands on its models. A deep investigation needs strong reasoning and well-supported conclusions. A small check repeated hundreds of times needs to be fast and inexpensive. Amplitude evaluates quality, latency, and cost for each task, then assigns models accordingly.",
+      "id": "p28",
+      "zh": "波浪的任务对它的模型提出了不同的要求.深入调查需要强有力的推理和得到充分支持的结论。一次小检查重复了几百次 需要快速和便宜。高度评价质量,暂时的,和每项任务的费用,然后相应指定模型。",
+      "en": "Wave’s tasks place different demands on its models. A deep investigation needs strong reasoning and well-supported conclusions. A small check repeated hundreds of times needs to be fast and inexpensive. Amplitude evaluates quality, latency, and cost for each task, then assigns models accordingly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“OpenAI gave us both strong reasoning models and smaller, faster models, so we could balance quality, latency, and inference cost across the product”",
+      "id": "p29",
+      "zh": "“OpenAI为我们提供了强有力的推理模式和较小的,更快的模型,这样我们就能平衡质量暂时的,和整个产品的推理成本”",
+      "en": "“OpenAI gave us both strong reasoning models and smaller, faster models, so we could balance quality, latency, and inference cost across the product”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Spenser Skates, CEO, Amplitude",
+      "id": "p30",
+      "zh": "-斯彭塞·斯凯茨首席执行官,广度",
+      "en": "—Spenser Skates, CEO, Amplitude"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For Wave’s Opportunity Investigator, Amplitude evaluated whether models corroborated findings, avoided false positives, incorporated evaluator feedback, recovered from tool failures, and kept claims aligned with evidence. GPT‑6.1 Sol scored 4.06 out of 5 overall, compared with 3.62, 3.52, and 2.94 for three alternative models. It led on all five investigation criteria and had the fastest median investigation time, at 54 minutes.",
+      "id": "p31",
+      "zh": "对于波浪的机会调查员,高度评价模型是否证实了调查结果,已回避妄言,* 纳入评价者反馈,从工具故障中恢复,并且使索赔与证据相一致。GPT ⁇ 6.1 Sol在5个总分中打出4.06分,与3.62相比,3.52, (韩语).和2.94 三种备选型号。它导致了所有五个调查标准 并且有最快的中位数调查时间,在54分钟。",
+      "en": "For Wave’s Opportunity Investigator, Amplitude evaluated whether models corroborated findings, avoided false positives, incorporated evaluator feedback, recovered from tool failures, and kept claims aligned with evidence. GPT‑6.1 Sol scored 4.06 out of 5 overall, compared with 3.62, 3.52, and 2.94 for three alternative models. It led on all five investigation criteria and had the fastest median investigation time, at 54 minutes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In a separate evaluation of Wave’s Data Science Agent, GPT‑6.1 Sol scored 67.5 out of 100, compared with 69.3 for another leading model, at a mean model cost of $1.28 versus $2.63 per dispatch. GPT‑6.1 Sol also scored higher on tool-contract compliance, estimation and uncertainty, and evidence grounding.",
+      "id": "p32",
+      "zh": "在对Wave的数据科学代理的单独评价中,GPT ⁇ 6.1 Sol在100分中得分67.5分,与69.3相比,另一个主要模式是:平均型号成本为1.28美元,每发货2.63美元。GPT-6.1 Sol在工具合同的遵守方面也得分较高,估计和不确定性,和证据基础。",
+      "en": "In a separate evaluation of Wave’s Data Science Agent, GPT‑6.1 Sol scored 67.5 out of 100, compared with 69.3 for another leading model, at a mean model cost of $1.28 versus $2.63 per dispatch. GPT‑6.1 Sol also scored higher on tool-contract compliance, estimation and uncertainty, and evidence grounding."
+    },
+    {
+      "kind": "heading",
+      "text": "GPT‑6.1 Sol data science agent evaluation",
+      "id": "p33",
+      "zh": "GPT ⁇ 6.1 索尔数据科学代理评价",
+      "en": "GPT‑6.1 Sol data science agent evaluation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For high-volume work such as scanning code and running small evaluation checks, Amplitude uses GPT‑6 Luna to keep latency and cost low. Splitting work across specialist agents lets the team reserve more expensive reasoning for the tasks that need it the most.",
+      "id": "p34",
+      "zh": "对于大量的工作,如扫描代码和运行小型评价检查,振幅使用GPT ⁇ 6 Luna来保持耐久性和成本低.专家人员之间的分工让团队为最需要它的任务保留更昂贵的推理.",
+      "en": "For high-volume work such as scanning code and running small evaluation checks, Amplitude uses GPT‑6 Luna to keep latency and cost low. Splitting work across specialist agents lets the team reserve more expensive reasoning for the tasks that need it the most."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For generating wireframes and mockups, OpenAI’s image generation model scored 80.3 out of 100 for solution wireframes, compared with 63.9 for another image generation model. Amplitude’s evaluation covered communication quality, product fidelity, instruction adherence, text and UI legibility, and visual coherence across 15 opportunities.",
+      "id": "p35",
+      "zh": "用于生成线框和模型,OpenAI的图像生成模型在溶液电线框的100分中得分80.3分,比较另一个图像生成模型的63.9。广度评价涵盖通信质量,产品忠贞,遵守指令,文本和UI可识别性,以及15个机会的视觉一致性。",
+      "en": "For generating wireframes and mockups, OpenAI’s image generation model scored 80.3 out of 100 for solution wireframes, compared with 63.9 for another image generation model. Amplitude’s evaluation covered communication quality, product fidelity, instruction adherence, text and UI legibility, and visual coherence across 15 opportunities."
+    },
+    {
+      "kind": "heading",
+      "text": "GPT‑Image‑2.5 Flare wireframe evaluation",
+      "id": "p36",
+      "zh": "GPT-Image-2.5 火线框评价",
+      "en": "GPT‑Image‑2.5 Flare wireframe evaluation"
+    },
+    {
+      "kind": "heading",
+      "text": "Keeping teams in charge of what ships",
+      "id": "p37",
+      "zh": "让各小组负责哪些船只",
+      "en": "Keeping teams in charge of what ships"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Customers across industries are already using Wave in beta to identify and ship product improvements. Wave analyzes session and analytics data, then develops recommendations with a proposed fix, technical plan, and acceptance criteria.",
+      "id": "p38",
+      "zh": "跨行业的客户已经在用\"波\"来识别和运送产品改进。波分析会话和分析数据,然后拟订建议,提出修正建议,技术计划,和接受标准。",
+      "en": "Customers across industries are already using Wave in beta to identify and ship product improvements. Wave analyzes session and analytics data, then develops recommendations with a proposed fix, technical plan, and acceptance criteria."
+    },
+    {
+      "kind": "paragraph",
+      "text": "From there, teams can control the level of automation. Most teams send bug fixes straight to coding agents, while new features and bigger bets get a human review.",
+      "id": "p39",
+      "zh": "从那里团队可以控制自动化水平.大部分的团队会直接将错误修正到编码代理,而新的特征和更大的赌注 得到人类评论。",
+      "en": "From there, teams can control the level of automation. Most teams send bug fixes straight to coding agents, while new features and bigger bets get a human review."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For changes that reach launch, the path from discovery to execution can be short: among customer-launched experiments, flags, and guides, one in four went live the same day Wave surfaced the opportunity, half in under four days, and two in three within a week.",
+      "id": "p40",
+      "zh": "对于达到发射的改变,从发现到执行的路径可以很短:在客户发射的实验中,旗帜,和向导,4分之1在波浪露出机会的同一天现场直播,不到四天半的时间,一周内三分之二",
+      "en": "For changes that reach launch, the path from discovery to execution can be short: among customer-launched experiments, flags, and guides, one in four went live the same day Wave surfaced the opportunity, half in under four days, and two in three within a week."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Interpolated from supplied milestones; the curve is illustrative, not individual observations.",
+      "id": "p41",
+      "zh": "从提供的里程碑中嵌入;曲线是说明性的,非个别观察。",
+      "en": "Interpolated from supplied milestones; the curve is illustrative, not individual observations."
+    },
+    {
+      "kind": "heading",
+      "text": "What’s next",
+      "id": "p42",
+      "zh": "接下来是什么?",
+      "en": "What’s next"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Our ambition with OpenAI is to make self-improving products the way companies build software,” says Skates. As OpenAI’s models get better at reasoning and coding, teams will be able to delegate more investigation and implementation work to agents, ultimately resulting in better products reaching users faster. Amplitude is already seeing it, as agents find and help deliver improvements in its own product while the team works on other priorities: “I think teams will be surprised by how much they can accomplish when their software is working alongside them to make the product better.”",
+      "id": "p43",
+      "zh": "Skates说, “我们对OpenAI的野心是使自我改进的产品成为公司制造软件的方式。”随着OpenAI的模型在推理和编码方面有了更好的发展,各小组将能够将更多的调查和执行工作下放给代理人,最终使更好的产品更快地到达用户手中.振荡已经看到它,作为代理人,寻找并帮助改进自己的产品,而小组则在其他优先事项上开展工作:“我认为团队会惊讶地看到,当他们的软件与他们一起工作,使产品更好时,他们能取得多大成就。”",
+      "en": "“Our ambition with OpenAI is to make self-improving products the way companies build software,” says Skates. As OpenAI’s models get better at reasoning and coding, teams will be able to delegate more investigation and implementation work to agents, ultimately resulting in better products reaching users faster. Amplitude is already seeing it, as agents find and help deliver improvements in its own product while the team works on other priorities: “I think teams will be surprised by how much they can accomplish when their software is working alongside them to make the product better.”"
+    },
+    {
+      "kind": "heading",
+      "text": "Join the new era of work",
+      "id": "p44",
+      "zh": "加入新的工作时代",
+      "en": "Join the new era of work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More than 1 million businesses around the world are achieving meaningful results with OpenAI.",
+      "id": "p45",
+      "zh": "世界各地有100多万家企业在OpenAI公司取得了有意义的成果.",
+      "en": "More than 1 million businesses around the world are achieving meaningful results with OpenAI."
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p46",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p47",
+      "zh": "产品更新,实用指南,即将到来的事件,还有更多。",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "主要建造于OpenAI模型上,振幅的主动产品代理商挥起手来确定要建造什么,帮助团队船用编码代理更改,并衡量影响。",
+      "en": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact."
+    },
+    {
+      "paragraphId": "p14",
+      "zh": "广度一直帮助团队看到人们如何实际使用自己的产品.其主动的产品代理Wave QQ帮助团队将这些见解转化为出品的改进.振幅描述波浪大约80%的动力 由OpenAI模型,包括GPT ⁇ 6.1 Sol,GPT ⁇ 6卢纳,(原始内容存档于2019-09-25) (英语).GPT'Image'2.5 Flare.波浪将产品洞察力转化为实施计划团队可以运送给编码代理商,包括Codex,然后测量影响。",
+      "en": "Amplitude has always helped teams see how people actually use their products. Its proactive product agent Wave⁠ helps teams turn those insights into shipped improvements."
+    },
+    {
+      "paragraphId": "p15",
+      "zh": "广度估计波能帮助团队在1–2天后运送产品改进,大约一个月后。浪波帮助个性化的建议卡,在卡片驱动的发送中,驾驶了160%的升降机.",
+      "en": "Amplitude estimates that Wave can help teams ship product improvements in 1–2 days, down from roughly a month.On Amplitude’s own homepage, Wave helped personalize suggestion cards, driving a 160% lift in card-driven sends."
+    },
+    {
+      "paragraphId": "p20",
+      "zh": "在工作流程的背后,振幅使用不同的OpenAI模型来完成不同的任务.GPT ⁇ 6.1 Sol支持机会管理器和对代码和数据的深入调查.GPT ⁇ 6 月花经常出手,承担扫描代码和运行小评价检查等成本更低的任务.GPT-Image-2.5 Flare 利用会话回放的截图来生成产品模型作为可视参考.",
+      "en": "Behind that workflow, Amplitude uses different OpenAI models for different tasks. GPT‑6.1 Sol supports the opportunity manager and deep investigations into code and data."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "9cd7e12de171ea00338b683bb2ac124db8f3d722d298351604b72ecf042e66ac"
 }

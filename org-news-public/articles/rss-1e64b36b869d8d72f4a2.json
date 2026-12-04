@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-1e64b36b869d8d72f4a2",
+  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "sourceTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:35:17.367875+00:00",
+  "fetchedAt": "2026-12-04T03:35:19.612898+00:00",
+  "finalURL": "https://openai.com/index/expanding-our-salesforce-partnership/",
+  "language": "en",
+  "originalTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Teams can work with Salesforce in ChatGPT and dots, while Salesforce builds more products with OpenAI models and expands its use of ChatGPT and Codex.",
+      "id": "p1",
+      "zh": "团队可以在ChatGPT和\"点\"中与\"销售力量\"合作,而 Salesforce 则用 OpenAI 模型构建出更多的产品,并扩大其对 ChatGPT 和 Codex 的用法.",
+      "en": "Teams can work with Salesforce in ChatGPT and dots, while Salesforce builds more products with OpenAI models and expands its use of ChatGPT and Codex."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products with OpenAI models. Additionally, Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers.",
+      "id": "p2",
+      "zh": "我们正在扩大我们与销售力量的伙伴关系 带来新的销售,营销和收入业务工作流程进入了ChatGPT,并用OpenAI模型为更多销售力量产品提供动力.此外,Salesforce将使ChatGPT Enterprise和Codex能够提供给其所有开发者和知识工作者.",
+      "en": "We’re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products with OpenAI models. Additionally, Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s proactive agents. The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills. Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use.",
+      "id": "p3",
+      "zh": "随着增强的销售力插件 现在在β,上市团队可以通过ChatGPT的语音通过客户信息交谈,并将正在进行的工作委托给点,OpenAI的主动智能体。强化的销售力量插件增加了销售云和收入云的工作流程,同时增加了新的销售云技能.已经使用销售力量的团队可以花更少的时间 收集客户信息, 更多的时间回应客户需求,改进运动和推动交易,而不需移动数据或替换它们已经使用的流程。",
+      "en": "With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s proactive agents. The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills. Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use."
+    },
+    {
+      "kind": "heading",
+      "text": "Delegate ongoing work to dots",
+      "id": "p4",
+      "zh": "将正在进行的工作委托给点",
+      "en": "Delegate ongoing work to dots"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Dots are personal AI agents that can take on ongoing work and keep making progress between conversations. Teams can assign them work in ChatGPT or Slack, including in shared channels. Dots can use Salesforce customer information to prepare materials, carry out tasks and follow up as work progresses. This gives teams a way to delegate routine coordination while retaining responsibility for decisions.",
+      "id": "p5",
+      "zh": "点是个人AI代理,可以承担正在进行的工作,并不断在对话之间取得进展.团队可以指派他们在ChatGPT或Slack工作,包括共用渠道。点可以使用\"销售力量\"的客户信息来准备材料,执行各项任务,并随着工作的进展采取后续行动。这使各小组能够下放日常协调权,同时保留决策权。",
+      "en": "Dots are personal AI agents that can take on ongoing work and keep making progress between conversations. Teams can assign them work in ChatGPT or Slack, including in shared channels. Dots can use Salesforce customer information to prepare materials, carry out tasks and follow up as work progresses. This gives teams a way to delegate routine coordination while retaining responsibility for decisions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For example, a seller preparing for a customer meeting could talk through what’s changed on the account by voice in ChatGPT, ask a follow-up, then ask a dot to keep the briefing up to date. If a support issue escalates before the meeting, the dot could pull the latest details from Salesforce, update the briefing and proactively flag the change in Slack, giving the seller time to decide how to address it with the customer.",
+      "id": "p6",
+      "zh": "譬如说.一个为客户会议做准备的销售商可以通过在ChatGPT的语音来通过账户中的变化来进行交谈,问一个后续,然后请一个点来保持简报的更新。如果一个支持问题在会议之前升级,点可以调出最新的细节 从销售部队,更新简报,并主动标出Slack的变动,让卖方有时间决定如何与客户联系。",
+      "en": "For example, a seller preparing for a customer meeting could talk through what’s changed on the account by voice in ChatGPT, ask a follow-up, then ask a dot to keep the briefing up to date. If a support issue escalates before the meeting, the dot could pull the latest details from Salesforce, update the briefing and proactively flag the change in Slack, giving the seller time to decide how to address it with the customer."
+    },
+    {
+      "kind": "heading",
+      "text": "New Salesforce workflows in ChatGPT",
+      "id": "p7",
+      "zh": "ChatGPT 新的销售力工作流程",
+      "en": "New Salesforce workflows in ChatGPT"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Across sales, marketing and revenue operations, the enhanced Salesforce plugin helps teams use the customer information and workflows already in Salesforce to move from analysis to next steps:",
+      "id": "p8",
+      "zh": "整个销售,营销和收入业务,增强的销售力插件帮助团队使用已经存在于销售力的客户信息和工作流程,从分析转向下一步:",
+      "en": "Across sales, marketing and revenue operations, the enhanced Salesforce plugin helps teams use the customer information and workflows already in Salesforce to move from analysis to next steps:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sales: Review pipeline risks, prepare for meetings, draft follow-ups and prepare opportunity updates using Sales Cloud information.",
+      "id": "p9",
+      "zh": "销售:审查管道风险,筹备会议,利用销售云信息起草后续行动并准备机会更新。",
+      "en": "Sales: Review pipeline risks, prepare for meetings, draft follow-ups and prepare opportunity updates using Sales Cloud information."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Marketing: Use Marketing Cloud information to prepare targeted campaigns for review, assess performance and identify improvements.",
+      "id": "p10",
+      "zh": "营销:利用营销云信息筹备有针对性的宣传活动以供审查,评估业绩并查明改进之处。",
+      "en": "Marketing: Use Marketing Cloud information to prepare targeted campaigns for review, assess performance and identify improvements."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Revenue operations: Use Revenue Cloud product and pricing data to build or revise quotes and route them through Salesforce’s approval process.",
+      "id": "p11",
+      "zh": "收入业务:使用\"收入云\"产品和定价数据来构建或修改报价,并通过销售力量的审批程序进行路由.",
+      "en": "Revenue operations: Use Revenue Cloud product and pricing data to build or revise quotes and route them through Salesforce’s approval process."
+    },
+    {
+      "kind": "paragraph",
+      "text": "At OpenAI, our go-to-market teams use ChatGPT with Salesforce to prepare for customer meetings, manage opportunities and follow up with customers.",
+      "id": "p12",
+      "zh": "在OpenAI, (英语:我们的上市团队使用ChatGPT 与销售力量,为客户会议做准备,管理机会并跟踪客户。",
+      "en": "At OpenAI, our go-to-market teams use ChatGPT with Salesforce to prepare for customer meetings, manage opportunities and follow up with customers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Teams can also use the separate Tableau plugin ⁠ in ChatGPT to explore trusted Tableau data, create and refine visualizations, and publish them back to Tableau for secure, shareable analytics.",
+      "id": "p13",
+      "zh": "团队还可以使用ChatGPT中单独的Tableau插件QQ来探索可信赖的Tableau数据,.创造和完善可视化,并把它降示为安全的《讨拉特》,共享分析。",
+      "en": "Teams can also use the separate Tableau plugin ⁠ in ChatGPT to explore trusted Tableau data, create and refine visualizations, and publish them back to Tableau for secure, shareable analytics."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Advertisers can also use Salesforce Data 360 to measure conversions attributed to their ChatGPT Ads ⁠ by sharing online and offline conversion events, such as purchases, with ChatGPT Ads.",
+      "id": "p14",
+      "zh": "广告商也可以使用\"销售力数据360\"来测量归属于他们的\"ChatGPT Ads\"(ChatGPT Ads QQ)的转换,通过分享在线和离线转换事件,譬如购买,与 ChatGPT Ads. (中文(简体) ).",
+      "en": "Advertisers can also use Salesforce Data 360 to measure conversions attributed to their ChatGPT Ads ⁠ by sharing online and offline conversion events, such as purchases, with ChatGPT Ads."
+    },
+    {
+      "kind": "heading",
+      "text": "Salesforce builds with OpenAI",
+      "id": "p15",
+      "zh": "销售力量与 OpenAI 构建",
+      "en": "Salesforce builds with OpenAI"
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI and Salesforce have been building together since 2023. OpenAI models already power Agentforce, Fin, Listen Labs, and Qualified.",
+      "id": "p16",
+      "zh": "OpenAI 和 Salesforce 从2023年开始共同建设.OpenAI 型号已经具有动力 Agent Force,芬丝,听着,实验室,和资格。",
+      "en": "OpenAI and Salesforce have been building together since 2023. OpenAI models already power Agentforce, Fin, Listen Labs, and Qualified."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Now, Salesforce is expanding how its teams use AI by making ChatGPT Enterprise and Codex available to all of its developers and knowledge workers. Together, these tools can help Salesforce accelerate product development, make better business decisions, and deliver new capabilities to customers faster.",
+      "id": "p17",
+      "zh": "现在Salesforce正在扩展其团队如何使用AI,使其所有开发者和知识工作者都能使用ChatGPT Entertainment和Codex.一起来,这些工具可以帮助销售力量加速产品开发,做出更好的商业决策,并更快地向客户提供新能力。",
+      "en": "Now, Salesforce is expanding how its teams use AI by making ChatGPT Enterprise and Codex available to all of its developers and knowledge workers. Together, these tools can help Salesforce accelerate product development, make better business decisions, and deliver new capabilities to customers faster."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The two companies are also expanding what customers can do with voice across Salesforce products.",
+      "id": "p18",
+      "zh": "两家公司还正在扩大客户在销售公司产品上的声音能力。",
+      "en": "The two companies are also expanding what customers can do with voice across Salesforce products."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Slack Voice, powered by OpenAI’s GPT‑Live models, will let everyone have a conversation with Slackbot to move their work forward. Whether you’re a marketer prepping for a launch, an engineer tracking an incident, or a seller closing a deal, you can ask a question, hear back what you need, and take the next step, all by voice. Slack also plans to offer OpenAI models as an option in Slackbot for GovSlack once the models are available on Bedrock for government workloads.",
+      "id": "p19",
+      "zh": "黑声音,由OpenAI的GPT-Live模型提供动力,让每个人都和Slackbot谈话 以推进他们的工作无论你是否是市场营销者 准备发射,一个工程师跟踪一起事件,或成交的卖方,你可以问一个问题,听回你需要的东西,并迈出下一步,全部通过声音。Slack还计划提供OpenAI模型作为GovSlack在Slackbot的一个选项,一旦这些模型在Bedrock上可供政府工作量使用.",
+      "en": "Slack Voice, powered by OpenAI’s GPT‑Live models, will let everyone have a conversation with Slackbot to move their work forward. Whether you’re a marketer prepping for a launch, an engineer tracking an incident, or a seller closing a deal, you can ask a question, hear back what you need, and take the next step, all by voice. Slack also plans to offer OpenAI models as an option in Slackbot for GovSlack once the models are available on Bedrock for government workloads."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Fin Voice already uses GPT‑Live for customer service calls. GPT‑Live already powers voice for Qualified’s Piper sales agent, and Qualified is developing a version that can join live sales calls.",
+      "id": "p20",
+      "zh": "Fin Voice已经在客户服务电话中使用了GPT-Live.GPT 已经为 Qualified 的 Piper 销售代理 配音,而\"Qualified\"正在开发一个可以加入现场销售呼叫的版本.",
+      "en": "Fin Voice already uses GPT‑Live for customer service calls. GPT‑Live already powers voice for Qualified’s Piper sales agent, and Qualified is developing a version that can join live sales calls."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Additionally, Salesforce will join OpenAI’s Daybreak program as a partner and customer to further enhance the security of its products. Its Professional Services teams will also use Daybreak to help customers strengthen the security of their Salesforce implementations.",
+      "id": "p21",
+      "zh": "此外,Salesforce将作为合作伙伴和客户加入OpenAI的\"黎明\"计划,以进一步加强其产品的安全.其专业服务小组还将利用 \" 黎明 \" 帮助客户加强销售力量实施的安全。",
+      "en": "Additionally, Salesforce will join OpenAI’s Daybreak program as a partner and customer to further enhance the security of its products. Its Professional Services teams will also use Daybreak to help customers strengthen the security of their Salesforce implementations."
+    },
+    {
+      "kind": "heading",
+      "text": "Use existing Salesforce permissions and controls",
+      "id": "p22",
+      "zh": "使用现有的销售力许可和控制",
+      "en": "Use existing Salesforce permissions and controls"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Businesses can extend AI into customer workflows while keeping access and approvals tied to their existing systems. ChatGPT workspace admins control access to the plugin and whether write actions are enabled. Salesforce applies the connected account’s permissions, business rules and required approvals. Users review and approve proposed record updates on screen.",
+      "id": "p23",
+      "zh": "企业可以将AI扩展为客户工作流程,同时将访问和批准与其现有系统挂钩.ChatGPT 工作空间管理员控制插件的访问权限,以及是否启用了写入动作.Salesforce 应用连接账户的权限,商业规则和需要批准。用户审查并核准屏幕上的拟议记录更新。",
+      "en": "Businesses can extend AI into customer workflows while keeping access and approvals tied to their existing systems. ChatGPT workspace admins control access to the plugin and whether write actions are enabled. Salesforce applies the connected account’s permissions, business rules and required approvals. Users review and approve proposed record updates on screen."
+    },
+    {
+      "kind": "heading",
+      "text": "Availability",
+      "id": "p24",
+      "zh": "可用性",
+      "en": "Availability"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The enhanced Salesforce plugin is available in beta in ChatGPT, and the Tableau plugin ⁠ is available now with new features coming soon. Access to plugins and dots depends on plan and workspace settings.",
+      "id": "p25",
+      "zh": "增强的销售力插件可用ChatGPT中的β,和 Tableau 插件 QQ 已可使用, 新的功能即将出现 。插件和点的取用取决于计划和工作空间设置.",
+      "en": "The enhanced Salesforce plugin is available in beta in ChatGPT, and the Tableau plugin ⁠ is available now with new features coming soon. Access to plugins and dots depends on plan and workspace settings."
+    },
+    {
+      "kind": "paragraph",
+      "text": "ChatGPT Business and Enterprise admins can make the Salesforce plugin available to their teams ⁠ in the Admin Console under Plugins. Admins can review plugin access and permitted actions, and workspace members can connect their Salesforce accounts when prompted. Learn more about admin controls for plugins ⁠.",
+      "id": "p26",
+      "zh": "ChatGPT 企业和企业管理器可以在插件下将销售力插件提供给他们的团队QQ在行政控制台中.管理员可以审查插件访问和允许的行动,并且工作空间成员可以在接到通知时连接其销售力量账户。更多地学习插件的管理员控制 QQ 。",
+      "en": "ChatGPT Business and Enterprise admins can make the Salesforce plugin available to their teams ⁠ in the Admin Console under Plugins. Admins can review plugin access and permitted actions, and workspace members can connect their Salesforce accounts when prompted. Learn more about admin controls for plugins ⁠."
+    },
+    {
+      "kind": "heading",
+      "text": "Keep reading",
+      "id": "p27",
+      "zh": "继续读",
+      "en": "Keep reading"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+      "id": "p28",
+      "zh": "Le Groupe Figaro和OpenAI合作伙伴将Le Figaro新闻带到ChatGPT",
+      "en": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company",
+      "id": "p29",
+      "zh": "连队",
+      "en": "Company"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "团队可以在ChatGPT和\"点\"中与\"销售力量\"合作,而 Salesforce 则用 OpenAI 模型构建出更多的产品,并扩大其对 ChatGPT 和 Codex 的用法.",
+      "en": "Teams can work with Salesforce in ChatGPT and dots, while Salesforce builds more products with OpenAI models and expands its use of ChatGPT and Codex."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "我们正在扩大我们与销售力量的伙伴关系 带来新的销售,营销和收入业务工作流程进入了ChatGPT,并用OpenAI模型为更多销售力量产品提供动力.此外,Salesforce将使ChatGPT Enterprise和Codex能够提供给其所有开发者和知识工作者.",
+      "en": "We’re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products with OpenAI models. Additionally, Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "随着增强的销售力插件 现在在β,上市团队可以通过ChatGPT的语音通过客户信息交谈,并将正在进行的工作委托给点,OpenAI的主动智能体。强化的销售力量插件增加了销售云和收入云的工作流程,同时增加了新的销售云技能.已经使用销售力量的团队可以花更少的时间 收集客户信息, 更多的时间回应客户需求,改进运动和推动交易,而不需移动数据或替换它们已经使用的流程。",
+      "en": "With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s proactive agents. The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "点是个人AI代理,可以承担正在进行的工作,并不断在对话之间取得进展.团队可以指派他们在ChatGPT或Slack工作,包括共用渠道。点可以使用\"销售力量\"的客户信息来准备材料,执行各项任务,并随着工作的进展采取后续行动。",
+      "en": "Dots are personal AI agents that can take on ongoing work and keep making progress between conversations. Teams can assign them work in ChatGPT or Slack, including in shared channels."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "3d032df8bff02cc307af405a926611c2ffd514e89be78b6de76583a23455e798"
+}

@@ -3,8 +3,235 @@
   "id": "rss-7d4d71d056da02862d0b",
   "url": "https://openai.com/index/introducing-chatgpt-wallet",
   "sourceTitle": "Introducing ChatGPT Wallet",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.169101+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.203215+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:39:20.309901+00:00",
+  "fetchedAt": "2026-12-04T03:39:22.568950+00:00",
+  "finalURL": "https://openai.com/index/introducing-chatgpt-wallet/",
+  "language": "en",
+  "originalTitle": "Introducing ChatGPT Wallet",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Building trusted agentic payments with networks, banks, and businesses.",
+      "id": "p1",
+      "zh": "建立信任的代理支付 网络,银行,和企业。",
+      "en": "Building trusted agentic payments with networks, banks, and businesses."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re introducing ChatGPT Wallet, setting a new bar for secure payments by agents. It’s the first wallet that lets agents pay without access to users’ actual card details and that requires a security check for every purchase, while also preserving existing card rewards and protections for eligible disputes. Built in partnership with American Express, Chase, Mastercard, and Visa, ChatGPT Wallet will initially be available through dots ⁠ for ChatGPT Pro subscribers in the US. Alongside ChatGPT Wallet, we’re releasing tools and guidance to help businesses support customers using agents.",
+      "id": "p2",
+      "zh": "我们介绍ChatGPT钱包,为代理商的安全付款设置了新栏目。也要求每次购买都要进行安全检查,同时也为符合条件的纠纷保留现有的卡片奖励和保护.与美国快递公司合作建造,蔡斯,我是说...大师卡,和签证,ChatGPT钱包最初会通过点QQ提供给美国ChatGPT Pro的订阅者.除了ChatGPT钱包,帮助企业支持客户使用代理商。",
+      "en": "We’re introducing ChatGPT Wallet, setting a new bar for secure payments by agents. It’s the first wallet that lets agents pay without access to users’ actual card details and that requires a security check for every purchase, while also preserving existing card rewards and protections for eligible disputes. Built in partnership with American Express, Chase, Mastercard, and Visa, ChatGPT Wallet will initially be available through dots ⁠ for ChatGPT Pro subscribers in the US. Alongside ChatGPT Wallet, we’re releasing tools and guidance to help businesses support customers using agents."
+    },
+    {
+      "kind": "paragraph",
+      "text": "1.2B people use ChatGPT each week, and many of them turn to it to research products, compare options, and decide what to buy. With ChatGPT Wallet, we’re now helping people complete purchases, and giving their agents a way to pay that businesses can accept with their existing systems.",
+      "id": "p3",
+      "zh": "1.2B 人们每周使用ChatGPT,他们中有许多人归依《古兰经》,比较选项,然后决定买什么与ChatGPT钱包,我们现在正帮助人们完成购买,并给予其代理人一种支付方式,使企业能够接受其现行制度。",
+      "en": "1.2B people use ChatGPT each week, and many of them turn to it to research products, compare options, and decide what to buy. With ChatGPT Wallet, we’re now helping people complete purchases, and giving their agents a way to pay that businesses can accept with their existing systems."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To accept payment from ChatGPT Wallet, websites need to ensure agents are not inadvertently blocked, and payment and risk systems need to recognize legitimate purchases made by agents. We’re starting with limited availability to ChatGPT Pro users, so we can learn from real-world use and work with businesses, banks, and payment networks to improve compatibility and reliability.",
+      "id": "p4",
+      "zh": "接受ChatGPT钱包的支付,网站需要确保代理商不被无意地封锁,付款和风险系统必须承认代理人的合法购买。我们从有限的ChatGPT Pro用户开始,这样我们就可以从现实世界的运用中学习 和企业合作,银行,和支付网络,以提高兼容性和可靠性。",
+      "en": "To accept payment from ChatGPT Wallet, websites need to ensure agents are not inadvertently blocked, and payment and risk systems need to recognize legitimate purchases made by agents. We’re starting with limited availability to ChatGPT Pro users, so we can learn from real-world use and work with businesses, banks, and payment networks to improve compatibility and reliability."
+    },
+    {
+      "kind": "heading",
+      "text": "How a purchase works",
+      "id": "p5",
+      "zh": "买东西怎么用?",
+      "en": "How a purchase works"
+    },
+    {
+      "kind": "paragraph",
+      "text": "ChatGPT Wallet gives agents a secure way to pay on a user’s behalf. Users add a card once, then approve each purchase without re-entering their payment details.",
+      "id": "p6",
+      "zh": "ChatGPT 钱包为代理商提供了一个安全的方式来代表用户支付费用.用户加卡一次,然后批准每笔采购,而不重新输入其付款细节。",
+      "en": "ChatGPT Wallet gives agents a secure way to pay on a user’s behalf. Users add a card once, then approve each purchase without re-entering their payment details."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Before each purchase, the user reviews the items, total, and selected card, then approves it with a security check such as Face ID or a fingerprint scan. Each approval creates a clear record of the purchase the user authorized the agent to make.",
+      "id": "p7",
+      "zh": "在每次购买之前,用户审查项目,共计,和选中的卡片,然后通过Face ID 或指纹扫描等安全检查批准。每项批准都为授权代理的用户的购买创造了明确的记录.",
+      "en": "Before each purchase, the user reviews the items, total, and selected card, then approves it with a security check such as Face ID or a fingerprint scan. Each approval creates a clear record of the purchase the user authorized the agent to make."
+    },
+    {
+      "kind": "paragraph",
+      "text": "After the user approves, the payment network provides a payment token—a substitute for the user’s actual card details—with a card number, security code, and expiration date. The payment is charged to their selected card without ChatGPT Wallet sharing their actual card details with the business or agent.",
+      "id": "p8",
+      "zh": "在用户批准后,付款网络提供付款代号——取代用户实际的卡片细节——并配有卡片号码,安全代码,和过期日期。付款记在他们选定的卡上,而不与企业或代理人分享他们实际的卡片细节。",
+      "en": "After the user approves, the payment network provides a payment token—a substitute for the user’s actual card details—with a card number, security code, and expiration date. The payment is charged to their selected card without ChatGPT Wallet sharing their actual card details with the business or agent."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re building agent-led commerce to fit reliably into existing systems. Users keep their card’s existing rewards and protections for eligible disputes with businesses, for example when an item is defective. Banks and networks bring their expertise to evaluating transactions. Users transact directly with businesses, which keep their customer relationships and control over pricing, fulfillment, returns, and customer service.",
+      "id": "p9",
+      "zh": "我们正在建设由代理人主导的商业,以可靠地融入现有的系统。用户保留其卡现有的奖励和保护 与企业的纠纷,例如,当某一项存在缺陷时。银行和网络将专门知识用于评估交易。用户直接与企业进行交易,保持客户关系和对定价的控制,实现,返回时,和客户服务。",
+      "en": "We’re building agent-led commerce to fit reliably into existing systems. Users keep their card’s existing rewards and protections for eligible disputes with businesses, for example when an item is defective. Banks and networks bring their expertise to evaluating transactions. Users transact directly with businesses, which keep their customer relationships and control over pricing, fulfillment, returns, and customer service."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Over time, we expect users to be able to delegate purchases entirely to their agent by setting clear parameters—such as spending limits, purchase categories, or time periods—and pre-approve those purchases with enhanced safeguards that build on today’s protections, including biometric checks and clear records of authorization.",
+      "id": "p10",
+      "zh": "随着时间的推移,我们期望用户能够通过规定明确的参数,例如开支限额,将购买权完全委托给其代理人,购买类别,或期限 -- -- 并预先批准那些在今天的保护基础上有强化保障措施的采购,包括生物鉴别检查和明确的授权记录。",
+      "en": "Over time, we expect users to be able to delegate purchases entirely to their agent by setting clear parameters—such as spending limits, purchase categories, or time periods—and pre-approve those purchases with enhanced safeguards that build on today’s protections, including biometric checks and clear records of authorization."
+    },
+    {
+      "kind": "paragraph",
+      "text": "1 of 3",
+      "id": "p11",
+      "zh": "3个中的1个",
+      "en": "1 of 3"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Working with OpenAI, we’re bringing the trust, security and control of American Express payments into new AI-powered shopping experiences. ChatGPT Wallet marks our first American Express Agentic Commerce Experiences integration, enabling eligible Card Members to use their Amex Card while reviewing and approving each purchase. We’re excited to learn together from this early phase and build toward bringing these experiences to more Card Members over time.”",
+      "id": "p12",
+      "zh": "“与OpenAI合作,我们带来了信任,安全控制美国快递付款 进入AI动力购物新体验.ChatGPT钱包标志着我们第一次美国快递代理商务经验集成,在审查和批准每次采购时,使符合条件的卡片成员能够使用其Amex卡片。我们兴奋地从这个早期阶段一起学习, 并逐步将这些经验带给更多的纸牌会员。",
+      "en": "“Working with OpenAI, we’re bringing the trust, security and control of American Express payments into new AI-powered shopping experiences. ChatGPT Wallet marks our first American Express Agentic Commerce Experiences integration, enabling eligible Card Members to use their Amex Card while reviewing and approving each purchase. We’re excited to learn together from this early phase and build toward bringing these experiences to more Card Members over time.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Luke Gebb, EVP and Head of Global Innovation, American Express",
+      "id": "p13",
+      "zh": "- 格布公爵 - 卢克·格布?EVP和全球创新负责人,美国快递",
+      "en": "—Luke Gebb, EVP and Head of Global Innovation, American Express"
+    },
+    {
+      "kind": "paragraph",
+      "text": "American Express",
+      "id": "p14",
+      "zh": "美国快递",
+      "en": "American Express"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mastercard",
+      "id": "p15",
+      "zh": "总卡",
+      "en": "Mastercard"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Visa",
+      "id": "p16",
+      "zh": "签证",
+      "en": "Visa"
+    },
+    {
+      "kind": "list",
+      "text": "American Express",
+      "id": "p17",
+      "zh": "美国快递",
+      "en": "American Express"
+    },
+    {
+      "kind": "list",
+      "text": "Mastercard",
+      "id": "p18",
+      "zh": "总卡",
+      "en": "Mastercard"
+    },
+    {
+      "kind": "list",
+      "text": "Visa",
+      "id": "p19",
+      "zh": "签证",
+      "en": "Visa"
+    },
+    {
+      "kind": "heading",
+      "text": "Equipping businesses for agentic commerce",
+      "id": "p20",
+      "zh": "为代理商业装备企业",
+      "en": "Equipping businesses for agentic commerce"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Agentic commerce is still in its early days. As agents begin to take on more shopping and purchasing tasks, many websites and payment systems are still adapting to this modality. Some sites may unintentionally block purchases through ChatGPT Wallet or other agentic payment products, and we are focused on helping businesses make that transition.",
+      "id": "p21",
+      "zh": "代理商还处于早期.随着代理开始承担更多的购物和购买任务,许多网站和支付系统仍在适应这一模式。一些网站可能无意中阻止通过ChatGPT钱包或其他代理支付产品进行采购,我们专注于帮助企业实现这一转变。",
+      "en": "Agentic commerce is still in its early days. As agents begin to take on more shopping and purchasing tasks, many websites and payment systems are still adapting to this modality. Some sites may unintentionally block purchases through ChatGPT Wallet or other agentic payment products, and we are focused on helping businesses make that transition."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Alongside ChatGPT Wallet, we’re publishing a Commerce Partner Playbook ⁠ with tools and practical guidance to help businesses support customers using agents through their existing websites and systems. It covers making product information available, ensuring agent access, and working with payment and risk providers to reduce unnecessary declines. Businesses can start with the areas most relevant to their customers:",
+      "id": "p22",
+      "zh": "除了ChatGPT钱包,帮助企业通过现有网站和系统支持客户。它包括提供产品信息,确保代理进入,并且与支付和风险提供者合作,以减少不必要的下降。企业可以从与其客户最相关的领域入手:",
+      "en": "Alongside ChatGPT Wallet, we’re publishing a Commerce Partner Playbook ⁠ with tools and practical guidance to help businesses support customers using agents through their existing websites and systems. It covers making product information available, ensuring agent access, and working with payment and risk providers to reduce unnecessary declines. Businesses can start with the areas most relevant to their customers:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Help customers find accurate product information. Claim your business in ChatGPT and, once verified, update your business details and upload a product feed with current pricing and availability.",
+      "id": "p23",
+      "zh": "帮助客户找到准确的产品信息.在ChatGPT申请你的生意,然后,一旦证实,更新您的商业细节,并按当前定价和可用性上传产品种子。",
+      "en": "Help customers find accurate product information. Claim your business in ChatGPT and, once verified, update your business details and upload a product feed with current pricing and availability."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ensure ChatGPT agents can access your website. Configure your CDN or firewall to recognize signed requests using Web Bot Auth and confirm your general site security measures are not inadvertently blocking ChatGPT agents. Browser access does not require a plugin or product feed.",
+      "id": "p24",
+      "zh": "确保 ChatGPT 代理可以访问您的网站 。配置您的 CDN 或防火墙, 以使用 Web Bot Auth 识别已签名的请求, 并确认您的一般网站安全措施并非无意中封锁 ChatGPT 代理 。浏览器访问不需要插件或产品种子.",
+      "en": "Ensure ChatGPT agents can access your website. Configure your CDN or firewall to recognize signed requests using Web Bot Auth and confirm your general site security measures are not inadvertently blocking ChatGPT agents. Browser access does not require a plugin or product feed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Work with your payments and risk providers to support agent purchases. Wallet’s payment tokens work with existing checkout flows, but risk systems may still flag legitimate purchases made by agents, leading to declines or cancellations. You can work with your providers to understand how they recognize these transactions. We’re also working with fraud prevention partners including Forter, Riskified, Sardine and Signifyd and payment service providers including Adyen, Checkout.com, and Stripe to help their systems recognize legitimate purchases made by agents.",
+      "id": "p25",
+      "zh": "与您的支付和风险提供者合作支持代理采购。钱包的支付代币 与现有的退票流量,但风险系统仍可能掩盖代理人的合法购买,导致下降或取消。您可以与您的提供商合作, 了解他们如何识别这些交易 。我们也在与包括福特在内的预防舞弊的合作伙伴合作,冒险,包括Adyen在内的沙丁鱼和信号及支付服务供应商,(原始内容存档于2017-09-26). Checkout.com,.和花旗来帮助他们的系统承认代理人的合法购买。",
+      "en": "Work with your payments and risk providers to support agent purchases. Wallet’s payment tokens work with existing checkout flows, but risk systems may still flag legitimate purchases made by agents, leading to declines or cancellations. You can work with your providers to understand how they recognize these transactions. We’re also working with fraud prevention partners including Forter, Riskified, Sardine and Signifyd and payment service providers including Adyen, Checkout.com, and Stripe to help their systems recognize legitimate purchases made by agents."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Give agents more ways to work with your business. Build a plugin to let agents check availability, manage carts, or take other actions through your existing systems. Websites can also add WebMCP tools.",
+      "id": "p26",
+      "zh": "给智能体更多的方法 与你的生意合作。构建一个插件让代理检查可用性 ,管理手推车,或者通过您现有的系统采取其它行动。网站还可以添加WebMCP工具.",
+      "en": "Give agents more ways to work with your business. Build a plugin to let agents check availability, manage carts, or take other actions through your existing systems. Websites can also add WebMCP tools."
+    },
+    {
+      "kind": "heading",
+      "text": "Availability",
+      "id": "p27",
+      "zh": "可用性",
+      "en": "Availability"
+    },
+    {
+      "kind": "paragraph",
+      "text": "ChatGPT Wallet begins rolling out today in dots, enabling users to have their dot complete purchases on their behalf. It will initially be available to ChatGPT Pro subscribers aged 18 and older in the US with eligible US-issued cards. We’ll work with businesses, banks, and payment networks to learn from early use and expand availability, helping more customers and businesses benefit from agentic commerce.",
+      "id": "p28",
+      "zh": "ChatGPT钱包今天开始以点数推出,使用户能够代表他们完成点数采购。它最初将提供给美国18岁及18岁以上的ChatGPT Pro用户,并配有合格的美国发行的卡片。我们将会与企业合作,银行,和支付网络,以学习早期使用和扩大可用性,帮助更多的顾客和企业从代理商业中受益。",
+      "en": "ChatGPT Wallet begins rolling out today in dots, enabling users to have their dot complete purchases on their behalf. It will initially be available to ChatGPT Pro subscribers aged 18 and older in the US with eligible US-issued cards. We’ll work with businesses, banks, and payment networks to learn from early use and expand availability, helping more customers and businesses benefit from agentic commerce."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p2",
+      "zh": "我们介绍ChatGPT钱包,为代理商的安全付款设置了新栏目。也要求每次购买都要进行安全检查,同时也为符合条件的纠纷保留现有的卡片奖励和保护.与美国快递公司合作建造,蔡斯,我是说...大师卡,和签证,ChatGPT钱包最初会通过点QQ提供给美国ChatGPT Pro的订阅者.除了ChatGPT钱包,帮助企业支持客户使用代理商。",
+      "en": "We’re introducing ChatGPT Wallet, setting a new bar for secure payments by agents. It’s the first wallet that lets agents pay without access to users’ actual card details and that requires a security check for every purchase, while also preserving existing card rewards and protections for eligible disputes."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "1.2B 人们每周使用ChatGPT,他们中有许多人归依《古兰经》,比较选项,然后决定买什么与ChatGPT钱包,我们现在正帮助人们完成购买,并给予其代理人一种支付方式,使企业能够接受其现行制度。",
+      "en": "1.2B people use ChatGPT each week, and many of them turn to it to research products, compare options, and decide what to buy. With ChatGPT Wallet, we’re now helping people complete purchases, and giving their agents a way to pay that businesses can accept with their existing systems."
+    },
+    {
+      "paragraphId": "p21",
+      "zh": "代理商还处于早期.随着代理开始承担更多的购物和购买任务,许多网站和支付系统仍在适应这一模式。一些网站可能无意中阻止通过ChatGPT钱包或其他代理支付产品进行采购,我们专注于帮助企业实现这一转变。",
+      "en": "Agentic commerce is still in its early days. As agents begin to take on more shopping and purchasing tasks, many websites and payment systems are still adapting to this modality."
+    },
+    {
+      "paragraphId": "p28",
+      "zh": "ChatGPT钱包今天开始以点数推出,使用户能够代表他们完成点数采购。它最初将提供给美国18岁及18岁以上的ChatGPT Pro用户,并配有合格的美国发行的卡片。",
+      "en": "ChatGPT Wallet begins rolling out today in dots, enabling users to have their dot complete purchases on their behalf. It will initially be available to ChatGPT Pro subscribers aged 18 and older in the US with eligible US-issued cards."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "312fc9ea238b1e72ebb15e35cc741aed9b1a73760697c50b3e6b768b6f45069e"
 }

@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-b0b0d8a03e09294cc39e",
+  "url": "https://openai.com/business/customer-stories/momentic",
+  "sourceTitle": "Momentic builds software tests that adapt as products change",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:35:30.579915+00:00",
+  "fetchedAt": "2026-12-04T03:35:32.926117+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/momentic/",
+  "language": "en",
+  "originalTitle": "Momentic builds software tests that adapt as products change",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Using GPT‑6.2 Sol and GPT‑6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "id": "p1",
+      "zh": "使用GPT ⁇ 6.2 Sol和GPT ⁇ 6 Luna,动力的代理测试工作流程,Bug -bash 应用程序,诊断失败,还有更多,解放工程师建设.",
+      "en": "Using GPT‑6.2 Sol and GPT‑6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Startup",
+      "id": "p2",
+      "zh": "公司规模 :启动",
+      "en": "Company size: Startup"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: North America",
+      "id": "p3",
+      "zh": "地区 :北美",
+      "en": "Region: North America"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Technology",
+      "id": "p4",
+      "zh": "工业:技术",
+      "en": "Industry: Technology"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: API",
+      "id": "p5",
+      "zh": "产品:API 互联网档案馆的存檔,存档日期2013-12-02.",
+      "en": "Products: API"
+    },
+    {
+      "kind": "paragraph",
+      "text": "1.2M",
+      "id": "p6",
+      "zh": "1.2M (千兆瓦)",
+      "en": "1.2M"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Commits tested by Momentic (Sept. - Nov. 2026)",
+      "id": "p7",
+      "zh": "由 Momentic 测试的提交(Sept.)- 11月11号 - 11月11日 - Nov.2026 (中文(简体) ).",
+      "en": "Commits tested by Momentic (Sept. - Nov. 2026)"
+    },
+    {
+      "kind": "paragraph",
+      "text": "15,000+",
+      "id": "p8",
+      "zh": "15 000+ (单位:千美元)",
+      "en": "15,000+"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sessions using Mo, Momentic’s AI QA engineer, across 2,400+ orgs (Sept. - Nov. 2026)",
+      "id": "p9",
+      "zh": "使用 Mo 的会话Momentic的AI QA工程师,超过2,400个以上(Sept.)- 11月11号 - 11月11日 - Nov.2026 (中文(简体) ).",
+      "en": "Sessions using Mo, Momentic’s AI QA engineer, across 2,400+ orgs (Sept. - Nov. 2026)"
+    },
+    {
+      "kind": "paragraph",
+      "text": "3.6M+",
+      "id": "p10",
+      "zh": "3.6M+ 风能",
+      "en": "3.6M+"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Tests run for customers (Sept. - Nov. 2026)",
+      "id": "p11",
+      "zh": "客户测试(Sept.- 11月11号 - 11月11日 - Nov.2026 (中文(简体) ).",
+      "en": "Tests run for customers (Sept. - Nov. 2026)"
+    },
+    {
+      "kind": "paragraph",
+      "text": "As AI coding agents help teams generate features, refactor code, and open pull requests faster, every change still has to be verified before it reaches users, and most testing tools haven’t kept pace.",
+      "id": "p12",
+      "zh": "由于AI编码代理 帮助团队生成特性,重构代码,和打开拉取请求更快,每一次更改都要经过核实 才能到达用户手中并且大多数测试工具都没有跟上步伐。",
+      "en": "As AI coding agents help teams generate features, refactor code, and open pull requests faster, every change still has to be verified before it reaches users, and most testing tools haven’t kept pace."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Traditional tools rely on scripts tied to a product’s interface, making them fragile. When a login flow changes, a checkout page is redesigned, or a new product launches, the tests break. Engineers are left maintaining the tests that were supposed to protect their time.",
+      "id": "p13",
+      "zh": "传统工具依赖于与产品界面相连的脚本,让他们变得脆弱。当登录流量发生变化时,复出页面被重新设计,或新产品发射,测试休息。工程师们要继续做本应用来保护时间的测试",
+      "en": "Traditional tools rely on scripts tied to a product’s interface, making them fragile. When a login flow changes, a checkout page is redesigned, or a new product launches, the tests break. Engineers are left maintaining the tests that were supposed to protect their time."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Momentic⁠ started with a different premise. The company wanted engineers to be able to describe what should happen and let the system determine how to execute and verify it, moving from selector-based automation to intent-based verification.",
+      "id": "p14",
+      "zh": "Momentic QQ以不同的前提开始.公司希望工程师能够描述会发生什么 让系统决定如何执行和核实从基于选择器的自动化转向基于意图的验证。",
+      "en": "Momentic⁠ started with a different premise. The company wanted engineers to be able to describe what should happen and let the system determine how to execute and verify it, moving from selector-based automation to intent-based verification."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Today, Momentic uses GPT‑6.2 Sol⁠ and GPT‑6 Luna to power efficient browser automation for self-maintaining test suites where agents diagnose failures, repair workflows, and keep tests current as products change. The same models also power Mo, Momentic’s AI QA engineer that uses web, mobile, and desktop apps like real users to find bugs before they ship.",
+      "id": "p15",
+      "zh": "今天,我们...Momentic使用GPT ⁇ 6.2 Sol ⁇ 和GPT ⁇ 6 Luna来为高效浏览器自动化提供动力,用于自我维护的测试套房,其中代理商诊断故障,修理工作流程,并随着产品的变化而保持测试时速。同样的模型还有动力Mo,Momentic的AI QA工程师使用网络,移动,和桌面应用程序,如真实用户在飞船前找到bug.",
+      "en": "Today, Momentic uses GPT‑6.2 Sol⁠ and GPT‑6 Luna to power efficient browser automation for self-maintaining test suites where agents diagnose failures, repair workflows, and keep tests current as products change. The same models also power Mo, Momentic’s AI QA engineer that uses web, mobile, and desktop apps like real users to find bugs before they ship."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We needed a model that’s reliable in production and strong at reasoning and instruction-following. And we care a lot about latency, throughput, and consistency at scale. OpenAI gives us the performance and operational maturity to support enterprise workloads.”",
+      "id": "p16",
+      "zh": "\" 我们需要一种生产方面可靠、推理和遵循指示方面强健的模式。我们非常关心耐久,吞吐量,以及规模上的一致性。OpenAI为我们提供了业绩和业务成熟度,以支持企业的工作量。”",
+      "en": "“We needed a model that’s reliable in production and strong at reasoning and instruction-following. And we care a lot about latency, throughput, and consistency at scale. OpenAI gives us the performance and operational maturity to support enterprise workloads.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Wei-Wei Wu, co-founder and CEO, Momentic",
+      "id": "p17",
+      "zh": "——魏武, ⁇ .联合创始人兼首席执行官,时态",
+      "en": "—Wei-Wei Wu, co-founder and CEO, Momentic"
+    },
+    {
+      "kind": "heading",
+      "text": "From generating tests to self-maintaining suites",
+      "id": "p18",
+      "zh": "从产生测试到自我维护套房",
+      "en": "From generating tests to self-maintaining suites"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Momentic’s product first focused on helping teams create and run individual tests from natural-language instructions. Engineers described steps and expected outcomes, and Momentic found the right elements on the page and checked the results. But when a login page changed or a new workflow launched, engineers still had to update or create the tests manually.",
+      "id": "p19",
+      "zh": "Momentic的产品首先专注于帮助团队根据自然语言的指令创建和运行个人测试.工程师们介绍了步骤和预期结果,和Momentic在页面上找到正确的元素并检查了结果.但当一个登录页面被改变或启动一个新的工作流程时,工程师仍然需要手动更新或创建测试.",
+      "en": "Momentic’s product first focused on helping teams create and run individual tests from natural-language instructions. Engineers described steps and expected outcomes, and Momentic found the right elements on the page and checked the results. But when a login page changed or a new workflow launched, engineers still had to update or create the tests manually."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Now, with Momentic’s self-maintaining test suites, engineers can push code as they normally would while Momentic works in the background. Its agents identify new workflows and update tests when existing workflows change, taking on both test maintenance and the discovery of new flows to verify.",
+      "id": "p20",
+      "zh": "现在与Momentic的自我维护测试套房,工程师可以按常理推码,而Motic则在背景中工作.其代理人确定新的工作流程,并在现有工作流程发生变化时更新测试,既进行测试维护,又发现新的流量进行核查。",
+      "en": "Now, with Momentic’s self-maintaining test suites, engineers can push code as they normally would while Momentic works in the background. Its agents identify new workflows and update tests when existing workflows change, taking on both test maintenance and the discovery of new flows to verify."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Jeff An, co-founder of Momentic, sees this as Momentic disrupting its own category. His customers had been asking why they shouldn’t just use AI to write their tests, but he believed the difference was what happened after the tests were written. His ambition is to offer 10x the value of AI-generated tests, just as the first generation of Momentic’s product sought to improve on manual testing by 10x.",
+      "id": "p21",
+      "zh": "杰夫・安摩尼教共同创始人,认为这很刺激 打破了自己的类别他的顾客一直问为什么他们不应该只是用AI来写他们的测试,但他相信 不同的是 测试之后发生的事情。他的野心是提供 10x值AI生成的测试,正如第一代Momentic公司的产品试图改进10x的人工测试一样。",
+      "en": "Jeff An, co-founder of Momentic, sees this as Momentic disrupting its own category. His customers had been asking why they shouldn’t just use AI to write their tests, but he believed the difference was what happened after the tests were written. His ambition is to offer 10x the value of AI-generated tests, just as the first generation of Momentic’s product sought to improve on manual testing by 10x."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Keeping thousands of tests aligned with a changing product requires understanding how it works, its terminology, and which workflows have changed. Momentic’s agents are designed to build that understanding over time, so engineers do not have to manage every change themselves. To achieve that, Momentic has built on OpenAI models since GPT‑4o, and each generation has let its agents take on longer, more autonomous work.",
+      "id": "p22",
+      "zh": "要使数千项测试与不断变化的产品保持一致,就需要了解其如何运作,其术语,以及哪些工作流程已经改变。运动的代理人是用来逐渐建立这种理解的,所以工程师不需要自己去管理所有的变化。为了实现这一点,自GPT ⁇ 4o起,Momentic就基于OpenAI模型,每一代人,都使自己的代理人更久远。更加自主的工作。",
+      "en": "Keeping thousands of tests aligned with a changing product requires understanding how it works, its terminology, and which workflows have changed. Momentic’s agents are designed to build that understanding over time, so engineers do not have to manage every change themselves. To achieve that, Momentic has built on OpenAI models since GPT‑4o, and each generation has let its agents take on longer, more autonomous work."
+    },
+    {
+      "kind": "heading",
+      "text": "Finding the bugs nobody thought to test",
+      "id": "p23",
+      "zh": "找到虫子,没人想测试",
+      "en": "Finding the bugs nobody thought to test"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Self-maintaining suites solved upkeep, but a suite still only checks the flows someone thought to write. Everything else means a manual bug bash: hours of clicking through the app and writing repro steps before each release.",
+      "id": "p24",
+      "zh": "自我维护的套房 解决了维护,但一间套房仍然只检查有人想写的东西流其他一切意味着一个手动bug bash:每次发布前点击应用程序并写出重写步骤的小时。",
+      "en": "Self-maintaining suites solved upkeep, but a suite still only checks the flows someone thought to write. Everything else means a manual bug bash: hours of clicking through the app and writing repro steps before each release."
+    },
+    {
+      "kind": "paragraph",
+      "text": "That’s why Momentic built Mo, an AI QA engineer that bug-bashes web, mobile, or desktop apps and hands back bugs it has already reproduced, each with repro steps, network and console logs, and a video recording.",
+      "id": "p25",
+      "zh": "因此,“Motic”建造了“Mo”,一个AIQA工程师 那个bug -bashes网络,移动,或桌面应用程序和手背虫 它已经复制,各有步骤,网络和控制台日志,还有录影带",
+      "en": "That’s why Momentic built Mo, an AI QA engineer that bug-bashes web, mobile, or desktop apps and hands back bugs it has already reproduced, each with repro steps, network and console logs, and a video recording."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With Mo, an engineer provides a URL or uploads a mobile build, then describes how it should work: flows, test accounts, data rules, etc. Mo plans the test cases on GPT‑6.2 Sol and runs them in parallel, with GPT‑6 Luna handling actions. Engineers can then hand the bugs to Codex for a fix and ask Mo to retest once it ships.",
+      "id": "p26",
+      "zh": "和莫在一起时工程师提供URL或上传移动架构,然后说明它应如何运作:流动,测试账户,数据规则,等 语 文Mo在GPT6.2 Sol上计划测试病例并平行运行,与 GPT 6 月球处理动作。然后,工程师可以把虫子交给Codex进行固定,并要求莫一出船就重新测试.",
+      "en": "With Mo, an engineer provides a URL or uploads a mobile build, then describes how it should work: flows, test accounts, data rules, etc. Mo plans the test cases on GPT‑6.2 Sol and runs them in parallel, with GPT‑6 Luna handling actions. Engineers can then hand the bugs to Codex for a fix and ask Mo to retest once it ships."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To see how many real bugs Mo catches compared with other agents, Momentic built QA Bench, a public benchmark. Agents were tasked with testing four popular open-source apps with the same brief and time limit and no access to the source code, and their reports are scored against bugs labeled by humans. In the benchmark, Mo ended up finding 4.6x as many labeled bugs as Claude Code’s best setup.",
+      "id": "p27",
+      "zh": "要知道摩比其他智能体抓到多少个真正的虫子动能建造QA座椅,a 公共基准。智能体们负责测试四款流行的开源应用软件,其简洁和时限相同,无法访问源代码,他们的报告是针对人类标注的虫子的在基准中,Mo最终发现的标有4.6x的bug是克洛德代码的最佳设置.",
+      "en": "To see how many real bugs Mo catches compared with other agents, Momentic built QA Bench, a public benchmark. Agents were tasked with testing four popular open-source apps with the same brief and time limit and no access to the source code, and their reports are scored against bugs labeled by humans. In the benchmark, Mo ended up finding 4.6x as many labeled bugs as Claude Code’s best setup."
+    },
+    {
+      "kind": "heading",
+      "text": "How Momentic’s agents work together",
+      "id": "p28",
+      "zh": "动漫的代理商如何合作",
+      "en": "How Momentic’s agents work together"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Momentic started with agents built for single jobs, like Locator to find the right element on a page and Assertion to check whether an expected condition is true. Those early agents are now the foundation for everything Momentic builds, including Mo.",
+      "id": "p29",
+      "zh": "动静始于为单项工作而建造的智能体,就像定位器在页面上找到正确的元素, 而 Assertion 检查一个预期条件是否真实。现在这些早期的智能体们是一切 瞬间建设的基础包括莫尔.",
+      "en": "Momentic started with agents built for single jobs, like Locator to find the right element on a page and Assertion to check whether an expected condition is true. Those early agents are now the foundation for everything Momentic builds, including Mo."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Today, Momentic’s product consists of more than two dozen sub-agents, each specialized in a different part of testing: visual understanding, functional correctness evaluation, element grounding, video reasoning, and more.",
+      "id": "p30",
+      "zh": "今天,我们...Momentic的产品由20多个子剂组成,测试不同部分的每个专业:视觉理解,功能正确性评价,元素搁浅,视频推理,还有更多。",
+      "en": "Today, Momentic’s product consists of more than two dozen sub-agents, each specialized in a different part of testing: visual understanding, functional correctness evaluation, element grounding, video reasoning, and more."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mo relies on many of them. In a single session, its agents plan test cases, drive the app, judge whether what happened matches what should have happened, and reproduce each bug before reporting it. OpenAI models run underneath, from the agents handling each click to the reasoning that decides what to test next.",
+      "id": "p31",
+      "zh": "莫依赖其中的许多人.在一个单会中,其代理人计划测试案例,驱动应用程序,判断事情是否与应该发生的事情相符,然后在报告之前复制每个错误。OpenAI 模型运行在下面,从处理每次点击的代理到决定下一步要测试什么的推理.",
+      "en": "Mo relies on many of them. In a single session, its agents plan test cases, drive the app, judge whether what happened matches what should have happened, and reproduce each bug before reporting it. OpenAI models run underneath, from the agents handling each click to the reasoning that decides what to test next."
+    },
+    {
+      "kind": "heading",
+      "text": "Running tests, diagnosing failures, and making repairs",
+      "id": "p32",
+      "zh": "正在测试,诊断失败,修理和修理",
+      "en": "Running tests, diagnosing failures, and making repairs"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Momentic’s self-maintaining approach centers around three agents: AI action, failure categorization, and autohealing.",
+      "id": "p33",
+      "zh": "运动的自我维护方式 围绕三个代理商:大赦国际的行动,失败分类,和自动疗伤。",
+      "en": "Momentic’s self-maintaining approach centers around three agents: AI action, failure categorization, and autohealing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With the AI Action agent, an engineer simply states a goal. The agent then determines the steps and adapts to the current interface. A command like “log in with these credentials” can work whether the flow takes three clicks or five because the agent follows the goal as the interface changes. The current version of this agent, AI Action V3, plans flows, caches resolved steps, and self-heals on failure, all the while making sure user intent is preserved and no regressions get through.",
+      "id": "p34",
+      "zh": "与AI行动智能体,一个工程师只是说出一个目标。然后代理确定步骤并适应当前接口.类似“使用这些证书登录”的命令可以工作,不管流量需要三下还是五下,因为代理机会随着界面的变化而遵循目标。目前这个代理的版本,AI 行动五3,计划流动,缓存已解决步骤,和自愈的失败,在确保保持用户意图的同时,不出现倒退。",
+      "en": "With the AI Action agent, an engineer simply states a goal. The agent then determines the steps and adapts to the current interface. A command like “log in with these credentials” can work whether the flow takes three clicks or five because the agent follows the goal as the interface changes. The current version of this agent, AI Action V3, plans flows, caches resolved steps, and self-heals on failure, all the while making sure user intent is preserved and no regressions get through."
+    },
+    {
+      "kind": "paragraph",
+      "text": "When a test fails, the cause could be a product bug, an expected UI change, a third-party outage, an unstable dependency, or a test that no longer matches the intended behavior. Momentic’s categorization agent examines screenshots and logs to give the team a clearer signal of the issue.",
+      "id": "p35",
+      "zh": "当测试失败时,原因可能是产品错误,一个预期的UI变化,第三方停工,不稳定的依赖,或者不再符合预期行为的测试Momentic的分类代理人检查截图和日志,让团队对问题有一个更清晰的信号.",
+      "en": "When a test fails, the cause could be a product bug, an expected UI change, a third-party outage, an unstable dependency, or a test that no longer matches the intended behavior. Momentic’s categorization agent examines screenshots and logs to give the team a clearer signal of the issue."
+    },
+    {
+      "kind": "paragraph",
+      "text": "When Momentic detects an expected product change, the autohealing agent updates the test to match the intended state. These agents run workflows that may take several minutes, use multiple tools, inspect changing product states, and bring in a person when needed.",
+      "id": "p36",
+      "zh": "当瞬间发现预期的产品变化时,自动修复代理更新测试,以匹配预期状态。这些智能体运行的工作流程可能需要几分钟时间,使用多种工具,检查不断变化的产品状态,必要时带人来",
+      "en": "When Momentic detects an expected product change, the autohealing agent updates the test to match the intended state. These agents run workflows that may take several minutes, use multiple tools, inspect changing product states, and bring in a person when needed."
+    },
+    {
+      "kind": "heading",
+      "text": "From bugs to regression tests",
+      "id": "p37",
+      "zh": "从错误到回归测试",
+      "en": "From bugs to regression tests"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Even after Mo finds a bug and the fix ships, it can come back with the next refactor and nobody notices until a customer does. That’s why Mo doesn’t stop at finding bugs. When it finds one in a critical user flow, engineers can ask it to turn that bug into a regression test.",
+      "id": "p38",
+      "zh": "即便在莫找到虫子和修补船之后它可以带回 下一个重构, 没有人会注意到,直到一个客户做。因此莫不会停止寻找虫子。当它发现一个在关键用户流中,工程师可以要求它把虫子变成回归测试.",
+      "en": "Even after Mo finds a bug and the fix ships, it can come back with the next refactor and nobody notices until a customer does. That’s why Mo doesn’t stop at finding bugs. When it finds one in a critical user flow, engineers can ask it to turn that bug into a regression test."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mo can write, run, and maintain the classic regression tests that check a product’s core flows every time a team ships. Those tests cache their resolved steps after the first run, so repeated runs stay fast and cheap. When the product changes, Mo updates them instead of leaving engineers to fix them by hand, fully closing the loop so they can keep building.",
+      "id": "p39",
+      "zh": "莫能写作运行,并保持经典的回归测试 检查产品的核心流量 每一次的团队船舶。这些测试在第一次运行后缓存了它们解开的步骤,重复跑步 保持速度和便宜。当产品改变时,Mo更新了他们 而不是离开工程师 来手动修复他们完全关闭环路 这样他们就可以继续建设。",
+      "en": "Mo can write, run, and maintain the classic regression tests that check a product’s core flows every time a team ships. Those tests cache their resolved steps after the first run, so repeated runs stay fast and cheap. When the product changes, Mo updates them instead of leaving engineers to fix them by hand, fully closing the loop so they can keep building."
+    },
+    {
+      "kind": "heading",
+      "text": "Keeping testing in step with AI development",
+      "id": "p40",
+      "zh": "使测试与AI开发保持一致",
+      "en": "Keeping testing in step with AI development"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Momentic’s first generation of AI-native testing helped teams create tests faster and run shorter testing cycles compared with traditional tools. But as more teams adopt AI coding tools, Momentic saw a new reliability problem emerging: the verification layer has to become more autonomous too.",
+      "id": "p41",
+      "zh": "Momentic的第一代AI-native测试帮助团队创造更快的测试,与传统工具相比运行了更短的测试周期.但随着更多团队采用AI编码工具,瞬间出现了一个新的可靠性问题:核查层也必须变得更加自主。",
+      "en": "Momentic’s first generation of AI-native testing helped teams create tests faster and run shorter testing cycles compared with traditional tools. But as more teams adopt AI coding tools, Momentic saw a new reliability problem emerging: the verification layer has to become more autonomous too."
+    },
+    {
+      "kind": "paragraph",
+      "text": "If teams can generate and ship code faster, they need systems that can keep up with the pace of product change without creating a maintenance burden somewhere else.",
+      "id": "p42",
+      "zh": "如果队伍能更快地生成和传送密码它们需要能够跟上产品变化速度的系统,而不在其他地方造成维修负担。",
+      "en": "If teams can generate and ship code faster, they need systems that can keep up with the pace of product change without creating a maintenance burden somewhere else."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Momentic addresses that maintenance burden by adapting tests as products change and distinguishing real bugs from failures caused by UI changes or third-party outages.",
+      "id": "p43",
+      "zh": "动能解决了这种维护负担,办法是随着产品的改变而调整测试,并区分真实的bugs和UI的改变或第三方停产导致的故障.",
+      "en": "Momentic addresses that maintenance burden by adapting tests as products change and distinguishing real bugs from failures caused by UI changes or third-party outages."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For Momentic, the goal is to give engineers confidence in what they ship without making them spend their days writing and maintaining tests. With OpenAI models powering its agents, Momentic has built the verification layer that’s critical for every software factory.",
+      "id": "p44",
+      "zh": "对于瞬间,目的是让工程师们相信他们运送的东西 而不让他们花时间写作和进行测试随着OpenAI模型为它的代理提供动力,这对每个软件厂都至关重要。",
+      "en": "For Momentic, the goal is to give engineers confidence in what they ship without making them spend their days writing and maintaining tests. With OpenAI models powering its agents, Momentic has built the verification layer that’s critical for every software factory."
+    },
+    {
+      "kind": "heading",
+      "text": "OpenAI <3 startups",
+      "id": "p45",
+      "zh": "OpenAI < 3 启动",
+      "en": "OpenAI <3 startups"
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p46",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p47",
+      "zh": "产品更新,实用指南,即将到来的事件,还有更多。",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "使用GPT ⁇ 6.2 Sol和GPT ⁇ 6 Luna,动力的代理测试工作流程,Bug -bash 应用程序,诊断失败,还有更多,解放工程师建设.",
+      "en": "Using GPT‑6.2 Sol and GPT‑6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+    },
+    {
+      "paragraphId": "p15",
+      "zh": "今天,我们...Momentic使用GPT ⁇ 6.2 Sol ⁇ 和GPT ⁇ 6 Luna来为高效浏览器自动化提供动力,用于自我维护的测试套房,其中代理商诊断故障,修理工作流程,并随着产品的变化而保持测试时速。同样的模型还有动力Mo,Momentic的AI QA工程师使用网络,移动,和桌面应用程序,如真实用户在飞船前找到bug.",
+      "en": "Today, Momentic uses GPT‑6.2 Sol⁠ and GPT‑6 Luna to power efficient browser automation for self-maintaining test suites where agents diagnose failures, repair workflows, and keep tests current as products change. The same models also power Mo, Momentic’s AI QA engineer that uses web, mobile, and desktop apps like real users to find bugs before they ship."
+    },
+    {
+      "paragraphId": "p22",
+      "zh": "要使数千项测试与不断变化的产品保持一致,就需要了解其如何运作,其术语,以及哪些工作流程已经改变。运动的代理人是用来逐渐建立这种理解的,所以工程师不需要自己去管理所有的变化。",
+      "en": "Keeping thousands of tests aligned with a changing product requires understanding how it works, its terminology, and which workflows have changed. Momentic’s agents are designed to build that understanding over time, so engineers do not have to manage every change themselves."
+    },
+    {
+      "paragraphId": "p43",
+      "zh": "动能解决了这种维护负担,办法是随着产品的改变而调整测试,并区分真实的bugs和UI的改变或第三方停产导致的故障.",
+      "en": "Momentic addresses that maintenance burden by adapting tests as products change and distinguishing real bugs from failures caused by UI changes or third-party outages."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "a80e3495ef04fc6ba480f9c398bbc33b3ab623654ae7f81799aced820b7d5e1a"
+}

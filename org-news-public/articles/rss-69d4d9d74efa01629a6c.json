@@ -3,8 +3,158 @@
   "id": "rss-69d4d9d74efa01629a6c",
   "url": "https://openai.com/index/closing-ai-guidance-gap-education",
   "sourceTitle": "Closing the AI guidance gap in education",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.185019+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.222360+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:40:20.267334+00:00",
+  "fetchedAt": "2026-12-04T03:40:22.429734+00:00",
+  "finalURL": "https://openai.com/index/closing-ai-guidance-gap-education/",
+  "language": "en",
+  "originalTitle": "Closing the AI guidance gap in education",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Drawing on new ThinkYoung research and lessons from our EMEA partnerships to support independent learning with AI.",
+      "id": "p1",
+      "zh": "利用新的 \" 青年思维 \" 研究和我们EMEA伙伴关系的经验教训,支持与AI进行独立学习。",
+      "en": "Drawing on new ThinkYoung research and lessons from our EMEA partnerships to support independent learning with AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI is prompting a fundamental reassessment of what education should prepare societies for. As intelligence becomes easier to access and apply, the question is no longer simply what people need to know, but which skills and capabilities will help them thrive in an AI-enabled world. Recent debates around PISA and AI, including those led by the OECD’s Andreas Schleicher ⁠, underscore this shift. They also point to a central lesson: as AI becomes more capable, the role of teachers becomes more important, not less. Their expertise, judgement and ability to guide learning remain essential. Equipping teachers, schools and governments with AI skills and confidence to make informed decisions about these tools must therefore be a priority for education systems.",
+      "id": "p2",
+      "zh": "大赦国际正在促使人们从根本上重新评估教育应如何为社会做好准备。随着情报变得更容易获取和运用,问题不再仅仅是人们需要知道的,但哪些技能和能力能帮助他们在人工智能带动的世界中蓬勃发展。最近关于PISA和AI的辩论,包括由经合组织的Andreas Schleicher领导的组织,强调这一转变。他们还指出一个中心教训:随着大赦国际的能力增强,教师的作用变得更加重要,更别提了他们的专长,判断力和指导学习的能力仍然至关重要。装备教师,因此,具有AI技能和信心的学校和政府必须把对这些工具作出知情决定作为教育系统的优先事项。",
+      "en": "AI is prompting a fundamental reassessment of what education should prepare societies for. As intelligence becomes easier to access and apply, the question is no longer simply what people need to know, but which skills and capabilities will help them thrive in an AI-enabled world. Recent debates around PISA and AI, including those led by the OECD’s Andreas Schleicher ⁠, underscore this shift. They also point to a central lesson: as AI becomes more capable, the role of teachers becomes more important, not less. Their expertise, judgement and ability to guide learning remain essential. Equipping teachers, schools and governments with AI skills and confidence to make informed decisions about these tools must therefore be a priority for education systems."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Across EMEA, we are working with governments and education systems, including in Estonia, Slovakia, Greece and Italy, amongst others to explore how AI can support educators. These collaborations share three priorities: equitable access to frontier AI tools, jointly designed AI literacy programmes, and ongoing measurement and evaluation, whilst adapting to local languages, curricula and institutions.",
+      "id": "p3",
+      "zh": "跨欧美亚,我们正在与政府和教育系统合作,包括爱沙尼亚,斯洛伐克,希腊和意大利,除其他外,探讨大赦国际如何支持教育工作者。这些合作有以下三个优先事项:* 公平利用边境人工智能工具;共同设计人工智能扫盲方案;和不断的衡量和评价,在适应当地语言的同时,课程设置和机构。",
+      "en": "Across EMEA, we are working with governments and education systems, including in Estonia, Slovakia, Greece and Italy, amongst others to explore how AI can support educators. These collaborations share three priorities: equitable access to frontier AI tools, jointly designed AI literacy programmes, and ongoing measurement and evaluation, whilst adapting to local languages, curricula and institutions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This report shares emerging lessons from our education partnerships in EMEA, focusing on educator support, AI literacy, local capability and evaluation. It examines what partners have tried, what they have reported and what remains uncertain. Country examples reflect their particular contexts and arrangements, and their findings should be interpreted within those limits. Five themes organise these lessons: clear educational goals, educator preparation, local partnerships, critical AI literacy and credible evidence.",
+      "id": "p4",
+      "zh": "本报告分享了我们欧洲-美洲教育伙伴关系中新出现的经验教训。注重对教育工作者的支持,AI识字;地方能力与评价。它研究了伙伴们尝试过什么他们所报的,和尚不确定的。国家实例反映其具体情况和安排,其调查结果应在这些限度内加以解释。五个主题组织这些课程:明确教育目标;教育者准备,地方伙伴关系,关键AI的通晓度和可信的证据。",
+      "en": "This report shares emerging lessons from our education partnerships in EMEA, focusing on educator support, AI literacy, local capability and evaluation. It examines what partners have tried, what they have reported and what remains uncertain. Country examples reflect their particular contexts and arrangements, and their findings should be interpreted within those limits. Five themes organise these lessons: clear educational goals, educator preparation, local partnerships, critical AI literacy and credible evidence."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Three early patterns are emerging from this work:",
+      "id": "p5",
+      "zh": "从这项工作中出现了三种早期模式:",
+      "en": "Three early patterns are emerging from this work:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Country partnerships offer context-specific lessons. Experiences in Estonia, Greece and Slovakia point to three lessons that other education systems can apply: strong public leadership to set a clear direction, investment in teachers' skills and confidence, and practical support tailored to local curricula and classroom needs. While implementation will vary across countries, these principles offer a useful foundation for governments seeking to integrate AI responsibly and at scale.",
+      "id": "p6",
+      "zh": "国家伙伴关系提供针对具体情况的经验教训。爱沙尼亚的经验,希腊和斯洛伐克指出其他教育系统可以应用的三门课程:强有力的公共领导,确定明确的方向,投资于教师的技能和信心,提供适合当地课程和课堂需要的实际支助。虽然各国的执行工作各不相同,这些原则为各国政府寻求以负责和规模化的方式纳入大赦国际提供了一个有益的基础。",
+      "en": "Country partnerships offer context-specific lessons. Experiences in Estonia, Greece and Slovakia point to three lessons that other education systems can apply: strong public leadership to set a clear direction, investment in teachers' skills and confidence, and practical support tailored to local curricula and classroom needs. While implementation will vary across countries, these principles offer a useful foundation for governments seeking to integrate AI responsibly and at scale."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Closing the AI guidance gap in education is becoming increasingly urgent. New research from ThinkYoung,⁠ which examines the ways teachers and students are already engaging with AI highlights a clear guidance gap: 79% of surveyed students reported using AI for homework or assignments, but only 47% reported being shown how. Governments need to support educators and give students clearer expectations. Below we set out how educators can be better supported to set the terms and conditions of use.",
+      "id": "p7",
+      "zh": "缩小AI在教育方面的指导差距变得越来越紧迫。校对:Portnoy79%的接受调查的学生报告说,他们利用AI从事家庭作业或任务;但只有47%的人报告说,他们是如何被证明的。各国政府需要支持教育工作者,使学生有更明确的期望。下面我们阐述如何更好地支持教育工作者确定使用条款和条件。",
+      "en": "Closing the AI guidance gap in education is becoming increasingly urgent. New research from ThinkYoung,⁠ which examines the ways teachers and students are already engaging with AI highlights a clear guidance gap: 79% of surveyed students reported using AI for homework or assignments, but only 47% reported being shown how. Governments need to support educators and give students clearer expectations. Below we set out how educators can be better supported to set the terms and conditions of use."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Early benefits for teachers are clear. Adoption and reported time savings for teachers are encouraging. Understanding where AI strengthens knowledge, independent thinking and retention requires sustained evaluation and through the government actions that we observed, we identify how to prioritise more research into this critical area.",
+      "id": "p8",
+      "zh": "教师的早期福利是明确的。教师的通过和节省时间的报告令人鼓舞。了解大赦国际在哪些方面加强了知识,独立思考和保留需要持续评估,并通过我们观察到的政府行动,我们确定如何优先进行这一关键领域的更多研究。",
+      "en": "Early benefits for teachers are clear. Adoption and reported time savings for teachers are encouraging. Understanding where AI strengthens knowledge, independent thinking and retention requires sustained evaluation and through the government actions that we observed, we identify how to prioritise more research into this critical area."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our aim is to share practical lessons from these partnerships that education leaders can consider in their own contexts. These are early experiences, rather than a single model for education systems to follow.",
+      "id": "p9",
+      "zh": "我们的目标是分享这些伙伴关系中的实际经验教训,教育领导人可以根据自己的情况加以考虑。这些是早期的经验,而不是教育系统的单一模式。",
+      "en": "Our aim is to share practical lessons from these partnerships that education leaders can consider in their own contexts. These are early experiences, rather than a single model for education systems to follow."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We are also learning how to judge progress with evidence: teacher adoption and reported time savings offer encouraging early signals. Surveys, programme monitoring and consultation help us understand participants’ experiences and the barriers they encounter.",
+      "id": "p10",
+      "zh": "我们还正在学习如何用证据判断进展情况:教师的收养和报告的节省时间提供了令人鼓舞的早期信号。调查,方案监测和协商有助于我们了解参与者的经验和他们遇到的障碍。",
+      "en": "We are also learning how to judge progress with evidence: teacher adoption and reported time savings offer encouraging early signals. Surveys, programme monitoring and consultation help us understand participants’ experiences and the barriers they encounter."
+    },
+    {
+      "kind": "paragraph",
+      "text": "At OpenAI, our mission is to ensure that artificial general intelligence benefits everyone. Helping learners flourish is central to that ambition. We believe that every young person should have the opportunity to develop the skills to participate in a world increasingly shaped by AI, whatever their background or wherever they attend school. We have a responsibility to contribute to that evidence and learn openly from the findings, including when they challenge our assumptions. Through the OpenAI Learning Lab, we are bringing education researchers together to understand when and how AI can support education systems.",
+      "id": "p11",
+      "zh": "在OpenAI, (英语:我们的任务是确保人工一般情报为所有人带来好处。帮助学习者繁荣是这一抱负的核心。我们认为,每个年轻人都应有机会发展技能,以参与一个日益由大赦国际塑造的世界。不论他们的背景如何,也不论他们在哪里上学。我们有责任为这些证据作出贡献,并公开从调查结果中吸取教训,包括当他们质疑我们的假设。通过OpenAI学习实验室,我们正在召集教育研究人员,以了解大赦国际何时以及如何支持教育系统。",
+      "en": "At OpenAI, our mission is to ensure that artificial general intelligence benefits everyone. Helping learners flourish is central to that ambition. We believe that every young person should have the opportunity to develop the skills to participate in a world increasingly shaped by AI, whatever their background or wherever they attend school. We have a responsibility to contribute to that evidence and learn openly from the findings, including when they challenge our assumptions. Through the OpenAI Learning Lab, we are bringing education researchers together to understand when and how AI can support education systems."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The choices made today will shape how the next generation learns, works and participates in society. With ambition, care, public leadership and a commitment to evidence, AI can help extend educational opportunity and strengthen young people’s capacity to understand, create and act for themselves.",
+      "id": "p12",
+      "zh": "今天所做的选择将决定下一代如何学习,工作并参与社会活动。带着野心照顾,公众领导和对证据的承诺,大赦国际可以帮助扩大教育机会,加强年轻人理解、理解、理解和理解的能力。创造并为自己采取行动。",
+      "en": "The choices made today will shape how the next generation learns, works and participates in society. With ambition, care, public leadership and a commitment to evidence, AI can help extend educational opportunity and strengthen young people’s capacity to understand, create and act for themselves."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Tom Duff Gordon",
+      "id": "p13",
+      "zh": "汤姆·多夫·戈登",
+      "en": "Tom Duff Gordon"
+    },
+    {
+      "kind": "paragraph",
+      "text": "VP, Global Affairs EMEA",
+      "id": "p14",
+      "zh": "村长,全球事务",
+      "en": "VP, Global Affairs EMEA"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Leah Belsky",
+      "id": "p15",
+      "zh": "利亚·贝尔斯基",
+      "en": "Leah Belsky"
+    },
+    {
+      "kind": "paragraph",
+      "text": "VP, Education",
+      "id": "p16",
+      "zh": "村长,学历",
+      "en": "VP, Education"
+    },
+    {
+      "kind": "paragraph",
+      "text": "November, 2026",
+      "id": "p17",
+      "zh": "十一月, ⁇ .2026 (英语).",
+      "en": "November, 2026"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p2",
+      "zh": "大赦国际正在促使人们从根本上重新评估教育应如何为社会做好准备。随着情报变得更容易获取和运用,问题不再仅仅是人们需要知道的,但哪些技能和能力能帮助他们在人工智能带动的世界中蓬勃发展。",
+      "en": "AI is prompting a fundamental reassessment of what education should prepare societies for. As intelligence becomes easier to access and apply, the question is no longer simply what people need to know, but which skills and capabilities will help them thrive in an AI-enabled world."
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "国家伙伴关系提供针对具体情况的经验教训。爱沙尼亚的经验,希腊和斯洛伐克指出其他教育系统可以应用的三门课程:强有力的公共领导,确定明确的方向,投资于教师的技能和信心,提供适合当地课程和课堂需要的实际支助。",
+      "en": "Country partnerships offer context-specific lessons. Experiences in Estonia, Greece and Slovakia point to three lessons that other education systems can apply: strong public leadership to set a clear direction, investment in teachers' skills and confidence, and practical support tailored to local curricula and classroom needs."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "缩小AI在教育方面的指导差距变得越来越紧迫。校对:Portnoy79%的接受调查的学生报告说,他们利用AI从事家庭作业或任务;但只有47%的人报告说,他们是如何被证明的。",
+      "en": "Closing the AI guidance gap in education is becoming increasingly urgent. New research from ThinkYoung,⁠ which examines the ways teachers and students are already engaging with AI highlights a clear guidance gap: 79% of surveyed students reported using AI for homework or assignments, but only 47% reported being shown how."
+    },
+    {
+      "paragraphId": "p11",
+      "zh": "在OpenAI, (英语:我们的任务是确保人工一般情报为所有人带来好处。帮助学习者繁荣是这一抱负的核心。",
+      "en": "At OpenAI, our mission is to ensure that artificial general intelligence benefits everyone. Helping learners flourish is central to that ambition."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "51a9fa27205716fb76e5d0f4e7786b31b9f20a6c79a9f5bb01430d7876da242d"
 }

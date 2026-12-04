@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-7eab091a475df40e9bbf",
+  "url": "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/",
+  "sourceTitle": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:36:42.801936+00:00",
+  "fetchedAt": "2026-12-04T03:36:50.924358+00:00",
+  "finalURL": "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/",
+  "language": "en",
+  "originalTitle": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
+  "author": "heathera",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Open science is critical to advancing medical research. To accelerate this progress, we’ve expanded our academic partnerships, giving researchers funding and access to our AI models like Muse Glimmer, SAM3, DINOv3, and Brain2Qwertyv2. These researchers are independently adapting our models for their own investigational research. Here are a few of the projects that are benefitting from our partnership:",
+      "id": "p1",
+      "zh": "开放科学对推进医学研究至关重要.为了加快这一进展,我们扩大了我们的学术伙伴关系,给予研究人员资金和进入我们的人工智能模型,如Muse Glimmer,SAM3, (英语).DINOv3, (英语).和 Brain2 Qwertyv2 (英语:Brain2 Qwertyv 2.这些研究者正在独立地调整我们的模型 用于自己的调查研究。以下是从我们的伙伴关系中受益的几个项目:",
+      "en": "Open science is critical to advancing medical research. To accelerate this progress, we’ve expanded our academic partnerships, giving researchers funding and access to our AI models like Muse Glimmer, SAM3, DINOv3, and Brain2Qwertyv2. These researchers are independently adapting our models for their own investigational research. Here are a few of the projects that are benefitting from our partnership:"
+    },
+    {
+      "kind": "heading",
+      "text": "Training Doctors in Virtual Reality",
+      "id": "p2",
+      "zh": "虚拟现实医生培训",
+      "en": "Training Doctors in Virtual Reality"
+    },
+    {
+      "kind": "paragraph",
+      "text": "At Louisiana State University, Dr. Peter DeBlieux and his team are using Muse Glimmer, SAM 3, DINOv3, and other models from Meta, along with Meta Quest 3 headsets to develop COPES, an experimental coaching platform that supports healthcare professionals with medical procedural training in virtual reality. The system will aim to provide adaptive guidance, real-time performance assessment, and personalized feedback across technical execution, patient communication, clinical reasoning, and decision-making. Working virtually means medical students can learn complicated procedures in situations where practicing on real patients may be risky, and virtual instruction means more medical professionals can receive high quality technical and communications training — no matter where they are.",
+      "id": "p3",
+      "zh": "在路易斯安那州立大学,医生Peter DeBlieux和他的团队正在使用Muse Glimmer,SAM 3号导弹DINOv3, (英语).和梅塔的其他模型,和Meta Quest 3发头一起开发 COPES,实验性辅导平台,支持保健专业人员在虚拟现实中接受医疗程序培训。该系统旨在提供适应性指导,实时业绩评估在技术执行过程中提供个性化反馈,病人的交流,临床推理,与决策。工作实际上意味着医学院学生在实际病人身上的练习可能很危险的情况下,可以学习复杂的程序,和虚拟教学意味着更多的医疗专业人员可以接受高质量的技术和通信培训——无论他们身在何处.",
+      "en": "At Louisiana State University, Dr. Peter DeBlieux and his team are using Muse Glimmer, SAM 3, DINOv3, and other models from Meta, along with Meta Quest 3 headsets to develop COPES, an experimental coaching platform that supports healthcare professionals with medical procedural training in virtual reality. The system will aim to provide adaptive guidance, real-time performance assessment, and personalized feedback across technical execution, patient communication, clinical reasoning, and decision-making. Working virtually means medical students can learn complicated procedures in situations where practicing on real patients may be risky, and virtual instruction means more medical professionals can receive high quality technical and communications training — no matter where they are."
+    },
+    {
+      "kind": "heading",
+      "text": "Helping Doctors Find the Source of Epilepsy",
+      "id": "p4",
+      "zh": "帮助医生找到癫痫病源",
+      "en": "Helping Doctors Find the Source of Epilepsy"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Dr. Pierre Bourdillon at Rothschild Hospital Foundation is using AI research and models from Meta including NeuralSet, Brain2Qwertyv2, Tribev2, and DINOv3, in research projects aimed at better understanding the source of epilepsy in the brain. Currently, epilepsy can’t be directly visualized in brain images, making it difficult for clinicians to identify its source. Dr. Bourdillon is using AI to develop a tool that can enable simulations of epileptic seizures originating in different regions of the brain. This approach could one day enable doctors to select the simulation that best matches their patient’s case, allowing them to form a strong hypothesis about where the patient’s epilepsy originates. This early-stage research could improve accuracy in a range of epilepsy treatments, including surgical removal of affected brain tissue and device implantation designed to disrupt epileptic activity. The simulations also have the potential to help researchers address speech and motor restoration in patients with brain injuries.",
+      "id": "p5",
+      "zh": "医生Rothschild医院基金会的Pierre Bourdillon 正在使用来自Meta的AI研究和模型,包括NeuralSet,大脑2Qwertyv2,部落v2,和 DINOv3 软件在研究项目中,旨在更好地了解脑部癫痫病的根源。目前,癫痫无法在脑部影像中直接被直观,使临床医生难以辨别其来源。医生Bourdillon正在利用AI开发一种工具,能够模拟来自大脑不同地区的癫痫发作.这种方法可以使医生有一天能够选择最符合病人情况的模拟方法,让他们对病人的癫痫病发源地形成强烈的假设.这一早期研究可以提高一系列癫痫治疗的准确性,包括手术取出受影响的脑组织并植入旨在扰乱癫痫活动的设备。模拟还有可能帮助研究人员解决脑损伤患者的言语和运动恢复问题.",
+      "en": "Dr. Pierre Bourdillon at Rothschild Hospital Foundation is using AI research and models from Meta including NeuralSet, Brain2Qwertyv2, Tribev2, and DINOv3, in research projects aimed at better understanding the source of epilepsy in the brain. Currently, epilepsy can’t be directly visualized in brain images, making it difficult for clinicians to identify its source. Dr. Bourdillon is using AI to develop a tool that can enable simulations of epileptic seizures originating in different regions of the brain. This approach could one day enable doctors to select the simulation that best matches their patient’s case, allowing them to form a strong hypothesis about where the patient’s epilepsy originates. This early-stage research could improve accuracy in a range of epilepsy treatments, including surgical removal of affected brain tissue and device implantation designed to disrupt epileptic activity. The simulations also have the potential to help researchers address speech and motor restoration in patients with brain injuries."
+    },
+    {
+      "kind": "heading",
+      "text": "Improving Our Understanding of Rare Diseases",
+      "id": "p6",
+      "zh": "增进我们对罕见疾病的认识",
+      "en": "Improving Our Understanding of Rare Diseases"
+    },
+    {
+      "kind": "paragraph",
+      "text": "At Columbia University, Dr. Wolfgang Pernice has partnered with Meta to adapt the DINO family of models to improve analysis of microscopy images of cells, helping doctors understand how rare diseases appear in cells. In conventional image analysis methods, researchers have to know what they are looking for in advance, limiting their analysis. But the adapted Cell-DINO, DINO-BoC, and FINO models generate unbiased representations of the inner workings of cells, allowing scientists to decode the complex patterns by which rare diseases manifest in human cells. This can help improve our understanding of rare diseases and accelerate drug discovery.",
+      "id": "p7",
+      "zh": "在哥伦比亚大学,医生Wolfgang Pernice与Meta合作,调整了DINO模型家族,以改进对细胞显微镜影像的分析,帮助医生了解罕见的疾病在细胞中是如何出现的.在传统的图像分析方法中,研究人员必须事先知道他们在找什么限制他们的分析。但经过改造的Cell-DINO,迪诺 - 博克,和FINO模型 产生无偏见的表达 细胞的内部工作,使科学家可以解码人类细胞中 罕见病的复杂模式。这有助于增进我们对罕见疾病的了解并加速药物的发现。",
+      "en": "At Columbia University, Dr. Wolfgang Pernice has partnered with Meta to adapt the DINO family of models to improve analysis of microscopy images of cells, helping doctors understand how rare diseases appear in cells. In conventional image analysis methods, researchers have to know what they are looking for in advance, limiting their analysis. But the adapted Cell-DINO, DINO-BoC, and FINO models generate unbiased representations of the inner workings of cells, allowing scientists to decode the complex patterns by which rare diseases manifest in human cells. This can help improve our understanding of rare diseases and accelerate drug discovery."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Each of these investigational projects highlights AI’s unique ability to fill critical research gaps. While all of the work featured here is early-stage, we look forward to the potential breakthroughs enabled by our AI models. To learn more about our Open Source AI for Science Summit, where we interviewed the researchers, head to our AI blog.",
+      "id": "p8",
+      "zh": "每个调查项目都突出了大赦国际填补关键研究空白的独特能力。虽然这里的所有作品都是早期的,我们期待着AI模式可能带来的突破。为了更多地了解我们科学峰会的开放源码AI,在那里,我们采访了研究人员,我们的AI博客。",
+      "en": "Each of these investigational projects highlights AI’s unique ability to fill critical research gaps. While all of the work featured here is early-stage, we look forward to the potential breakthroughs enabled by our AI models. To learn more about our Open Source AI for Science Summit, where we interviewed the researchers, head to our AI blog."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "开放科学对推进医学研究至关重要.为了加快这一进展,我们扩大了我们的学术伙伴关系,给予研究人员资金和进入我们的人工智能模型,如Muse Glimmer,SAM3, (英语).DINOv3, (英语).和 Brain2 Qwertyv2 (英语:Brain2 Qwertyv 2.这些研究者正在独立地调整我们的模型 用于自己的调查研究。以下是从我们的伙伴关系中受益的几个项目:",
+      "en": "Open science is critical to advancing medical research. To accelerate this progress, we’ve expanded our academic partnerships, giving researchers funding and access to our AI models like Muse Glimmer, SAM3, DINOv3, and Brain2Qwertyv2."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "在路易斯安那州立大学,医生Peter DeBlieux和他的团队正在使用Muse Glimmer,SAM 3号导弹DINOv3, (英语).和梅塔的其他模型,和Meta Quest 3发头一起开发 COPES,实验性辅导平台,支持保健专业人员在虚拟现实中接受医疗程序培训。该系统旨在提供适应性指导,实时业绩评估在技术执行过程中提供个性化反馈,病人的交流,临床推理,与决策。",
+      "en": "At Louisiana State University, Dr. Peter DeBlieux and his team are using Muse Glimmer, SAM 3, DINOv3, and other models from Meta, along with Meta Quest 3 headsets to develop COPES, an experimental coaching platform that supports healthcare professionals with medical procedural training in virtual reality."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "医生Rothschild医院基金会的Pierre Bourdillon 正在使用来自Meta的AI研究和模型,包括NeuralSet,大脑2Qwertyv2,部落v2,和 DINOv3 软件在研究项目中,旨在更好地了解脑部癫痫病的根源。目前,癫痫无法在脑部影像中直接被直观,使临床医生难以辨别其来源。",
+      "en": "Dr. Pierre Bourdillon at Rothschild Hospital Foundation is using AI research and models from Meta including NeuralSet, Brain2Qwertyv2, Tribev2, and DINOv3, in research projects aimed at better understanding the source of epilepsy in the brain."
+    },
+    {
+      "paragraphId": "p8",
+      "zh": "每个调查项目都突出了大赦国际填补关键研究空白的独特能力。虽然这里的所有作品都是早期的,我们期待着AI模式可能带来的突破。",
+      "en": "Each of these investigational projects highlights AI’s unique ability to fill critical research gaps. While all of the work featured here is early-stage, we look forward to the potential breakthroughs enabled by our AI models."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "214e258d8c490200dcaf8b0ea13ba0cb1cac0d039a80c04154a483b1467e28cf"
+}

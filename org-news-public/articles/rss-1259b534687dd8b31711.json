@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-1259b534687dd8b31711",
+  "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+  "sourceTitle": "Richpanel helps companies automate 50% of support in 30 days",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:36:36.977893+00:00",
+  "fetchedAt": "2026-12-04T03:36:39.134919+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/richpanel-ai-customer-support/",
+  "language": "en",
+  "originalTitle": "Richpanel helps companies automate 50% of support in 30 days",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Richpanel uses GPT‑6 Astra and GPT‑6.1 Sol to equip its AI support agents with tools and procedures, and GPT‑6 Luna for their conversations.",
+      "id": "p1",
+      "zh": "Richpanel使用GPT ⁇ 6 Astra和GPT ⁇ 6.1 Sol为其AI辅助代理提供工具和程序,和GPT ⁇ 6 卢纳的谈话。",
+      "en": "Richpanel uses GPT‑6 Astra and GPT‑6.1 Sol to equip its AI support agents with tools and procedures, and GPT‑6 Luna for their conversations."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Startup",
+      "id": "p2",
+      "zh": "公司规模 :启动",
+      "en": "Company size: Startup"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: Asia-Pacific & Oceania",
+      "id": "p3",
+      "zh": "地区 :亚太和大洋洲",
+      "en": "Region: Asia-Pacific & Oceania"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Technology",
+      "id": "p4",
+      "zh": "工业:技术",
+      "en": "Industry: Technology"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: API",
+      "id": "p5",
+      "zh": "产品:API 互联网档案馆的存檔,存档日期2013-12-02.",
+      "en": "Products: API"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Beyond knowing how to answer a customer’s request, AI support agents need to be able to execute a solution. And for that, they need access to the right tools and instructions.",
+      "id": "p6",
+      "zh": "除了知道如何回答顾客的要求之外,AI支援人员需要能够执行一个解决方案.为此,他们需要获得正确的工具和指示。",
+      "en": "Beyond knowing how to answer a customer’s request, AI support agents need to be able to execute a solution. And for that, they need access to the right tools and instructions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "According to Richpanel CEO Amit RG, human support agents can use 20 or 30 tools to serve a customer, and the procedures they follow may never have been written down.",
+      "id": "p7",
+      "zh": "根据Richpanel CEO Amit RG的说法,人力支援人员可以使用20或30个工具为客户服务,而他们遵循的程序可能从未被记录下来。",
+      "en": "According to Richpanel CEO Amit RG, human support agents can use 20 or 30 tools to serve a customer, and the procedures they follow may never have been written down."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Richpanel ⁠ solves that using OpenAI models to both set up the tools and procedures AI support agents need to act and handle customer conversations.",
+      "id": "p8",
+      "zh": "Richpanel QQ解决了使用OpenAI模型同时设置工具和程序AI支持代理需要采取行动和处理客户对话的问题.",
+      "en": "Richpanel ⁠ solves that using OpenAI models to both set up the tools and procedures AI support agents need to act and handle customer conversations."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The intelligence is no longer the bottleneck. It’s everything around it.”",
+      "id": "p9",
+      "zh": "“情报不再是瓶颈。这都是周围的一切。",
+      "en": "“The intelligence is no longer the bottleneck. It’s everything around it.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Amit RG, CEO, Richpanel",
+      "id": "p10",
+      "zh": "- 发射RG,首席执行官,里士多纳",
+      "en": "—Amit RG, CEO, Richpanel"
+    },
+    {
+      "kind": "heading",
+      "text": "Building the tools and procedures for AI support",
+      "id": "p11",
+      "zh": "建立AI支持的工具和程序",
+      "en": "Building the tools and procedures for AI support"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Deploying a support agent often requires a forward-deployed engineer to connect the agent to a customer’s systems and define how it should work. Amit saw that many companies didn’t have engineers to spare and asked himself, “What if that forward-deployed engineer itself was an AI agent?”",
+      "id": "p12",
+      "zh": "部署辅助代理往往需要前方部署的工程师将代理与客户的系统连接起来,并确定其应如何运作。阿米特看到许多公司没有工程师可以闲置,“如果前方部署的工程师本身是AI的代理人呢?”",
+      "en": "Deploying a support agent often requires a forward-deployed engineer to connect the agent to a customer’s systems and define how it should work. Amit saw that many companies didn’t have engineers to spare and asked himself, “What if that forward-deployed engineer itself was an AI agent?”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "So Richpanel built it: an AI manager to handle agent setup. Customers began calling it Boss AI. It writes procedures and defines how Richpanel’s frontline support agent, copilot, and quality-assurance agent call the tools they need.",
+      "id": "p13",
+      "zh": "因此里希帕内尔建造了它:一个处理代理设置的人工智能管理器.顾客开始称它为AI老板.它写程序 并定义Richpanel的前线支援代理,副驾驶,和质量保证代理 调用他们需要的工具。",
+      "en": "So Richpanel built it: an AI manager to handle agent setup. Customers began calling it Boss AI. It writes procedures and defines how Richpanel’s frontline support agent, copilot, and quality-assurance agent call the tools they need."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Richpanel uses GPT‑6 Astra and GPT‑6.1 Sol for Boss AI, prioritizing accuracy when building the tools and procedures its other agents will follow.",
+      "id": "p14",
+      "zh": "Richpanel使用GPT-6 Astra和GPT-6.1 Sol为AI老板,在建立工具和程序时优先注意准确性,其其他代理人将遵循。",
+      "en": "Richpanel uses GPT‑6 Astra and GPT‑6.1 Sol for Boss AI, prioritizing accuracy when building the tools and procedures its other agents will follow."
+    },
+    {
+      "kind": "heading",
+      "text": "Balancing intelligence and cost across support operations",
+      "id": "p15",
+      "zh": "平衡各种支助行动的情报和费用",
+      "en": "Balancing intelligence and cost across support operations"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Richpanel designs the frontline agent to handle hundreds of thousands of conversations, making the cost of each interaction an important part of model selection. It uses GPT‑6 Luna and other OpenAI models for that work. Amit says Richpanel takes the same approach to its copilot and quality-assurance agents.",
+      "id": "p16",
+      "zh": "Richpanel设计了前线智能体 处理数十万次谈话使每次互动的成本成为模型选择的一个重要部分.它使用GPT-6 Luna和其他OpenAI模型来进行这项工作.阿米特说Richpanel对它的副驾驶和质量保证剂采取了同样的做法.",
+      "en": "Richpanel designs the frontline agent to handle hundreds of thousands of conversations, making the cost of each interaction an important part of model selection. It uses GPT‑6 Luna and other OpenAI models for that work. Amit says Richpanel takes the same approach to its copilot and quality-assurance agents."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“What matters is a balance of cost and intelligence,” Amit says. Richpanel’s customers may already use low-cost outsourced support. Automating their operations has to make financial sense against that starting point.",
+      "id": "p17",
+      "zh": "Amit说,“重要的是费用和情报的平衡。”Richpanel的客户可能已经使用低成本的外包支持.其业务自动化必须使财务与这一起点相对应。",
+      "en": "“What matters is a balance of cost and intelligence,” Amit says. Richpanel’s customers may already use low-cost outsourced support. Automating their operations has to make financial sense against that starting point."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Amit credits OpenAI with making models available that can handle long context and longer tasks while remaining cost efficient. Richpanel can use deeper reasoning to prepare its support agents and more economical models to run the conversations that follow.",
+      "id": "p18",
+      "zh": "Amit通过提供能够处理较长上下文和较长任务同时保持成本效率的模型来信用OpenAI.Richpanel可以使用更深层次的推理来准备它的辅助代理以及更经济的模型来运行接下来的对话.",
+      "en": "Amit credits OpenAI with making models available that can handle long context and longer tasks while remaining cost efficient. Richpanel can use deeper reasoning to prepare its support agents and more economical models to run the conversations that follow."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“OpenAI models can run these long-context, longer-horizon tasks while still being very cost efficient.”",
+      "id": "p19",
+      "zh": "\" OpenAI模型可以运行这些长篇小说,任务范围更长,但成本效率仍然很高。”",
+      "en": "“OpenAI models can run these long-context, longer-horizon tasks while still being very cost efficient.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Amit RG, CEO, Richpanel",
+      "id": "p20",
+      "zh": "- 发射RG,首席执行官,里士多纳",
+      "en": "—Amit RG, CEO, Richpanel"
+    },
+    {
+      "kind": "paragraph",
+      "text": "At the time of the October 2026 interview, Amit said Richpanel had completed approximately 300 AI customer-support deployments over the previous six months.",
+      "id": "p21",
+      "zh": "在2026年10月接受采访时,Amit说,Richpanel在过去六个月完成了大约300次AI客户支持部署。",
+      "en": "At the time of the October 2026 interview, Amit said Richpanel had completed approximately 300 AI customer-support deployments over the previous six months."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The company guarantees customers a 50% automation rate within the first 30 days or their money back. Amit says it met that commitment across all of those deployments, adding, “In each of the cases, the AI is beating human support agents when it comes to customer satisfaction.”",
+      "id": "p22",
+      "zh": "公司保证客户在前30天内实现50%的自动化率,或收回他们的钱.Amit说,在所有部署中,它都履行了这一承诺,添加,“在每个案件中,在涉及客户满意度时,大赦国际正在殴打人类辅助人员。”",
+      "en": "The company guarantees customers a 50% automation rate within the first 30 days or their money back. Amit says it met that commitment across all of those deployments, adding, “In each of the cases, the AI is beating human support agents when it comes to customer satisfaction.”"
+    },
+    {
+      "kind": "heading",
+      "text": "OpenAI <3 startups",
+      "id": "p23",
+      "zh": "OpenAI < 3 启动",
+      "en": "OpenAI <3 startups"
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p24",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p25",
+      "zh": "产品更新,实用指南,即将到来的事件,还有更多。",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "Richpanel使用GPT ⁇ 6 Astra和GPT ⁇ 6.1 Sol为其AI辅助代理提供工具和程序,和GPT ⁇ 6 卢纳的谈话。",
+      "en": "Richpanel uses GPT‑6 Astra and GPT‑6.1 Sol to equip its AI support agents with tools and procedures, and GPT‑6 Luna for their conversations."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "根据Richpanel CEO Amit RG的说法,人力支援人员可以使用20或30个工具为客户服务,而他们遵循的程序可能从未被记录下来。",
+      "en": "According to Richpanel CEO Amit RG, human support agents can use 20 or 30 tools to serve a customer, and the procedures they follow may never have been written down."
+    },
+    {
+      "paragraphId": "p21",
+      "zh": "在2026年10月接受采访时,Amit说,Richpanel在过去六个月完成了大约300次AI客户支持部署。",
+      "en": "At the time of the October 2026 interview, Amit said Richpanel had completed approximately 300 AI customer-support deployments over the previous six months."
+    },
+    {
+      "paragraphId": "p22",
+      "zh": "公司保证客户在前30天内实现50%的自动化率,或收回他们的钱.Amit说,在所有部署中,它都履行了这一承诺,添加,“在每个案件中,在涉及客户满意度时,大赦国际正在殴打人类辅助人员。”",
+      "en": "The company guarantees customers a 50% automation rate within the first 30 days or their money back. Amit says it met that commitment across all of those deployments, adding, “In each of the cases, the AI is beating human support agents when it comes to customer satisfaction.”"
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "3ad4daf89775411d26b25148f021b7aedf5d8d5cddfb6f860bdfe2b55fe9547f"
+}

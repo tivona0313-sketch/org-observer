@@ -3,8 +3,116 @@
   "id": "rss-33b95c2112c46efd0955",
   "url": "https://openai.com/index/our-new-blog-for-science",
   "sourceTitle": "Our new blog for science",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.139146+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.172577+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:39:10.345582+00:00",
+  "fetchedAt": "2026-12-04T03:39:12.405981+00:00",
+  "finalURL": "https://openai.com/index/our-new-blog-for-science/",
+  "language": "en",
+  "originalTitle": "Our new blog for science",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "We’re starting the OpenAI science blog to give scientists and academic researchers a place to share what they’re discovering with AI and how they’re doing the work. Our mission is to ensure that AGI benefits all of humanity, and accelerating scientific discovery is one of the most impactful ways we can work toward that goal.",
+      "id": "p1",
+      "zh": "给科学家和学术研究者一个与AI分享他们发现的东西以及他们如何工作的地方。我们的任务是确保爱奇艺国际造福全人类加速科学发现是我们能够为实现这一目标而努力的最具影响力的方法之一。",
+      "en": "We’re starting the OpenAI science blog to give scientists and academic researchers a place to share what they’re discovering with AI and how they’re doing the work. Our mission is to ensure that AGI benefits all of humanity, and accelerating scientific discovery is one of the most impactful ways we can work toward that goal."
+    },
+    {
+      "kind": "heading",
+      "text": "What we’ll share",
+      "id": "p2",
+      "zh": "我们会分享的",
+      "en": "What we’ll share"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ll publish work across a broad range of scientific disciplines, including:",
+      "id": "p3",
+      "zh": "我们将出版涉及众多科学学科的作品,包括:",
+      "en": "We’ll publish work across a broad range of scientific disciplines, including:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Research and discoveries: New scientific results and updates on ongoing research from OpenAI, our collaborators, and the broader scientific community.",
+      "id": "p4",
+      "zh": "研究和发现:OpenAI公司的新科学成果和关于正在进行的研究的最新情况;我们的合作者,以及更广泛的科学界。",
+      "en": "Research and discoveries: New scientific results and updates on ongoing research from OpenAI, our collaborators, and the broader scientific community."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Methods and practical guidance: Examples of how scientists use our models for tasks such as scientific computing, data analysis, exploring literature, and planning experiments. We’ll share approaches others can adapt, including how to check the work and where a method falls short.",
+      "id": "p5",
+      "zh": "方法和实用指导:科学家如何使用我们的模型 完成科学计算等任务的例子数据分析,探索文学,和规划实验。我们将分享其他人可以适应的方法,包括如何检查工作以及方法的不足之处。",
+      "en": "Methods and practical guidance: Examples of how scientists use our models for tasks such as scientific computing, data analysis, exploring literature, and planning experiments. We’ll share approaches others can adapt, including how to check the work and where a method falls short."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Perspectives from the scientific community: Firsthand accounts from researchers using AI, what they are learning, and how these capabilities are affecting their disciplines. We’ll also discuss open questions about scientific practice and how to make these tools useful to more people.",
+      "id": "p6",
+      "zh": "科学界的观点:使用AI的研究人员的第一手资料,他们所学的,以及这些能力如何影响他们的学科。以及如何让这些工具对更多人有用。",
+      "en": "Perspectives from the scientific community: Firsthand accounts from researchers using AI, what they are learning, and how these capabilities are affecting their disciplines. We’ll also discuss open questions about scientific practice and how to make these tools useful to more people."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Science expands our understanding of the world and makes advances possible, from better medicines to new sources of energy. Many of those advances begin with fundamental questions whose practical significance becomes clear only years later.",
+      "id": "p7",
+      "zh": "科学扩大了我们对世界的理解 并使得进步成为可能从更好的药品到新的能源。其中许多进展都从基本问题入手,而这些问题的实际意义仅在几年后就变得很明显了。",
+      "en": "Science expands our understanding of the world and makes advances possible, from better medicines to new sources of energy. Many of those advances begin with fundamental questions whose practical significance becomes clear only years later."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In recent months, we’ve seen an expanding range of scientific problems our models can address. In September, an internal OpenAI system produced a proof addressing the Navier–Stokes existence and smoothness problem⁠, a longstanding question about the equations describing fluid motion. In early October, we released a broad range of mathematical results⁠. Among them was a result on the quasi-Riemann hypothesis⁠, with a result that gives a tighter bound on the error in a classical formula for estimating how many primes lie below a given number. Later that month, we shared results across mathematics, computer science, and physics⁠ concerning how waves concentrate, the limits of efficient computation, and the mathematical foundations of interacting quantum field theory.",
+      "id": "p8",
+      "zh": "最近几个月,我们的模型可以解决的科技问题越来越多。九月时.一个内部的OpenAI系统提供了解决纳维耶-斯托克斯存在和平滑问题的证明,关于描述流体运动的等式的长期问题。10月上旬,我们发布了广泛的数学结果。其中有对准里曼假设的结果...,结果可以使一个用于估计一个给定数字以下有多少个质数的古典公式中的错误有更严格的约束.那个月下旬,我们分享了数学的成果,计算机科学,和物理 有关波如何集中,高效率计算的限制,以及相互作用的量子场理论的数学基础.",
+      "en": "In recent months, we’ve seen an expanding range of scientific problems our models can address. In September, an internal OpenAI system produced a proof addressing the Navier–Stokes existence and smoothness problem⁠, a longstanding question about the equations describing fluid motion. In early October, we released a broad range of mathematical results⁠. Among them was a result on the quasi-Riemann hypothesis⁠, with a result that gives a tighter bound on the error in a classical formula for estimating how many primes lie below a given number. Later that month, we shared results across mathematics, computer science, and physics⁠ concerning how waves concentrate, the limits of efficient computation, and the mathematical foundations of interacting quantum field theory."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In biology, researchers are using AI to analyze complex datasets, connect findings across fields, and develop new hypotheses to test in the lab. Working with PerturbAI and Scripps Research⁠, thousands of agents powered by GPT‑Rosalind analyzed existing experimental data from millions of mouse brain cells in 32 minutes. By connecting the effects of gene disruptions with scientific literature, they identified possible biological mechanisms for scientists to test. Researchers are also developing their own approaches: César de la Fuente’s team uses ChatGPT and Codex⁠ to build algorithms that identify potential antibiotic molecules, which they then make and test in the lab.",
+      "id": "p9",
+      "zh": "在生物学中,研究人员正在利用AI分析复杂的数据集,* 将实地调查结果联系起来,并开发出新的假说,在实验室进行测试.与PerturbAI和Scripps研究公司合作,由GPT-Rosalind提供动力的上千种毒剂在32分钟内分析了数百万只老鼠脑细胞现有的实验数据.通过将基因中断的影响与科学文献联系起来,他们确定了科学家测试的可能生物机制。研究人员也正在制定自己的办法:César de la Fuente的团队使用ChatGPT和Codex 来构建识别潜在抗生素分子的算法,然后在实验室里做测试。",
+      "en": "In biology, researchers are using AI to analyze complex datasets, connect findings across fields, and develop new hypotheses to test in the lab. Working with PerturbAI and Scripps Research⁠, thousands of agents powered by GPT‑Rosalind analyzed existing experimental data from millions of mouse brain cells in 32 minutes. By connecting the effects of gene disruptions with scientific literature, they identified possible biological mechanisms for scientists to test. Researchers are also developing their own approaches: César de la Fuente’s team uses ChatGPT and Codex⁠ to build algorithms that identify potential antibiotic molecules, which they then make and test in the lab."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These capabilities bring new possibilities and changes to scientific practice. In mathematics, systems that generate proofs raise questions about how new arguments are checked, explained, and incorporated into the field. In experimental sciences, exploring more hypotheses creates opportunities — and challenges — in deciding which experiments to pursue. Across disciplines, researchers are considering what these tools mean for training, attribution, and the skills their work requires. The implications will differ by field, and scientific communities should help shape how these tools are used.",
+      "id": "p10",
+      "zh": "这些能力为科学实践带来了新的可能性和变化.在数学方面,生成证据的系统提出了如何检查新参数的问题,解释一下,并融入了这个领域。在实验科学中,探索更多的假设创造了机会——和挑战——来决定要进行哪些实验。跨学科,研究人员正在考虑这些工具对培训意味着什么,归属,和他们的工作需要的技能。影响将因领域而异,科学界应帮助确定这些工具的使用方式。",
+      "en": "These capabilities bring new possibilities and changes to scientific practice. In mathematics, systems that generate proofs raise questions about how new arguments are checked, explained, and incorporated into the field. In experimental sciences, exploring more hypotheses creates opportunities — and challenges — in deciding which experiments to pursue. Across disciplines, researchers are considering what these tools mean for training, attribution, and the skills their work requires. The implications will differ by field, and scientific communities should help shape how these tools are used."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We hope this blog helps more people understand how AI is changing science and how they can use it to explore new questions and make discoveries of their own.",
+      "id": "p11",
+      "zh": "我们希望这个博客能帮助更多人理解AI是如何改变科学的,",
+      "en": "We hope this blog helps more people understand how AI is changing science and how they can use it to explore new questions and make discoveries of their own."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "给科学家和学术研究者一个与AI分享他们发现的东西以及他们如何工作的地方。我们的任务是确保爱奇艺国际造福全人类加速科学发现是我们能够为实现这一目标而努力的最具影响力的方法之一。",
+      "en": "We’re starting the OpenAI science blog to give scientists and academic researchers a place to share what they’re discovering with AI and how they’re doing the work. Our mission is to ensure that AGI benefits all of humanity, and accelerating scientific discovery is one of the most impactful ways we can work toward that goal."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "在生物学中,研究人员正在利用AI分析复杂的数据集,* 将实地调查结果联系起来,并开发出新的假说,在实验室进行测试.与PerturbAI和Scripps研究公司合作,由GPT-Rosalind提供动力的上千种毒剂在32分钟内分析了数百万只老鼠脑细胞现有的实验数据.通过将基因中断的影响与科学文献联系起来,他们确定了科学家测试的可能生物机制。研究人员也正在制定自己的办法:César de la Fuente的团队使用ChatGPT和Codex 来构建识别潜在抗生素分子的算法,然后在实验室里做测试。",
+      "en": "In biology, researchers are using AI to analyze complex datasets, connect findings across fields, and develop new hypotheses to test in the lab. Working with PerturbAI and Scripps Research⁠, thousands of agents powered by GPT‑Rosalind analyzed existing experimental data from millions of mouse brain cells in 32 minutes."
+    },
+    {
+      "paragraphId": "p10",
+      "zh": "这些能力为科学实践带来了新的可能性和变化.在数学方面,生成证据的系统提出了如何检查新参数的问题,解释一下,并融入了这个领域。在实验科学中,探索更多的假设创造了机会——和挑战——来决定要进行哪些实验。",
+      "en": "These capabilities bring new possibilities and changes to scientific practice. In mathematics, systems that generate proofs raise questions about how new arguments are checked, explained, and incorporated into the field."
+    },
+    {
+      "paragraphId": "p11",
+      "zh": "我们希望这个博客能帮助更多人理解AI是如何改变科学的,",
+      "en": "We hope this blog helps more people understand how AI is changing science and how they can use it to explore new questions and make discoveries of their own."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "c8f31f7c3aef67df1a060e933d856e7a713058bf26a0713f25c476c0da082c83"
 }

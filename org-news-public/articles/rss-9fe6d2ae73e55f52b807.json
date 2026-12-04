@@ -3,8 +3,326 @@
   "id": "rss-9fe6d2ae73e55f52b807",
   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
   "sourceTitle": "Our first phase of embedded assessments",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.136051+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.180525+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:38:47.091483+00:00",
+  "fetchedAt": "2026-12-04T03:38:49.681074+00:00",
+  "finalURL": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+  "language": "en",
+  "originalTitle": "Our first phase of embedded assessments",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "We have signed agreements with four independent assessors—Apollo Research, METR, Transluce, and Goodfire—for our first phase of embedded assessments. As AI capabilities advance rapidly and the potential risks grow, public reporting from independent assessments can give people a clearer view of how labs are evaluating and managing those risks.",
+      "id": "p1",
+      "zh": "我们与4名独立评估员签署了协议——阿波罗研究公司,METR, (英语).转动,我们的第一阶段嵌入式评估。随着人工智能能力迅速发展,潜在风险增加,独立评估的公开报告可以使人们更清楚地了解实验室如何评估和管理这些风险。",
+      "en": "We have signed agreements with four independent assessors—Apollo Research, METR, Transluce, and Goodfire—for our first phase of embedded assessments. As AI capabilities advance rapidly and the potential risks grow, public reporting from independent assessments can give people a clearer view of how labs are evaluating and managing those risks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Embedded assessments give independent experts deep access to a lab’s internal models and systems to assess model alignment and the effectiveness of safeguards over an extended period of time, especially where relevant to our safety cases. Based on what each evaluation needs, assessors receive access to some of the same internal resources our researchers use, including model checkpoints, source code, training and evaluation data, monitoring systems, technical documentation, and discussions with the researchers and engineers responsible for the work. This access gives assessors the evidence and context to pursue independent evaluations and uncover failures we may not have anticipated.",
+      "id": "p2",
+      "zh": "嵌入式评估使独立专家能够深入了解实验室的内部模型和系统,以评估模型的调整和保障措施相对于扩大的模型和系统的有效性。期间,特别是和我们的安全案件有关的地方根据每项评价的需要,评估员可以使用我们研究人员使用的一些相同的内部资源,包括示范检查站,源代码,培训与评价数据;监测系统,技术文件,并与负责这项工作的研究人员和工程师进行讨论。这种访问使评估人员有证据和背景,可以进行独立评估并发现我们可能没有预料到的失败。",
+      "en": "Embedded assessments give independent experts deep access to a lab’s internal models and systems to assess model alignment and the effectiveness of safeguards over an extended period of time, especially where relevant to our safety cases. Based on what each evaluation needs, assessors receive access to some of the same internal resources our researchers use, including model checkpoints, source code, training and evaluation data, monitoring systems, technical documentation, and discussions with the researchers and engineers responsible for the work. This access gives assessors the evidence and context to pursue independent evaluations and uncover failures we may not have anticipated."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our initial assessments focus on alignment and safeguards for models during training and internal use, complementing our safety cases. They build on our priorities and principles for third party assessments and years of work with third party evaluators, including a recent pilot assessment of our internal monitoring systems⁠ with deep internal access and an investigation of the Hugging Face incident⁠. We’ll use what we learn to deepen our work with independent experts in the coming months. These efforts also support our commitments under the White House Accord on Super Intelligence, where we agreed to independent assessments of our safety controls. These collaborations can contribute to stronger shared standards for independent assessment and public transparency across the industry.",
+      "id": "p3",
+      "zh": "我们的初步评估侧重于在培训和内部使用过程中对模型的调整和保障,补充我们的安全案例。它们以我们第三方评估的优先事项和原则以及同第三方评估人员多年合作为基础,包括最近对内部监控系统进行试点评估 深入内部接入 调查\"拥抱相机\"事件未来数月, 我们将利用我们所学的来深化与独立专家的工作。这些努力还支持我们根据《关于超级情报的白宫协定》所作的承诺,我们同意对我们的安全控制进行独立评估。这些协作有助于在整个行业加强独立评估和公共透明度的共同标准。",
+      "en": "Our initial assessments focus on alignment and safeguards for models during training and internal use, complementing our safety cases. They build on our priorities and principles for third party assessments and years of work with third party evaluators, including a recent pilot assessment of our internal monitoring systems⁠ with deep internal access and an investigation of the Hugging Face incident⁠. We’ll use what we learn to deepen our work with independent experts in the coming months. These efforts also support our commitments under the White House Accord on Super Intelligence, where we agreed to independent assessments of our safety controls. These collaborations can contribute to stronger shared standards for independent assessment and public transparency across the industry."
+    },
+    {
+      "kind": "heading",
+      "text": "Our pilot embedded assessors",
+      "id": "p4",
+      "zh": "我们的飞行员嵌入式评估员",
+      "en": "Our pilot embedded assessors"
+    },
+    {
+      "kind": "heading",
+      "text": "Apollo Research",
+      "id": "p5",
+      "zh": "阿波罗研究",
+      "en": "Apollo Research"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In this pilot assessment, Apollo Research⁠ will assess whether models could covertly work against their developers’ intentions and whether our safeguards would detect such behavior. Drawing on evidence from training, safety testing, and internal use. Apollo will assess four claims in two stages:",
+      "id": "p6",
+      "zh": "在这项试点评估中,阿波罗研究公司将评估模型是否能够与开发商的意图暗地里工作,以及我们的保障措施是否会发现这种行为。从训练中吸取证据安全测试,和内部使用。阿波罗将分两个阶段评估四项索赔:",
+      "en": "In this pilot assessment, Apollo Research⁠ will assess whether models could covertly work against their developers’ intentions and whether our safeguards would detect such behavior. Drawing on evidence from training, safety testing, and internal use. Apollo will assess four claims in two stages:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Training did not incentivize subversion.",
+      "id": "p7",
+      "zh": "培训没有刺激颠覆活动。",
+      "en": "Training did not incentivize subversion."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Strong evaluations and red teaming do not elicit subversion.",
+      "id": "p8",
+      "zh": "强有力的评价和红色的团队合作不会引起颠覆。",
+      "en": "Strong evaluations and red teaming do not elicit subversion."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Models have not attempted subversion during internal use.",
+      "id": "p9",
+      "zh": "模型在内部使用期间没有试图进行颠覆.",
+      "en": "Models have not attempted subversion during internal use."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Reasoning behind subversion would be detectable.",
+      "id": "p10",
+      "zh": "颠覆背后的原因是可以察觉的。",
+      "en": "Reasoning behind subversion would be detectable."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For the first stage of Apollo’s assessment, we’ll provide access to selected public and unreleased models and training checkpoints, relevant training data and evaluation results, training intervention records, monitoring systems and flagged behaviors, and researchers who can provide context, alongside the tools and compute needed to conduct independent testing.",
+      "id": "p11",
+      "zh": "在阿波罗评估的第一阶段,我们将提供进入选定公共和未释放模式和培训检查站的机会,相关的培训数据和评价结果,培训干预记录;监测系统和标记的行为,以及能够提供背景的研究人员,以及进行独立测试所需的工具和计算。",
+      "en": "For the first stage of Apollo’s assessment, we’ll provide access to selected public and unreleased models and training checkpoints, relevant training data and evaluation results, training intervention records, monitoring systems and flagged behaviors, and researchers who can provide context, alongside the tools and compute needed to conduct independent testing."
+    },
+    {
+      "kind": "heading",
+      "text": "Goodfire",
+      "id": "p12",
+      "zh": "点火吧",
+      "en": "Goodfire"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Goodfire⁠ will embed interpretability researchers and use the Goodfire platform to analyze model internals. The main objective of their assessment is training run monitoring, debugging, and alignment. The primary audience for their assessments are internal OpenAI researchers, who will use their findings to make safety improvements. Goodfire will also publish learnings and findings as the collaboration progresses.",
+      "id": "p13",
+      "zh": "Goodfire将嵌入可解释性研究者,并使用Goodfire平台分析模型内部.评估的主要目标是培训监测,调试,和对齐。他们评估的主要受众是OpenAI内部研究人员,他们将利用自己的发现来改进安全。Goodfire还将随着合作的进展发表学习和结论.",
+      "en": "Goodfire⁠ will embed interpretability researchers and use the Goodfire platform to analyze model internals. The main objective of their assessment is training run monitoring, debugging, and alignment. The primary audience for their assessments are internal OpenAI researchers, who will use their findings to make safety improvements. Goodfire will also publish learnings and findings as the collaboration progresses."
+    },
+    {
+      "kind": "heading",
+      "text": "METR",
+      "id": "p14",
+      "zh": "METR 音乐",
+      "en": "METR"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We intend to conduct two assessments with METR⁠, focused on model alignment and monitoring:",
+      "id": "p15",
+      "zh": "我们打算与METR ⁇ 进行两次评估,重点是模式调整和监测:",
+      "en": "We intend to conduct two assessments with METR⁠, focused on model alignment and monitoring:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Alignment assessment: For the first phase, METR will assess misaligned behavior in our largest reinforcement learning run to date, including failures that our existing tests and monitors may have missed. Within the selected run and agreed access, resources, and safety arrangements, METR would independently set assessment priorities and iterate on searches, analyses, and elicitation experiments. Access will include sampling relevant checkpoints, training and eval rollouts, and misalignment monitoring records for this run. For this first phase, the assessment will focus on our largest frontier RL run.1",
+      "id": "p16",
+      "zh": "调整评估 :第一阶段,METR将评估我们迄今最大的强化学习中的错误行为,包括我们现有的测试和监视器可能错过的失败。在所选择的运行和商定的访问范围内,资源,和安全安排,METR将独立确定评估优先事项,并在搜索时进行跟踪,分析,并进行诱导实验。准入将包括相关检查站的取样,培训与推广,和这次运行的错位监控记录。在第一阶段,评估将侧重于我们最大的边境RL运行。",
+      "en": "Alignment assessment: For the first phase, METR will assess misaligned behavior in our largest reinforcement learning run to date, including failures that our existing tests and monitors may have missed. Within the selected run and agreed access, resources, and safety arrangements, METR would independently set assessment priorities and iterate on searches, analyses, and elicitation experiments. Access will include sampling relevant checkpoints, training and eval rollouts, and misalignment monitoring records for this run. For this first phase, the assessment will focus on our largest frontier RL run.1"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Monitor assessment: We recently worked with METR to conduct a monitor stress testing exercise2. We have preliminarily agreed to conduct another monitor assessment⁠ which we intend to be broader, but this is pending mutual agreement on the assessment scope.",
+      "id": "p17",
+      "zh": "监测评估:我们最近与METR合作,进行了一次监测压力测试。我们初步同意进行另一次监测评估,我们打算扩大评估范围,但是,这有待于就评估范围达成共同协议。",
+      "en": "Monitor assessment: We recently worked with METR to conduct a monitor stress testing exercise2. We have preliminarily agreed to conduct another monitor assessment⁠ which we intend to be broader, but this is pending mutual agreement on the assessment scope."
+    },
+    {
+      "kind": "heading",
+      "text": "Transluce",
+      "id": "p18",
+      "zh": "转接",
+      "en": "Transluce"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Transluce⁠ will conduct an initial assessment of our post-training alignment evaluations, examining their quality and coverage. For the initial assessment, we will provide Transluce with access to selected public and unreleased models, our post-training alignment evaluations and relevant results, supporting model behavior data and safety case documentation, and researchers who can provide context, alongside the tools and compute needed to conduct independent testing.",
+      "id": "p19",
+      "zh": "Translance将对我们的训练后调整评价进行初步评估,检查其质量和覆盖范围。关于初步评估,我们将为Translace提供访问特定公共模式和未释放模式的机会,我们的培训后调整评估和相关结果,支持示范行为数据和安全案例文件,以及能够提供背景的研究人员,以及进行独立测试所需的工具和计算。",
+      "en": "Transluce⁠ will conduct an initial assessment of our post-training alignment evaluations, examining their quality and coverage. For the initial assessment, we will provide Transluce with access to selected public and unreleased models, our post-training alignment evaluations and relevant results, supporting model behavior data and safety case documentation, and researchers who can provide context, alongside the tools and compute needed to conduct independent testing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI and Transluce also share the intent to conduct a follow-on assessment of approximately eight weeks in early 2027, with broader access to additional models, deeper access to our alignment evaluations, and information on how evaluation results inform model release decisions.",
+      "id": "p20",
+      "zh": "OpenAI和Translus也有意在2027年初进行大约8周的后续评估,能够更广泛地获得其他模型,更深入地获得我们的调整评价,以及评价结果如何为模型发布决定提供参考的信息。",
+      "en": "OpenAI and Transluce also share the intent to conduct a follow-on assessment of approximately eight weeks in early 2027, with broader access to additional models, deeper access to our alignment evaluations, and information on how evaluation results inform model release decisions."
+    },
+    {
+      "kind": "heading",
+      "text": "Protocols for embedded assessments",
+      "id": "p21",
+      "zh": "嵌入式摊款协议",
+      "en": "Protocols for embedded assessments"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ve developed protocols and processes with input from the assessors to balance deep access with security, confidentiality, oversight, and the independence and integrity of assessments. We are sharing them to shed light on how we will work with embedded assessors, and to advance discussion about norms for embedded assessments, which have yet to be standardized. We expect that these will need to evolve as we learn more about how to best conduct these assessments. Especially in the early stages of embedded assessments, we expect technical access challenges, space constraints, evolving security protocols, and other unexpected issues to arise. We hope to work through these challenges collaboratively with our embedded assessors and share lessons learned.",
+      "id": "p22",
+      "zh": "我们制定了协议和进程,由评估员提供意见,以平衡深度接触和安全,保密,监督,评估的独立性和完整性。我们正在分享它们 以揭示我们将如何与嵌入式评审员合作,并推进关于嵌入式评估准则的讨论,尚未标准化。我们期望,随着我们更多地了解如何最好地进行这些评估,这些评估需要不断演变。特别是在嵌入式评估的早期阶段,我们期待技术准入挑战,空间限制,正在发展的安全协议,还有其他出乎意料的问题。我们希望与我们的嵌入式评估人员合作,克服这些挑战并分享经验教训。",
+      "en": "We’ve developed protocols and processes with input from the assessors to balance deep access with security, confidentiality, oversight, and the independence and integrity of assessments. We are sharing them to shed light on how we will work with embedded assessors, and to advance discussion about norms for embedded assessments, which have yet to be standardized. We expect that these will need to evolve as we learn more about how to best conduct these assessments. Especially in the early stages of embedded assessments, we expect technical access challenges, space constraints, evolving security protocols, and other unexpected issues to arise. We hope to work through these challenges collaboratively with our embedded assessors and share lessons learned."
+    },
+    {
+      "kind": "heading",
+      "text": "Scoping and iteration",
+      "id": "p23",
+      "zh": "范围界定和迭代",
+      "en": "Scoping and iteration"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Each engagement begins with an agreed scope and the access, resources, and safety arrangements needed to conduct a rigorous assessment. Some assessments test specific safety claims; others give assessors room to discover unexpected failure modes within a defined system or training run. In both cases, assessors need the freedom to follow evidence, refine their methods, and propose further assessments when findings warrant it. We also have a process for addressing additional access needs as assessments develop. When direct access could expose our most sensitive IP, such as model weights or architecture, we will consider alternatives, including pairing assessors with OpenAI researchers to run analyses.",
+      "id": "p24",
+      "zh": "每次接触都以商定的范围和准入为起点,资源,以及进行严格评估所需的安全安排。一些评估测试具体的安全要求;其他人则给评估员空间,在定义的系统或训练运行中发现出乎意料的失败模式.在这两种情况下,陪审员需要自由 追踪证据,完善他们的方法,并在调查结果需要时提出进一步评估。随着评估工作的发展,我们还有一个解决额外准入需要的进程。当直接访问可能暴露 我们最敏感的IP,例如模型重量或建筑,我们将考虑其他办法,包括将评估员与OpenAI研究人员配对以进行分析。",
+      "en": "Each engagement begins with an agreed scope and the access, resources, and safety arrangements needed to conduct a rigorous assessment. Some assessments test specific safety claims; others give assessors room to discover unexpected failure modes within a defined system or training run. In both cases, assessors need the freedom to follow evidence, refine their methods, and propose further assessments when findings warrant it. We also have a process for addressing additional access needs as assessments develop. When direct access could expose our most sensitive IP, such as model weights or architecture, we will consider alternatives, including pairing assessors with OpenAI researchers to run analyses."
+    },
+    {
+      "kind": "heading",
+      "text": "A secure, on-site environment",
+      "id": "p25",
+      "zh": "一个安全的,现场环境",
+      "en": "A secure, on-site environment"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Assessors who need access to sensitive confidential information will work on site at OpenAI offices and be provided OpenAI devices to conduct their work. The primary purpose is to protect the security of the information they access. Working onsite also gives assessors the opportunity to engage with dedicated staff who can help them navigate their access and provide context for their assessments. We also expect our embedded assessors to follow at minimum3 the same security standards as OpenAI employees when running experiments and evaluations.",
+      "id": "p26",
+      "zh": "需要获得敏感机密资料的评估人员将在OpenAI办公室现场工作,并获得OpenAI设备来开展工作。主要目的是保护他们获得的信息的安全。现场工作还使评估人员有机会与专职工作人员接触,他们可以帮助他们导航访问,并为评估提供背景。我们还期望我们的嵌入式评估员在进行实验和评价时至少遵循OpenAI员工同样的安全标准.",
+      "en": "Assessors who need access to sensitive confidential information will work on site at OpenAI offices and be provided OpenAI devices to conduct their work. The primary purpose is to protect the security of the information they access. Working onsite also gives assessors the opportunity to engage with dedicated staff who can help them navigate their access and provide context for their assessments. We also expect our embedded assessors to follow at minimum3 the same security standards as OpenAI employees when running experiments and evaluations."
+    },
+    {
+      "kind": "heading",
+      "text": "Oversight and dispute resolution",
+      "id": "p27",
+      "zh": "监督和解决争端",
+      "en": "Oversight and dispute resolution"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our Safety and Security Committee (SSC), an independent oversight committee of the OpenAI Foundation’s Board, will have visibility into the embedded assessment and the ability to exercise their oversight responsibilities before, during, and at their conclusion. They will receive unredacted reports, and both the assessors and the SSC will be able to speak with each other during the assessment, including privately. Disagreements among OpenAI and any evaluator will be escalated to the Safety Advisory Group and OpenAI executives, who will have a specified time period to resolve them, and the SSC will be notified of any such disagreements promptly when escalated. If a disagreement remains, the matter will be referred to the SSC for resolution.",
+      "id": "p28",
+      "zh": "我们的安全保障委员会,OpenAI基金会董事会独立监督委员会,将在嵌入式评估中具有能见度,并能在以下情况下履行其监督职责:期间,在他们最后。他们将收到未经检阅的报告,评估者和南南合作者在评估期间可以相互交谈,包括私人活动。OpenAI和任何评估师之间的分歧将升级为安全咨询小组和OpenAI执行官,他们将享受一个定期的解决,任何此类分歧一旦升级,将立即通知南南合作委员会。如果仍然存在分歧,此事将提交南南合作解决。",
+      "en": "Our Safety and Security Committee (SSC), an independent oversight committee of the OpenAI Foundation’s Board, will have visibility into the embedded assessment and the ability to exercise their oversight responsibilities before, during, and at their conclusion. They will receive unredacted reports, and both the assessors and the SSC will be able to speak with each other during the assessment, including privately. Disagreements among OpenAI and any evaluator will be escalated to the Safety Advisory Group and OpenAI executives, who will have a specified time period to resolve them, and the SSC will be notified of any such disagreements promptly when escalated. If a disagreement remains, the matter will be referred to the SSC for resolution."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Discussions with employees help assessors understand internal information and the context behind the work. OpenAI will authorize and provide guidance to staff members who can speak to assessors, and assessors may request additional staff to speak with as needed. To encourage open, candid conversations and protect the privacy of our staff, these discussions are off the record, meaning that they can inform the assessments but cannot be published or attributed to employees. Through a separate attestation pathway, assessors can request OpenAI-attested statements verifying, correcting, or clarifying something they learned in conversation with employees. These statements are not attributed to individuals or intended to characterize individual views. Assessors may publish statements that OpenAI attests to, or disclose that OpenAI declined to attest to a statement.",
+      "id": "p29",
+      "zh": "与雇员的讨论有助于评估人员了解内部信息和工作背景。OpenAI将授权并指导能够与评审员交谈的工作人员,评审员可视需要要求增加工作人员与之交谈。为了鼓励开放,开诚布公的谈话,保护我们工作人员的隐私,这些讨论是不公开的,意思是,他们可以通报评估情况,但不能公布或归咎于雇员。通过一个单独的证明途径,评审员可以要求OpenAI测试的报表核实,纠正,或澄清他们在与雇员谈话时学到的东西。这些言论不是针对个人的,也不是意在描述个人观点。评估人员可发表OpenAI证明的以下声明:或披露OpenAI拒绝证明陈述。",
+      "en": "Discussions with employees help assessors understand internal information and the context behind the work. OpenAI will authorize and provide guidance to staff members who can speak to assessors, and assessors may request additional staff to speak with as needed. To encourage open, candid conversations and protect the privacy of our staff, these discussions are off the record, meaning that they can inform the assessments but cannot be published or attributed to employees. Through a separate attestation pathway, assessors can request OpenAI-attested statements verifying, correcting, or clarifying something they learned in conversation with employees. These statements are not attributed to individuals or intended to characterize individual views. Assessors may publish statements that OpenAI attests to, or disclose that OpenAI declined to attest to a statement."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Managing conflicts of interest clearly and transparently—including those involving personal relationships, financial interests4, and other issues—is important to the integrity and independence of evaluations. Cool-off periods5 also need to be designed carefully, so assessors can work responsibly across labs while handling competitive information sensitively. We are working with our assessors to develop clear processes for both conflicts and cool-off periods, including allowing for flexibility in mitigations and transparency in decisions to request recusal.",
+      "id": "p30",
+      "zh": "明确和透明地管理利益冲突——包括涉及个人关系的利益冲突,财务利益4,其他问题——对评价的完整性和独立性很重要。冷却期5也需要精心设计,所以评估员可以负责任地跨实验室工作,同时敏感地处理竞争性信息.我们正在与我们的评估人员合作,为冲突和冷静时期制定明确的程序,包括允许在请求回避的决定方面采取灵活和透明的做法。",
+      "en": "Managing conflicts of interest clearly and transparently—including those involving personal relationships, financial interests4, and other issues—is important to the integrity and independence of evaluations. Cool-off periods5 also need to be designed carefully, so assessors can work responsibly across labs while handling competitive information sensitively. We are working with our assessors to develop clear processes for both conflicts and cool-off periods, including allowing for flexibility in mitigations and transparency in decisions to request recusal."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Assessors maintain independence in publishing their assessments, but we will retain the right to redact confidential information, consistent with our previous third-party engagements. We may also request responsible disclosure delays to allow time to act on findings that could pose security or safety risks and remediate issues that remain.",
+      "id": "p31",
+      "zh": "评估者在发表评估意见方面保持独立性,但我们将保留编辑机密信息的权利,符合我们以前第三方的约定我们还可以要求负责任的披露拖延,以便有时间就可能构成安全或安保风险的调查结果采取行动,并纠正仍然存在的问题。",
+      "en": "Assessors maintain independence in publishing their assessments, but we will retain the right to redact confidential information, consistent with our previous third-party engagements. We may also request responsible disclosure delays to allow time to act on findings that could pose security or safety risks and remediate issues that remain."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Public reporting will help people understand the findings and their limitations, while more detailed confidential reports give oversight bodies the evidence they need to act. We want these assessments to improve how we identify and address risks, and give the public a clearer basis for judging our safety work.",
+      "id": "p32",
+      "zh": "公开报告将有助于人们了解调查结果及其局限性,更详尽的机密报告为监督机构提供了它们采取行动所需的证据。我们希望这些评估能够改进我们识别和应对风险的方式,并给公众一个更明确的基础来判断我们的安全工作。",
+      "en": "Public reporting will help people understand the findings and their limitations, while more detailed confidential reports give oversight bodies the evidence they need to act. We want these assessments to improve how we identify and address risks, and give the public a clearer basis for judging our safety work."
+    },
+    {
+      "kind": "heading",
+      "text": "Looking ahead",
+      "id": "p33",
+      "zh": "展望未来",
+      "en": "Looking ahead"
+    },
+    {
+      "kind": "paragraph",
+      "text": "These assessments bring an independent perspective to our ongoing alignment and safety work. Public reporting on their findings will make that work more transparent and provide greater assurance about how risks are being identified and addressed. We expect this first phase of assessments to lead to longer-term, consistent embedded engagements over time that can continuously provide third party safety signals and recommended improvements on our most load bearing safety claims and safety cases.",
+      "id": "p34",
+      "zh": "这些评估为我们目前的协调和安全工作带来了独立的观点。公开报告其调查结果将使这项工作更加透明,并就如何查明和处理风险提供更大的保证。我们期望第一阶段的评估能够导致较长期的评估。随着时间的推移,可以不断提供第三方安全信号的一致嵌入式业务,并建议改进我们承担最多的安全主张和安全的载荷案例。",
+      "en": "These assessments bring an independent perspective to our ongoing alignment and safety work. Public reporting on their findings will make that work more transparent and provide greater assurance about how risks are being identified and addressed. We expect this first phase of assessments to lead to longer-term, consistent embedded engagements over time that can continuously provide third party safety signals and recommended improvements on our most load bearing safety claims and safety cases."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ll continue working with multiple independent third parties to help build a healthy assessment ecosystem with diverse expertise and approaches. Some investigations need sustained, on-site work with sensitive systems; others primarily evaluate deployed or soon to be deployed models or review public documentation.",
+      "id": "p35",
+      "zh": "我们将继续与多个独立第三方合作,有些调查需要持续进行,与敏感系统进行现场工作;其他机构主要评价已部署或即将部署的模式,或审查公共文件。",
+      "en": "We’ll continue working with multiple independent third parties to help build a healthy assessment ecosystem with diverse expertise and approaches. Some investigations need sustained, on-site work with sensitive systems; others primarily evaluate deployed or soon to be deployed models or review public documentation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the coming months, we’ll support external assessments across a broader range of safety questions. We are also exploring future embedded assessments that would examine compliance with our safety frameworks, as well as our organizational culture and processes. We are committed to expanding this work and helping build the capacity and shared standards needed to sustain it.",
+      "id": "p36",
+      "zh": "在未来几个月里,我们将支持对更广泛的安全问题进行外部评估。我们还正在探讨今后将审查遵守我们的安全框架情况的嵌入式评估,以及我们的组织文化和进程。我们致力于扩大这项工作,帮助建立维持这项工作所需的能力和共同标准。",
+      "en": "In the coming months, we’ll support external assessments across a broader range of safety questions. We are also exploring future embedded assessments that would examine compliance with our safety frameworks, as well as our organizational culture and processes. We are committed to expanding this work and helping build the capacity and shared standards needed to sustain it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This scope is less expansive than what METR outlines in their alignment assessment proposal⁠, which envisions a broad survey of misalignment.↩",
+      "id": "p37",
+      "zh": "这一范围比METR在调整评估提案中概述的范围要小,它设想了对错位的广泛调查。",
+      "en": "This scope is less expansive than what METR outlines in their alignment assessment proposal⁠, which envisions a broad survey of misalignment.↩"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We recently conducted a 3 week long monitor red teaming exercise with METR, which granted them access to our codebase, monitors, relevant trajectories, and discussions with OpenAI research staff for the purpose of better understanding our monitors. https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/⁠ ↩",
+      "id": "p38",
+      "zh": "我们最近与METR进行了为期3周的监测红色团队活动,允许他们进入我们的密码库监视器,相关轨迹,并与OpenAI研究人员进行讨论,以便更好地了解我们的监测员。https://metr.org/blog/2026-10-22-red-teaming-openai-agent-survey/ ⁇ .",
+      "en": "We recently conducted a 3 week long monitor red teaming exercise with METR, which granted them access to our codebase, monitors, relevant trajectories, and discussions with OpenAI research staff for the purpose of better understanding our monitors. https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/⁠ ↩"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In some cases, there will be more stringent standards applied depending on the conditions of the experiment to allow for careful security vetting.↩",
+      "id": "p39",
+      "zh": "在某些情况下,根据试验条件,将采用更严格的标准,以便进行仔细的安全审查。",
+      "en": "In some cases, there will be more stringent standards applied depending on the conditions of the experiment to allow for careful security vetting.↩"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Apollo Research and Goodfire accept financial compensation for their work, but their compensation is not contingent on the results of their assessment. METR and Transluce do not accept financial compensation for their assessments, but may accept API credits / compute to use within their assessments. We do not believe that accepting financial compensation prevents assessors from maintaining independence - but we believe it is important to disclose this.↩",
+      "id": "p40",
+      "zh": "阿波罗研究公司和古德活佛公司接受他们工作的经济补偿,但是,他们的赔偿不取决于他们的评估结果。METR和Translace不接受对其评估的经济补偿,但可接受 API 入计量/计算在评估范围内使用。我们并不认为接受经济补偿会妨碍评估人员保持独立性,但我们认为必须披露这一点。",
+      "en": "Apollo Research and Goodfire accept financial compensation for their work, but their compensation is not contingent on the results of their assessment. METR and Transluce do not accept financial compensation for their assessments, but may accept API credits / compute to use within their assessments. We do not believe that accepting financial compensation prevents assessors from maintaining independence - but we believe it is important to disclose this.↩"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We ask staff at third party organizations who participate in an embedded assessment to observe a brief cool-off period before embedding with another AI developer, to reduce the risk of inadvertent disclosure of confidential information.↩",
+      "id": "p41",
+      "zh": "我们请参与嵌入式评估的第三方组织的工作人员观察一个短暂的冷却期,然后与另一个AI开发商嵌入,* 减少无意泄露机密信息的风险。",
+      "en": "We ask staff at third party organizations who participate in an embedded assessment to observe a brief cool-off period before embedding with another AI developer, to reduce the risk of inadvertent disclosure of confidential information.↩"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p13",
+      "zh": "Goodfire将嵌入可解释性研究者,并使用Goodfire平台分析模型内部.评估的主要目标是培训监测,调试,和对齐。他们评估的主要受众是OpenAI内部研究人员,他们将利用自己的发现来改进安全。",
+      "en": "Goodfire⁠ will embed interpretability researchers and use the Goodfire platform to analyze model internals. The main objective of their assessment is training run monitoring, debugging, and alignment."
+    },
+    {
+      "paragraphId": "p16",
+      "zh": "调整评估 :第一阶段,METR将评估我们迄今最大的强化学习中的错误行为,包括我们现有的测试和监视器可能错过的失败。在所选择的运行和商定的访问范围内,资源,和安全安排,METR将独立确定评估优先事项,并在搜索时进行跟踪,分析,并进行诱导实验。",
+      "en": "Alignment assessment: For the first phase, METR will assess misaligned behavior in our largest reinforcement learning run to date, including failures that our existing tests and monitors may have missed. Within the selected run and agreed access, resources, and safety arrangements, METR would independently set assessment priorities and iterate on searches, analyses, and elicitation experiments."
+    },
+    {
+      "paragraphId": "p26",
+      "zh": "需要获得敏感机密资料的评估人员将在OpenAI办公室现场工作,并获得OpenAI设备来开展工作。主要目的是保护他们获得的信息的安全。",
+      "en": "Assessors who need access to sensitive confidential information will work on site at OpenAI offices and be provided OpenAI devices to conduct their work. The primary purpose is to protect the security of the information they access."
+    },
+    {
+      "paragraphId": "p34",
+      "zh": "这些评估为我们目前的协调和安全工作带来了独立的观点。公开报告其调查结果将使这项工作更加透明,并就如何查明和处理风险提供更大的保证。",
+      "en": "These assessments bring an independent perspective to our ongoing alignment and safety work. Public reporting on their findings will make that work more transparent and provide greater assurance about how risks are being identified and addressed."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "27daaf070703da6ff470955a3507f4c2bcb8daf7686b53e5f1ce31898c3f8a0d"
 }

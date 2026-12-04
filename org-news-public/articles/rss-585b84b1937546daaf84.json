@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-585b84b1937546daaf84",
+  "url": "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/",
+  "sourceTitle": "Advancing Science Together: Highlights From the Open Source AI for Science Summit",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:37:02.218186+00:00",
+  "fetchedAt": "2026-12-04T03:37:10.001397+00:00",
+  "finalURL": "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/",
+  "language": "en",
+  "originalTitle": "Advancing Science Together: Highlights From the Open Source AI for Science Summit",
+  "author": "heathera",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "From studying the brain to discovering new materials, open source AI is giving scientists new ways to tackle difficult problems. Last month, Meta’s Fundamental AI Research (FAIR) team brought researchers from universities, hospitals, and industry together at our Menlo Park, California, headquarters for the Open Source AI for Science Summit.",
+      "id": "p1",
+      "zh": "从研究大脑到发现新材料开放源代码AI为科学家提供了解决困难问题的新方法.上个月,Meta的AI基础研究团队带来了来自大学的研究人员,医院,和工业一起 在我们的门罗公园,加利福尼亚州,科学峰会开放源码AI总部.",
+      "en": "From studying the brain to discovering new materials, open source AI is giving scientists new ways to tackle difficult problems. Last month, Meta’s Fundamental AI Research (FAIR) team brought researchers from universities, hospitals, and industry together at our Menlo Park, California, headquarters for the Open Source AI for Science Summit."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Over two days, attendees explored how openly shared AI models, tools, and data can advance healthcare, neuroscience, chemistry, materials science, and mathematics. Hands-on workshops also gave attendees a chance to collaborate directly with the scientists behind Meta’s models.",
+      "id": "p2",
+      "zh": "超过两天,与会者探讨了如何公开分享AI模型,工具,和数据可以促进保健,神经科学,化学,材料科学,还有数学实践讲习班也为与会者提供了直接与梅塔模型背后的科学家合作的机会。",
+      "en": "Over two days, attendees explored how openly shared AI models, tools, and data can advance healthcare, neuroscience, chemistry, materials science, and mathematics. Hands-on workshops also gave attendees a chance to collaborate directly with the scientists behind Meta’s models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Here are a few highlights.",
+      "id": "p3",
+      "zh": "以下是几个要点。",
+      "en": "Here are a few highlights."
+    },
+    {
+      "kind": "heading",
+      "text": "Advancing Medical Research and Real-World Applications",
+      "id": "p4",
+      "zh": "推进医学研究和现实世界应用.",
+      "en": "Advancing Medical Research and Real-World Applications"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We announced an expansion of the Digital Brain Project, launched with the Rothschild Hospital Foundation and the University of Montreal. The project funds researchers to collect de-identified brain data and share it openly. We’re increasing the project’s data target from 15,000 hours of brain data to 25,000, to help researchers understand human intelligence and explore ways to improve neurological health.",
+      "id": "p5",
+      "zh": "我们宣布扩大数字脑项目与罗斯柴尔德医院基金会和蒙特利尔大学共同发起。该项目资助研究人员收集并公开分享非识别的大脑数据。我们正将项目的数据目标从15,000小时的大脑数据增加到25,000小时,帮助研究人员了解人类智力,并探索改善神经健康的方法.",
+      "en": "We announced an expansion of the Digital Brain Project, launched with the Rothschild Hospital Foundation and the University of Montreal. The project funds researchers to collect de-identified brain data and share it openly. We’re increasing the project’s data target from 15,000 hours of brain data to 25,000, to help researchers understand human intelligence and explore ways to improve neurological health."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Researchers are also exploring how AI can support greater independence for people with disabilities.The University of Pittsburgh presented an assistive-robotics system built on DINOv3 and SAM 3. The team plans to demonstrate a robot that can help a person eat and is experimenting with letting users give instructions in their own words.",
+      "id": "p6",
+      "zh": "研究者也在探索AI如何能够支持残疾人获得更大的独立性. 匹兹堡大学介绍了一种建立在辅助-机器人系统之上的辅助-机器人系统.DINOv3和SAM 3. (英语).团队计划展示一个能够帮助一个人吃东西的机器人,并正在尝试让用户用自己的语言给出指示.",
+      "en": "Researchers are also exploring how AI can support greater independence for people with disabilities.The University of Pittsburgh presented an assistive-robotics system built on DINOv3 and SAM 3. The team plans to demonstrate a robot that can help a person eat and is experimenting with letting users give instructions in their own words."
+    },
+    {
+      "kind": "heading",
+      "text": "Accelerating Chemistry and Bringing It Into Classrooms",
+      "id": "p7",
+      "zh": "加速化学并带入教室",
+      "en": "Accelerating Chemistry and Bringing It Into Classrooms"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scientists use computer simulations to identify promising materials and medicines before testing them in a lab. At the summit, we released UMA Nitro, a faster version of Meta’s Universal Model for Atoms.",
+      "id": "p8",
+      "zh": "科学家在实验室进行测试之前,先用计算机模拟来识别有前途的材料和药物.在峰会上,我们释放了UMA Nitro,一个更快的Meta的原子通用模型。",
+      "en": "Scientists use computer simulations to identify promising materials and medicines before testing them in a lab. At the summit, we released UMA Nitro, a faster version of Meta’s Universal Model for Atoms."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In a study with Carnegie Mellon and UC Riverside, UMA models identified many crystal forms of drug molecules without additional training data. Knowing a drug’s crystal form helps researchers understand how a pill dissolves. With the University of Chicago, we also showed how UMA can simulate entire enzymes, atom by atom, potentially helping scientists understand how they work and engineer better ones for medicine, sustainability and energy.",
+      "id": "p9",
+      "zh": "在与卡内基·梅隆和UC·里弗斯德的研究中,UMA模型识别出许多药物分子的晶体形式,但没有额外的训练数据.了解药物的结晶形式有助于研究者了解药物如何溶解。与芝加哥大学,我们还展示了UMA如何模拟整个酶,原子的原子,有可能帮助科学家理解他们是如何工作的 并设计更好的药物,可持续性和能源。",
+      "en": "In a study with Carnegie Mellon and UC Riverside, UMA models identified many crystal forms of drug molecules without additional training data. Knowing a drug’s crystal form helps researchers understand how a pill dissolves. With the University of Chicago, we also showed how UMA can simulate entire enzymes, atom by atom, potentially helping scientists understand how they work and engineer better ones for medicine, sustainability and energy."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The same technology can make chemistry more accessible to students. UMA Playground transforms how we visualize chemistry, letting users build molecules, watch bonds break and form, and explore chemical reactions. Discovery Education announced that the tool is now available to high school chemistry teachers, with classroom guides. RealChem, a college chemistry course from Arizona State and Carnegie Mellon, plans to integrate it into student activities. Discovery Education reaches more than 4 million educators and 45 million students, while RealChem is used by nearly 100 institutions.",
+      "id": "p10",
+      "zh": "同样的技术可以使化学更方便学生使用.UMA游戏场会改变我们如何想象化学,让用户构建分子,看着债券破裂和形成,并探索化学反应.“发现教育”宣布,该工具现在可供高中化学教师使用,和课堂指南。真正的化学,亚利桑那州和卡内基梅隆的大学化学课程计划将其纳入学生活动。发现教育惠及400多万教育工作者和4 500万学生,而RealChem则被近百家机构使用.",
+      "en": "The same technology can make chemistry more accessible to students. UMA Playground transforms how we visualize chemistry, letting users build molecules, watch bonds break and form, and explore chemical reactions. Discovery Education announced that the tool is now available to high school chemistry teachers, with classroom guides. RealChem, a college chemistry course from Arizona State and Carnegie Mellon, plans to integrate it into student activities. Discovery Education reaches more than 4 million educators and 45 million students, while RealChem is used by nearly 100 institutions."
+    },
+    {
+      "kind": "heading",
+      "text": "Making Math a Community-Driven Science",
+      "id": "p11",
+      "zh": "使数学成为社区驱动的科学",
+      "en": "Making Math a Community-Driven Science"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Checking a new mathematical proof can take experts months or even years. Lean, an open source language for writing mathematics, lets computers verify each logical step. That makes it easier for mathematicians to build on one another’s work, whether a result comes from a colleague, a student, or an AI assistant, without checking the same proof again.",
+      "id": "p12",
+      "zh": "检查新的数学证据可能需要专家几个月甚至几年的时间.倾斜,用于写作数学的开源语言,允许计算机验证每个逻辑步骤。这让数学家们更容易在彼此的工作基础上发展,不管结果是否来自同事,一个学生,或人工智能助理,没有再次检查同样的证据。",
+      "en": "Checking a new mathematical proof can take experts months or even years. Lean, an open source language for writing mathematics, lets computers verify each logical step. That makes it easier for mathematicians to build on one another’s work, whether a result comes from a colleague, a student, or an AI assistant, without checking the same proof again."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This approach could enable larger, more open collaborations, like those that drive discoveries in physics and genomics. Through it all, we work hand-in-hand with the mathematics community to keep their research questions and priorities at the center. Mathematicians guide the work — they choose the questions and make sure the statements written in Lean reflect what they mean.",
+      "id": "p13",
+      "zh": "这种办法可以促成更大的、更开放的合作,像那些驱动 发现物理学和基因组学。通过这一切,我们与数学界携手合作 将他们的研究问题和优先事项放在中心位置数学家们指导了作品——他们选择了问题,并确保用\"利恩\"所写的语句反映他们的意思.",
+      "en": "This approach could enable larger, more open collaborations, like those that drive discoveries in physics and genomics. Through it all, we work hand-in-hand with the mathematics community to keep their research questions and priorities at the center. Mathematicians guide the work — they choose the questions and make sure the statements written in Lean reflect what they mean."
+    },
+    {
+      "kind": "paragraph",
+      "text": "At the summit, FAIR researchers shared open source projects designed to support this work, including ATLAS, an open library that formalizes 26 open-access textbooks and more than 45,000 computer-checked definitions and results, giving researchers a shared foundation to build on.",
+      "id": "p14",
+      "zh": "在峰会上,FAIR研究人员分享了旨在支持这项工作的开放源码项目,包括阿特拉斯,开放图书馆,正式编制26本开放教科书和45 000多本经计算机审查的定义和结果;给研究者一个共同的基础,以进一步发扬光大。",
+      "en": "At the summit, FAIR researchers shared open source projects designed to support this work, including ATLAS, an open library that formalizes 26 open-access textbooks and more than 45,000 computer-checked definitions and results, giving researchers a shared foundation to build on."
+    },
+    {
+      "kind": "paragraph",
+      "text": "By sharing models, code and research openly, we’re helping scientists and educators build on one another’s work. The summit showed how partnerships like these can extend AI’s impact beyond Meta — and create more opportunities for discovery.",
+      "id": "p15",
+      "zh": "通过分享模型,守则和研究公开,我们帮助科学家和教育工作者在彼此的工作基础上更上一层楼。峰会展示了这样的伙伴关系如何将AI的影响力扩展到Meta之外,并创造出更多的发现机会.",
+      "en": "By sharing models, code and research openly, we’re helping scientists and educators build on one another’s work. The summit showed how partnerships like these can extend AI’s impact beyond Meta — and create more opportunities for discovery."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "从研究大脑到发现新材料开放源代码AI为科学家提供了解决困难问题的新方法.上个月,Meta的AI基础研究团队带来了来自大学的研究人员,医院,和工业一起 在我们的门罗公园,加利福尼亚州,科学峰会开放源码AI总部.",
+      "en": "From studying the brain to discovering new materials, open source AI is giving scientists new ways to tackle difficult problems. Last month, Meta’s Fundamental AI Research (FAIR) team brought researchers from universities, hospitals, and industry together at our Menlo Park, California, headquarters for the Open Source AI for Science Summit."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "超过两天,与会者探讨了如何公开分享AI模型,工具,和数据可以促进保健,神经科学,化学,材料科学,还有数学实践讲习班也为与会者提供了直接与梅塔模型背后的科学家合作的机会。",
+      "en": "Over two days, attendees explored how openly shared AI models, tools, and data can advance healthcare, neuroscience, chemistry, materials science, and mathematics. Hands-on workshops also gave attendees a chance to collaborate directly with the scientists behind Meta’s models."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "在与卡内基·梅隆和UC·里弗斯德的研究中,UMA模型识别出许多药物分子的晶体形式,但没有额外的训练数据.了解药物的结晶形式有助于研究者了解药物如何溶解。与芝加哥大学,我们还展示了UMA如何模拟整个酶,原子的原子,有可能帮助科学家理解他们是如何工作的 并设计更好的药物,可持续性和能源。",
+      "en": "In a study with Carnegie Mellon and UC Riverside, UMA models identified many crystal forms of drug molecules without additional training data. Knowing a drug’s crystal form helps researchers understand how a pill dissolves."
+    },
+    {
+      "paragraphId": "p14",
+      "zh": "在峰会上,FAIR研究人员分享了旨在支持这项工作的开放源码项目,包括阿特拉斯,开放图书馆,正式编制26本开放教科书和45 000多本经计算机审查的定义和结果;给研究者一个共同的基础,以进一步发扬光大。",
+      "en": "At the summit, FAIR researchers shared open source projects designed to support this work, including ATLAS, an open library that formalizes 26 open-access textbooks and more than 45,000 computer-checked definitions and results, giving researchers a shared foundation to build on."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "b99b1fc988989986239b83119f2f4cad6cb03010267f515328c345ac6d2b008c"
+}

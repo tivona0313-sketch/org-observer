@@ -3,8 +3,333 @@
   "id": "rss-3047d7657748ea760feb",
   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
   "sourceTitle": "Introducing ChatGPT for Sales",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.066445+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.094140+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:38:10.838058+00:00",
+  "fetchedAt": "2026-12-04T03:38:13.842850+00:00",
+  "finalURL": "https://openai.com/index/introducing-chatgpt-for-sales/",
+  "language": "en",
+  "originalTitle": "Introducing ChatGPT for Sales",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Help every seller shorten the sales cycle, from finding the right accounts to following through on customer commitments, with a new Sales experience and over 30 new and expanded partner plugins.",
+      "id": "p1",
+      "zh": "帮助每个卖家缩短销售周期,从找到正确的账户到履行客户承诺,有了新的销售经验 和超过30个新的和扩展的伙伴插件。",
+      "en": "Help every seller shorten the sales cycle, from finding the right accounts to following through on customer commitments, with a new Sales experience and over 30 new and expanded partner plugins."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re introducing ChatGPT for Sales to help every sales team understand customers better, spend less time on busywork, and close more deals. It includes our new Sales plugin with dedicated skills for sellers, and more than 30 new and enhanced partner plugins in ChatGPT, so you can use information from the tools your team already relies on to prepare for calls, tailor proposals, and follow up faster.",
+      "id": "p2",
+      "zh": "帮助每个销售团队更好地了解顾客,少花时间忙活,并完成更多的交易。它包括我们的新销售插件 具有销售者的专门技能,以及ChatGPT中30多个新的和增强的合作伙伴插件,这样你就可以使用工具的信息 你的团队已经 用来准备呼叫,专门的建议,并跟踪更快。",
+      "en": "We’re introducing ChatGPT for Sales to help every sales team understand customers better, spend less time on busywork, and close more deals. It includes our new Sales plugin with dedicated skills for sellers, and more than 30 new and enhanced partner plugins in ChatGPT, so you can use information from the tools your team already relies on to prepare for calls, tailor proposals, and follow up faster."
+    },
+    {
+      "kind": "heading",
+      "text": "A starting point for every seller",
+      "id": "p3",
+      "zh": "每个卖家的起点",
+      "en": "A starting point for every seller"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The new Sales plugin from OpenAI gives you ready-to-use workflows for everyday sales work, from deciding which accounts to pursue to preparing for a call and drafting the follow-up. Sales teams work best when everyone has a shared understanding of the customer. Which accounts are worth pursuing? What does a buyer need to move forward? Which deals need attention, and why? The answers often sit across teammates, prospecting tools, customer calls, and the CRM. Bringing that information together gives teams more time to make informed decisions and follow through on customer commitments. That starts with the work you do every day.",
+      "id": "p4",
+      "zh": "来自OpenAI的新销售插件 给你提供日常销售工作的随时可用的工作流程,从决定要进行哪些核算到准备一项呼吁和起草后续行动。当每个人都对客户有共同的理解时,销售团队的工作最有效。哪些账户值得追查?买家需要什么才能前进?交易需要注意,为什么?答案常常会坐落到队友之间探矿工具,顾客打来电话和客户关系管理。将这些信息汇集在一起,使各小组有更多的时间作出知情的决定并履行客户的承诺。从你每天的工作开始",
+      "en": "The new Sales plugin from OpenAI gives you ready-to-use workflows for everyday sales work, from deciding which accounts to pursue to preparing for a call and drafting the follow-up. Sales teams work best when everyone has a shared understanding of the customer. Which accounts are worth pursuing? What does a buyer need to move forward? Which deals need attention, and why? The answers often sit across teammates, prospecting tools, customer calls, and the CRM. Bringing that information together gives teams more time to make informed decisions and follow through on customer commitments. That starts with the work you do every day."
+    },
+    {
+      "kind": "heading",
+      "text": "Connect your sales process to ChatGPT",
+      "id": "p5",
+      "zh": "连接您的销售进程到 ChatGPT",
+      "en": "Connect your sales process to ChatGPT"
+    },
+    {
+      "kind": "paragraph",
+      "text": "ChatGPT for Sales brings your tools, customer context, and sales workflows into one place. It also gives your team access to partner plugins, so ChatGPT can use customer context from your existing tools to help move opportunities forward. Choose the partner plugins that fit your sales process.",
+      "id": "p6",
+      "zh": "销售的ChatGPT 带来了你的工具,客户背景,和销售工作流程 在一个地方。这也让你的团队可以访问伙伴插件,因此ChatGPT可以使用您现有工具中的客户上下文来帮助推进机会.选择适合您的销售过程的伙伴插件 。",
+      "en": "ChatGPT for Sales brings your tools, customer context, and sales workflows into one place. It also gives your team access to partner plugins, so ChatGPT can use customer context from your existing tools to help move opportunities forward. Choose the partner plugins that fit your sales process."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Create content and equip sellers. Learn your sales process and the latest product updates with Confluence, Guru, and Seismic. Rehearse pitches and practice handling objections with ChatGPT Voice. Build tailored presentations with ChatGPT Slides, Gamma, Figma, or Canva, or create an interactive demo or ROI calculator with ChatGPT Sites.",
+      "id": "p7",
+      "zh": "创建内容并装备销售者.学习你的销售过程 和最新的产品更新 与相交,古鲁和地震。使用 ChatGPT Voice 进行排练并练习处理反对意见.用 ChatGPT 幻灯片构建定制演示文稿,伽玛,法格玛,或坎瓦岛,或用 ChatGPT 网站创建交互式演示或ROI 计算器。",
+      "en": "Create content and equip sellers. Learn your sales process and the latest product updates with Confluence, Guru, and Seismic. Rehearse pitches and practice handling objections with ChatGPT Voice. Build tailored presentations with ChatGPT Slides, Gamma, Figma, or Canva, or create an interactive demo or ROI calculator with ChatGPT Sites."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Manage accounts and advance deals. Bring together account context from Salesforce, HubSpot, Close CRM, or monday CRM to prepare for calls, review customer commitments, and plan next steps.",
+      "id": "p8",
+      "zh": "管理账户和预付款交易。将\"销售力量\"的账户背景合并起来,枢纽点,关闭CRM,或周一的客户关系管理,为电话做准备,审查客户承诺,并计划下一步",
+      "en": "Manage accounts and advance deals. Bring together account context from Salesforce, HubSpot, Close CRM, or monday CRM to prepare for calls, review customer commitments, and plan next steps."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Find and engage buyers. Combine account signals from Apollo, Clay, and Common Room with ChatGPT’s web research to understand what’s changing at an account and identify reasons to reach out. Use Outreach or Salesloft to plan your outreach.",
+      "id": "p9",
+      "zh": "找到买家并与之接触。合并阿波罗的账户信号,克莱以及ChatGPT的网络研究共同房间,利用\"外联\"或\"萨斯洛夫\"来规划你的\"外联\".",
+      "en": "Find and engage buyers. Combine account signals from Apollo, Clay, and Common Room with ChatGPT’s web research to understand what’s changing at an account and identify reasons to reach out. Use Outreach or Salesloft to plan your outreach."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Turn customer conversations into action. Use call notes from the Meetings plugin in ChatGPT, Gong, Otter.ai, or Granola to understand buyer priorities, capture agreed next steps, and draft follow-ups.",
+      "id": "p10",
+      "zh": "将客户对话变成行动。使用 ChatGPT 中会议插件的呼叫说明,龚哥奥特尔艾,或格拉诺拉来理解买家的优先权,抓住商定的下一步步骤,并起草后续文件。",
+      "en": "Turn customer conversations into action. Use call notes from the Meetings plugin in ChatGPT, Gong, Otter.ai, or Granola to understand buyer priorities, capture agreed next steps, and draft follow-ups."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Track performance and spot deal risk. Use signals from Backstory to identify deals that need attention. Analyze connected sales data with the Data plugin in ChatGPT or Hex to explain what changed in the pipeline and where to focus next.",
+      "id": "p11",
+      "zh": "追踪性能和现场交易风险。使用 Backstory 的信号来识别需要注意的交易.分析与ChatGPT或Hex中的数据插件相接的销售数据,以解释管道中的变化,以及下一步的重点位置.",
+      "en": "Track performance and spot deal risk. Use signals from Backstory to identify deals that need attention. Analyze connected sales data with the Data plugin in ChatGPT or Hex to explain what changed in the pipeline and where to focus next."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Prepare quotes and agreements. Bring in Docusign, Ironclad, PandaDoc, or ServiceNow CPQ to help prepare quotes and agreements when a buyer is ready to move forward.",
+      "id": "p12",
+      "zh": "编写引文和协议。带Docusign来铁钉,熊猫医生,或 ServiceNow CPQ 帮助编写报价和协议,当买方准备向前迈进。",
+      "en": "Prepare quotes and agreements. Bring in Docusign, Ironclad, PandaDoc, or ServiceNow CPQ to help prepare quotes and agreements when a buyer is ready to move forward."
+    },
+    {
+      "kind": "paragraph",
+      "text": "You can also keep work moving between conversations by delegating to your dot—an always-on agent in ChatGPT. Your dot can use these same plugins and customer context to prepare meeting briefs, track deal updates, and proactively bring you relevant changes and proposed next steps for review.",
+      "id": "p13",
+      "zh": "您也可以在对话间继续工作, 将工作委托给您在 ChatGPT 的代理 。您的点可以使用这些相同的插件和客户上下文来准备会议简报,音轨交易更新,并主动地给你带来相关的变革,并提出了今后的审查步骤。",
+      "en": "You can also keep work moving between conversations by delegating to your dot—an always-on agent in ChatGPT. Your dot can use these same plugins and customer context to prepare meeting briefs, track deal updates, and proactively bring you relevant changes and proposed next steps for review."
+    },
+    {
+      "kind": "heading",
+      "text": "Use cases for every sales team",
+      "id": "p14",
+      "zh": "对每个销售团队使用案例",
+      "en": "Use cases for every sales team"
+    },
+    {
+      "kind": "heading",
+      "text": "Build pipeline in the right accounts",
+      "id": "p15",
+      "zh": "在正确的账户中建立管道",
+      "en": "Build pipeline in the right accounts"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Use ChatGPT to build a prioritized account list from your CRM information and prospect research from tools like ZoomInfo and Clay. Ask why each account fits, identify missing information, and refine the list around your team’s priorities. Then turn that research into outreach with a specific reason to engage—all in the same conversation.",
+      "id": "p16",
+      "zh": "使用 ChatGPT 从您的 CRM 信息和 ZoomInfo 和 Clay 等工具进行前景研究 构建优先账户列表 。问为什么每个账户合用,识别缺失的信息,并围绕您的团队的轻重缓急来细化列表。然后把研究变成有具体理由参与的外联工作——所有研究都参与同一对话。",
+      "en": "Use ChatGPT to build a prioritized account list from your CRM information and prospect research from tools like ZoomInfo and Clay. Ask why each account fits, identify missing information, and refine the list around your team’s priorities. Then turn that research into outreach with a specific reason to engage—all in the same conversation."
+    },
+    {
+      "kind": "heading",
+      "text": "Make a stronger case to each buyer",
+      "id": "p17",
+      "zh": "向每个买方提出更有力的理由",
+      "en": "Make a stronger case to each buyer"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Before a meeting, ask for a briefing that brings together account history, previous calls, and the buyer’s priorities. Explore what still needs an answer, then turn that preparation into a customer-specific pitch with Gamma or Canva. Refine the story in the conversation before your meeting.",
+      "id": "p18",
+      "zh": "在开会前要求简报 汇集账户历史,之前的电话,以及买方的优先权。探索一下还需要什么答案,然后把准备变成针对客户的 与Gamma或Canva的投出。在你见面前的谈话中完善故事.",
+      "en": "Before a meeting, ask for a briefing that brings together account history, previous calls, and the buyer’s priorities. Explore what still needs an answer, then turn that preparation into a customer-specific pitch with Gamma or Canva. Refine the story in the conversation before your meeting."
+    },
+    {
+      "kind": "paragraph",
+      "text": "After a call, have ChatGPT draft the follow-up, capture agreed next steps, and prepare updates to the customer record. Refine the message in the conversation and review the proposed changes. With connected tools like Attio, you can save the next step to your CRM from ChatGPT.",
+      "id": "p19",
+      "zh": "接到电话后,让ChatGPT起草后续行动,抓住商定的下一步步骤,并准备客户记录的更新。完善谈话中的信息,并审查提议的修改.有了Attio这样的连接工具您可以从 ChatGPT 中保存您的CRM 的下一步 。",
+      "en": "After a call, have ChatGPT draft the follow-up, capture agreed next steps, and prepare updates to the customer record. Refine the message in the conversation and review the proposed changes. With connected tools like Attio, you can save the next step to your CRM from ChatGPT."
+    },
+    {
+      "kind": "heading",
+      "text": "See where your pipeline is at risk",
+      "id": "p20",
+      "zh": "看看你的管线有危险",
+      "en": "See where your pipeline is at risk"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ask ChatGPT to help you understand what is holding up a deal, using CRM history and customer conversations. With Rox, you can also ask a dot to check the deal each morning, flag changes that need attention, and prepare a meeting brief or follow-up sequence for your review.",
+      "id": "p21",
+      "zh": "问查特GPT 帮助你了解什么是阻碍交易,使用CRM历史和客户对话.与罗克丝,你可以要求一个点 每天早上检查交易,需要注意的旗帜变化,并准备会议简报或后续顺序供您审查。",
+      "en": "Ask ChatGPT to help you understand what is holding up a deal, using CRM history and customer conversations. With Rox, you can also ask a dot to check the deal each morning, flag changes that need attention, and prepare a meeting brief or follow-up sequence for your review."
+    },
+    {
+      "kind": "paragraph",
+      "text": "See a few examples from across the sales ecosystem showing how these tools work in ChatGPT:",
+      "id": "p22",
+      "zh": "请参看整个销售生态系统的几个例子,这些工具如何在ChatGPT中发挥作用:",
+      "en": "See a few examples from across the sales ecosystem showing how these tools work in ChatGPT:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Turn context into followups",
+      "id": "p23",
+      "zh": "将背景转化为后续行动",
+      "en": "Turn context into followups"
+    },
+    {
+      "kind": "heading",
+      "text": "How sales teams are winning with ChatGPT",
+      "id": "p24",
+      "zh": "销售团队如何与 ChatGPT 取得胜利",
+      "en": "How sales teams are winning with ChatGPT"
+    },
+    {
+      "kind": "paragraph",
+      "text": "From account research to deal follow-through, hear how sales teams are putting ChatGPT for Sales to work.",
+      "id": "p25",
+      "zh": "从账户研究到处理后续,听听销售团队是如何 将ChatGPT用于销售。",
+      "en": "From account research to deal follow-through, hear how sales teams are putting ChatGPT for Sales to work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "1 of 5",
+      "id": "p26",
+      "zh": "5项中的1项",
+      "en": "1 of 5"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“With the Salesforce Plugin for ChatGPT, our relationship builders can uncover deeper insights about donor prospects and research partners. It also reduces the time and effort required to gather and synthesize that information.”",
+      "id": "p27",
+      "zh": "“用ChatGPT的销售力插件,我们的关系缔造者可以更深入地了解捐助前景和研究伙伴。它还减少了收集和综合这种信息所需的时间和努力。”",
+      "en": "“With the Salesforce Plugin for ChatGPT, our relationship builders can uncover deeper insights about donor prospects and research partners. It also reduces the time and effort required to gather and synthesize that information.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Sandeep Chellani, SVP and Head of Technology, The Michael J. Fox Foundation for Parkinson’s Research",
+      "id": "p28",
+      "zh": "- 珊迪普·切拉尼,SVP和技术主管,(原始内容存档于2017-10-12). The Michael J.福克斯帕金森研究基金会",
+      "en": "—Sandeep Chellani, SVP and Head of Technology, The Michael J. Fox Foundation for Parkinson’s Research"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Michael J. Fox Foundation",
+      "id": "p29",
+      "zh": "迈克尔·J.福克斯基金会",
+      "en": "Michael J. Fox Foundation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "NeoBid",
+      "id": "p30",
+      "zh": "纽比德( NeoBid)",
+      "en": "NeoBid"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Pallet",
+      "id": "p31",
+      "zh": "托盘",
+      "en": "Pallet"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Datasite",
+      "id": "p32",
+      "zh": "数据站",
+      "en": "Datasite"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sculpted Agency",
+      "id": "p33",
+      "zh": "雕塑机构",
+      "en": "Sculpted Agency"
+    },
+    {
+      "kind": "list",
+      "text": "Michael J. Fox Foundation",
+      "id": "p34",
+      "zh": "迈克尔·J.福克斯基金会",
+      "en": "Michael J. Fox Foundation"
+    },
+    {
+      "kind": "list",
+      "text": "NeoBid",
+      "id": "p35",
+      "zh": "纽比德( NeoBid)",
+      "en": "NeoBid"
+    },
+    {
+      "kind": "list",
+      "text": "Pallet",
+      "id": "p36",
+      "zh": "托盘",
+      "en": "Pallet"
+    },
+    {
+      "kind": "list",
+      "text": "Datasite",
+      "id": "p37",
+      "zh": "数据站",
+      "en": "Datasite"
+    },
+    {
+      "kind": "list",
+      "text": "Sculpted Agency",
+      "id": "p38",
+      "zh": "雕塑机构",
+      "en": "Sculpted Agency"
+    },
+    {
+      "kind": "heading",
+      "text": "Get started",
+      "id": "p39",
+      "zh": "开始吧",
+      "en": "Get started"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Install the Sales plugin ⁠ to get started, and learn more about ChatGPT for Sales and the partner plugins. Availability of partner plugins and features varies by plan, region, and workspace settings.",
+      "id": "p40",
+      "zh": "安装销售插件QQ以启动,并更多了解ChatGPT for Sales和合作伙伴插件.合作伙伴插件和特性的提供情况因计划而异,区域,和工作空间设置。",
+      "en": "Install the Sales plugin ⁠ to get started, and learn more about ChatGPT for Sales and the partner plugins. Availability of partner plugins and features varies by plan, region, and workspace settings."
+    },
+    {
+      "kind": "paragraph",
+      "text": "ChatGPT Business and Enterprise admins can enable ChatGPT for Sales for your team by opening the Admin Console ⁠, selecting your workspace, and selecting Plugins. Make the Sales plugin and relevant partner plugins available for members to install, or install them ⁠ by default for your team. Review access to the required apps and the actions they can use. Workspace members can complete any required account connections when prompted.",
+      "id": "p41",
+      "zh": "ChatGPT 企业和企业管理员可以通过打开Admin Console QQ为您的团队提供ChatGPT销售功能,选择您的工作空间,并选择插件。使销售插件和相关伙伴插件可供成员安装,或者默认为你的团队安装它们。审查所需应用软件的存取情况及其可以使用的行动.工作空间成员可以在被提示时完成任何需要的账户连接.",
+      "en": "ChatGPT Business and Enterprise admins can enable ChatGPT for Sales for your team by opening the Admin Console ⁠, selecting your workspace, and selecting Plugins. Make the Sales plugin and relevant partner plugins available for members to install, or install them ⁠ by default for your team. Review access to the required apps and the actions they can use. Workspace members can complete any required account connections when prompted."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re continuing to build ChatGPT for Sales and the partner plugin ecosystem around the work sales teams do every day. Our goal is to bring more of that work into ChatGPT, with connected tools and customer context that carries from finding an opportunity to preparing for a conversation and following through.",
+      "id": "p42",
+      "zh": "我们继续构建ChatGPT销售,我们的目标是把更多的工作带入ChatGPT,具有相关工具和客户背景,从寻找机会到准备谈话和采取后续行动。",
+      "en": "We’re continuing to build ChatGPT for Sales and the partner plugin ecosystem around the work sales teams do every day. Our goal is to bring more of that work into ChatGPT, with connected tools and customer context that carries from finding an opportunity to preparing for a conversation and following through."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "帮助每个卖家缩短销售周期,从找到正确的账户到履行客户承诺,有了新的销售经验 和超过30个新的和扩展的伙伴插件。",
+      "en": "Help every seller shorten the sales cycle, from finding the right accounts to following through on customer commitments, with a new Sales experience and over 30 new and expanded partner plugins."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "帮助每个销售团队更好地了解顾客,少花时间忙活,并完成更多的交易。它包括我们的新销售插件 具有销售者的专门技能,以及ChatGPT中30多个新的和增强的合作伙伴插件,这样你就可以使用工具的信息 你的团队已经 用来准备呼叫,专门的建议,并跟踪更快。",
+      "en": "We’re introducing ChatGPT for Sales to help every sales team understand customers better, spend less time on busywork, and close more deals. It includes our new Sales plugin with dedicated skills for sellers, and more than 30 new and enhanced partner plugins in ChatGPT, so you can use information from the tools your team already relies on to prepare for calls, tailor proposals, and follow up faster."
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "销售的ChatGPT 带来了你的工具,客户背景,和销售工作流程 在一个地方。这也让你的团队可以访问伙伴插件,因此ChatGPT可以使用您现有工具中的客户上下文来帮助推进机会.选择适合您的销售过程的伙伴插件 。",
+      "en": "ChatGPT for Sales brings your tools, customer context, and sales workflows into one place. It also gives your team access to partner plugins, so ChatGPT can use customer context from your existing tools to help move opportunities forward."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "找到买家并与之接触。合并阿波罗的账户信号,克莱以及ChatGPT的网络研究共同房间,利用\"外联\"或\"萨斯洛夫\"来规划你的\"外联\".",
+      "en": "Find and engage buyers. Combine account signals from Apollo, Clay, and Common Room with ChatGPT’s web research to understand what’s changing at an account and identify reasons to reach out."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "604d65b993ce47b1a4af91763479171ef2cb2015bb5402020f20e2dcecf5cb51"
 }

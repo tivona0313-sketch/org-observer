@@ -3,8 +3,417 @@
   "id": "rss-d91fd06de7b8771ee8ad",
   "url": "https://openai.com/index/science-at-the-frontier",
   "sourceTitle": "Science at the Frontier: How scientists use ChatGPT",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.096467+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.135669+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:38:29.000977+00:00",
+  "fetchedAt": "2026-12-04T03:38:31.516249+00:00",
+  "finalURL": "https://openai.com/index/science-at-the-frontier/",
+  "language": "en",
+  "originalTitle": "Science at the Frontier: How scientists use ChatGPT",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Drag left or right, or use the arrow keys, to rotate the sphere of scientific objects. Press Space to pause or resume.",
+      "id": "p1",
+      "zh": "左右拖动,或使用箭头键,以旋转科学物体的范围。按下空格暂停或恢复 。",
+      "en": "Drag left or right, or use the arrow keys, to rotate the sphere of scientific objects. Press Space to pause or resume."
+    },
+    {
+      "kind": "heading",
+      "text": "Science at the frontier",
+      "id": "p2",
+      "zh": "边疆科学",
+      "en": "Science at the frontier"
+    },
+    {
+      "kind": "paragraph",
+      "text": "How more than 1,800 scientists used ChatGPT—and what they expect AI to mean for scientific discovery. Explore the findings in our new report.",
+      "id": "p3",
+      "zh": "1800多名科学家如何使用ChatGPT——他们期望AI对科学发现意味着什么.探索新报告中的发现.",
+      "en": "How more than 1,800 scientists used ChatGPT—and what they expect AI to mean for scientific discovery. Explore the findings in our new report."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scientific progress depends on researchers asking new questions and finding ways to answer them. AI is becoming part of that work, but we’re still learning where it helps and what it could mean for discovery.",
+      "id": "p4",
+      "zh": "科学进步取决于研究者提出新问题并找到答案的方法.大赦国际正在成为这项工作的一部分,但我们仍然在学习它能帮助什么 以及它能用来发现什么",
+      "en": "Scientific progress depends on researchers asking new questions and finding ways to answer them. AI is becoming part of that work, but we’re still learning where it helps and what it could mean for discovery."
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI’s Economic Research team studied more than 580,000 scientific messages from 1,819 scientists in the ChatGPT for Academic Researchers summer pilot and surveyed 251 participants.",
+      "id": "p5",
+      "zh": "OpenAI的经济研究团队研究了580,000多条科学讯息,819名科学家参加了为学术研究人员举办的ChatGPT暑期试点,并对251名参与者进行了调查.",
+      "en": "OpenAI’s Economic Research team studied more than 580,000 scientific messages from 1,819 scientists in the ChatGPT for Academic Researchers summer pilot and surveyed 251 participants."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scientists used ChatGPT across the research process, from reviewing literature to analyzing evidence and developing ideas. Surveyed participants estimated that the same work, at the same quality, would have taken 1.9 times as long without AI. And 98% of those who answered our question about discovery timelines expected AI to accelerate discovery in their field.",
+      "id": "p6",
+      "zh": "科学家在整个研究过程中都使用ChatGPT,从审查文献到分析证据和提出想法。受调查的与会者估计,同一项工作是:同样的质量,没有人工智能,那需要1.9倍的时间。98%的回答我们关于发现时间的问题的人 都希望AI能加速发现他们的领域。",
+      "en": "Scientists used ChatGPT across the research process, from reviewing literature to analyzing evidence and developing ideas. Surveyed participants estimated that the same work, at the same quality, would have taken 1.9 times as long without AI. And 98% of those who answered our question about discovery timelines expected AI to accelerate discovery in their field."
+    },
+    {
+      "kind": "paragraph",
+      "text": "By default, OpenAI does not use participants’ data from the ChatGPT for Academic Researchers program to train its models. To protect researchers’ privacy, we used tools called automated classifiers to sort messages by the type of research activity, such as reviewing literature, writing code, or analyzing data. The research team could see those categories, but did not read the underlying messages or ChatGPT’s responses.",
+      "id": "p7",
+      "zh": "默认OpenAI不使用来自ChatGPT的参与者数据用于学术研究人员计划来训练其模型.为了保护研究人员的隐私,我们使用叫做自动分类器的工具 来按照研究活动的类型排序信息,例如审查文献,写出代码,或分析数据。研究小组可以看到这些类别,但并未读取基本信息或ChatGPT的答复。",
+      "en": "By default, OpenAI does not use participants’ data from the ChatGPT for Academic Researchers program to train its models. To protect researchers’ privacy, we used tools called automated classifiers to sort messages by the type of research activity, such as reviewing literature, writing code, or analyzing data. The research team could see those categories, but did not read the underlying messages or ChatGPT’s responses."
+    },
+    {
+      "kind": "heading",
+      "text": "AI is part of scientists’ daily work",
+      "id": "p8",
+      "zh": "AI是科学家日常工作的一部分",
+      "en": "AI is part of scientists’ daily work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We studied how scientists used ChatGPT across the research process.",
+      "id": "p9",
+      "zh": "我们研究了科学家如何在整个研究过程中使用ChatGPT.",
+      "en": "We studied how scientists used ChatGPT across the research process."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For each scientist, we calculated the share of their scientific messages in each activity, then averaged those shares, giving every scientist equal weight. Percentages are rounded; other research activities accounted for less than 1%.",
+      "id": "p10",
+      "zh": "对于每个科学家,我们计算了他们科学信息在每项活动中所占的份额,然后,平均这些份额,给每个科学家同等的分量百分比为四舍五入;其他研究活动占不到1%。",
+      "en": "For each scientist, we calculated the share of their scientific messages in each activity, then averaged those shares, giving every scientist equal weight. Percentages are rounded; other research activities accounted for less than 1%."
+    },
+    {
+      "kind": "heading",
+      "text": "68% of scientists used ChatGPT to develop research ideas",
+      "id": "p11",
+      "zh": "68%的科学家使用ChatGPT开发研究思想.",
+      "en": "68% of scientists used ChatGPT to develop research ideas"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We looked at how scientists used ChatGPT for ideation. The figures below describe their messages about research ideas.",
+      "id": "p12",
+      "zh": "我们研究了科学家如何用ChatGPT来思考。以下数字说明了他们关于研究思想的信息。",
+      "en": "We looked at how scientists used ChatGPT for ideation. The figures below describe their messages about research ideas."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Led by scientist",
+      "id": "p13",
+      "zh": "由科学家领导",
+      "en": "Led by scientist"
+    },
+    {
+      "kind": "paragraph",
+      "text": "35%",
+      "id": "p14",
+      "zh": "35%",
+      "en": "35%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "of the time, scientists brought a specific question for ChatGPT to work with.",
+      "id": "p15",
+      "zh": "当时,科学家们给ChatGPT带来了一个需要与之合作的具体问题.",
+      "en": "of the time, scientists brought a specific question for ChatGPT to work with."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Developed together",
+      "id": "p16",
+      "zh": "共同开发",
+      "en": "Developed together"
+    },
+    {
+      "kind": "paragraph",
+      "text": "36%",
+      "id": "p17",
+      "zh": "36%",
+      "en": "36%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "of the time, scientists brought an idea and asked ChatGPT to refine it.",
+      "id": "p18",
+      "zh": "当时,科学家带来了一个想法,要求ChatGPT加以完善.",
+      "en": "of the time, scientists brought an idea and asked ChatGPT to refine it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Suggested by ChatGPT",
+      "id": "p19",
+      "zh": "ChatGPT 建议",
+      "en": "Suggested by ChatGPT"
+    },
+    {
+      "kind": "paragraph",
+      "text": "23%",
+      "id": "p20",
+      "zh": "23%",
+      "en": "23%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "of the time, scientists asked ChatGPT to suggest a research question.",
+      "id": "p21",
+      "zh": "当时,科学家们要求查特GPT提出一个研究问题.",
+      "en": "of the time, scientists asked ChatGPT to suggest a research question."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Other",
+      "id": "p22",
+      "zh": "其它",
+      "en": "Other"
+    },
+    {
+      "kind": "paragraph",
+      "text": "6%",
+      "id": "p23",
+      "zh": "6%",
+      "en": "6%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The message could not be categorized into one of the other activities.",
+      "id": "p24",
+      "zh": "信息不能归类为其他活动之一。",
+      "en": "The message could not be categorized into one of the other activities."
+    },
+    {
+      "kind": "heading",
+      "text": "98% of surveyed scientists expect AI to speed up discovery in their field.",
+      "id": "p25",
+      "zh": "98%的被调查科学家期望AI加快其领域发现的速度.",
+      "en": "98% of surveyed scientists expect AI to speed up discovery in their field."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We asked scientists across different fields to imagine a discovery that would take 10 years without AI and estimate how long it would take with AI.",
+      "id": "p26",
+      "zh": "我们要求不同领域的科学家想象一个没有AI需要十年时间的发现,并估计AI需要多长时间.",
+      "en": "We asked scientists across different fields to imagine a discovery that would take 10 years without AI and estimate how long it would take with AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "250 respondents answered this question. Respondents could select multiple fields, so field groups overlap. Percentages are rounded and may not total 100%.",
+      "id": "p27",
+      "zh": "250个答复者回答了这个问题。答复者可以选择多个字段,所以现场组重叠。百分比是四舍五入的,可能不是100%。",
+      "en": "250 respondents answered this question. Respondents could select multiple fields, so field groups overlap. Percentages are rounded and may not total 100%."
+    },
+    {
+      "kind": "heading",
+      "text": "Scientists stay involved even after delegating tasks to ChatGPT",
+      "id": "p28",
+      "zh": "即使把任务交给ChatGPT后 科学家们也会参与其中",
+      "en": "Scientists stay involved even after delegating tasks to ChatGPT"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We measured how often scientists followed up to clarify, check, or revise ChatGPT’s responses across different research activities.",
+      "id": "p29",
+      "zh": "我们测量了科学家为了澄清 所采取的后续行动的频率检查,或修改ChatGPT针对不同研究活动的反应.",
+      "en": "We measured how often scientists followed up to clarify, check, or revise ChatGPT’s responses across different research activities."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Average percentage of each scientist’s requests that led to a follow-up.",
+      "id": "p30",
+      "zh": "每位科学家提出请求并导致后续行动的平均百分比。",
+      "en": "Average percentage of each scientist’s requests that led to a follow-up."
+    },
+    {
+      "kind": "heading",
+      "text": "How could AI further scientific progress?",
+      "id": "p31",
+      "zh": "大赦国际如何推进科学进步?",
+      "en": "How could AI further scientific progress?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We asked scientists who expected faster discovery to explain why. Three reasons stood out in their answers.",
+      "id": "p32",
+      "zh": "我们请那些期待更快发现的科学家解释原因。答案中有三个突出的原因。",
+      "en": "We asked scientists who expected faster discovery to explain why. Three reasons stood out in their answers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "52%",
+      "id": "p33",
+      "zh": "52% (单位:千美元)",
+      "en": "52%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Get research done faster",
+      "id": "p34",
+      "zh": "更快地完成调查",
+      "en": "Get research done faster"
+    },
+    {
+      "kind": "paragraph",
+      "text": "23%",
+      "id": "p35",
+      "zh": "23%",
+      "en": "23%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Find more promising research questions",
+      "id": "p36",
+      "zh": "找到更有前途的研究问题",
+      "en": "Find more promising research questions"
+    },
+    {
+      "kind": "paragraph",
+      "text": "14%",
+      "id": "p37",
+      "zh": "14%",
+      "en": "14%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Pursue a wider range of questions",
+      "id": "p38",
+      "zh": "探讨范围更广的问题",
+      "en": "Pursue a wider range of questions"
+    },
+    {
+      "kind": "paragraph",
+      "text": "11%",
+      "id": "p39",
+      "zh": "11% (%)",
+      "en": "11%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Other",
+      "id": "p40",
+      "zh": "其它",
+      "en": "Other"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scientists could give multiple reasons. Percentages show the share of all 367 reasons identified in 224 written responses.",
+      "id": "p41",
+      "zh": "科学家可以给出多种理由。百分比显示在224个书面答复中查明的所有367个理由中所占的份额。",
+      "en": "Scientists could give multiple reasons. Percentages show the share of all 367 reasons identified in 224 written responses."
+    },
+    {
+      "kind": "heading",
+      "text": "Looking ahead",
+      "id": "p42",
+      "zh": "展望未来",
+      "en": "Looking ahead"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scientists in this study used ChatGPT to explore ideas, analyze evidence, write code, and communicate their findings. Their responses also point to ambitions beyond saving time: finding more promising questions and pursuing a wider range of research.",
+      "id": "p43",
+      "zh": "科学家在这项研究中使用了ChatGPT来探索各种想法,分析证据,写出代码,并通报他们的调查结果。他们的反应还表明,除了节省时间之外,还有远大的目标:寻找更有希望的问题并进行更广泛的研究。",
+      "en": "Scientists in this study used ChatGPT to explore ideas, analyze evidence, write code, and communicate their findings. Their responses also point to ambitions beyond saving time: finding more promising questions and pursuing a wider range of research."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Understanding whether those expectations translate into faster discovery will take more research. Progress will also depend on the funding, staff, and experimental capacity scientists need to test their ideas.",
+      "id": "p44",
+      "zh": "了解这些期望是否转化为更快的发现需要更多的研究。进展也将取决于供资情况,工作人员,和实验能力 科学家需要测试他们的想法。",
+      "en": "Understanding whether those expectations translate into faster discovery will take more research. Progress will also depend on the funding, staff, and experimental capacity scientists need to test their ideas."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We want to empower more scientists to explore what AI can make possible in their work. Alongside this research, we’re expanding ChatGPT for Academic Researchers⁠, with free access for more than 200,000 researchers around the world. Helping scientists turn their ideas into discoveries that improve lives is central to our mission of ensuring that AGI benefits all of humanity.",
+      "id": "p45",
+      "zh": "我们希望赋予更多科学家权力,探索AI在他们的工作中能够实现什么.除了这个研究之外,我们正为学术研究人员扩大ChatGPT,全世界有超过20万研究人员可以免费访问。帮助科学家将想法转化为改善生活的发现,是我们确保全球倡议造福全人类使命的核心。",
+      "en": "We want to empower more scientists to explore what AI can make possible in their work. Alongside this research, we’re expanding ChatGPT for Academic Researchers⁠, with free access for more than 200,000 researchers around the world. Helping scientists turn their ideas into discoveries that improve lives is central to our mission of ensuring that AGI benefits all of humanity."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Tools like ChatGPT are helping us accelerate scientific discovery. It’s really a playground for a scientist like myself.”",
+      "id": "p46",
+      "zh": "“像ChatGPT这样的工具正在帮助我们加速科学发现。这真的是我这样的科学家的游乐场。",
+      "en": "“Tools like ChatGPT are helping us accelerate scientific discovery. It’s really a playground for a scientist like myself.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "César de la Fuente",
+      "id": "p47",
+      "zh": "塞萨尔·德·富恩特",
+      "en": "César de la Fuente"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Antimicrobial research⁠",
+      "id": "p48",
+      "zh": "抗微生物研究",
+      "en": "Antimicrobial research⁠"
+    },
+    {
+      "kind": "heading",
+      "text": "About the research",
+      "id": "p49",
+      "zh": "关于研究",
+      "en": "About the research"
+    },
+    {
+      "kind": "list",
+      "text": "2026",
+      "id": "p50",
+      "zh": "2026 (英语).",
+      "en": "2026"
+    },
+    {
+      "kind": "heading",
+      "text": "Author",
+      "id": "p51",
+      "zh": "作者",
+      "en": "Author"
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI",
+      "id": "p52",
+      "zh": "开放AI",
+      "en": "OpenAI"
+    },
+    {
+      "kind": "heading",
+      "text": "Citation",
+      "id": "p53",
+      "zh": "引用",
+      "en": "Citation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "1 2 3 4 5 6 7@article{OpenAIScience2026, title = {Science at the Frontier: How Scientists Use ChatGPT}, author = {Liao, Christopher and Shan, Carl and Chatterji, Aaron}, year = {2026}, month = nov, url = {https://cdn.openai.com/pdf/0e4b2466-0be0-4326-8bf7-117d809e14d2/Science%20at%20the%20Frontier.pdf}, }",
+      "id": "p54",
+      "zh": "1 2 3 4 5 6 7@article{OpenAI Science2026,标题={前沿科学:科学家如何使用ChatGPT],作者 ={廖,  ⁇ ;克里斯托弗和珊,卡尔和查特吉亚伦]年份 ={2026},月 = nov, (正数 = 月 = 月 = 月 )url={https://cdn.openai.com/pdf/0e4b2466-0be0-4326-8bf7-117d809e14d2/Science%20at%20the%20Frontier.pdf},{\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}你觉得呢 {\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}",
+      "en": "1 2 3 4 5 6 7@article{OpenAIScience2026, title = {Science at the Frontier: How Scientists Use ChatGPT}, author = {Liao, Christopher and Shan, Carl and Chatterji, Aaron}, year = {2026}, month = nov, url = {https://cdn.openai.com/pdf/0e4b2466-0be0-4326-8bf7-117d809e14d2/Science%20at%20the%20Frontier.pdf}, }"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p3",
+      "zh": "1800多名科学家如何使用ChatGPT——他们期望AI对科学发现意味着什么.探索新报告中的发现.",
+      "en": "How more than 1,800 scientists used ChatGPT—and what they expect AI to mean for scientific discovery. Explore the findings in our new report."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "OpenAI的经济研究团队研究了580,000多条科学讯息,819名科学家参加了为学术研究人员举办的ChatGPT暑期试点,并对251名参与者进行了调查.",
+      "en": "OpenAI’s Economic Research team studied more than 580,000 scientific messages from 1,819 scientists in the ChatGPT for Academic Researchers summer pilot and surveyed 251 participants."
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "科学家在整个研究过程中都使用ChatGPT,从审查文献到分析证据和提出想法。受调查的与会者估计,同一项工作是:同样的质量,没有人工智能,那需要1.9倍的时间。",
+      "en": "Scientists used ChatGPT across the research process, from reviewing literature to analyzing evidence and developing ideas. Surveyed participants estimated that the same work, at the same quality, would have taken 1.9 times as long without AI."
+    },
+    {
+      "paragraphId": "p54",
+      "zh": "1 2 3 4 5 6 7@article{OpenAI Science2026,标题={前沿科学:科学家如何使用ChatGPT],作者 ={廖,  ⁇ ;克里斯托弗和珊,卡尔和查特吉亚伦]年份 ={2026},月 = nov, (正数 = 月 = 月 = 月 )url={https://cdn.openai.com/pdf/0e4b2466-0be0-4326-8bf7-117d809e14d2/Science%20at%20the%20Frontier.pdf},{\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}你觉得呢 {\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}",
+      "en": "1 2 3 4 5 6 7@article{OpenAIScience2026, title = {Science at the Frontier: How Scientists Use ChatGPT}, author = {Liao, Christopher and Shan, Carl and Chatterji, Aaron}, year = {2026}, month = nov, url = {https://cdn.openai.com/pdf/0e4b2466-0be0-4326-8bf7-117d809e14d2/Science%20at%20the%20Frontier.pdf}, }"
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "cc3f1ed37d3e67c25f0f1896d2cc76e83b291c14b464d9d7dbe9393256e121f2"
 }

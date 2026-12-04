@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-ac2f786b30f6d45772c4",
+  "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+  "sourceTitle": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:35:56.239714+00:00",
+  "fetchedAt": "2026-12-04T03:35:59.125273+00:00",
+  "finalURL": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+  "language": "en",
+  "originalTitle": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "heading",
+      "text": "Key findings:",
+      "id": "p1",
+      "zh": "主要调查结果:",
+      "en": "Key findings:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our GPT‑6 family of models can design new protein shapes and the sequence of their chemical building blocks using only reasoning and code, without calling specialized biology models to generate those designs.",
+      "id": "p2",
+      "zh": "我们的GPT ⁇ 6模型家族可以设计出新的蛋白质外形及其化学构件的序列,只使用推理和代码,而不是调用专门的生物学模型来生成这些设计.",
+      "en": "Our GPT‑6 family of models can design new protein shapes and the sequence of their chemical building blocks using only reasoning and code, without calling specialized biology models to generate those designs."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An internal research model matched or outperformed specialized models on many protein design tasks. Researchers could also guide designs by prompting the model on where a protein should attach and what shape it should take.",
+      "id": "p3",
+      "zh": "在很多蛋白质设计任务上,一个内部研究模型与专业模型相匹配或优于其表现.研究人员还可以指导设计工作,促使模型了解蛋白质应附在哪里以及应采取何种形状。",
+      "en": "An internal research model matched or outperformed specialized models on many protein design tasks. Researchers could also guide designs by prompting the model on where a protein should attach and what shape it should take."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In lab tests with Onava, proteins based on GPT‑6.2’s designs showed evidence of binding, or attachment, across five targets. Redesigned antibodies also retained binding. Specialized models helped supply sequences and select candidates for testing.",
+      "id": "p4",
+      "zh": "在与奥纳瓦的实验室测试中,基于GPT%6.2的设计的蛋白质显示出了绑定的证据,或附件,跨越五个目标。重新设计后的抗体也保留了约束性.专用模型帮助供应序列和选择测试的候选者.",
+      "en": "In lab tests with Onava, proteins based on GPT‑6.2’s designs showed evidence of binding, or attachment, across five targets. Redesigned antibodies also retained binding. Specialized models helped supply sequences and select candidates for testing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The models’ written reasoning and code suggest they draw on math, physics, chemistry, and biological knowledge to reason about protein shapes and interactions with other molecules.",
+      "id": "p5",
+      "zh": "模型的书面推理和代码 说明它们借鉴了数学,物理学,化学,和生物知识 来解释蛋白质的形状 以及与其他分子的相互作用",
+      "en": "The models’ written reasoning and code suggest they draw on math, physics, chemistry, and biological knowledge to reason about protein shapes and interactions with other molecules."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In a preprint titled GPT‑6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models, we show that our GPT‑6 family of models has intrinsic capabilities for designing new proteins: the models can design new protein structures and sequences without relying on specialized biology models, using only reasoning and general-purpose coding tools.",
+      "id": "p6",
+      "zh": "作为蛋白质生物学世界性基础模型,除了专业模式之外,我们显示我们的GPT-6系列模型具有设计出新蛋白质的内在能力:这些模型可以设计出新的蛋白质结构和序列,而不依赖于专门的生物学模型,仅使用推理和通用编码工具。",
+      "en": "In a preprint titled GPT‑6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models, we show that our GPT‑6 family of models has intrinsic capabilities for designing new proteins: the models can design new protein structures and sequences without relying on specialized biology models, using only reasoning and general-purpose coding tools."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Proteins do much of the work in living cells. They drive the chemical reactions that sustain life, carry oxygen through the blood, and defend the body against infection. Incorrectly shaped proteins can also cause disease and dysfunction. Proteins are made from chains of chemical building blocks called amino acids. The order, or sequence, of these amino acids helps determine how a protein folds into a three-dimensional shape, which in turn influences what it does.",
+      "id": "p7",
+      "zh": "蛋白质在活细胞中做很多工作.它们推动维持生命的化学反应,携带氧气通过血液,保护身体免受感染不正确形状的蛋白质也会导致疾病和机能失调.蛋白质由被称为氨基酸的化学构件链所制取.命令 命令 命令或顺序,这些氨基酸有助于确定蛋白质如何折叠成三维形状,它反过来又影响它的行为。",
+      "en": "Proteins do much of the work in living cells. They drive the chemical reactions that sustain life, carry oxygen through the blood, and defend the body against infection. Incorrectly shaped proteins can also cause disease and dysfunction. Proteins are made from chains of chemical building blocks called amino acids. The order, or sequence, of these amino acids helps determine how a protein folds into a three-dimensional shape, which in turn influences what it does."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scientists often start with a clear idea of what they want a protein to do. They might want it to block a signal that helps cancer cells evade the immune system or to help capture carbon dioxide from the air. The challenge is to work out what three-dimensional structure would enable the protein to do its job and which amino acid sequence would give it that structure. Specialized biology models capable of generating three-dimensional protein structures and sequences have made this work more practical.",
+      "id": "p8",
+      "zh": "科学家们往往从一个明确的概念开始,他们想要一个蛋白质做什么.他们可能希望它屏蔽一个帮助癌细胞逃避免疫系统的信号,或者帮助从空气中捕获二氧化碳.挑战在于确定什么三维结构能使蛋白质发挥作用,哪个氨基酸序列能赋予它这种结构.能够生成三维蛋白质结构和序列的专门生物学模型使得这项工作更加实用.",
+      "en": "Scientists often start with a clear idea of what they want a protein to do. They might want it to block a signal that helps cancer cells evade the immune system or to help capture carbon dioxide from the air. The challenge is to work out what three-dimensional structure would enable the protein to do its job and which amino acid sequence would give it that structure. Specialized biology models capable of generating three-dimensional protein structures and sequences have made this work more practical."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Using and coordinating these specialized models requires substantial expertise. Each accepts particular kinds of inputs and constraints, and these models cannot easily accept new kinds of information without changes to their software or additional training. In contrast, a general-purpose model capable of performing the work of multiple specialized models can easily adapt to new instructions and requirements.",
+      "id": "p9",
+      "zh": "使用和协调这些专门模式需要大量专门知识。每一种都接受特定种类的投入和制约,这些模型不改变其软件或接受额外培训,就无法轻易接受新类型的信息。相比之下,能够执行多种专门模型工作的通用模型可以很容易地适应新的指示和要求。",
+      "en": "Using and coordinating these specialized models requires substantial expertise. Each accepts particular kinds of inputs and constraints, and these models cannot easily accept new kinds of information without changes to their software or additional training. In contrast, a general-purpose model capable of performing the work of multiple specialized models can easily adapt to new instructions and requirements."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our research illustrates the potential power of pairing natural language with intrinsic protein capabilities. We could guide our models at scales ranging from a single bond between two atoms to the overall shape of a protein. For example, we asked GPT‑6.2 to predict where and how a small molecule would bind to a protein. When we already knew which two atoms formed a bond, we could give the model that information and ask how the rest of the molecule would fit. We could switch between these tasks simply by changing the prompt, without retraining the model. We also asked our models to design small proteins called minibinders and marked where each should attach to its target, and further specified how many coils or strands each minibinder should contain. An internal model followed that instruction with near-perfect fidelity in its three-dimensional designs.",
+      "id": "p10",
+      "zh": "我们的研究显示了将自然语言与内在蛋白质能力配对的潜在力量.我们可以在尺度上指导我们的模型, 从两个原子之间的单一结合到蛋白质的整体形状。譬如说.我们要求GPT-6.2 预测小分子在哪里以及如何与蛋白质结合。当我们已经知道哪两个原子组成了纽带时,我们可以给模型这个信息, 问其他分子是如何适应的。我们可以换掉这些任务 只需改变速度没有再训练模型。我们还要求我们的模型设计出小蛋白质 叫做\"小活体\" 并标出每个蛋白质在目标上的位置并进一步说明每个小面包机应装多少圈或线圈。在其三维设计中,一个内部模型遵循了该指令,其忠诚度接近完美。",
+      "en": "Our research illustrates the potential power of pairing natural language with intrinsic protein capabilities. We could guide our models at scales ranging from a single bond between two atoms to the overall shape of a protein. For example, we asked GPT‑6.2 to predict where and how a small molecule would bind to a protein. When we already knew which two atoms formed a bond, we could give the model that information and ask how the rest of the molecule would fit. We could switch between these tasks simply by changing the prompt, without retraining the model. We also asked our models to design small proteins called minibinders and marked where each should attach to its target, and further specified how many coils or strands each minibinder should contain. An internal model followed that instruction with near-perfect fidelity in its three-dimensional designs."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Points farther from the center indicate better performance. Newer generations of models improved on many of the 14 protein tasks tested.",
+      "id": "p11",
+      "zh": "距离中心更远的点表明性能更好.在所测试的14个蛋白质任务中,许多新世代的模型得到了改进。",
+      "en": "Points farther from the center indicate better performance. Newer generations of models improved on many of the 14 protein tasks tested."
+    },
+    {
+      "kind": "heading",
+      "text": "A closer look at our models’ protein designs",
+      "id": "p12",
+      "zh": "仔细看看我们的模型的蛋白质设计",
+      "en": "A closer look at our models’ protein designs"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We ran computational tests of whether the GPT‑6 models series could design small proteins to bind given targets, build proteins around specified structural features, predict protein structures and molecular interactions, and rank how sequence changes affect properties such as stability and binding. Our latest models performed comparably to or better than specialized models on most tasks, although predicting a complete protein structure remained a clear weakness.",
+      "id": "p13",
+      "zh": "我们通过计算测试了GPT-6模型系列是否能够设计出小蛋白质来绑定给定的目标,围绕特定的结构特征构建蛋白质,预测蛋白质结构和分子相互作用,并排列序列变化如何影响稳定性和约束性等属性。我们的最新模型在大多数任务上 表现得与专业模型相当或更好尽管预测一个完整的蛋白质结构仍是一个明显的弱点.",
+      "en": "We ran computational tests of whether the GPT‑6 models series could design small proteins to bind given targets, build proteins around specified structural features, predict protein structures and molecular interactions, and rank how sequence changes affect properties such as stability and binding. Our latest models performed comparably to or better than specialized models on most tasks, although predicting a complete protein structure remained a clear weakness."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The models’ written reasoning and code offer clues to how they approach these tasks. They draw on mathematics, physics, chemistry, and coding alongside knowledge of recurring patterns in protein sequences and structures. For example, when designing a small protein intended to bind to IL-7Rα, the model proposed how the two proteins might interact, then wrote and executed code to explore different protein shapes and amino acid choices that could support that interaction.",
+      "id": "p14",
+      "zh": "这些模型的书面推理和代码提供了如何处理这些任务的线索。他们利用数学,物理学,化学,并结合蛋白质序列和结构中反复出现的规律的知识进行编码.譬如说.当设计出一个小蛋白质,意在与IL-7Rα结合时,模型提出了两种蛋白质如何相互作用,然后写出并执行了代码来探索不同的蛋白质形状和氨基酸选择,这些选择可以支持这种相互作用.",
+      "en": "The models’ written reasoning and code offer clues to how they approach these tasks. They draw on mathematics, physics, chemistry, and coding alongside knowledge of recurring patterns in protein sequences and structures. For example, when designing a small protein intended to bind to IL-7Rα, the model proposed how the two proteins might interact, then wrote and executed code to explore different protein shapes and amino acid choices that could support that interaction."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The model’s written reasoning and code show it drawing on math, physics, chemistry and biology to design a protein intended to attach to IL-7Rα. It examines the target’s surface, arranges five coiled sections into a protein shape, and checks how the two proteins could fit together.",
+      "id": "p15",
+      "zh": "模型的书面推理和代码 显示它借鉴了数学,物理学,化学和生物学设计一种蛋白质,意在附着在IL-7Rα上.它检查目标表面,安排了5个线圈分解成蛋白质外形,并检查两种蛋白质是如何融合在一起的.",
+      "en": "The model’s written reasoning and code show it drawing on math, physics, chemistry and biology to design a protein intended to attach to IL-7Rα. It examines the target’s surface, arranges five coiled sections into a protein shape, and checks how the two proteins could fit together."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With our research partner, Onava⁠, we also tested the models’ structure and sequence designs in the lab. First, Onava made small proteins based on three-dimensional structures designed by a pre-released version of GPT‑6.2. Specialized models supplied amino acid sequences and helped select candidates for testing. For each of the five targets we chose, at least one protein showed evidence of binding in the lab. In separate experiments, GPT‑6.2 designed new amino acid sequences for existing minibinders and antibodies. Following candidate selection with specialized models, many of the redesigned proteins also showed evidence of binding to the same targets as the originals.",
+      "id": "p16",
+      "zh": "与我们的研究伙伴,奥纳瓦我们还在实验室测试了模型的结构和序列设计。首先,奥纳瓦根据由GPT ⁇ 6.2的预放出版本所设计的三维结构来制作出小蛋白.专用模型提供氨基酸序列,并帮助选择测试对象.对于我们选择的五个目标中的每一个至少有一种蛋白质在实验室中显示出绑定的证据.在不同的实验中,GPT ⁇ 6.2为已存在的迷你活体和抗体设计出新的氨基酸序列.以专业模式甄选候选人之后,许多被重新设计的蛋白质也表现出了与原作相同的目标有束缚的证据.",
+      "en": "With our research partner, Onava⁠, we also tested the models’ structure and sequence designs in the lab. First, Onava made small proteins based on three-dimensional structures designed by a pre-released version of GPT‑6.2. Specialized models supplied amino acid sequences and helped select candidates for testing. For each of the five targets we chose, at least one protein showed evidence of binding in the lab. In separate experiments, GPT‑6.2 designed new amino acid sequences for existing minibinders and antibodies. Following candidate selection with specialized models, many of the redesigned proteins also showed evidence of binding to the same targets as the originals."
+    },
+    {
+      "kind": "heading",
+      "text": "Laboratory Experiment 1: Designing small proteins that bind to a target",
+      "id": "p17",
+      "zh": "实验室实验1:设计与目标结合的小蛋白质",
+      "en": "Laboratory Experiment 1: Designing small proteins that bind to a target"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our first laboratory experiment tested whether GPT‑6.2 could design small proteins that would bind to their intended targets. We compared computational measurements of quality against RFdiffusion, a specialized model for protein design, and found that GPT‑6.2’s three-dimensional designs scored slightly lower while our latest internal models scored higher. For the lab experiment, we made proteins based on GPT‑6.2’s designs and measured how strongly they bound to their targets.",
+      "id": "p18",
+      "zh": "我们的第一次实验室实验测试了GPT ⁇ 6.2能否设计出能与预定目标相接的小蛋白质.我们比较了对质量的计算测量 与RFDifmation,一个专门的蛋白质设计模型,发现GPT6.2的三维设计得分稍低,而我们最新的内部模型得分较高。对于实验室的实验,我们根据GPT6.2的设计制造出蛋白质,",
+      "en": "Our first laboratory experiment tested whether GPT‑6.2 could design small proteins that would bind to their intended targets. We compared computational measurements of quality against RFdiffusion, a specialized model for protein design, and found that GPT‑6.2’s three-dimensional designs scored slightly lower while our latest internal models scored higher. For the lab experiment, we made proteins based on GPT‑6.2’s designs and measured how strongly they bound to their targets."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We gave GPT‑6.2 the three-dimensional structures of five target proteins and marked where we wanted a minibinder to attach. It then wrote code to create three-dimensional designs for potential minibinders, without using specialized protein AI models.",
+      "id": "p19",
+      "zh": "我们给了GPT6.2 五个靶蛋白质的三维结构 并标出我们想要的小型活化器附着的地方。然后它写出代码,为潜在的小活人创造出三维设计,不使用专门的蛋白质AI模型。",
+      "en": "We gave GPT‑6.2 the three-dimensional structures of five target proteins and marked where we wanted a minibinder to attach. It then wrote code to create three-dimensional designs for potential minibinders, without using specialized protein AI models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To turn GPT‑6.2’s three-dimensional designs into proteins we could test in the lab, we needed amino acid sequences that would fold into the proposed structures. We used a specialized AI model called SolubleMPNN to suggest sequences for each design. Other specialized protein models helped us select candidates predicted to fold as designed and bind at the intended site on the target.",
+      "id": "p20",
+      "zh": "为了把GPT ⁇ 6.2的三维设计变成蛋白质,我们可以在实验室进行测试,我们需要氨基酸序列 可以折叠到拟议结构中我们用一种叫做\"溶液MPN\"的专用AI模型来建议每个设计的序列.其他专业蛋白质模型帮助我们选择了预计在预定地点按设计折叠并粘合在目标上的候选人.",
+      "en": "To turn GPT‑6.2’s three-dimensional designs into proteins we could test in the lab, we needed amino acid sequences that would fold into the proposed structures. We used a specialized AI model called SolubleMPNN to suggest sequences for each design. Other specialized protein models helped us select candidates predicted to fold as designed and bind at the intended site on the target."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6.2 designed shapes for small proteins intended to attach to chosen targets. Specialized models then proposed amino acid sequences—the order of the proteins’ chemical building blocks—and helped select designs for our research partner Onava to make and test in the lab.",
+      "id": "p21",
+      "zh": "GPT ⁇ 6.2为小蛋白所设计出外形,意在附着于被选择的目标上.专门模型后来提出了氨基酸序列——蛋白质化学构件的顺序——并帮助我们的研究伙伴Onava选择设计来制作和测试.在实验室。",
+      "en": "GPT‑6.2 designed shapes for small proteins intended to attach to chosen targets. Specialized models then proposed amino acid sequences—the order of the proteins’ chemical building blocks—and helped select designs for our research partner Onava to make and test in the lab."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We tested 322 minibinders against 5 targets in the lab. Of those, 35 (10.9%) tested positive for binding to their intended target. We found 5 hits for PD-L1 (a protein some cancers use to evade the immune system), 3 for IL-7Rα, 1 for TrkA, 8 for VEGF-A and 18 for IL-17A. The original RFdiffusion study⁠ reported higher hit rates, but rates depend heavily on how strictly researchers filter designs before lab validation and their definition of binding. Nevertheless, our results provide early evidence that we can turn GPT‑6.2’s three-dimensional designs into proteins that bind to their intended targets in the lab.",
+      "id": "p22",
+      "zh": "我们在实验室测试了322个小瓶子 对准了5个目标其中,35 (10.9%) 检测呈阳性,符合预定目标。我们为PD-L1找到了5个命中点(一种用来逃避免疫系统的蛋白质),3个,用于IL-7Rα,给TrkA的1个8为VEGF-A,18为IL-17A.最初的RFDifmation研究** 报告打击率较高,但速率在很大程度上取决于研究者如何严格地在实验室验证前进行过滤设计,并确定其约束性.不过,我们的结果提供了早期的证据表明 我们可以把GPT%6.2的 三维设计 变成蛋白质 结合到实验室的预定目标上",
+      "en": "We tested 322 minibinders against 5 targets in the lab. Of those, 35 (10.9%) tested positive for binding to their intended target. We found 5 hits for PD-L1 (a protein some cancers use to evade the immune system), 3 for IL-7Rα, 1 for TrkA, 8 for VEGF-A and 18 for IL-17A. The original RFdiffusion study⁠ reported higher hit rates, but rates depend heavily on how strictly researchers filter designs before lab validation and their definition of binding. Nevertheless, our results provide early evidence that we can turn GPT‑6.2’s three-dimensional designs into proteins that bind to their intended targets in the lab."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An internal research model designed shapes for small proteins intended to attach to the target proteins shown in gray. The colored shapes compare each design with a computational prediction of how the protein would fold and fit against its target.",
+      "id": "p23",
+      "zh": "一个内部研究模型为小蛋白设计出外形,意在与以灰色显示的目标蛋白相接.彩色外形将每个设计与蛋白质如何与目标相折叠并相适应的计算预测相比较.",
+      "en": "An internal research model designed shapes for small proteins intended to attach to the target proteins shown in gray. The colored shapes compare each design with a computational prediction of how the protein would fold and fit against its target."
+    },
+    {
+      "kind": "heading",
+      "text": "Laboratory Experiment 2: Designing new sequences for 3D protein structures",
+      "id": "p24",
+      "zh": "实验室实验2:为 3D 蛋白质结构设计新序列",
+      "en": "Laboratory Experiment 2: Designing new sequences for 3D protein structures"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We tested whether GPT‑6.2 could design the sequences itself. We gave it three-dimensional models of how existing minibinders fit against their targets, withheld the original amino acid sequences, and asked it to propose new ones. Specialized models helped us choose which proteins to make and test in the lab.",
+      "id": "p25",
+      "zh": "我们测试了GPT6.2能否自行设计出序列.我们给了它三维模型 现有小矿工如何适应他们的目标,保留了原氨基酸序列,并要求它提出新的建议。专业模型帮助我们选择 哪些蛋白质在实验室制造和测试。",
+      "en": "We tested whether GPT‑6.2 could design the sequences itself. We gave it three-dimensional models of how existing minibinders fit against their targets, withheld the original amino acid sequences, and asked it to propose new ones. Specialized models helped us choose which proteins to make and test in the lab."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For three targets, we started with computationally predicted structures of confirmed minibinders whose sequences Onava had collected from earlier studies. In our initial lab screens, we saw binding in 75 of 88 designs for MDM2 (85%), 26 of 42 for VEGF-A (62%), and 8 of 59 for PD-1 (14%). The amino acid sequences proposed by GPT‑6.2 also often differed significantly from the original minibinder sequences, with a median of 50% for VEGF-A, 43% for MDM2, and 15% for PD-1.",
+      "id": "p26",
+      "zh": "对于三个目标,我们从计算预测的结构开始 确定迷你信使 其序列奥纳瓦收集 从早期的研究。在我们最初的实验室屏幕上,在88个MDM2(85%)的设计中,有75个设计装订,在42个VEGF-A中,有26个(62%)以及PD-1的59分中的8分(14%)。GPT ⁇ 6.2提出的氨基酸序列也经常与最初的微型活化剂序列有显著差异,VEGF-A的中位数为50%,43%的MDM2,15%的PD -1。",
+      "en": "For three targets, we started with computationally predicted structures of confirmed minibinders whose sequences Onava had collected from earlier studies. In our initial lab screens, we saw binding in 75 of 88 designs for MDM2 (85%), 26 of 42 for VEGF-A (62%), and 8 of 59 for PD-1 (14%). The amino acid sequences proposed by GPT‑6.2 also often differed significantly from the original minibinder sequences, with a median of 50% for VEGF-A, 43% for MDM2, and 15% for PD-1."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We also asked GPT‑6.2 to design new sequences for three unpublished minibinder shapes it had generated earlier: two targeting PD-L1 and one targeting IL-7Rα. A specialized model, ProteinMPNN, had already supplied one sequence for each shape, and proteins made from those sequences had shown binding in the lab. Of the 107 proteins made from GPT‑6.2’s new sequences, 14 (13.1%) showed binding.",
+      "id": "p27",
+      "zh": "我们还请GPT6.2为它早先产生的三个未公布的小型圆柱形设计出新的序列:两个目标为PD-L1,一个目标为IL-7Rα。一个专业的模型,蛋白质MPN,已经为每个形状提供了一个序列,这些序列产生的蛋白质 在实验室里已经显示出结合性在由GPT ⁇ 6.2新序列制成的107个蛋白质中,14 (13.1%) 显示装订。",
+      "en": "We also asked GPT‑6.2 to design new sequences for three unpublished minibinder shapes it had generated earlier: two targeting PD-L1 and one targeting IL-7Rα. A specialized model, ProteinMPNN, had already supplied one sequence for each shape, and proteins made from those sequences had shown binding in the lab. Of the 107 proteins made from GPT‑6.2’s new sequences, 14 (13.1%) showed binding."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Given an unpublished structure, GPT‑6.2 had come up with two substantially different sequences that both showed signs of binding to the same target. For the same PD-L1 minibinder structure, GPT‑6.2 designed two sequences different from the original in 52 and 58 out of 90 total amino acids. The two also differed from each other at 44 positions, nearly half the sequence.",
+      "id": "p28",
+      "zh": "鉴于一个未公布的结构,GPT6.2提出了两个大相径庭的序列,两者都显示出对同一目标具有约束力的迹象。对于同样的PD-L1小型机床结构,GPT ⁇ 6.2在总共90个氨基酸中,在52个和58个中设计出两个与原不同的序列.两者在44个职位上也有所不同,将近一半的序列。",
+      "en": "Given an unpublished structure, GPT‑6.2 had come up with two substantially different sequences that both showed signs of binding to the same target. For the same PD-L1 minibinder structure, GPT‑6.2 designed two sequences different from the original in 52 and 58 out of 90 total amino acids. The two also differed from each other at 44 positions, nearly half the sequence."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The unpublished structures and substantial differences in sequence give us strong evidence that GPT‑6.2’s capabilities extend beyond memorization. The results also suggest we could use GPT‑6.2 to intrinsically design both a minibinder’s structure and its sequence.",
+      "id": "p29",
+      "zh": "未公布的结构以及序列上的巨大差异,为我们提供了有力的证据,证明GPT-6.2的能力超越了记忆。结果还表明,我们可以使用GPT-6.2来内在地设计一个小型建筑工的结构及其顺序。",
+      "en": "The unpublished structures and substantial differences in sequence give us strong evidence that GPT‑6.2’s capabilities extend beyond memorization. The results also suggest we could use GPT‑6.2 to intrinsically design both a minibinder’s structure and its sequence."
+    },
+    {
+      "kind": "heading",
+      "text": "Redesigning the parts of an antibody that bind to a target",
+      "id": "p30",
+      "zh": "重新设计与目标结合的抗体部分",
+      "en": "Redesigning the parts of an antibody that bind to a target"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Researchers often redesign an antibody’s binding loops to help it grip its target more tightly, a process called affinity maturation. They may also want it to bind more selectively, so it’s less likely to attach to similar proteins. We tested a first step toward those goals by asking our models to design new loop sequences that preserved binding to the original target.",
+      "id": "p31",
+      "zh": "研究人员经常重新设计抗体的束缚循环,以帮助它更严格地控制目标,一个叫做亲和成熟的过程。他们也许希望它更有选择性地捆绑起来,因此它不太可能附着在类似的蛋白质上。我们试验了实现这些目标的第一步,要求我们的模型设计新的循环序列,以保持与原始目标的约束。",
+      "en": "Researchers often redesign an antibody’s binding loops to help it grip its target more tightly, a process called affinity maturation. They may also want it to bind more selectively, so it’s less likely to attach to similar proteins. We tested a first step toward those goals by asking our models to design new loop sequences that preserved binding to the original target."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We started with six small antibodies (VHHs) that bind to the same protein, IL-4Rα. For each antibody, we gave GPT‑6.2 its predicted three-dimensional structure and most of its amino acid sequence, leaving out the three loops that help the antibody grip its target. We asked the model to design new sequences for them. Of the 182 designs we tested, 128 (70%) showed signs of binding to IL-4Rα.",
+      "id": "p32",
+      "zh": "我们从6个小抗体开始 与同一个蛋白质结合,(原始内容存档于2018-10-12). IL-4Rα.对于每个抗体,我们给了GPT 6.2 其预测的三维结构 和大部分氨基酸序列,离开三个循环 帮助抗体控制目标。我们要求模型为他们设计出新的序列.在我们测试的182个设计中,128 (70%) 显示对IL-4Rα具有约束力的迹象。",
+      "en": "We started with six small antibodies (VHHs) that bind to the same protein, IL-4Rα. For each antibody, we gave GPT‑6.2 its predicted three-dimensional structure and most of its amino acid sequence, leaving out the three loops that help the antibody grip its target. We asked the model to design new sequences for them. Of the 182 designs we tested, 128 (70%) showed signs of binding to IL-4Rα."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We then tested how precisely we could guide the model’s changes to existing therapeutic antibodies. This time, we gave the model the original sequences and asked it to change about half the amino acids in each of three binding loops while keeping the rest of the sequence intact. We tested the redesigned portions of the antibodies as fragments in the lab. Of 272 fragments based on five therapeutic antibodies, 179 (66%) showed binding to the original target, PD-1 or PD-L1.",
+      "id": "p33",
+      "zh": "然后我们测试了我们如何精确地引导模型改变现有的治疗性抗体。这次我们给了模型最初的序列 并要求它改变 大约一半的氨基酸 在每一个绑定的循环 同时保持其余的序列完整。我们在实验室里测试了经过重新设计的抗体的碎片。在基于5个治疗性抗体的272个碎片中,179(66%)显示对原目标具有约束力,PD-1或PD-L1(英语:PD-L1).",
+      "en": "We then tested how precisely we could guide the model’s changes to existing therapeutic antibodies. This time, we gave the model the original sequences and asked it to change about half the amino acids in each of three binding loops while keeping the rest of the sequence intact. We tested the redesigned portions of the antibodies as fragments in the lab. Of 272 fragments based on five therapeutic antibodies, 179 (66%) showed binding to the original target, PD-1 or PD-L1."
+    },
+    {
+      "kind": "heading",
+      "text": "What else can our models design and predict?",
+      "id": "p34",
+      "zh": "我们的模型还能设计和预测什么呢?",
+      "en": "What else can our models design and predict?"
+    },
+    {
+      "kind": "heading",
+      "text": "Precise control over minibinder structures for programmable structure design",
+      "id": "p35",
+      "zh": "精确控制可编程结构设计的小型机床结构",
+      "en": "Precise control over minibinder structures for programmable structure design"
+    },
+    {
+      "kind": "paragraph",
+      "text": "A long-term goal of programmable structure-based design is to let researchers specify structural constraints in natural language. In our computational evaluations, our models consistently designed minibinders that contacted the required locations on the target. We could also specify the minibinder’s structural class (all helices, all strands, or a combination) and control the number of coils and strands with near-perfect fidelity. The same approach lets us express more detailed requirements for the binding interface, such as which target amino acids should be buried upon binding or whether the minibinder and target should interact through specific interactions such as “β-sheet–β-sheet”. As our model’s reasoning capabilities improve, we envision researchers guiding protein structure generation much as they guide image generation today, by describing the features they want.",
+      "id": "p36",
+      "zh": "可编程结构基于设计的一个长期目标是让研究者在自然语言中指定结构约束.在我们的计算评价中,我们的型号一直设计着迷你信使 与目标地点取得联系我们还可以具体说明小煤矿的结构等级(所有螺旋体,所有线条,或组合),并控制有近乎完美忠诚的线圈和线圈的数量.同样的方法让我们能够对约束性接口提出更详细的要求,例如,哪一种氨基酸应该被埋在捆绑上,或者小瓶子和靶子是否应该通过诸如“β-sheet-QQ-sheet”之类的具体相互作用来相互作用。随着我们模型的推理能力提高,我们设想研究者指导蛋白质结构生成 当他们指导今天的图像生成,描述他们想要的特性。",
+      "en": "A long-term goal of programmable structure-based design is to let researchers specify structural constraints in natural language. In our computational evaluations, our models consistently designed minibinders that contacted the required locations on the target. We could also specify the minibinder’s structural class (all helices, all strands, or a combination) and control the number of coils and strands with near-perfect fidelity. The same approach lets us express more detailed requirements for the binding interface, such as which target amino acids should be buried upon binding or whether the minibinder and target should interact through specific interactions such as “β-sheet–β-sheet”. As our model’s reasoning capabilities improve, we envision researchers guiding protein structure generation much as they guide image generation today, by describing the features they want."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our model was asked to design small proteins with specified shapes: mainly coils (orange), mainly strands (blue), or a mix. Some instructions also specified how many coils or strands to include. The designs are intended to attach to PD-L1 or PD-1, shown in gray.",
+      "id": "p37",
+      "zh": "我们的模型被要求设计出有特定形状的小蛋白质:主要为线圈(橙色),主要是线条(蓝色),或混音组合。一些指令还具体规定了要包含多少个线圈或线圈.这些设计旨在附加到PD-L1或PD-1上.以灰色显示。",
+      "en": "Our model was asked to design small proteins with specified shapes: mainly coils (orange), mainly strands (blue), or a mix. Some instructions also specified how many coils or strands to include. The designs are intended to attach to PD-L1 or PD-1, shown in gray."
+    },
+    {
+      "kind": "heading",
+      "text": "Building a protein around a specified structural feature",
+      "id": "p38",
+      "zh": "围绕特定结构特征构建蛋白质",
+      "en": "Building a protein around a specified structural feature"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Most enzymes are proteins that speed up chemical reactions. When designing a new enzyme, researchers may know how a few key amino acids need to be arranged at the site where the reaction happens. Those amino acids can lie far apart along the protein chain. The challenge is to design the rest of the protein so that, as the chain folds, it brings them together and holds them in place.",
+      "id": "p39",
+      "zh": "大多数酶是能加速化学反应的蛋白质.当设计出一个新的酶时,研究者可能知道几个关键氨基酸在反应发生地需要如何排列.这些氨基酸可以沿着蛋白质链相隔相去甚远.挑战在于设计蛋白质的其余部分 这样的话犹如链子叠起一样,它把她们聚集在一起,并让他们到位。",
+      "en": "Most enzymes are proteins that speed up chemical reactions. When designing a new enzyme, researchers may know how a few key amino acids need to be arranged at the site where the reaction happens. Those amino acids can lie far apart along the protein chain. The challenge is to design the rest of the protein so that, as the chain folds, it brings them together and holds them in place."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We tested our models on 30 challenges from MotifBench⁠, including examples drawn from enzymes and from sites where proteins bind to one another. We gave the models a specific three-dimensional arrangement of amino acids, called a motif, and asked them to use coding tools to design the rest of the protein around it. This task is called motif scaffolding.",
+      "id": "p40",
+      "zh": "我们测试了我们的模型 关于30挑战 从Motif Bench ⁇ ,包括从酶和蛋白质相互结合的场所中取出的例子。我们给模型一个特殊的三维安排 氨基酸,被称为\"动机\",并要求他们使用编码工具来设计周围的其他蛋白质.这个任务叫做\"脚手架\"(motif scandolding).",
+      "en": "We tested our models on 30 challenges from MotifBench⁠, including examples drawn from enzymes and from sites where proteins bind to one another. We gave the models a specific three-dimensional arrangement of amino acids, called a motif, and asked them to use coding tools to design the rest of the protein around it. This task is called motif scaffolding."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For each design, we used ProteinMPNN to propose eight possible amino acid sequences, and ESMFold⁠ to predict how each would fold. We counted the design as a success if at least one predicted structure both preserved the motif and closely matched the overall structure the model had designed.",
+      "id": "p41",
+      "zh": "对于每一个设计,我们用蛋白质MPN 提出八个可能的氨基酸序列,和ESMFold-QQ, 预测每个将如何折叠。如果至少有一个预测的结构既保留了原型,又与模型设计的整体结构紧密相匹配,我们便将设计视为成功。",
+      "en": "For each design, we used ProteinMPNN to propose eight possible amino acid sequences, and ESMFold⁠ to predict how each would fold. We counted the design as a success if at least one predicted structure both preserved the motif and closely matched the overall structure the model had designed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In a preliminary analysis, 43.7% of the designs we evaluated from our latest internal model met both criteria, compared with 27.8% for RFdiffusion. While laboratory experiments are needed to find out whether these proteins could carry out the intended function, such as speeding up a particular reaction, this provides strong computational evidence of our models’ intrinsic protein capabilities.",
+      "id": "p42",
+      "zh": "在初步分析中,我们从最新内部模型中评估的设计有43.7%符合这两项标准,与RFDifmation的27.8%相比。虽然需要进行实验室实验,以确定这些蛋白质是否能够发挥预期的功能,例如加速特定的反应,这为我们模型的内在蛋白质能力提供了强大的计算证据。",
+      "en": "In a preliminary analysis, 43.7% of the designs we evaluated from our latest internal model met both criteria, compared with 27.8% for RFdiffusion. While laboratory experiments are needed to find out whether these proteins could carry out the intended function, such as speeding up a particular reaction, this provides strong computational evidence of our models’ intrinsic protein capabilities."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An internal research model designed protein structures around a small region whose shape had to stay fixed, shown in gold. The colored shapes compare the model’s designs with computer predictions of how the proteins would fold. Panels showing only gold had no design that passed the computer checks.",
+      "id": "p43",
+      "zh": "一个内部研究模型设计了蛋白质结构 围绕一个小区域 其形状必须固定,以金色显示。彩色外形将模型的设计与计算机对蛋白质如何折叠的预测进行比较.仅显示黄金的小组没有通过计算机检查的设计。",
+      "en": "An internal research model designed protein structures around a small region whose shape had to stay fixed, shown in gold. The colored shapes compare the model’s designs with computer predictions of how the proteins would fold. Panels showing only gold had no design that passed the computer checks."
+    },
+    {
+      "kind": "heading",
+      "text": "Designing a protein with a specified fold",
+      "id": "p44",
+      "zh": "设计带有指定折叠的蛋白质",
+      "en": "Designing a protein with a specified fold"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In motif scaffolding, we specified how a few amino acids should sit relative to one another. We then determined whether we could also guide the design of an entire protein by specifying its overall fold. We gave our models a chain length and a code from CATH⁠, a system scientists use to classify protein structures. The models then had to work out where each amino acid should go in three-dimensional space.",
+      "id": "p45",
+      "zh": "在摩提夫脚手架,我们指定了几种氨基酸应如何相对地坐在一起。然后我们决定我们是否可以通过指定整个蛋白质的折叠来指导整个蛋白质的设计.我们给了我们的模型一个链长和一个代码 来自CATH ⁇ ,一个系统科学家用来对蛋白质结构进行分类。模型之后必须找出每种氨基酸在三维空间中应该去的地方.",
+      "en": "In motif scaffolding, we specified how a few amino acids should sit relative to one another. We then determined whether we could also guide the design of an entire protein by specifying its overall fold. We gave our models a chain length and a code from CATH⁠, a system scientists use to classify protein structures. The models then had to work out where each amino acid should go in three-dimensional space."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Many designs captured the broad layout we asked for. The harder part was getting the chain to follow the right path through it. Two proteins can have several coiled stretches packed together in a similar bundle, for example, yet differ in the order in which the chain connects them.",
+      "id": "p46",
+      "zh": "许多设计抓住了我们要求的广阔布局.更难的部分是让链条沿着正确的路径穿过它。两种蛋白质可以有几种相类似捆绑在一起的线圈拉伸,例如,但链条连接它们的顺序却不同.",
+      "en": "Many designs captured the broad layout we asked for. The harder part was getting the chain to follow the right path through it. Two proteins can have several coiled stretches packed together in a similar bundle, for example, yet differ in the order in which the chain connects them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We counted a design as a success if at least one amino acid sequence was predicted to adopt the requested fold and closely match the model’s three-dimensional design. Across 200 challenges, 18.9% of the designs we evaluated from our latest internal model passed, compared with 17.1% for Proteina, a specialized protein design model.",
+      "id": "p47",
+      "zh": "如果至少预测一个氨基酸序列将采用所要求的折叠并紧密地与模型的三维设计相匹配,我们算作一个设计成功.跨越200个挑战,我们从最新内部模型中评估的设计有18.9%通过,与蛋白质的17.1%相比;一个专门的蛋白质设计模型。",
+      "en": "We counted a design as a success if at least one amino acid sequence was predicted to adopt the requested fold and closely match the model’s three-dimensional design. Across 200 challenges, 18.9% of the designs we evaluated from our latest internal model passed, compared with 17.1% for Proteina, a specialized protein design model."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An internal research model was asked to design proteins with specified overall shapes, such as bundles of coils or layers of strands. The colored shapes compare selected designs with computer predictions of how they would fold, showing examples where the two closely match.",
+      "id": "p48",
+      "zh": "要求一个内部研究模型来设计具有特定整体形状的蛋白质,例如一捆圈子或多层线圈。彩色形状比较了所选设计与计算机预测它们会如何折叠,显示两者之间紧密匹配的示例。",
+      "en": "An internal research model was asked to design proteins with specified overall shapes, such as bundles of coils or layers of strands. The colored shapes compare selected designs with computer predictions of how they would fold, showing examples where the two closely match."
+    },
+    {
+      "kind": "heading",
+      "text": "Predicting how chemicals and proteins fit together",
+      "id": "p49",
+      "zh": "预测化学品和蛋白质如何结合",
+      "en": "Predicting how chemicals and proteins fit together"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Many medicines, including aspirin, are small molecules, chemical compounds much smaller than the proteins they act on. Predicting where a small molecule binds to a protein and how it fits there is called docking. These predictions can help researchers decide how to modify a drug candidate so it binds more tightly to its target. To test our models, we started with experimentally determined structures of small molecules bound to proteins. We digitally removed each small molecule and gave the models the protein structure along with a text description of how the molecule’s atoms were connected (a sequence of characters called SMILES). We then asked the models to predict where the molecule had been bound and how it was oriented.",
+      "id": "p50",
+      "zh": "很多药品,包括阿司匹林,它们是小分子,化学化合物比它们作用的蛋白质要小得多.预测小分子与蛋白质的结合地点,以及它如何与蛋白质相匹配,称为对接.这些预测可以帮助研究者决定如何修改药物候选物,使其与靶子更紧密地结合.为了测试我们的模型,我们从实验确定的小分子结构开始 与蛋白质结合我们数字化地去除了每个小分子,并给模型提供了蛋白质结构,以及该分子原子如何连接的文字描述(一个序列:字符名为SMILES)。然后,我们要求模型预测该分子被绑在什么地方,以及它是如何定向的。",
+      "en": "Many medicines, including aspirin, are small molecules, chemical compounds much smaller than the proteins they act on. Predicting where a small molecule binds to a protein and how it fits there is called docking. These predictions can help researchers decide how to modify a drug candidate so it binds more tightly to its target. To test our models, we started with experimentally determined structures of small molecules bound to proteins. We digitally removed each small molecule and gave the models the protein structure along with a text description of how the molecule’s atoms were connected (a sequence of characters called SMILES). We then asked the models to predict where the molecule had been bound and how it was oriented."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For our first docking test, we used the PoseBusters dataset⁠, a collection of three-dimensional structures that show how small molecules bind to proteins. Researchers determined these structures experimentally, giving us a way to check the models’ predictions. Without being told where on the protein each molecule had bound, the models had to predict both where the molecule fit and which way it faced. GPT‑6.2 closely matched the molecule’s observed position and orientation in 93% of scored predictions, compared with 96% for our latest internal model and 50% for DiffDock-L, a specialized docking model.",
+      "id": "p51",
+      "zh": "第一次对接测试我们用PoseBusters的数据集一个三维结构的集合,显示小分子如何与蛋白质结合.研究人员通过实验确定这些结构,给我们一个检查模型预测的方法。没有被告知蛋白质上每个分子的结合位置,这些模型既要预测分子的位置,又要预测它面对的是什么。GPT-6.2在93%的分数预测中与该分子的观测位置和方向非常吻合,相比之下,我们最新的内部模型为96%,DiffDock-L为50%,一种专门的对接模式。",
+      "en": "For our first docking test, we used the PoseBusters dataset⁠, a collection of three-dimensional structures that show how small molecules bind to proteins. Researchers determined these structures experimentally, giving us a way to check the models’ predictions. Without being told where on the protein each molecule had bound, the models had to predict both where the molecule fit and which way it faced. GPT‑6.2 closely matched the molecule’s observed position and orientation in 93% of scored predictions, compared with 96% for our latest internal model and 50% for DiffDock-L, a specialized docking model."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In practice, researchers may already know something about how a molecule binds. One major advantage of a GPT model is that we can give additional information directly in the prompt. We tested this on 179 structures from the Scarpino dataset⁠, where each protein structure forms a chemical bond with a small molecule, tethering the two together. We told our models which two atoms formed the bond and asked them to predict how the rest of the molecule fit against the protein. GPT‑6.2 closely matched the experimental structure in 92% of scored predictions⁠, and our latest internal model did so in 97%, while DiffDock⁠ reached 60%.",
+      "id": "p52",
+      "zh": "在实践中,研究者可能已经知道一个分子是如何结合的。GPT模型的一大优点是,我们可以立即直接提供更多信息.我们从斯卡皮诺数据集测试了179个结构其中每个蛋白质结构与一个小分子形成化学结合,绑住两个在一起。我们告诉了我们的模型 哪个原子组成了这个结合 并且要求它们预测 其余的分子是如何与蛋白质相匹配的GPT-6.2在92%的分数预测中与实验结构很吻合,而我们最新的内部模式是97%。迪夫道克达到60%。",
+      "en": "In practice, researchers may already know something about how a molecule binds. One major advantage of a GPT model is that we can give additional information directly in the prompt. We tested this on 179 structures from the Scarpino dataset⁠, where each protein structure forms a chemical bond with a small molecule, tethering the two together. We told our models which two atoms formed the bond and asked them to predict how the rest of the molecule fit against the protein. GPT‑6.2 closely matched the experimental structure in 92% of scored predictions⁠, and our latest internal model did so in 97%, while DiffDock⁠ reached 60%."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An internal research model predicted where and how small molecules would fit against proteins, shown in gray. Purple shows the model’s predictions, and teal shows the molecules’ positions determined in earlier experiments. In these examples, the predictions closely match the experimental structures.",
+      "id": "p53",
+      "zh": "一个内部研究模型预测了小分子与蛋白质结合的地点和方式,以灰色显示。紫色显示模型的预测,并显示分子在早期实验中确定的位置。在这些例子中,这些预测与实验结构紧密相匹配。",
+      "en": "An internal research model predicted where and how small molecules would fit against proteins, shown in gray. Purple shows the model’s predictions, and teal shows the molecules’ positions determined in earlier experiments. In these examples, the predictions closely match the experimental structures."
+    },
+    {
+      "kind": "heading",
+      "text": "Predicting how antibodies bind to proteins",
+      "id": "p54",
+      "zh": "预测抗体如何与蛋白质结合",
+      "en": "Predicting how antibodies bind to proteins"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Where an antibody binds can help explain whether it blocks another protein from attaching to the same site. We tested how accurately successive generations of GPT could predict where an antibody binds and which way it faces. For hundreds of pairs of antibodies and targets, we showed the models the two proteins separately and hid some of the atomic detail (all side chains) on their surfaces.",
+      "id": "p55",
+      "zh": "在抗体结合的地方,可以帮助解释它是否将另一个蛋白质从附着物阻断到同一个站点.我们测试了几代GPT 如何准确预测抗体的结合位置和面貌。对于数百对抗体和靶子,我们分别展示了两种蛋白质的模型, 并将一些原子细节(所有侧链)隐藏在它们的表面。",
+      "en": "Where an antibody binds can help explain whether it blocks another protein from attaching to the same site. We tested how accurately successive generations of GPT could predict where an antibody binds and which way it faces. For hundreds of pairs of antibodies and targets, we showed the models the two proteins separately and hid some of the atomic detail (all side chains) on their surfaces."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With the side-chain details hidden, the mean DockQ score (a commonly used metric in which higher values indicate a closer match to the experimentally observed arrangement) increased from approximately 0.05 for GPT‑5.6 to 0.28 for GPT‑6, 0.57 for GPT‑6.2, and 0.81 for our latest internal model, at each model’s highest evaluated compute setting.",
+      "id": "p56",
+      "zh": "随着侧链细节的隐藏,平均DockQ分数(一个常用的衡量标准,其中较高的数值表明与实验观测到的安排更接近)从0.05分左右增加到0.5分。GPT-5.6至0.28,用于GPT-6,0.57 对GPT6.2,和0.81 对于我们最新的内部模式,在每个模型评价最高的计算设置上。",
+      "en": "With the side-chain details hidden, the mean DockQ score (a commonly used metric in which higher values indicate a closer match to the experimentally observed arrangement) increased from approximately 0.05 for GPT‑5.6 to 0.28 for GPT‑6, 0.57 for GPT‑6.2, and 0.81 for our latest internal model, at each model’s highest evaluated compute setting."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Because these structures were public, the models may have seen the same antibody-target pairs or similar ones during training. Even so, each generation of our models predicted more accurately how the two proteins fit together, even with all side-chain positions hidden. That progress gives us reason to be optimistic about harder docking problems.",
+      "id": "p57",
+      "zh": "因为这些结构是公开的,这些模型在训练期间可能看到相同的抗体目标对或类似的对.虽然如此,我们的每代模型 都更准确地预测了 这两种蛋白质是如何结合的即使所有侧链位置都隐藏着。这一进展使我们有理由对更棘手的对接问题持乐观态度。",
+      "en": "Because these structures were public, the models may have seen the same antibody-target pairs or similar ones during training. Even so, each generation of our models predicted more accurately how the two proteins fit together, even with all side-chain positions hidden. That progress gives us reason to be optimistic about harder docking problems."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Each row compares four models’ predictions of how an antibody attaches to its target protein. Colored shapes show the model’s prediction; dark gray shows the position observed in experiments. Results improved with each successive generation of model.",
+      "id": "p58",
+      "zh": "每行比较4个模型对抗体如何附着在靶蛋白上的预测.彩色外形显示模型的预测;深灰色显示在实验中观察到的位置.每一代模型的结果都有所改进。",
+      "en": "Each row compares four models’ predictions of how an antibody attaches to its target protein. Colored shapes show the model’s prediction; dark gray shows the position observed in experiments. Results improved with each successive generation of model."
+    },
+    {
+      "kind": "heading",
+      "text": "Predicting the effects of mutations",
+      "id": "p59",
+      "zh": "预测突变的影响",
+      "en": "Predicting the effects of mutations"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We can design far more proteins on a computer than we can make and test in the lab. Even after we settle on a promising structure, we may have many amino acid sequences to choose from. We tested whether our models could help researchers decide which versions to make first by predicting how changes to a protein’s sequence would affect its stability, activity, or ability to bind to a target.",
+      "id": "p60",
+      "zh": "我们可以在电脑上设计更多的蛋白质 而不是在实验室里进行测试。即使我们找到了一个有希望的结构我们可能有很多氨基酸序列可以选择我们测试了我们的模型是否能够帮助研究者通过预测蛋白质序列的变化会如何影响蛋白质的稳定性来决定哪些版本可以首先制作,活动,或与目标结合的能力。",
+      "en": "We can design far more proteins on a computer than we can make and test in the lab. Even after we settle on a promising structure, we may have many amino acid sequences to choose from. We tested whether our models could help researchers decide which versions to make first by predicting how changes to a protein’s sequence would affect its stability, activity, or ability to bind to a target."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We drew on four public datasets from experiments in which scientists had replaced one or more amino acids in a protein and measured the effects. For each test, we gave our models the sequence of the protein the scientists started with and the sequences of 50 modified versions. We told the models what the scientists had measured, withheld the results, and asked them to rank the 50 versions without using coding tools, by reasoning only.",
+      "id": "p61",
+      "zh": "我们利用了四个公共数据集 从实验中 科学家们用蛋白质取代了一种或多种氨基酸 并测量了效果每次测试,我们给了我们的模型 科学家们开始的蛋白质序列 以及50个修改版本的序列我们告诉模型 科学家测量,没有结果,并且要求他们不要使用编码工具来排列这50种版本的等级,仅凭推理。",
+      "en": "We drew on four public datasets from experiments in which scientists had replaced one or more amino acids in a protein and measured the effects. For each test, we gave our models the sequence of the protein the scientists started with and the sequences of 50 modified versions. We told the models what the scientists had measured, withheld the results, and asked them to rank the 50 versions without using coding tools, by reasoning only."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In one study of protein stability, we asked the models to rank 50 versions of a protein by how likely each was to be folded at room temperature. We compared the predicted order with the order observed in the lab using a measure called rank correlation. A value of 1 means the rankings match perfectly, 0 means there’s no consistent relationship, and −1 means the order is exactly reversed. Across 265 sets from the stability study, each model generation improved, from 0.41 for GPT‑5.6 to 0.52 for GPT‑6, 0.57 for GPT‑6.2, and 0.66 for our latest internal model.",
+      "id": "p62",
+      "zh": "在一项蛋白质稳定性研究中,我们要求模型将50个版本的蛋白质 排序为在室温下每个版本的折叠概率我们用一种叫做分级关联的度量法, 将预测的顺序和实验室观测到的顺序进行了比较。1的数值表示排名完全吻合,0表示没有一贯的关系,和 - 1 表示顺序完全倒转。265套,来自稳定研究,每一个模型一代都改进,从0.41(GPT) 5.6到0.52(GPT) 6.0.57 对GPT6.2,还有我们最新的内部模型的0.66。",
+      "en": "In one study of protein stability, we asked the models to rank 50 versions of a protein by how likely each was to be folded at room temperature. We compared the predicted order with the order observed in the lab using a measure called rank correlation. A value of 1 means the rankings match perfectly, 0 means there’s no consistent relationship, and −1 means the order is exactly reversed. Across 265 sets from the stability study, each model generation improved, from 0.41 for GPT‑5.6 to 0.52 for GPT‑6, 0.57 for GPT‑6.2, and 0.66 for our latest internal model."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In each of the four datasets, GPT‑6.2 and our latest internal model produced more accurate rankings on average than ESM2-650M, a specialized protein model.",
+      "id": "p63",
+      "zh": "在四个数据集中,GPT6.2和我们最新的内部模型得出的平均排名比ESM2-650M更准确,一个专门的蛋白质模型。",
+      "en": "In each of the four datasets, GPT‑6.2 and our latest internal model produced more accurate rankings on average than ESM2-650M, a specialized protein model."
+    },
+    {
+      "kind": "heading",
+      "text": "Early signals from our model’s protein structure predictions",
+      "id": "p64",
+      "zh": "早期信号来自我们的模型的蛋白质结构预测",
+      "en": "Early signals from our model’s protein structure predictions"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Earlier, we relied on specialized models to predict whether an amino acid sequence would fold into the structure our models had designed. We wanted to see how close our models are to making that prediction themselves. We gave our models the amino acid sequences of proteins with known three-dimensional structures. Using only basic coding tools, the models predicted how each chain would fold in three dimensions. We evaluated their predictions using a measure called TM-score. A score of 1 means a perfect match to the real structure, and scores above 0.5 generally indicate that the prediction captures the overall fold.",
+      "id": "p65",
+      "zh": "早些时候,我们依靠专门的模型来预测 氨基酸序列是否会折叠到我们模型设计的结构中我们想看看我们的模型是如何接近 自己作出这种预测。我们给了我们的模型 蛋白质的氨基酸序列 已知的三维结构。只使用基本的编码工具,模型预测每个链条会如何折叠成三个维度.我们用一个叫做TM分数的测量来评估他们的预测。1的分数表示与真实结构的完美匹配,和0.5以上的分数一般表示预测能捕捉到整体折叠.",
+      "en": "Earlier, we relied on specialized models to predict whether an amino acid sequence would fold into the structure our models had designed. We wanted to see how close our models are to making that prediction themselves. We gave our models the amino acid sequences of proteins with known three-dimensional structures. Using only basic coding tools, the models predicted how each chain would fold in three dimensions. We evaluated their predictions using a measure called TM-score. A score of 1 means a perfect match to the real structure, and scores above 0.5 generally indicate that the prediction captures the overall fold."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The biggest gains are visible in individual examples. For some proteins, our latest internal model closely reproduced folds that earlier models missed. Across the full test, the average score rose from 0.16 for GPT‑5.6 to 0.26 for GPT‑6.2 and 0.38 for our latest internal model. The specialized model ESMFold2 averaged 0.93, so there’s still a substantial gap in how reliably our models can predict a whole protein’s structure from its sequence alone.",
+      "id": "p66",
+      "zh": "最大的成就体现在个别的例子中。对于一些蛋白质,我们最新的内部模型 密切复制折叠 之前的模型错过。整个测试,平均得分从GPT 5.6分的0.16分上升到了GPT 6.2分的0.26分和我们最新的内部模型的0.38分.专门模式ESMFold2平均为0.93,因此,在我们的模型如何可靠地从整个蛋白质的序列中预测整个蛋白质的结构方面,还存在着很大的差距.",
+      "en": "The biggest gains are visible in individual examples. For some proteins, our latest internal model closely reproduced folds that earlier models missed. Across the full test, the average score rose from 0.16 for GPT‑5.6 to 0.26 for GPT‑6.2 and 0.38 for our latest internal model. The specialized model ESMFold2 averaged 0.93, so there’s still a substantial gap in how reliably our models can predict a whole protein’s structure from its sequence alone."
+    },
+    {
+      "kind": "paragraph",
+      "text": "What if researchers already know most of the structure and want to fill in a missing piece? We tested this on 100 antibody fragments. For each one, we gave our models the amino acid sequences and the surrounding three-dimension structure, hiding the six loops that help the antibody recognize its target. Our latest internal model often predicted both the shape and position of those loops quite accurately. ESMFold2 was still more accurate overall, even working from the sequences alone.",
+      "id": "p67",
+      "zh": "如果研究者已经知道大部分的结构 想要填写一个缺失的作品呢?我们在100个抗体碎片上测试过这个对于每一个,我们给了我们的模型 氨基酸序列 和周围的 三分体结构,隐藏了帮助抗体识别其目标的6个环.我们最新的内部模型经常非常准确地预测这些环的形状和位置。EMEFold2总体上仍然更为准确,甚至从序列中单独工作。",
+      "en": "What if researchers already know most of the structure and want to fill in a missing piece? We tested this on 100 antibody fragments. For each one, we gave our models the amino acid sequences and the surrounding three-dimension structure, hiding the six loops that help the antibody recognize its target. Our latest internal model often predicted both the shape and position of those loops quite accurately. ESMFold2 was still more accurate overall, even working from the sequences alone."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Each model was given the same protein sequence—the order of its chemical building blocks—and asked to predict its 3D shape. The colored shapes show the predictions, and dark gray shows the structure measured in experiments.",
+      "id": "p68",
+      "zh": "每个模型都得到了相同的蛋白质序列——它的化学构件的顺序——并要求预测它的3D形状.颜色的形状显示了预测,暗灰色显示实验中测量的结构。",
+      "en": "Each model was given the same protein sequence—the order of its chemical building blocks—and asked to predict its 3D shape. The colored shapes show the predictions, and dark gray shows the structure measured in experiments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Each model was given a partial structure and tasked with predicting the missing regions corresponding to the antibody CDRs. The colored regions show predictions from the internal model and ESMFold2 compared with the experimentally determined structures.",
+      "id": "p69",
+      "zh": "每个模型都得到了一个部分结构,并负责预测与抗体CDR相对应的缺失区域.与实验确定的结构相比,彩色区域显示内部模型和ESMFold2的预测。",
+      "en": "Each model was given a partial structure and tasked with predicting the missing regions corresponding to the antibody CDRs. The colored regions show predictions from the internal model and ESMFold2 compared with the experimentally determined structures."
+    },
+    {
+      "kind": "heading",
+      "text": "Limitations",
+      "id": "p70",
+      "zh": "限制",
+      "en": "Limitations"
+    },
+    {
+      "kind": "paragraph",
+      "text": "It is important to note that our protein design campaign relied on specialized structure prediction models such as Boltz-2, OpenDDE, and ESMFold2 to filter candidates. Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use RFdiffusion; and sequence redesign, where they commonly use ProteinMPNN. Our results therefore do not yet establish that our models can generate de novo minibinders end-to-end in a zero-shot setting without help from specialized models.",
+      "id": "p71",
+      "zh": "需要注意的是,我们的蛋白质设计运动依赖于专门的结构预测模型,如Boltz-2.打开DDE,和ESMFold2对候选人进行过滤。我们的结果显示,GPT模型在工作流程的两个阶段具有与专业模型相类似的内在能力:骨干生成,研究人员通常使用RFDifmation;和顺序重新设计,他们通常使用蛋白质MPN。因此,我们的成果还不能证明我们的模型可以在没有专门模型帮助的情况下,在零射入场的情况下产生出新的微型活塞。",
+      "en": "It is important to note that our protein design campaign relied on specialized structure prediction models such as Boltz-2, OpenDDE, and ESMFold2 to filter candidates. Our results show that GPT models have intrinsic capabilities comparable to specialized models at two stages of the workflow: backbone generation, where researchers commonly use RFdiffusion; and sequence redesign, where they commonly use ProteinMPNN. Our results therefore do not yet establish that our models can generate de novo minibinders end-to-end in a zero-shot setting without help from specialized models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our work demonstrates yet again the jagged capability frontier. Predicting a complete protein structure from its amino acid sequence remains substantially harder for our models than several of the component tasks above. On that task, even our best internal models remained well behind specialized structure-prediction models.",
+      "id": "p72",
+      "zh": "我们的工作再次表明能力受到阻碍的前沿。从氨基酸序列中预测完整的蛋白质结构对我们的模型来说仍然比上面的几个组件任务要困难得多.在那个任务上,即使我们最好的内部模式 也远远落后于专门的结构预测模式",
+      "en": "Our work demonstrates yet again the jagged capability frontier. Predicting a complete protein structure from its amino acid sequence remains substantially harder for our models than several of the component tasks above. On that task, even our best internal models remained well behind specialized structure-prediction models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Some benchmark results also require careful interpretation. In tests that asked models to infer amino acid sequences from protein structures, unusually high accuracy may partly reflect memorization or patterns left by the process used to generate those structures. Those results alone do not establish reliable performance on unfamiliar proteins.",
+      "id": "p73",
+      "zh": "一些基准结果也需要认真解释。在要求模型推断蛋白质结构的氨基酸序列的测试中,非常高的精度可能部分地反映了产生这些结构的过程所留下的记忆或规律.仅凭这些结果并不能确定不熟悉的蛋白质的可靠性能。",
+      "en": "Some benchmark results also require careful interpretation. In tests that asked models to infer amino acid sequences from protein structures, unusually high accuracy may partly reflect memorization or patterns left by the process used to generate those structures. Those results alone do not establish reliable performance on unfamiliar proteins."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The laboratory results provide a more direct test of whether proposed designs can work, but binding is only one step toward a useful research tool or medicine. Further work would need to establish properties such as specificity, stability, and biological activity, along with safety and efficacy for therapeutic applications.",
+      "id": "p74",
+      "zh": "实验室结果更直接地检验了拟议设计是否可行,但约束性只是迈向有用的研究工具或医学的一个步骤。需要开展进一步的工作,以确定具体性等特性,稳定,和生物活动,以及治疗应用的安全性和疗效。",
+      "en": "The laboratory results provide a more direct test of whether proposed designs can work, but binding is only one step toward a useful research tool or medicine. Further work would need to establish properties such as specificity, stability, and biological activity, along with safety and efficacy for therapeutic applications."
+    },
+    {
+      "kind": "heading",
+      "text": "What’s next",
+      "id": "p75",
+      "zh": "接下来是什么?",
+      "en": "What’s next"
+    },
+    {
+      "kind": "paragraph",
+      "text": "This work is an early step toward programmable molecular design at OpenAI. Our goal is to let scientists describe what they want a molecule to do in plain language and use our models to help design candidates to test in the lab. To make that approach useful for developing medicines, we want to make progress in three areas.",
+      "id": "p76",
+      "zh": "这部作品是在OpenAI实现可编程分子设计的早期一步.我们的目标是让科学家描述他们想要的分子用通俗的语言做的工作,并使用我们的模型来帮助设计考生在实验室进行测试.使这种方法对开发药品有用,我们希望在三个领域取得进展。",
+      "en": "This work is an early step toward programmable molecular design at OpenAI. Our goal is to let scientists describe what they want a molecule to do in plain language and use our models to help design candidates to test in the lab. To make that approach useful for developing medicines, we want to make progress in three areas."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Find minibinders for harder targets. We want to design molecules that bind to targets where our attempts so far have fallen short.",
+      "id": "p77",
+      "zh": "找些小货车来对付更难的目标我们想要设计与目标结合的分子, 而迄今为止,我们的努力还远远不够。",
+      "en": "Find minibinders for harder targets. We want to design molecules that bind to targets where our attempts so far have fallen short."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Design for what happens after binding. We want to test whether the molecules we design can produce a specific biological effect, such as killing a cancer cell. We also want to design molecules that bind selectively to their intended targets and are practical to manufacture.",
+      "id": "p78",
+      "zh": "设计装订后发生的事情.我们想测试我们设计的分子 是否能够产生具体的生物效应,比如杀死癌细胞我们还想设计有选择性地与预定目标相接并具有制造实用性的分子.",
+      "en": "Design for what happens after binding. We want to test whether the molecules we design can produce a specific biological effect, such as killing a cancer cell. We also want to design molecules that bind selectively to their intended targets and are practical to manufacture."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Design a wider range of molecules. Our lab experiments focused on small protein minibinders and antibody fragments. We’d like to extend that work to molecules that bind to several targets at once, RNA, and small molecules, including a class called PROTACs that direct a cell to break down a particular protein.",
+      "id": "p79",
+      "zh": "设计范围更广的分子.我们的实验室实验集中在小蛋白质迷你菌和抗体碎片上.我们想把这个工作扩展到同时与几个目标结合的分子,皇家陆军,和小分子,包括一个叫PROTACs的类,它引导细胞分解出特定的蛋白质.",
+      "en": "Design a wider range of molecules. Our lab experiments focused on small protein minibinders and antibody fragments. We’d like to extend that work to molecules that bind to several targets at once, RNA, and small molecules, including a class called PROTACs that direct a cell to break down a particular protein."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As we work to accelerate scientific progress safely and responsibly, we also seek to evaluate and reduce risks, particularly those related to biosecurity. The same capabilities that help scientists design proteins for new medicines could also be misused. Our Preparedness Framework⁠ guides how we assess these risks and test safeguards to reduce them.",
+      "id": "p80",
+      "zh": "在我们努力安全和负责任地加速科学进步时,我们还寻求评估和减少风险,特别是涉及生物安保的问题。帮助科学家为新药设计蛋白质的同样能力也可能被滥用。我们的 \" 准备框架 \" 指导我们如何评估这些风险并测试减少这些风险的保障措施。",
+      "en": "As we work to accelerate scientific progress safely and responsibly, we also seek to evaluate and reduce risks, particularly those related to biosecurity. The same capabilities that help scientists design proteins for new medicines could also be misused. Our Preparedness Framework⁠ guides how we assess these risks and test safeguards to reduce them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "While lab testing remains a critical part of protein design, our goal is to provide powerful models that can shorten each round of design by giving scientists more control and flexibility, and reduce the total number of design-test cycles needed to find a functional protein. Ultimately, we envision enabling scientists to design proteins and molecules simply by prompting our models in natural language, massively accelerating the development of new biotechnologies and new medicines.",
+      "id": "p81",
+      "zh": "虽然实验室测试仍然是蛋白质设计的关键部分,我们的目标是提供强大的模型,通过赋予科学家更多的控制和灵活性来缩短每轮设计,并减少寻找功能蛋白所需的设计-测试周期的总数。最终我们设想让科学家能够设计蛋白质和分子 只需用自然语言激励我们的模型大力加快发展新型生物技术和新药.",
+      "en": "While lab testing remains a critical part of protein design, our goal is to provide powerful models that can shorten each round of design by giving scientists more control and flexibility, and reduce the total number of design-test cycles needed to find a functional protein. Ultimately, we envision enabling scientists to design proteins and molecules simply by prompting our models in natural language, massively accelerating the development of new biotechnologies and new medicines."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p6",
+      "zh": "作为蛋白质生物学世界性基础模型,除了专业模式之外,我们显示我们的GPT-6系列模型具有设计出新蛋白质的内在能力:这些模型可以设计出新的蛋白质结构和序列,而不依赖于专门的生物学模型,仅使用推理和通用编码工具。",
+      "en": "In a preprint titled GPT‑6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models, we show that our GPT‑6 family of models has intrinsic capabilities for designing new proteins: the models can design new protein structures and sequences without relying on specialized biology models, using only reasoning and general-purpose coding tools."
+    },
+    {
+      "paragraphId": "p10",
+      "zh": "我们的研究显示了将自然语言与内在蛋白质能力配对的潜在力量.我们可以在尺度上指导我们的模型, 从两个原子之间的单一结合到蛋白质的整体形状。譬如说.我们要求GPT-6.2 预测小分子在哪里以及如何与蛋白质结合。",
+      "en": "Our research illustrates the potential power of pairing natural language with intrinsic protein capabilities. We could guide our models at scales ranging from a single bond between two atoms to the overall shape of a protein."
+    },
+    {
+      "paragraphId": "p16",
+      "zh": "与我们的研究伙伴,奥纳瓦我们还在实验室测试了模型的结构和序列设计。首先,奥纳瓦根据由GPT ⁇ 6.2的预放出版本所设计的三维结构来制作出小蛋白.专用模型提供氨基酸序列,并帮助选择测试对象.对于我们选择的五个目标中的每一个至少有一种蛋白质在实验室中显示出绑定的证据.在不同的实验中,GPT ⁇ 6.2为已存在的迷你活体和抗体设计出新的氨基酸序列.以专业模式甄选候选人之后,许多被重新设计的蛋白质也表现出了与原作相同的目标有束缚的证据.",
+      "en": "With our research partner, Onava⁠, we also tested the models’ structure and sequence designs in the lab. First, Onava made small proteins based on three-dimensional structures designed by a pre-released version of GPT‑6.2."
+    },
+    {
+      "paragraphId": "p21",
+      "zh": "GPT ⁇ 6.2为小蛋白所设计出外形,意在附着于被选择的目标上.专门模型后来提出了氨基酸序列——蛋白质化学构件的顺序——并帮助我们的研究伙伴Onava选择设计来制作和测试.在实验室。",
+      "en": "GPT‑6.2 designed shapes for small proteins intended to attach to chosen targets. Specialized models then proposed amino acid sequences—the order of the proteins’ chemical building blocks—and helped select designs for our research partner Onava to make and test in the lab."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "c02accd4b307820a82fb2932cbce92117016c600f22126d14c40de7c938e5876"
+}

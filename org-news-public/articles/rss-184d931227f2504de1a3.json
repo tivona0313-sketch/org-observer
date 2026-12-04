@@ -3,8 +3,221 @@
   "id": "rss-184d931227f2504de1a3",
   "url": "https://openai.com/index/the-silent-consensus",
   "sourceTitle": "The Silent Consensus",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T03:21:47.525698+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T03:21:47.569783+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:37:20.470712+00:00",
+  "fetchedAt": "2026-12-04T03:37:23.471640+00:00",
+  "finalURL": "https://openai.com/index/the-silent-consensus/",
+  "language": "en",
+  "originalTitle": "The Silent Consensus",
+  "author": "Dean Ball",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Author’s note: Today’s essay is adapted from a lecture the author gave recently as part of the Vik-Bailey Lecture series at Harvard. This post reflects the author’s own views, and not necessarily the views of OpenAI or any of its other employees.",
+      "id": "p1",
+      "zh": "提交人的说明:今天的散文改编自作者最近作为哈佛Vik-Bailey系列讲座的一部分而作的演讲。这篇文章反映了提交人本人的观点,不一定是OpenAI或其任何其他雇员的意见。",
+      "en": "Author’s note: Today’s essay is adapted from a lecture the author gave recently as part of the Vik-Bailey Lecture series at Harvard. This post reflects the author’s own views, and not necessarily the views of OpenAI or any of its other employees."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Thank you for being here today. As we speak, one of the most significant sets of cybersecurity events in history is happening, a set of critical security vulnerability disclosures that some are calling “Black October.” These vulnerabilities, which were found in some of the core infrastructure of the internet, were found by frontier AI systems, and their disclosure is part of an urgent effort to bolster software security worldwide. This is the urgent matter this month; next month there will be another. Software vulnerability discovery is the dual-use capability AI systems have arrived at today, but soon enough there will be another, and it will inspire its own urgent project to use the good side of the capability before malicious actors use the bad side. All of these urgent matters will overlap, inevitably, and much of what we today call “AI policy” is likely to be made amid this clamor.",
+      "id": "p2",
+      "zh": "谢谢你今天能来就在我们说话的时候,历史上最重要的网络安全事件之一一系列关键的安全脆弱性披露,有些人称之为“黑色十月 ” 。在互联网的一些核心基础设施中发现的,被前沿人工智能系统发现,并且披露这些软件是加强全球软件安全的紧急努力的一部分。这是本月的紧急事项;下个月会有另一个。软件脆弱性发现 双重用途能力 AI系统已经到达今天,不久之后,又会出现另一个人,它将激励它自己的紧急项目 在恶意行为者利用不良方面之前 利用能力的好一面所有这些紧急事项都将相互重叠,难免,而我们今天称之为“AI政策”的大部分内容很可能是在这场争吵中作出的。",
+      "en": "Thank you for being here today. As we speak, one of the most significant sets of cybersecurity events in history is happening, a set of critical security vulnerability disclosures that some are calling “Black October.” These vulnerabilities, which were found in some of the core infrastructure of the internet, were found by frontier AI systems, and their disclosure is part of an urgent effort to bolster software security worldwide. This is the urgent matter this month; next month there will be another. Software vulnerability discovery is the dual-use capability AI systems have arrived at today, but soon enough there will be another, and it will inspire its own urgent project to use the good side of the capability before malicious actors use the bad side. All of these urgent matters will overlap, inevitably, and much of what we today call “AI policy” is likely to be made amid this clamor."
+    },
+    {
+      "kind": "paragraph",
+      "text": "But it is not the reactive and urgent things I’ve come to talk to you about today. Instead, I want to talk to you about where things might be headed in the bigger picture. It can be hard, amid such a barrage of urgency, to think about these more abstract and airy questions. But these questions matter, because without a sense of what long-term futures we’d like to achieve–and which we’d like to avoid–we might end up with a macro outcome we disfavor, even if we made wise decisions at every step along the way.",
+      "id": "p3",
+      "zh": "但今天我正想和你们谈谈的并不是被动和紧迫的事情。相反,我想和你说说大局下会怎样可能会很困难面对如此紧迫的形势思考这些更抽象和空洞的问题。但是这些问题很重要,因为没有感想我们想要实现什么长期的未来, 以及我们想要避免的未来, 我们可能会有一个宏观的结果,我们不赞成,即使我们在这过程中的每一步都做出了明智的决定。",
+      "en": "But it is not the reactive and urgent things I’ve come to talk to you about today. Instead, I want to talk to you about where things might be headed in the bigger picture. It can be hard, amid such a barrage of urgency, to think about these more abstract and airy questions. But these questions matter, because without a sense of what long-term futures we’d like to achieve–and which we’d like to avoid–we might end up with a macro outcome we disfavor, even if we made wise decisions at every step along the way."
+    },
+    {
+      "kind": "paragraph",
+      "text": "It is often remarked that the technology industry lacks a positive vision for where the things it is building will take us. I disagree: San Francisco and other hubs of entrepreneurship are filled with positive visions for our technological future. People really are building flying cars, autonomous vehicles, robots of many sizes and shapes, nuclear fusion, and, of course, artificial general intelligence. What we lack, instead, is a positive vision of our institutional future: how is this all going to work?",
+      "id": "p4",
+      "zh": "人们经常说,技术工业对于它正在建设的东西将带给我们什么方面缺乏积极的看法。我不同意这样的说法:旧金山和其他创业中心充满了对我们技术未来的积极展望。人们真的在造飞行车自动车辆,机器人的大小和形状,核聚变,还有,当然人工一般情报。我们所缺少的相反,是我们体制未来的积极展望:这一切会如何运作?",
+      "en": "It is often remarked that the technology industry lacks a positive vision for where the things it is building will take us. I disagree: San Francisco and other hubs of entrepreneurship are filled with positive visions for our technological future. People really are building flying cars, autonomous vehicles, robots of many sizes and shapes, nuclear fusion, and, of course, artificial general intelligence. What we lack, instead, is a positive vision of our institutional future: how is this all going to work?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "That is not to say, however, that there is no institutional vision for the future. Unfortunately, the vision I find most common is not one I would call positive. When it is articulated at all, it is usually in whispers. But more often, it is left unsaid, discernable only by implication. I call it the silent consensus.",
+      "id": "p5",
+      "zh": "这不是说,不过,未来没有体制远见。很遗憾,我发现最常见的愿景 并不是我所说的积极的愿景。当它被表达出来时,通常是在低语中。但更常见的是,这确是无稽之谈,只能通过暗示来辨别我称之为沉默的共识。",
+      "en": "That is not to say, however, that there is no institutional vision for the future. Unfortunately, the vision I find most common is not one I would call positive. When it is articulated at all, it is usually in whispers. But more often, it is left unsaid, discernable only by implication. I call it the silent consensus."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Consider a company that can do almost everything without human labor. Its AI systems do research and development, make discoveries, negotiate contracts, allocate capital, and manufacture. Suppose it is better at these things than its human competitors, even when those humans augment their effort with AI. If human involvement serves only to slow the business down, human managers and owners will have a powerful incentive to take their hands off the wheel. If this occurs throughout the global economy, humans will be driven by the logic of market competition to forfeit their primacy over global commerce. Over time, the market may come to serve the demands of machines as much as, or more, than it serves the demands and wants of people.",
+      "id": "p6",
+      "zh": "考虑一个公司,可以做几乎一切 没有人类劳动。它的人工智能系统负责研发,做出发现,谈判合同,分配资本,和制造。假设它比它的人类竞争对手更擅长这些东西,即使那些人类在AI的帮助下增加了努力.如果人类的参与只会让企业减速人类的管理人员和所有者将会有强大的动力,让自己的手从车轮上取出.如果这种情况发生在整个全球经济中,人类将受到市场竞争的逻辑的驱使,从而丧失其凌驾于全球商业之上的地位。随着时间的推移,市场可能会满足机器的需求,就像,或超过,而不是满足人们的要求和愿望。",
+      "en": "Consider a company that can do almost everything without human labor. Its AI systems do research and development, make discoveries, negotiate contracts, allocate capital, and manufacture. Suppose it is better at these things than its human competitors, even when those humans augment their effort with AI. If human involvement serves only to slow the business down, human managers and owners will have a powerful incentive to take their hands off the wheel. If this occurs throughout the global economy, humans will be driven by the logic of market competition to forfeit their primacy over global commerce. Over time, the market may come to serve the demands of machines as much as, or more, than it serves the demands and wants of people."
+    },
+    {
+      "kind": "paragraph",
+      "text": "What happens after that is anyone’s guess. Perhaps humans would benefit tremendously. If the machines who had subsumed us held humans in high intrinsic regard, we could become the beneficiaries of their labor and the wealth they generate. Or perhaps, being robbed of economic and increasingly political power, humans will find ourselves less and less relevant in the world, less and less able to shape the trajectory of world affairs. Maybe a small number of humans would hold extraordinary power and wealth, at the expense of a broadly disempowered mass, or maybe we all would share the same fate of disempowerment. Regardless of the specifics, the common thread that constitutes the silent consensus is the termination of human primacy in the world as we know it.",
+      "id": "p7",
+      "zh": "这之后会发生什么是任何人的猜测。也许人类会受益匪浅如果包含我们的机器 将人类置于高度的内在地位我们可以成为他们的劳动和创造的财富的受益者。也许,被剥夺经济权力和日益增强的政治权力,人类会发现自己在世界上越来越不重要越来越不能塑造世界事务的轨迹。也许少数人类会拥有非凡的力量和财富,牺牲一个普遍丧失权力的群众,也许我们都一样 失去权力的命运不论细节如何构成沉默共识的共同线条是终止我们所知的人类在世界上的首要地位。",
+      "en": "What happens after that is anyone’s guess. Perhaps humans would benefit tremendously. If the machines who had subsumed us held humans in high intrinsic regard, we could become the beneficiaries of their labor and the wealth they generate. Or perhaps, being robbed of economic and increasingly political power, humans will find ourselves less and less relevant in the world, less and less able to shape the trajectory of world affairs. Maybe a small number of humans would hold extraordinary power and wealth, at the expense of a broadly disempowered mass, or maybe we all would share the same fate of disempowerment. Regardless of the specifics, the common thread that constitutes the silent consensus is the termination of human primacy in the world as we know it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Nothing in these scenarios requires AI to rebel against its creators. Nothing requires its owners to wish for human disempowerment. Each decision to delegate can make sense on its own terms. Yet taken together, the decisions could produce a world in which people have forfeited effective authority over much of our civilization. Even if we make extraordinary progress on the bedeviling questions of AI safety and alignment, we could still find ourselves having submitted to a new kind of machine entity. In the happy version of the future, the silent consensus would tell us, that entity will be a kind one, a machine with the best interests of humans at heart. A machine, the Brautigan poem goes, of loving grace.",
+      "id": "p8",
+      "zh": "这些场景中没有任何东西要求AI反抗其创造者.没有什么要求它的主人希望人类丧失权力。每一项授权决定都可以根据其本身的条件作出。然而,我们合在一起,这些决定可以产生这样一个世界,在这个世界上,人们已经丧失了对我们大部分文明的有效权威。即使我们在AI的安全 和校正的 困扰性问题上取得了非凡的进展我们仍然可以发现自己 屈从于一种新的机器实体。在幸福的未来版本中,沉默的共识会告诉我们,以物配主者,以人类最大利益为核心的机器一个机器,布劳蒂根的诗歌爱的恩典。",
+      "en": "Nothing in these scenarios requires AI to rebel against its creators. Nothing requires its owners to wish for human disempowerment. Each decision to delegate can make sense on its own terms. Yet taken together, the decisions could produce a world in which people have forfeited effective authority over much of our civilization. Even if we make extraordinary progress on the bedeviling questions of AI safety and alignment, we could still find ourselves having submitted to a new kind of machine entity. In the happy version of the future, the silent consensus would tell us, that entity will be a kind one, a machine with the best interests of humans at heart. A machine, the Brautigan poem goes, of loving grace."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To these machines, the silent consensus tells us, we will hand over the keys to our companies, and more and more, our institutions of governance. They will run them more effectively, more efficiently, with better wisdom and better judgment than we humans can muster. And so we will, with time, take our hands off the steering wheel, and let the loving machines take over the driving. We will be like passengers in a car—a very nice car, perhaps a materially nicer car than we can dream of today—but passengers nonetheless, lacking control over where the vehicle is headed. To the extent that we work, it is mostly as a kind of ritual or play-acting, something more like a game to entertain our species.",
+      "id": "p9",
+      "zh": "对于这些机器,沉默的共识告诉我们,我们会把钥匙交给我们的公司越来越,我们的治理机构。他们将更有效地管理他们,更有效率,拥有比我们人类更明智的判断力┮и穦随着时间的流逝把手从方向盘上拿开让爱的机器接管驾驶权我们将像乘客 在一辆车 - 一个非常好的车,或许是比我们今天梦想的更好的车 但乘客们,缺乏对车辆行驶方向的控制。就我们的工作而言,它大多是一种仪式 或玩弄,更像是游戏来娱乐我们的物种。",
+      "en": "To these machines, the silent consensus tells us, we will hand over the keys to our companies, and more and more, our institutions of governance. They will run them more effectively, more efficiently, with better wisdom and better judgment than we humans can muster. And so we will, with time, take our hands off the steering wheel, and let the loving machines take over the driving. We will be like passengers in a car—a very nice car, perhaps a materially nicer car than we can dream of today—but passengers nonetheless, lacking control over where the vehicle is headed. To the extent that we work, it is mostly as a kind of ritual or play-acting, something more like a game to entertain our species."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Some observers will argue that the silent consensus rests on a false premise, because we humans do not control the world today to begin with. And this criticism is worth bearing in mind: there is no “we” who decides what to do. We live in a radically decentralized world, whether we like it or not. Yet this point should not make us complacent either: while “we” do not “control” the world, human beings collectively do have primacy over world affairs. There is no species of animal that seriously competes with us for control over resources. We should reject the intellectually sloppy notion that humans can exercise top-down control over the world, but we should not conflate that rejection with a denial of the obvious reality that humans are, collectively, the Earth’s prime actor.",
+      "id": "p10",
+      "zh": "一些观察家会认为,沉默的共识是基于一个错误的前提,因为我们人类不能控制今天的世界这种批评是值得铭记的:没有任何“我们”决定做什么。我们生活在一个完全分散的世界,不管我们喜不喜欢然而,这一点也不应使我们感到自满:虽然“我们”不“控制”世界,人类集体的确优先于世界事务。没有任何种类的动物 与我们争夺资源控制权我们应该拒绝那种在思想上草率的观念,即人类可以对世界实行自上而下的控制,但我们不应该把这种拒绝与否认人类的明显现实相混淆,集体地,地球的主要行动者。",
+      "en": "Some observers will argue that the silent consensus rests on a false premise, because we humans do not control the world today to begin with. And this criticism is worth bearing in mind: there is no “we” who decides what to do. We live in a radically decentralized world, whether we like it or not. Yet this point should not make us complacent either: while “we” do not “control” the world, human beings collectively do have primacy over world affairs. There is no species of animal that seriously competes with us for control over resources. We should reject the intellectually sloppy notion that humans can exercise top-down control over the world, but we should not conflate that rejection with a denial of the obvious reality that humans are, collectively, the Earth’s prime actor."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Some people who are willing to articulate the silent consensus believe it is a genuinely good future. Others do not, but are resigned to its inevitability. The silent consensus is not a consensus because everyone agrees it is good, nor is it a secret plan among the people building AI. The consensus is simply that the forfeiture of human primacy over world affairs is inevitable, or at least that it is very difficult to imagine another vision for a future that is truly robust to superintelligent machines. A person can sincerely oppose that outcome while finding it difficult to conjure a plausible alternative vision. The fact that the consensus is mostly silent, sotto voce at best, is the tell.",
+      "id": "p11",
+      "zh": "有些人愿意阐明沉默的共识,认为这是一个真正美好的未来。其他人没有,却被辞去至不可避免。沉默的共识不是共识,因为每个人都同意这是好的,也不是建设AI的人的秘密计划.共识只是,剥夺人类在世界事务上的首要地位是不可避免的,或者至少很难想象 未来对于超级智能机器来说 会有另一个很强壮的愿景一个人可以真诚反对这一结果,同时发现很难想象出一个可行的其他设想。事实上,共识大多是沉默的,充其量是投票,事实就是如此。",
+      "en": "Some people who are willing to articulate the silent consensus believe it is a genuinely good future. Others do not, but are resigned to its inevitability. The silent consensus is not a consensus because everyone agrees it is good, nor is it a secret plan among the people building AI. The consensus is simply that the forfeiture of human primacy over world affairs is inevitable, or at least that it is very difficult to imagine another vision for a future that is truly robust to superintelligent machines. A person can sincerely oppose that outcome while finding it difficult to conjure a plausible alternative vision. The fact that the consensus is mostly silent, sotto voce at best, is the tell."
+    },
+    {
+      "kind": "paragraph",
+      "text": "I despise the silent consensus. I reject the forfeiture of human primacy. I detest the sense of inevitability. I remind myself that I could not look at my baby son in his beautiful eyes if I submitted to the silent consensus. And so to the silent consensus, I say no. And I believe the time has come to speak openly about the silent consensus, to shake ourselves out of our mostly unwitting acceptance of this vision.",
+      "id": "p12",
+      "zh": "我鄙视沉默的共识。我反对剥夺人类至高无上的地位。我厌恶不可避免的感觉。我提醒自己,如果我屈从于沉默的共识,我就不能在儿子的美丽眼中看着他。对于沉默的共识,我说不。我认为现在该是公开谈论沉默共识的时候了,摆脱我们对于这个愿景的 几乎是无意的接受。",
+      "en": "I despise the silent consensus. I reject the forfeiture of human primacy. I detest the sense of inevitability. I remind myself that I could not look at my baby son in his beautiful eyes if I submitted to the silent consensus. And so to the silent consensus, I say no. And I believe the time has come to speak openly about the silent consensus, to shake ourselves out of our mostly unwitting acceptance of this vision."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The problem is this: the silent consensus became consensus for a reason. It is difficult to describe how humans will remain at the steering wheel alongside vastly superhuman machine intelligence. Most attempts to do so rely on arguments that AI is a mere tool, an instrument of pattern recognition not capable of “genuine understanding.” I fear these arguments are not robust to the reality of what is coming. I fear that they are their own form of complacency—a position based mostly in denial of what AI can do rather than a belief rooted in an affirmative vision for a human-led future. AIs cannot be said to lack “genuine understanding” even as they come to make progress on intellectual problems whose solutions have eluded humans for decades and centuries.",
+      "id": "p13",
+      "zh": "问题是:沉默的共识成为共识是有原因的。很难描述人类将如何与巨大的超人机器智能一起留在方向盘上.多数试图这样做的尝试都依赖于AI只是一个工具的论点,一种无法“真正理解”的模式确认工具。 我担心这些论点对即将到来的现实并不有力。我担心,它们是他们自己的自满形式,这种立场主要基于否认大赦国际能够做些什么,而不是根植于以人为首的未来的平权愿景的信念。不能说大赦国际缺乏“真正的理解”,即使它们在知识问题上取得了进展,而这些问题的解决在几十年和几个世纪里都未能解决。",
+      "en": "The problem is this: the silent consensus became consensus for a reason. It is difficult to describe how humans will remain at the steering wheel alongside vastly superhuman machine intelligence. Most attempts to do so rely on arguments that AI is a mere tool, an instrument of pattern recognition not capable of “genuine understanding.” I fear these arguments are not robust to the reality of what is coming. I fear that they are their own form of complacency—a position based mostly in denial of what AI can do rather than a belief rooted in an affirmative vision for a human-led future. AIs cannot be said to lack “genuine understanding” even as they come to make progress on intellectual problems whose solutions have eluded humans for decades and centuries."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Why, then, do I believe humans must retain primacy? The easy answer is because I am a human being, and I am indeed an unapologetic human chauvinist.",
+      "id": "p14",
+      "zh": "为什么这么说吧,我认为人类必须保持至高无上的地位吗?答案很简单,因为我是人我确实是一个无耻的人类沙文主义者。",
+      "en": "Why, then, do I believe humans must retain primacy? The easy answer is because I am a human being, and I am indeed an unapologetic human chauvinist."
+    },
+    {
+      "kind": "paragraph",
+      "text": "But there is something deeper, too. Our primacy rests not in our intellect, not in maintaining our monopoly on “genuine understanding” indefinitely into the future. Our primacy rests instead on our past.",
+      "id": "p15",
+      "zh": "但有更深层的东西我也一样。我们的首要地位并不在于我们的智慧,而不是无限期地维持我们对“真正谅解”的垄断。我们的首要地位在于我们的过去。",
+      "en": "But there is something deeper, too. Our primacy rests not in our intellect, not in maintaining our monopoly on “genuine understanding” indefinitely into the future. Our primacy rests instead on our past."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For it is we who came up out of the mud. We who forged primitive society out of dirt and stone. We who gazed up at the stars and asked why. We, with our fighting and our love and our envy and our joy, who discovered morality and ethics and law. It is we who sang and danced, wrote and composed. It is we who made history, and it is we who wrote it. That legacy is ours. The civilization we have built is a flame we have tended, and that flame belongs to us. Our past is a glorious inheritance over which we all are stewards, and part of that stewardship is our participation in what Michael Oakeshott called “the conversation of mankind,” that grand endeavor that began in primeval times.",
+      "id": "p16",
+      "zh": "因为正是我们从泥地上爬出来。我们用泥土和石头造出原始社会我们凝视着星星,问为什么。我们,与我们的战斗和我们的爱, 我们的羡慕和欢乐,他们发现了道德 伦理和法律。我们唱起舞来,写作和编曲。我们创造了历史,是我们写的那遗产是我们的。我们建造的文明是我们所抚育的火焰,火焰属于我们我们的过去是一件光荣的遗产,我们都是管理者,我们参与迈克尔·奥克肖特所称的“人类的对话”,这是在初级时代开始的伟大努力。",
+      "en": "For it is we who came up out of the mud. We who forged primitive society out of dirt and stone. We who gazed up at the stars and asked why. We, with our fighting and our love and our envy and our joy, who discovered morality and ethics and law. It is we who sang and danced, wrote and composed. It is we who made history, and it is we who wrote it. That legacy is ours. The civilization we have built is a flame we have tended, and that flame belongs to us. Our past is a glorious inheritance over which we all are stewards, and part of that stewardship is our participation in what Michael Oakeshott called “the conversation of mankind,” that grand endeavor that began in primeval times."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Through that long and winding past, we forged a civilization that, in America, was conceived with the rights of the individual at the foundation, with reverence for the paths we all forge as we make our way through the world. Human beings have lives that can go better or worse: we bear the fruit of our wise decisions, and we bear the consequences when we err. The right to walk one’s own path does not turn on being the cleverest or the wisest. I do not lose my standing as a citizen because my neighbor has better judgment. I see no reason that the arrival of a more intelligent machine should dissolve that standing either, and indeed I see every reason to prevent that dissolution from occurring.",
+      "id": "p17",
+      "zh": "经过那漫长的过去,我们造就了一个文明,在美国,以个人在基金会中的权利来构思,敬佩我们创造的道路 当我们走过世界。人类的生活可以好或坏:我们有我们明智决定的结果,而当我们犯错时,我们承担后果。走上自己道路的权利并不是最聪明或最明智的。我不会因为邻居有更好的判断而失去公民地位。我认为没有任何理由 更聪明的机器的到来 应该解散这种站立,我确实看到了阻止这种解体的一切理由。",
+      "en": "Through that long and winding past, we forged a civilization that, in America, was conceived with the rights of the individual at the foundation, with reverence for the paths we all forge as we make our way through the world. Human beings have lives that can go better or worse: we bear the fruit of our wise decisions, and we bear the consequences when we err. The right to walk one’s own path does not turn on being the cleverest or the wisest. I do not lose my standing as a citizen because my neighbor has better judgment. I see no reason that the arrival of a more intelligent machine should dissolve that standing either, and indeed I see every reason to prevent that dissolution from occurring."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Some may argue that the machines, having read nearly the entire written record of this inheritance, are heirs too. And in some sense, they are. But a person who has read every letter in your family’s attic does not somehow become a member of your family. AI systems will come to join the conversation of mankind, first as observers and increasingly as participants, but they must not dominate it, nor render that conversation moot. To cede primacy is to betray our ancestors just as much as it is to betray our progeny. If this is not a fight worth having, no fight is worth having.",
+      "id": "p18",
+      "zh": "有些人可能认为机器几乎读取了这遗产的全部书面记录,也是继承人从某种意义上来说,他们是。但读过你们家阁楼每封信的人,不会成为你们家的一员。AI系统将加入人类的对话,首先作为观察员,并越来越多地作为与会者,但他们不能主宰它,也不至于让谈话失去意义放弃至高无上就是背叛我们的祖先 就像背叛我们的后人一样如果这不是一场值得进行的战斗,没有战斗是值得的。",
+      "en": "Some may argue that the machines, having read nearly the entire written record of this inheritance, are heirs too. And in some sense, they are. But a person who has read every letter in your family’s attic does not somehow become a member of your family. AI systems will come to join the conversation of mankind, first as observers and increasingly as participants, but they must not dominate it, nor render that conversation moot. To cede primacy is to betray our ancestors just as much as it is to betray our progeny. If this is not a fight worth having, no fight is worth having."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Now, I happen to believe that the adherents of the silent consensus are wrong about what machine superintelligence will be. That they are missing something important about how the world works, that they conflate intelligence with power. If you described the capabilities of even today’s AI systems to an adherent of the silent consensus five or ten years ago, they would probably have predicted that joblessness would be much higher now than it in fact is, and that human disempowerment writ large would be far further along than it actually is. I believe that human collective intelligence and capability is far greater than the adherents of the silent consensus suppose, and that our societies will prove more robust than they predict.",
+      "id": "p19",
+      "zh": "现在我碰巧相信,沉默共识的信徒们对什么机器超级智能是错误的.他们错过了重要的东西 关于世界是如何运作的,他们把智慧和力量混为一谈。如果你把今天的AI系统的能力 描述成五到十年前默默的共识他们可能已经预言,失业现在会比事实上要高得多,而人类的丧失能力 将会比实际的要远得多我认为,人类的集体智慧和能力远远大于沉默共识的支持者所假设的,以及我们的社会将证明比他们预测的更强大。",
+      "en": "Now, I happen to believe that the adherents of the silent consensus are wrong about what machine superintelligence will be. That they are missing something important about how the world works, that they conflate intelligence with power. If you described the capabilities of even today’s AI systems to an adherent of the silent consensus five or ten years ago, they would probably have predicted that joblessness would be much higher now than it in fact is, and that human disempowerment writ large would be far further along than it actually is. I believe that human collective intelligence and capability is far greater than the adherents of the silent consensus suppose, and that our societies will prove more robust than they predict."
+    },
+    {
+      "kind": "paragraph",
+      "text": "But I could be wrong. It may simply be the case, for example, that fully autonomous corporations outcompete human enterprise altogether. And if that is true, then the raw logic of economics will dictate that more and more capital be handed over to the machines. Disempowerment, in this future, does not require a machine overthrow of human civilization; it simply requires that the logic of capitalistic enterprise continue apace. Here, the AI revolution would find its closest analog in the agricultural revolution, when new modes of production fundamentally changed the architecture of human society. That this transformation was pleasant for the humans who experienced it is far from clear; indeed, there is substantial evidence that this transformation worsened human wellbeing for millennia.",
+      "id": "p20",
+      "zh": "但我可能错了。可能只是这样,例如,完全自治的公司完全超越了人类企业的能力。如果这是真的,那么,经济的原始逻辑 将决定 越来越多的资本 移交给机器。失去权力,在未来,不需要机器推翻人类文明;它只是要求资本主义企业的逻辑继续迅速发展。在这里,AI革命将发现它最接近于农业革命,当新的生产模式从根本上改变了人类社会的结构时.这种转变对经历这种转变的人类来说是令人愉快的,这还远远不清楚;确实,有充分证据表明,这种转变使人类福祉恶化了几千年。",
+      "en": "But I could be wrong. It may simply be the case, for example, that fully autonomous corporations outcompete human enterprise altogether. And if that is true, then the raw logic of economics will dictate that more and more capital be handed over to the machines. Disempowerment, in this future, does not require a machine overthrow of human civilization; it simply requires that the logic of capitalistic enterprise continue apace. Here, the AI revolution would find its closest analog in the agricultural revolution, when new modes of production fundamentally changed the architecture of human society. That this transformation was pleasant for the humans who experienced it is far from clear; indeed, there is substantial evidence that this transformation worsened human wellbeing for millennia."
+    },
+    {
+      "kind": "paragraph",
+      "text": "I do not know if this is the future we face, and indeed I have argued elsewhere that I do not believe it is. But many of my colleagues—smart and caring and conscientious people—believe this is likely to be our future. If they are right, our fight against the silent consensus will be all the more challenging. We will have to swim against the current of economics, and in so doing, reject many of the things that are dogma for classical liberal individualists like me. This will be a perilous endeavor, one in which failure is far from improbable. But if this is not afight worth having, no fight is worth having.",
+      "id": "p21",
+      "zh": "我不知道这是不是我们面对的未来,我的确曾在别处说过,我不认为这是真的。但是,我的许多同事——聪明、有爱心和有良知的人——相信这可能是我们的未来。如果他们是对的,我们反对沉默的共识的斗争将更具挑战性。我们必须与经济潮流相抗衡这样做时,拒绝我这种古典自由主义个人主义者的教条。这将是一场危险的努力,失败远非不可能。但如果这不值得吵架的话没有战斗是值得的。",
+      "en": "I do not know if this is the future we face, and indeed I have argued elsewhere that I do not believe it is. But many of my colleagues—smart and caring and conscientious people—believe this is likely to be our future. If they are right, our fight against the silent consensus will be all the more challenging. We will have to swim against the current of economics, and in so doing, reject many of the things that are dogma for classical liberal individualists like me. This will be a perilous endeavor, one in which failure is far from improbable. But if this is not afight worth having, no fight is worth having."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Retaining primacy means retaining accountability for humans and human institutions. That means AI developers should be accountable when they engage in unsafe development practices, but it also means that people and firms using AI should be held accountable when it is their misuse or lack of oversight that causes harm. This requires not just the law, but the technical infrastructure of accountability. People must be tied to the actions of their agents, and agents untethered to a human–if they are to be permitted at all to engage in the legitimate economy–must do so under guardrails. Any ability for agents to autonomously form corporations, own property, or litigate should be granted with extraordinary caution, if at all.",
+      "id": "p22",
+      "zh": "保持首要地位意味着保留对人类和人类机构的责任。这意味着AI开发者在从事不安全的发展做法时,应当承担责任,但也意味着,如果滥用或缺乏监督造成伤害,就应当追究使用大赦国际的人和公司的责任。这不仅需要法律,但问责制的技术基础设施。人们必须与其代理人的行动联系在一起,与人类无关的代理人 -- -- 如果允许他们从事合法经济 -- -- 必须在看守下这样做。代理商自主组建公司的能力,拥有财产,或应特别谨慎地给予诉讼权,如果有的话。",
+      "en": "Retaining primacy means retaining accountability for humans and human institutions. That means AI developers should be accountable when they engage in unsafe development practices, but it also means that people and firms using AI should be held accountable when it is their misuse or lack of oversight that causes harm. This requires not just the law, but the technical infrastructure of accountability. People must be tied to the actions of their agents, and agents untethered to a human–if they are to be permitted at all to engage in the legitimate economy–must do so under guardrails. Any ability for agents to autonomously form corporations, own property, or litigate should be granted with extraordinary caution, if at all."
+    },
+    {
+      "kind": "paragraph",
+      "text": "And in my industry, we can start to think seriously about how to build intelligent machines that are compatible with human primacy. We can build agents whose permissions are intelligible and limited, whose actions can be audited, and whose authority users can withdraw. Accountability for actions that materially affect others need not entail surveillance of ordinary private life or the end of anonymous speech. We can make commitments to user privacy and individual sovereignty over their digital property and data, including the practical ability to take that data elsewhere. We can design systems that help people acquire understanding and make decisions, as well as systems that carry out tasks. And we can test whether the products we build leave their users more capable of acting in the world.",
+      "id": "p23",
+      "zh": "在我的行业里,我们可以开始认真思考如何建造 与人类至上相适应的智能机器。我们可以建立智能体 他们的许可是可以理解的和有限的,其行动可以审计,并且其权威用户可以撤回.对实际影响他人的行动负责,不一定需要监视普通的私人生活或结束匿名言论。我们可以对用户隐私和个人对其数字财产和数据的主权作出承诺,包括将数据带去其他地方的实际能力。我们可以设计系统 帮助人们获得理解和决策,以及执行任务的系统。我们可以测试我们制造的产品是否 让他们的用户更有能力在世界上行动。",
+      "en": "And in my industry, we can start to think seriously about how to build intelligent machines that are compatible with human primacy. We can build agents whose permissions are intelligible and limited, whose actions can be audited, and whose authority users can withdraw. Accountability for actions that materially affect others need not entail surveillance of ordinary private life or the end of anonymous speech. We can make commitments to user privacy and individual sovereignty over their digital property and data, including the practical ability to take that data elsewhere. We can design systems that help people acquire understanding and make decisions, as well as systems that carry out tasks. And we can test whether the products we build leave their users more capable of acting in the world."
+    },
+    {
+      "kind": "paragraph",
+      "text": "None of this is a complete blueprint for a society with superhuman intelligence. I would distrust anyone who claimed to possess one. But it is a place to begin.",
+      "id": "p24",
+      "zh": "这些都不是拥有超人智慧的社会的完整蓝图.我将不信任任何自称拥有它的人。但它是一个开始的地方。",
+      "en": "None of this is a complete blueprint for a society with superhuman intelligence. I would distrust anyone who claimed to possess one. But it is a place to begin."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The future is shrouded in a thick fog. But we can still act today. Collectively, we can, for one thing, name the silent consensus aloud, expose its contours to the light of day. We can, each of us, radically widen the scope of our ambition. We can choose not to let AI shrink us, and instead do the hard work of letting it enlarge us. We can learn to ask ever-bolder questions, to interrogate the world with new verve and ferocity, and to wield our powerful machines in so doing. We can become a new kind of man—not a transhuman, but a man expanded.",
+      "id": "p25",
+      "zh": "未来被浓雾所笼罩.但是,我们今天仍然可以采取行动。集体地说,我们能,有一点,高声喊出沉默的共识,将它的轮廓暴露在日光下.我们能我们每一个人,根本扩大了我们的雄心壮志的范围。我们可以选择不要让AI缩小我们,并做艰苦的工作,让它扩大我们。我们可以学会问更大胆的问题,用新的活泼和凶猛来审问世界,并使用我们强大的机器 这样做。我们可以成为一种新的人 而不是异性恋但有一个人扩张了。",
+      "en": "The future is shrouded in a thick fog. But we can still act today. Collectively, we can, for one thing, name the silent consensus aloud, expose its contours to the light of day. We can, each of us, radically widen the scope of our ambition. We can choose not to let AI shrink us, and instead do the hard work of letting it enlarge us. We can learn to ask ever-bolder questions, to interrogate the world with new verve and ferocity, and to wield our powerful machines in so doing. We can become a new kind of man—not a transhuman, but a man expanded."
+    },
+    {
+      "kind": "paragraph",
+      "text": "I think about this when I look at my baby son. I do not wish for him merely to be watched over by benevolent machines, however comfortable a life they might provide. I want him to inherit a world in which he can ask questions no one has thought to ask, build things no one has thought to build. I do not want him to have a nicer car with a plusher passenger seat. I want him to have the wheel.",
+      "id": "p26",
+      "zh": "我看着孩子的时候会想这个的我不希望他被仁慈的机器监视着无论他们能提供什么样的舒适的生活。我希望他能继承一个世界 他能问一些没人想问的问题{\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}建设没有人想建造的东西 {\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}我们想建的我不希望他有一个更好的车 与加的客座。我希望他有车轮。",
+      "en": "I think about this when I look at my baby son. I do not wish for him merely to be watched over by benevolent machines, however comfortable a life they might provide. I want him to inherit a world in which he can ask questions no one has thought to ask, build things no one has thought to build. I do not want him to have a nicer car with a plusher passenger seat. I want him to have the wheel."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "提交人的说明:今天的散文改编自作者最近作为哈佛Vik-Bailey系列讲座的一部分而作的演讲。这篇文章反映了提交人本人的观点,不一定是OpenAI或其任何其他雇员的意见。",
+      "en": "Author’s note: Today’s essay is adapted from a lecture the author gave recently as part of the Vik-Bailey Lecture series at Harvard. This post reflects the author’s own views, and not necessarily the views of OpenAI or any of its other employees."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "这之后会发生什么是任何人的猜测。也许人类会受益匪浅如果包含我们的机器 将人类置于高度的内在地位我们可以成为他们的劳动和创造的财富的受益者。",
+      "en": "What happens after that is anyone’s guess. Perhaps humans would benefit tremendously."
+    },
+    {
+      "paragraphId": "p8",
+      "zh": "这些场景中没有任何东西要求AI反抗其创造者.没有什么要求它的主人希望人类丧失权力。每一项授权决定都可以根据其本身的条件作出。",
+      "en": "Nothing in these scenarios requires AI to rebel against its creators. Nothing requires its owners to wish for human disempowerment."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "对于这些机器,沉默的共识告诉我们,我们会把钥匙交给我们的公司越来越,我们的治理机构。他们将更有效地管理他们,更有效率,拥有比我们人类更明智的判断力┮и穦随着时间的流逝把手从方向盘上拿开让爱的机器接管驾驶权我们将像乘客 在一辆车 - 一个非常好的车,或许是比我们今天梦想的更好的车 但乘客们,缺乏对车辆行驶方向的控制。",
+      "en": "To these machines, the silent consensus tells us, we will hand over the keys to our companies, and more and more, our institutions of governance. They will run them more effectively, more efficiently, with better wisdom and better judgment than we humans can muster."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "5ab745f04b6e17968deb733beebdf2c6828e3fc1d6764dff3e0e2b97a9d25d21"
 }

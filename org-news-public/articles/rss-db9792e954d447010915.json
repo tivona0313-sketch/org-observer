@@ -3,8 +3,263 @@
   "id": "rss-db9792e954d447010915",
   "url": "https://openai.com/index/merge-builds-with-openai",
   "sourceTitle": "Merge builds product and business tools with OpenAI technology",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-19T17:16:50.509714+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-20T17:16:50.591343+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:40:54.882092+00:00",
+  "fetchedAt": "2026-12-04T03:40:57.200447+00:00",
+  "finalURL": "https://openai.com/index/merge-builds-with-openai/",
+  "language": "en",
+  "originalTitle": "Merge builds product and business tools with OpenAI technology",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "The integration platform uses GPT‑6 Astra, ChatGPT, and Codex for product reviews, marketing, and business development planning.",
+      "id": "p1",
+      "zh": "集成平台使用GPT ⁇ 6 Astra,查格普特,你觉得呢?和产品审查编码,营销,和企业发展规划。",
+      "en": "The integration platform uses GPT‑6 Astra, ChatGPT, and Codex for product reviews, marketing, and business development planning."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Startup",
+      "id": "p2",
+      "zh": "公司规模 :启动",
+      "en": "Company size: Startup"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: North America",
+      "id": "p3",
+      "zh": "地区 :北美",
+      "en": "Region: North America"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Technology",
+      "id": "p4",
+      "zh": "工业:技术",
+      "en": "Industry: Technology"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: ChatGPT, Codex",
+      "id": "p5",
+      "zh": "产品:查格普特,你觉得呢?代码",
+      "en": "Products: ChatGPT, Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Merge helps companies build connected software and AI products, from syncing customer data to enabling AI agents to take action across business systems. Its products span customer-data integrations through Merge Unified, secure tool access for AI agents through Merge Agent Handler, and model routing and cost controls through Merge Gateway. Merge for Workforce brings those capabilities inside companies, helping teams manage which models, tools, and business systems employees can access. Together, these products support both the software companies build for customers and the AI-powered work happening inside their organizations.",
+      "id": "p6",
+      "zh": "合并有助于公司建立连接的软件和AI产品,从同步客户数据到使AI代理能够跨业务系统采取行动.其产品涵盖客户数据整合,通过合并统一,通过合并代理汉德勒为AI代理安全访问工具,并通过合并网关建立路径和成本控制模型。\" 劳动力 \" 合并将这些能力带入公司内部,帮助团队管理哪些模式,工具,以及商业系统员工可以访问。一起来,这些产品既支持软件公司为客户建设的软件公司,也支持它们组织内开展的由AI驱动的工作。",
+      "en": "Merge helps companies build connected software and AI products, from syncing customer data to enabling AI agents to take action across business systems. Its products span customer-data integrations through Merge Unified, secure tool access for AI agents through Merge Agent Handler, and model routing and cost controls through Merge Gateway. Merge for Workforce brings those capabilities inside companies, helping teams manage which models, tools, and business systems employees can access. Together, these products support both the software companies build for customers and the AI-powered work happening inside their organizations."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Inside Merge, CEO and Co-founder Shensi Ding uses Codex to review product code, including work on a new setup interface for configuring tool access in Merge for Workforce. Her colleagues use GPT‑6 Astra for product testing and marketing. The team also uses AI for the work of running the company, from preparing sales updates to planning customer dinners.",
+      "id": "p7",
+      "zh": "在合并内部,首席执行官和联合创始人沈西鼎使用Codex来审查产品代码,包括用于配置“劳动力合并”中工具访问的新设置接口的工作。她的同事使用GPT ⁇ 6 Astra进行产品测试和营销.团队还使用AI来管理公司的工作,从准备销售更新到规划顾客晚宴",
+      "en": "Inside Merge, CEO and Co-founder Shensi Ding uses Codex to review product code, including work on a new setup interface for configuring tool access in Merge for Workforce. Her colleagues use GPT‑6 Astra for product testing and marketing. The team also uses AI for the work of running the company, from preparing sales updates to planning customer dinners."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We use it honestly for everything. Integrations obviously, but we also use it to automate different workflows, to help make our product better overall, to incorporate any feedback from our customers, and to build end-to-end features.”",
+      "id": "p8",
+      "zh": "“我们诚实地将它用于一切。很明显,融合,但我们也用它来实现不同工作流程的自动化,帮助我们的产品整体改善,包含顾客的任何反馈,和建立端到端的特性。”",
+      "en": "“We use it honestly for everything. Integrations obviously, but we also use it to automate different workflows, to help make our product better overall, to incorporate any feedback from our customers, and to build end-to-end features.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Shensi Ding, CEO and Co-founder, Merge",
+      "id": "p9",
+      "zh": "- 申西丁,你好吗?首席执行官兼共同创始人,合并",
+      "en": "—Shensi Ding, CEO and Co-founder, Merge"
+    },
+    {
+      "kind": "heading",
+      "text": "Inside the rollout",
+      "id": "p10",
+      "zh": "里面的铺开",
+      "en": "Inside the rollout"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Merge launched a tool for adding connectors to AI products, with reliability a priority for Ding: “We’re pretty proud of the quality. Tool calls through Merge succeed 99.9% of the time, compared to public MCP servers, which are around 60%.”",
+      "id": "p11",
+      "zh": "合并推出了一个在AI产品上添加连接器的工具,可靠性是丁的优先权:我们为质量感到骄傲。通过合并调用的工具成功时间为99.9%,相对于公共MCP服务器,大约为60%。”",
+      "en": "Merge launched a tool for adding connectors to AI products, with reliability a priority for Ding: “We’re pretty proud of the quality. Tool calls through Merge succeed 99.9% of the time, compared to public MCP servers, which are around 60%.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For its own product development, Merge uses GPT‑6 Astra. “It’s really fast, and it was much better at code reviews,” Ding says. “They also liked the personality of GPT‑6 Astra, which goes a long way. It was also clear that Codex had improved a lot. Merge lets employees choose their own AI tools, and which one to use has become a lively internal debate.”",
+      "id": "p12",
+      "zh": "为了自己的产品开发,合一使用GPT ⁇ 6 Astra.\"这真的很快,并且它比代码审查要好得多,“他们也喜欢GPT ⁇ 6 Astra的个性,这会很长的路要走同样明显的是,Codex已经改进了很多.合并让员工选择自己的AI工具,用来辩论的,已变成一场热烈的内部辩论。",
+      "en": "For its own product development, Merge uses GPT‑6 Astra. “It’s really fast, and it was much better at code reviews,” Ding says. “They also liked the personality of GPT‑6 Astra, which goes a long way. It was also clear that Codex had improved a lot. Merge lets employees choose their own AI tools, and which one to use has become a lively internal debate.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ding used Codex to review a proposed implementation of the new provisioning tab in Merge for Workforce as the team evaluated how customers would configure tool access. They discussed making the “Add tool pack” action a clearer link that opens separately to make setup less confusing. Codex supplied code-review feedback; Merge’s team made the product decisions and implementation changes, with engineers responsible for validating and shipping them.",
+      "id": "p13",
+      "zh": "丁在团队评价客户如何配置工具访问时,使用\"代码\"(Codex)来审查在\"劳动力合并\"(并购)中新规定分页的拟议执行情况.他们讨论了使“工具包”行动成为一个更清晰的链接,单独打开,以便减少设置混乱。Codex 提供了代码审查反馈;合并的团队做出了产品决定和实施改变,由工程师负责验证和运送这些物品。",
+      "en": "Ding used Codex to review a proposed implementation of the new provisioning tab in Merge for Workforce as the team evaluated how customers would configure tool access. They discussed making the “Add tool pack” action a clearer link that opens separately to make setup less confusing. Codex supplied code-review feedback; Merge’s team made the product decisions and implementation changes, with engineers responsible for validating and shipping them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Other AI systems would end up forgetting what I told them and only doing the last thing that I said. GPT-6 Astra continues to execute on every single task really well, and it fills in the gaps for what I did not explicitly say using common sense.”",
+      "id": "p14",
+      "zh": "“其他AI系统最终会忘记我对他们说的话,只做我最后说的话。GPT-6 Astra 继续出色地执行每一项任务,它填补了我没有明确地用常识来表达的空白。”",
+      "en": "“Other AI systems would end up forgetting what I told them and only doing the last thing that I said. GPT-6 Astra continues to execute on every single task really well, and it fills in the gaps for what I did not explicitly say using common sense.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Shensi Ding, CEO and Co-founder, Merge",
+      "id": "p15",
+      "zh": "- 申西丁,你好吗?首席执行官兼共同创始人,合并",
+      "en": "—Shensi Ding, CEO and Co-founder, Merge"
+    },
+    {
+      "kind": "heading",
+      "text": "The dinner bot",
+      "id": "p16",
+      "zh": "晚饭瓶",
+      "en": "The dinner bot"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Merge hosts executive dinners for customers and prospects to build relationships and create opportunities for follow-up product conversations.",
+      "id": "p17",
+      "zh": "合并为客户主持执行晚餐,并有望建立关系并创造后续产品对话的机会.",
+      "en": "Merge hosts executive dinners for customers and prospects to build relationships and create opportunities for follow-up product conversations."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For one dinner in Dallas, Merge started with the city and the kinds of people it wanted to bring together. The bot pulled potential guests from the CRM and Apollo, checked previous invitations and responses, and helped prepare outreach from Ding’s email. It also maintained the attendee tracker, proposed a seating chart, and created calendar notes where sales and customer success could add context about each guest.",
+      "id": "p18",
+      "zh": "在达拉斯吃一顿晚饭合并开始于城市和它想要聚集的人的种类.机器人从CRM和阿波罗 吸引了潜在的客人检查了以前的邀请和答复,并且帮助从丁的电子邮件中准备外联。并维持了被跟踪者,提出一个座位图,并创建了日历笔记,其中销售和客户成功可以增加每个来宾的上下文.",
+      "en": "For one dinner in Dallas, Merge started with the city and the kinds of people it wanted to bring together. The bot pulled potential guests from the CRM and Apollo, checked previous invitations and responses, and helped prepare outreach from Ding’s email. It also maintained the attendee tracker, proposed a seating chart, and created calendar notes where sales and customer success could add context about each guest."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The model handles reasoning and drafting, while Merge’s connectors provide access to the business systems. Ding reviews the output, rewrites anything that sounds off, and curates the guest list using relationship context the bot does not have.",
+      "id": "p19",
+      "zh": "该模型处理推理和起草,当合并的连接器提供对商业系统的访问时。丁审查产出,重写任何声音关闭,并使用机器人没有的关系上下文来解析来宾列表。",
+      "en": "The model handles reasoning and drafting, while Merge’s connectors provide access to the business systems. Ding reviews the output, rewrites anything that sounds off, and curates the guest list using relationship context the bot does not have."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In October 2026, Merge reported that preparing guest lists and outreach and maintaining the attendee tracker had gone from dozens of hours across the company to about 30 minutes per event. The comparison covers the same planning tasks, measured over the preceding three months. The team still handles hosting, relationship-building, and on-the-ground logistics.",
+      "id": "p20",
+      "zh": "2026年10月,任相国.合并报道称,编制来宾名单和外联,并维持参赛者追踪器,每场活动从数十小时到约30分钟.比较涉及同样的规划任务,测量前三个月的情况。团队仍然负责东道主,建立关系;和现场后勤。",
+      "en": "In October 2026, Merge reported that preparing guest lists and outreach and maintaining the attendee tracker had gone from dozens of hours across the company to about 30 minutes per event. The comparison covers the same planning tasks, measured over the preceding three months. The team still handles hosting, relationship-building, and on-the-ground logistics."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Merge ran 16 executive dinners in Q3, up from eight in Q2, and plans to host more than 30 in Q4. After the Dallas dinner, the team reported positive feedback on the invitations and opportunities for follow-up demos.",
+      "id": "p21",
+      "zh": "合并在Q3里办了16次行政宴会,从问题2中的8起上升,并计划在Q4主办超过30个.达拉斯晚宴后小组报告了对邀请和后续示范机会的积极反馈。",
+      "en": "Merge ran 16 executive dinners in Q3, up from eight in Q2, and plans to host more than 30 in Q4. After the Dallas dinner, the team reported positive feedback on the invitations and opportunities for follow-up demos."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“With GPT‑6 Astra, the dinner bot connects to our Salesforce, Gong, Google Sheets, and Gmail, and it’ll send emails on my behalf to people in our network,” Ding says. “It gives me recommendations for people who are a good fit for each dinner, and it surfaces new potential attendees.”",
+      "id": "p22",
+      "zh": "“与GPT_6 Astra合作,晚餐瓶连接我们的销售部队,龚哥谷歌页,还有Gmail,将代表我发电子邮件给网络上的人,“它向我推荐适合每顿晚餐的人,并呈现出新的潜在参与者。”",
+      "en": "“With GPT‑6 Astra, the dinner bot connects to our Salesforce, Gong, Google Sheets, and Gmail, and it’ll send emails on my behalf to people in our network,” Ding says. “It gives me recommendations for people who are a good fit for each dinner, and it surfaces new potential attendees.”"
+    },
+    {
+      "kind": "heading",
+      "text": "Everyone is a builder",
+      "id": "p23",
+      "zh": "每个人都是建筑师",
+      "en": "Everyone is a builder"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ding says, “It’s been especially great for team members who aren’t in engineering, because now they can build anything.”",
+      "id": "p24",
+      "zh": "丁说:“对于不从事工程的团队成员来说,因为他们现在可以造出任何东西。”",
+      "en": "Ding says, “It’s been especially great for team members who aren’t in engineering, because now they can build anything.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Charlie Lynch on Merge’s sales leadership team built reusable AI workflows for deal approvals, forecast updates, and next steps after renewal calls. Instead of repeatedly gathering context for each update or decision, he uses the workflows to prepare the material, then reviews the recommendation and decides what to do next.",
+      "id": "p25",
+      "zh": "Charlie Lynch关于Merge的销售领导团队 建立了可重复使用的AI工作流程 交易批准,预测最新消息,以及续约后的下一步而不是反复收集每次更新或决定的背景,他用工作流程来准备材料,然后审查建议,并决定下一步应做什么。",
+      "en": "Charlie Lynch on Merge’s sales leadership team built reusable AI workflows for deal approvals, forecast updates, and next steps after renewal calls. Instead of repeatedly gathering context for each update or decision, he uses the workflows to prepare the material, then reviews the recommendation and decides what to do next."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The social media team uses GPT‑6 Astra in ChatGPT to find posts the company should respond to. The marketing team also used it to clarify the messaging for Merge’s Gateway Evaluations launch.",
+      "id": "p26",
+      "zh": "社交媒体团队使用ChatGPT的GPT ⁇ 6 Astra来寻找公司应该响应的帖子.营销团队也用它来澄清Monge的\"Gateway评价\"发布时的讯息.",
+      "en": "The social media team uses GPT‑6 Astra in ChatGPT to find posts the company should respond to. The marketing team also used it to clarify the messaging for Merge’s Gateway Evaluations launch."
+    },
+    {
+      "kind": "heading",
+      "text": "Leadership lessons",
+      "id": "p27",
+      "zh": "领导才能课程",
+      "en": "Leadership lessons"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Lead by using the tools: “If you’re an executive, you are the ceiling for AI fluency in your organization,” Ding says.",
+      "id": "p28",
+      "zh": "利用这些工具进行领导:\" 如果你是一名执行官,」丁表示,",
+      "en": "Lead by using the tools: “If you’re an executive, you are the ceiling for AI fluency in your organization,” Ding says."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Find somewhere less risky to experiment: Ding and her co-founder experimented with AI on a new product before customers depended on its codebase. “When you’re less nervous, and you can really experiment, you learn so much,” she says.",
+      "id": "p29",
+      "zh": "寻找一个风险较小的实验地点:丁和她的联合创始人在客户依赖其代码库之前,先在新产品上试验AI.\"当你不那么紧张的时候,你可以做实验,她说,你学到了这么多东西。\"",
+      "en": "Find somewhere less risky to experiment: Ding and her co-founder experimented with AI on a new product before customers depended on its codebase. “When you’re less nervous, and you can really experiment, you learn so much,” she says."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Give people space and time to tinker: Merge lets each team member choose the tools they like and encourages them to spend time every day learning and testing. That includes the freedom to “go wild and make mistakes,” even when it means going down a rabbit hole that doesn’t pay off.",
+      "id": "p30",
+      "zh": "给人空间和时间给工匠:合并让每个团队成员选择他们喜欢的工具,并鼓励他们每天花时间学习和测试.包括“狂野而犯错”的自由,",
+      "en": "Give people space and time to tinker: Merge lets each team member choose the tools they like and encourages them to spend time every day learning and testing. That includes the freedom to “go wild and make mistakes,” even when it means going down a rabbit hole that doesn’t pay off."
+    },
+    {
+      "kind": "heading",
+      "text": "What’s next",
+      "id": "p31",
+      "zh": "接下来是什么?",
+      "en": "What’s next"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Anything that I want to do, I can just tell AI to do it, and it can just do it,” Ding says. Merge is continuing to use OpenAI technology to expand what its teams can build, bringing the same spirit of experimentation to its products and the way it runs the business.",
+      "id": "p32",
+      "zh": "\" 任何我想做的事,我可以叫人工智能来做丁说:合并公司继续使用OpenAI技术来扩展其团队可以建设的东西,将同样的实验精神带给它的产物和经营方式.",
+      "en": "“Anything that I want to do, I can just tell AI to do it, and it can just do it,” Ding says. Merge is continuing to use OpenAI technology to expand what its teams can build, bringing the same spirit of experimentation to its products and the way it runs the business."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p6",
+      "zh": "合并有助于公司建立连接的软件和AI产品,从同步客户数据到使AI代理能够跨业务系统采取行动.其产品涵盖客户数据整合,通过合并统一,通过合并代理汉德勒为AI代理安全访问工具,并通过合并网关建立路径和成本控制模型。\" 劳动力 \" 合并将这些能力带入公司内部,帮助团队管理哪些模式,工具,以及商业系统员工可以访问。",
+      "en": "Merge helps companies build connected software and AI products, from syncing customer data to enabling AI agents to take action across business systems. Its products span customer-data integrations through Merge Unified, secure tool access for AI agents through Merge Agent Handler, and model routing and cost controls through Merge Gateway."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "在合并内部,首席执行官和联合创始人沈西鼎使用Codex来审查产品代码,包括用于配置“劳动力合并”中工具访问的新设置接口的工作。她的同事使用GPT ⁇ 6 Astra进行产品测试和营销.团队还使用AI来管理公司的工作,从准备销售更新到规划顾客晚宴",
+      "en": "Inside Merge, CEO and Co-founder Shensi Ding uses Codex to review product code, including work on a new setup interface for configuring tool access in Merge for Workforce. Her colleagues use GPT‑6 Astra for product testing and marketing."
+    },
+    {
+      "paragraphId": "p12",
+      "zh": "为了自己的产品开发,合一使用GPT ⁇ 6 Astra.\"这真的很快,并且它比代码审查要好得多,“他们也喜欢GPT ⁇ 6 Astra的个性,这会很长的路要走同样明显的是,Codex已经改进了很多.合并让员工选择自己的AI工具,用来辩论的,已变成一场热烈的内部辩论。",
+      "en": "For its own product development, Merge uses GPT‑6 Astra. “It’s really fast, and it was much better at code reviews,” Ding says. “They also liked the personality of GPT‑6 Astra, which goes a long way. It was also clear that Codex had improved a lot."
+    },
+    {
+      "paragraphId": "p32",
+      "zh": "\" 任何我想做的事,我可以叫人工智能来做丁说:合并公司继续使用OpenAI技术来扩展其团队可以建设的东西,将同样的实验精神带给它的产物和经营方式.",
+      "en": "“Anything that I want to do, I can just tell AI to do it, and it can just do it,” Ding says. Merge is continuing to use OpenAI technology to expand what its teams can build, bringing the same spirit of experimentation to its products and the way it runs the business."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "f73d009f5d7bc46089c91520f3c7cf69c09f7bd321572e9735ecd0512dd65660"
 }

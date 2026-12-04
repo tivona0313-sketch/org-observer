@@ -3,8 +3,361 @@
   "id": "rss-9092d5eb66f29547408d",
   "url": "https://openai.com/index/singapore-airlines-travel-work",
   "sourceTitle": "Singapore Airlines elevates travel & work with OpenAI technology",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-20T05:24:37.187182+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-21T05:24:37.219581+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:40:28.051857+00:00",
+  "fetchedAt": "2026-12-04T03:40:30.933252+00:00",
+  "finalURL": "https://openai.com/index/singapore-airlines-travel-work/",
+  "language": "en",
+  "originalTitle": "Singapore Airlines elevates travel & work with OpenAI technology",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "With the OpenAI API and models, Singapore Airlines improves customer support, travel discovery, and employee work, doubling CSAT for the Kris customer service chatbot.",
+      "id": "p1",
+      "zh": "有了OpenAI API和模型,新加坡航空公司改善客户支持,旅行发现,和雇员的工作,克里斯客户服务聊天机的CSAT翻了一番.",
+      "en": "With the OpenAI API and models, Singapore Airlines improves customer support, travel discovery, and employee work, doubling CSAT for the Kris customer service chatbot."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Enterprise",
+      "id": "p2",
+      "zh": "公司规模 :企业",
+      "en": "Company size: Enterprise"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: Asia-Pacific & Oceania",
+      "id": "p3",
+      "zh": "地区 :亚太和大洋洲",
+      "en": "Region: Asia-Pacific & Oceania"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Travel",
+      "id": "p4",
+      "zh": "工业:旅费",
+      "en": "Industry: Travel"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: API",
+      "id": "p5",
+      "zh": "产品:API 互联网档案馆的存檔,存档日期2013-12-02.",
+      "en": "Products: API"
+    },
+    {
+      "kind": "paragraph",
+      "text": "2x",
+      "id": "p6",
+      "zh": "2个",
+      "en": "2x"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Increase in customer satisfaction score (CSAT) with AI-powered Kris chatbot",
+      "id": "p7",
+      "zh": "使用AI驱动的Kris聊天机提高客户满意度分数(CSAT)",
+      "en": "Increase in customer satisfaction score (CSAT) with AI-powered Kris chatbot"
+    },
+    {
+      "kind": "paragraph",
+      "text": "~10%",
+      "id": "p8",
+      "zh": "约10%",
+      "en": "~10%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Reduction in average handling time for customer service representatives using AI-assisted tools.",
+      "id": "p9",
+      "zh": "减少客户服务代表使用人工智能辅助工具的平均处理时间。",
+      "en": "Reduction in average handling time for customer service representatives using AI-assisted tools."
+    },
+    {
+      "kind": "paragraph",
+      "text": "~3x",
+      "id": "p10",
+      "zh": "~ 3x 键",
+      "en": "~3x"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Growth in Flight Recommender monthly users over the past year.",
+      "id": "p11",
+      "zh": "过去一年里飞行推荐员月用户的增长。",
+      "en": "Growth in Flight Recommender monthly users over the past year."
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI is becoming part of how Singapore Airlines serves customers, empowers employees, and builds technology. The airline uses the OpenAI API for customer-facing experiences and OpenAI models inside Jarvis, its governed internal AI platform for employees. It also uses OpenAI models in its software development workflows to deliver more personalized service, improve productivity, and help teams build more efficiently.",
+      "id": "p12",
+      "zh": "AI正在成为新加坡航空公司为客户服务的方式的一部分,赋予雇员权力,并建设技术。航空公司使用OpenAI API在贾维斯内部进行客户化体验和OpenAI模型,其管理下的员工内部AI平台.它还在其软件开发工作流程中使用了OpenAI模型来提供更个性化的服务,提高生产力,并且帮助团队更有效地建设.",
+      "en": "AI is becoming part of how Singapore Airlines serves customers, empowers employees, and builds technology. The airline uses the OpenAI API for customer-facing experiences and OpenAI models inside Jarvis, its governed internal AI platform for employees. It also uses OpenAI models in its software development workflows to deliver more personalized service, improve productivity, and help teams build more efficiently."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“AI is central to our efforts to deliver more personalized customer experiences and improve productivity across the business. Together with OpenAI, we’re building AI-powered capabilities that make travel more intuitive and seamless for our customers, while enabling our employees to work more efficiently and effectively.”",
+      "id": "p13",
+      "zh": "“大赦国际对于我们努力提供更个性化的客户经验和提高整个企业的生产力至关重要。和OpenAI一起,我们正在建立人工智能能力, 使我们的客户更直观和无缝的旅行,同时也使我们的雇员能够更高效、更有效地工作。”",
+      "en": "“AI is central to our efforts to deliver more personalized customer experiences and improve productivity across the business. Together with OpenAI, we’re building AI-powered capabilities that make travel more intuitive and seamless for our customers, while enabling our employees to work more efficiently and effectively.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—George Wang, Senior Vice President Information Technology, Singapore Airlines",
+      "id": "p14",
+      "zh": "- 王乔治,高级副总裁信息技术,新加坡航空公司.",
+      "en": "—George Wang, Senior Vice President Information Technology, Singapore Airlines"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Across these deployments, Singapore Airlines pairs OpenAI models with orchestration, internal data controls, validation, and human review, giving teams a consistent way to bring AI into production workflows responsibly.",
+      "id": "p15",
+      "zh": "在这些部署中,新加坡航空公司的OpenAI模型配有管弦乐,内部数据控制,审定,和人文审查,给团队一个连贯的方式,让AI负责任地进入生产工作流程.",
+      "en": "Across these deployments, Singapore Airlines pairs OpenAI models with orchestration, internal data controls, validation, and human review, giving teams a consistent way to bring AI into production workflows responsibly."
+    },
+    {
+      "kind": "heading",
+      "text": "Moving from scripted service to conversational support",
+      "id": "p16",
+      "zh": "从脚本服务转向对话支持",
+      "en": "Moving from scripted service to conversational support"
+    },
+    {
+      "kind": "paragraph",
+      "text": "One of Singapore Airlines’ most visible AI applications is Kris, its customer-facing chatbot. After moving Kris from a traditional dialog-flow system to an LLM-powered conversational experience using the OpenAI API, Singapore Airlines saw a 2x increase in customer satisfaction.",
+      "id": "p17",
+      "zh": "新加坡航空最引人注目的AI应用之一是克瑞斯.它的客户端聊天机。将Kris从传统的对话流程系统转移到使用OpenAI API的 LLM 驱动的对话体验后,新加坡航空的客户满意度提升了2×.",
+      "en": "One of Singapore Airlines’ most visible AI applications is Kris, its customer-facing chatbot. After moving Kris from a traditional dialog-flow system to an LLM-powered conversational experience using the OpenAI API, Singapore Airlines saw a 2x increase in customer satisfaction."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Alongside that, the airline deployed AI-assisted tools for customer service representatives, including OpenAI API-powered call summarization, so that representatives spend less time on after-call work and more time on the customer. Singapore Airlines saw an approximately 10% reduction in average handling time for its customer service representatives.",
+      "id": "p18",
+      "zh": "除此之外,航空公司为客户服务代表配备了人工智能辅助工具,包括OpenAI API 动力调用总和,以便代表们少花时间做事后工作,多花时间给客户。新加坡航空公司的客户服务代表平均处理时间大约缩短了10%。",
+      "en": "Alongside that, the airline deployed AI-assisted tools for customer service representatives, including OpenAI API-powered call summarization, so that representatives spend less time on after-call work and more time on the customer. Singapore Airlines saw an approximately 10% reduction in average handling time for its customer service representatives."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the earlier dialog-flow based chatbot design, every topic had to be mapped manually, and every flow had to be written in advance. That made coverage difficult to scale. If an intent was missing, the conversation was more likely to end up requiring support from a customer service representative, even when the customer’s request could have been handled through self-service.",
+      "id": "p19",
+      "zh": "在早先基于对话框的聊天器设计中,每个主题都必须用人工绘制,每道流都得事先写出来这使得覆盖范围难以扩大。如果失去了一个意图,谈话更可能最终需要客户服务代表的支持,即使客户的请求可以通过自助方式处理。",
+      "en": "In the earlier dialog-flow based chatbot design, every topic had to be mapped manually, and every flow had to be written in advance. That made coverage difficult to scale. If an intent was missing, the conversation was more likely to end up requiring support from a customer service representative, even when the customer’s request could have been handled through self-service."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Singapore Airlines moved Kris to a fully LLM-powered conversational experience using the OpenAI API. Instead of depending on predefined flows, the chatbot can interpret customer intent in natural language, ground answers in a knowledge base, manage multi-topic conversations, and hand over to a customer service representative with the relevant context when needed.",
+      "id": "p20",
+      "zh": "新加坡航空利用OpenAI API将克丽丝移至完全由LLM驱动的对话体验.而不是依赖于预定义的流量,聊天人可以用自然语言解释客户意图,在知识库中的地面答案,管理多专题对话,并在需要时移交具有相关背景的客户服务代表。",
+      "en": "Singapore Airlines moved Kris to a fully LLM-powered conversational experience using the OpenAI API. Instead of depending on predefined flows, the chatbot can interpret customer intent in natural language, ground answers in a knowledge base, manage multi-topic conversations, and hand over to a customer service representative with the relevant context when needed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Today, customers use Kris for general queries, special requests, real-time flight disruption information, and selected transactional workflows. Singapore Airlines is continuing to expand its capabilities to include booking changes, baggage transactions, and more complex agentic interactions.",
+      "id": "p21",
+      "zh": "今天,我们...顾客用克莉丝来做一般的查询特别请求,实时飞行中断信息,和选定的交易工作流程。新加坡航空公司正在继续扩大其能力,以包括预订变更,行李交易,更复杂的动力相互作用。",
+      "en": "Today, customers use Kris for general queries, special requests, real-time flight disruption information, and selected transactional workflows. Singapore Airlines is continuing to expand its capabilities to include booking changes, baggage transactions, and more complex agentic interactions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Kris has become a more capable self-service channel with OpenAI. It understands customer intent more naturally, helps customers get to the right answer, and gives customer service representatives clearer context when they need to step in.”",
+      "id": "p22",
+      "zh": "“Kris已成为OpenAI更有能力的自助频道。它更自然地理解客户的意图帮助顾客得到正确的答案,并在客户服务代表需要介入时,给予他们更明确的背景。”",
+      "en": "“Kris has become a more capable self-service channel with OpenAI. It understands customer intent more naturally, helps customers get to the right answer, and gives customer service representatives clearer context when they need to step in.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Jude Anand Suresh, Vice President, Customer Service Information Technology, Singapore Airlines",
+      "id": "p23",
+      "zh": "- 朱德·阿南德·苏瑞什,副总统,客户服务信息技术,新加坡航空公司.",
+      "en": "—Jude Anand Suresh, Vice President, Customer Service Information Technology, Singapore Airlines"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Flight Recommender lets customers describe the trip they want in natural language instead of repeatedly adjusting filters, dates, and destinations. Usage has grown nearly 3x over the past year.",
+      "id": "p24",
+      "zh": "飞行建议者让顾客用自然语言描述他们想要的旅行,而不是反复调整过滤器,日期,和目的地。 目标。在过去的一年里,使用量已经增加了近3倍。",
+      "en": "Flight Recommender lets customers describe the trip they want in natural language instead of repeatedly adjusting filters, dates, and destinations. Usage has grown nearly 3x over the past year."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Flight Recommender makes travel discovery feel more like a natural conversation. Powered by OpenAI models through the API, it helps customers describe what they want and find relevant options faster.”",
+      "id": "p25",
+      "zh": "“Flight Administer让旅行发现更像是自然对话。由OpenAI模型通过API提供动力,它能帮助客户描述他们想要的,并更快地找到相关的选择。”",
+      "en": "“Flight Recommender makes travel discovery feel more like a natural conversation. Powered by OpenAI models through the API, it helps customers describe what they want and find relevant options faster.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Andy Koh, Vice President, Application Services (Sales, Marketing & Cargo), Singapore Airlines",
+      "id": "p26",
+      "zh": "-安地·科赫(英语:Andy Koh),副总统,应用服务(销售、销售、销售和货运,新加坡航空公司.",
+      "en": "—Andy Koh, Vice President, Application Services (Sales, Marketing & Cargo), Singapore Airlines"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Built on the OpenAI API, Flight Recommender uses an orchestration layer connected to fare and availability data. It interprets customer intent, calls the relevant tools, and returns personalized travel recommendations in natural language.",
+      "id": "p27",
+      "zh": "建于OpenAI API上,飞行推荐员使用与票价和可用性数据相连接的管线层.它解释顾客的意图,调用相关工具,并返回以自然语言提出的个性化旅行建议。",
+      "en": "Built on the OpenAI API, Flight Recommender uses an orchestration layer connected to fare and availability data. It interprets customer intent, calls the relevant tools, and returns personalized travel recommendations in natural language."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The team has also implemented guardrails for input and output validation, malicious or inappropriate query handling, hallucination reduction, PII handling, and authenticated access to only the context required for each query. Singapore Airlines is preparing to expand the experience into a more conversational chatbot interaction, where customers can keep refining travel ideas rather than restarting a search.",
+      "id": "p28",
+      "zh": "该小组还安装了用于输入和产出验证的护栏,恶意或不适当的查询处理,减少幻觉,PII处理,,并认证仅访问每个查询所需的上下文。新加坡航空正准备将经验扩展为更能对话的聊天人互动,这里的顾客可以不断完善旅行的想法,而不是重新开始搜索.",
+      "en": "The team has also implemented guardrails for input and output validation, malicious or inappropriate query handling, hallucination reduction, PII handling, and authenticated access to only the context required for each query. Singapore Airlines is preparing to expand the experience into a more conversational chatbot interaction, where customers can keep refining travel ideas rather than restarting a search."
+    },
+    {
+      "kind": "heading",
+      "text": "Bringing AI into the software development lifecycle",
+      "id": "p29",
+      "zh": "让AI进入软件开发生命周期",
+      "en": "Bringing AI into the software development lifecycle"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Beyond customer-facing experiences, Singapore Airlines is also using OpenAI models in parts of the software development lifecycle to help teams plan, refine, test, and review work more efficiently. Across selected software development lifecycle activities, teams have achieved productivity gains of up to 20%.",
+      "id": "p30",
+      "zh": "除了面对客户的经验之外,新加坡航空也在软件开发生命周期的部分地区使用OpenAI模型来帮助团队计划,.细化,测试,并更有效地审查工作。通过选定的软件开发生命周期活动,团队实现了高达20%的生产率提高。",
+      "en": "Beyond customer-facing experiences, Singapore Airlines is also using OpenAI models in parts of the software development lifecycle to help teams plan, refine, test, and review work more efficiently. Across selected software development lifecycle activities, teams have achieved productivity gains of up to 20%."
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI now runs through the entire delivery lifecycle and not just coding. Teams use generative AI models to support requirements refinement, stakeholder-session analysis, product specifications, edge-case identification, test-case creation, architecture review, and the breakdown of complex work into smaller, more testable tasks.",
+      "id": "p31",
+      "zh": "AI现在贯穿整个交付生命周期,而不只是编码.团队使用基因AI模型支持要求的完善,利益攸关方会议分析,产品规格,边框识别,测试大小写创建,结构审查,和复杂工作细分为较小,更多可测试的任务。",
+      "en": "AI now runs through the entire delivery lifecycle and not just coding. Teams use generative AI models to support requirements refinement, stakeholder-session analysis, product specifications, edge-case identification, test-case creation, architecture review, and the breakdown of complex work into smaller, more testable tasks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For one commercial feature, the team used the OpenAI API to challenge assumptions, identify ambiguous requirements and surface edge cases before development begins. Once those were well-defined, AI helped translate them into design options, implementation plans, test cases and then code generation.",
+      "id": "p32",
+      "zh": "对于一个商业特色,团队使用OpenAI API来挑战假设,在开始开发前,确定模棱两可的要求和表面边缘情况。一旦这些被明确,AI帮助将它们转化为设计选项,实施计划,测试案例,然后生成代码。",
+      "en": "For one commercial feature, the team used the OpenAI API to challenge assumptions, identify ambiguous requirements and surface edge cases before development begins. Once those were well-defined, AI helped translate them into design options, implementation plans, test cases and then code generation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "During deployment and beyond, AI also helps to interpret how the system is behaving in production, and flagging issues that might otherwise go unnoticed. With AI active at every step of the workflow, team members have shifted from producing every artifact themselves, to directing, reviewing and validating what AI produces throughout the delivery lifecycle. This means they can focus on work that truly requires human judgement, such as prioritization, architecture, governance and stakeholder outcomes.",
+      "id": "p33",
+      "zh": "在部署期间和部署之后,大赦国际还帮助解释该系统在生产中的表现,以及可能被忽视的突出问题。随着AI活跃在工作流程的每一步,团队成员已经从生产 每一个艺术品自己,指导,审查和验证AI在整个分娩周期内生产的产品。这意味着他们可以专注于真正需要人类判断的工作,例如,确定优先顺序,结构,治理与利益攸关方成果。",
+      "en": "During deployment and beyond, AI also helps to interpret how the system is behaving in production, and flagging issues that might otherwise go unnoticed. With AI active at every step of the workflow, team members have shifted from producing every artifact themselves, to directing, reviewing and validating what AI produces throughout the delivery lifecycle. This means they can focus on work that truly requires human judgement, such as prioritization, architecture, governance and stakeholder outcomes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "More broadly, OpenAI models are helping Singapore Airlines improve requirements quality, test coverage, and conformance with internal standards. Teams use these workflows to generate edge cases for testing, review architecture plans, and support human validation before work moves further through the development lifecycle.",
+      "id": "p34",
+      "zh": "更广泛地说,OpenAI模型正在帮助新加坡航空提高要求质量,测试覆盖率,符合内部标准。团队利用这些工作流程生成边缘案例进行测试,审查建筑计划,并且支持在工作进入整个发展生命周期之前进行人类验证。",
+      "en": "More broadly, OpenAI models are helping Singapore Airlines improve requirements quality, test coverage, and conformance with internal standards. Teams use these workflows to generate edge cases for testing, review architecture plans, and support human validation before work moves further through the development lifecycle."
+    },
+    {
+      "kind": "heading",
+      "text": "Making AI easier for employees to use",
+      "id": "p35",
+      "zh": "使雇员更容易使用AI",
+      "en": "Making AI easier for employees to use"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Beyond engineering teams, Singapore Airlines is making AI accessible across the business through Jarvis, its internal AI platform. Powered by OpenAI models, Jarvis gives employees a governed way to use AI in their day-to-day work, from summarizing documents to creating custom workflows.",
+      "id": "p36",
+      "zh": "除了工程组之外,新加坡航空公司正在通过Jarvis 使AI在整个业务中可以访问,其内部AI平台.由OpenAI型号提供动力,贾维斯给员工一种在日常工作中使用AI的规范方式,从总结文档到创建自定义工作流程。",
+      "en": "Beyond engineering teams, Singapore Airlines is making AI accessible across the business through Jarvis, its internal AI platform. Powered by OpenAI models, Jarvis gives employees a governed way to use AI in their day-to-day work, from summarizing documents to creating custom workflows."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Employees use Jarvis to work across PDFs, Word documents, Excel files, PowerPoint decks, and other file types in a secure environment, while creating custom workflows and lightweight knowledge bases for their day-to-day work. Today, more than 60% of Singapore Airlines employees are using Jarvis monthly with adoption continuing to increase.",
+      "id": "p37",
+      "zh": "雇员使用贾维斯 跨PDF工作,文字文档,Excel 文件 , 请检查url=值 (帮助).动力点甲板,以及安全环境下的其他文件类型,同时为他们日常工作创建自定义的工作流程和轻量级知识库.今天,我们...新加坡航空公司60%以上的雇员每月使用Jarvis,收养人数继续增加。",
+      "en": "Employees use Jarvis to work across PDFs, Word documents, Excel files, PowerPoint decks, and other file types in a secure environment, while creating custom workflows and lightweight knowledge bases for their day-to-day work. Today, more than 60% of Singapore Airlines employees are using Jarvis monthly with adoption continuing to increase."
+    },
+    {
+      "kind": "heading",
+      "text": "Results at a glance",
+      "id": "p38",
+      "zh": "A. 概观结果",
+      "en": "Results at a glance"
+    },
+    {
+      "kind": "paragraph",
+      "text": "2x increase in customer satisfaction score (CSAT) after changing to AI-based Kris chatbot",
+      "id": "p39",
+      "zh": "更改为基于AI的 Kris 聊天器后客户满意度分数( CSAT)增加2x",
+      "en": "2x increase in customer satisfaction score (CSAT) after changing to AI-based Kris chatbot"
+    },
+    {
+      "kind": "paragraph",
+      "text": "~10% reduction in average handling time for customer service agents using AI-assisted tools",
+      "id": "p40",
+      "zh": "使用人工智能辅助工具的客户服务代理的平均处理时间减少10%",
+      "en": "~10% reduction in average handling time for customer service agents using AI-assisted tools"
+    },
+    {
+      "kind": "paragraph",
+      "text": "3x growth in monthly users of Flight Recommender, its customer-facing travel discovery tool, over the past year",
+      "id": "p41",
+      "zh": "飞行建议员的每月用户增加3倍,其客户的出行发现工具,过去一年",
+      "en": "3x growth in monthly users of Flight Recommender, its customer-facing travel discovery tool, over the past year"
+    },
+    {
+      "kind": "heading",
+      "text": "What’s next",
+      "id": "p42",
+      "zh": "接下来是什么?",
+      "en": "What’s next"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Singapore Airlines is continuing to expand AI across customer and employee workflows. For Kris, the next phase is deeper self-service, with more transactional capabilities that help customers resolve requests directly in chat. Flight Recommender is moving toward a more conversational travel discovery experience, where customers can refine ideas over multiple turns rather than restarting a search.",
+      "id": "p43",
+      "zh": "新加坡航空公司正在继续扩展AI,涵盖客户和员工的工作流程.为了克丽丝下一阶段是更深层次的自助服务,拥有更多的交易能力,帮助客户在聊天中直接解决请求.飞行推荐人正走向 更对话的旅行发现经验,客户可以通过多个转弯来完善想法,而不是重新开始搜索。",
+      "en": "Singapore Airlines is continuing to expand AI across customer and employee workflows. For Kris, the next phase is deeper self-service, with more transactional capabilities that help customers resolve requests directly in chat. Flight Recommender is moving toward a more conversational travel discovery experience, where customers can refine ideas over multiple turns rather than restarting a search."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With Jarvis available across the business, Singapore Airlines is focused on helping more employees put AI to work in their day-to-day roles. Together with its customer-facing innovations, this is helping the airline build a future where AI makes travel more seamless, employees more productive, and the business more responsive to changing needs.",
+      "id": "p44",
+      "zh": "由于贾维斯可以全行使用,新加坡航空专注于帮助更多员工让AI在日常角色上工作.连同其面向客户的创新,这帮助航空公司建立一个未来,让AI让出行更加无缝,雇员更有成效,企业对不断变化的需求做出更积极的反应。",
+      "en": "With Jarvis available across the business, Singapore Airlines is focused on helping more employees put AI to work in their day-to-day roles. Together with its customer-facing innovations, this is helping the airline build a future where AI makes travel more seamless, employees more productive, and the business more responsive to changing needs."
+    },
+    {
+      "kind": "heading",
+      "text": "Join the new era of work",
+      "id": "p45",
+      "zh": "加入新的工作时代",
+      "en": "Join the new era of work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More than 1 million businesses around the world are achieving meaningful results with OpenAI.",
+      "id": "p46",
+      "zh": "世界各地有100多万家企业在OpenAI公司取得了有意义的成果.",
+      "en": "More than 1 million businesses around the world are achieving meaningful results with OpenAI."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p12",
+      "zh": "AI正在成为新加坡航空公司为客户服务的方式的一部分,赋予雇员权力,并建设技术。航空公司使用OpenAI API在贾维斯内部进行客户化体验和OpenAI模型,其管理下的员工内部AI平台.它还在其软件开发工作流程中使用了OpenAI模型来提供更个性化的服务,提高生产力,并且帮助团队更有效地建设.",
+      "en": "AI is becoming part of how Singapore Airlines serves customers, empowers employees, and builds technology. The airline uses the OpenAI API for customer-facing experiences and OpenAI models inside Jarvis, its governed internal AI platform for employees."
+    },
+    {
+      "paragraphId": "p13",
+      "zh": "“大赦国际对于我们努力提供更个性化的客户经验和提高整个企业的生产力至关重要。和OpenAI一起,我们正在建立人工智能能力, 使我们的客户更直观和无缝的旅行,同时也使我们的雇员能够更高效、更有效地工作。",
+      "en": "“AI is central to our efforts to deliver more personalized customer experiences and improve productivity across the business. Together with OpenAI, we’re building AI-powered capabilities that make travel more intuitive and seamless for our customers, while enabling our employees to work more efficiently and effectively.”"
+    },
+    {
+      "paragraphId": "p36",
+      "zh": "除了工程组之外,新加坡航空公司正在通过Jarvis 使AI在整个业务中可以访问,其内部AI平台.由OpenAI型号提供动力,贾维斯给员工一种在日常工作中使用AI的规范方式,从总结文档到创建自定义工作流程。",
+      "en": "Beyond engineering teams, Singapore Airlines is making AI accessible across the business through Jarvis, its internal AI platform. Powered by OpenAI models, Jarvis gives employees a governed way to use AI in their day-to-day work, from summarizing documents to creating custom workflows."
+    },
+    {
+      "paragraphId": "p37",
+      "zh": "雇员使用贾维斯 跨PDF工作,文字文档,Excel 文件 , 请检查url=值 (帮助).动力点甲板,以及安全环境下的其他文件类型,同时为他们日常工作创建自定义的工作流程和轻量级知识库.今天,我们...新加坡航空公司60%以上的雇员每月使用Jarvis,收养人数继续增加。",
+      "en": "Employees use Jarvis to work across PDFs, Word documents, Excel files, PowerPoint decks, and other file types in a secure environment, while creating custom workflows and lightweight knowledge bases for their day-to-day work. Today, more than 60% of Singapore Airlines employees are using Jarvis monthly with adoption continuing to increase."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "13fd1dcc68c7c156ff44c8e7a0ae95598780a510e6dab2f49e67d6cbbe609571"
 }

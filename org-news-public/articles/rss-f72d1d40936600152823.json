@@ -1,0 +1,650 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-f72d1d40936600152823",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+  "sourceTitle": "3 Gemini holiday trends — and prompts to try",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:34:28.929638+00:00",
+  "fetchedAt": "2026-12-04T03:34:32.549485+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+  "language": "en",
+  "originalTitle": "3 Gemini holiday trends — and prompts to try",
+  "author": "Sarah Armstrong",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "The holidays can be a lot to juggle. Right now, people are turning to the Gemini app for help keeping on top of it all — in all sorts of ways.",
+      "id": "p1",
+      "zh": "节日可以有很多的杂耍。现在,人们正在转向Gemini应用 帮助保持顶端 以各种方式。",
+      "en": "The holidays can be a lot to juggle. Right now, people are turning to the Gemini app for help keeping on top of it all — in all sorts of ways."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To see what’s top of mind across the U.S. this season, we looked at aggregate, de-identified Gemini app data from the past month 1. Three holiday themes stand out: People are chatting with Gemini for help with gift shopping, travel planning, and last-minute ingredient swaps in the kitchen. Here’s what the data shows — plus a few prompts you can try to make your own holiday prep a little easier.",
+      "id": "p2",
+      "zh": "以了解美国各地的思潮。本赛季,我们研究了总量,上个月的双子星应用数据三个节日主题突出:人们在和Gemini聊天 帮忙买礼物旅行规划,和最后一分钟的原料 在厨房交换。数据显示, 再加上一些提示, 你可以尝试让自己的节日准备得更轻松一些。",
+      "en": "To see what’s top of mind across the U.S. this season, we looked at aggregate, de-identified Gemini app data from the past month 1. Three holiday themes stand out: People are chatting with Gemini for help with gift shopping, travel planning, and last-minute ingredient swaps in the kitchen. Here’s what the data shows — plus a few prompts you can try to make your own holiday prep a little easier."
+    },
+    {
+      "kind": "heading",
+      "text": "1. Holiday gift ideas",
+      "id": "p3",
+      "zh": "1. 国家节日礼物计划",
+      "en": "1. Holiday gift ideas"
+    },
+    {
+      "kind": "paragraph",
+      "text": "People are asking Gemini for gift ideas for the people on their list. Here’s who they’re shopping for and what they’re looking to spend:",
+      "id": "p4",
+      "zh": "人们要求Gemini为名单上的人提供礼物想法.他们为谁买东西,",
+      "en": "People are asking Gemini for gift ideas for the people on their list. Here’s who they’re shopping for and what they’re looking to spend:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Top gift recipients:",
+      "id": "p5",
+      "zh": "顶级礼品获得者 :",
+      "en": "Top gift recipients:"
+    },
+    {
+      "kind": "list",
+      "text": "Kids and teens",
+      "id": "p6",
+      "zh": "少年儿童",
+      "en": "Kids and teens"
+    },
+    {
+      "kind": "list",
+      "text": "Significant others",
+      "id": "p7",
+      "zh": "其他重大事项",
+      "en": "Significant others"
+    },
+    {
+      "kind": "list",
+      "text": "Group gift exchanges (think Secret Santa and White Elephant swaps)",
+      "id": "p8",
+      "zh": "团体礼品交换(思好秘密圣诞老人和白象互换).",
+      "en": "Group gift exchanges (think Secret Santa and White Elephant swaps)"
+    },
+    {
+      "kind": "list",
+      "text": "Parents",
+      "id": "p9",
+      "zh": "父母亲",
+      "en": "Parents"
+    },
+    {
+      "kind": "list",
+      "text": "Bosses and coworkers",
+      "id": "p10",
+      "zh": "老板和同事",
+      "en": "Bosses and coworkers"
+    },
+    {
+      "kind": "list",
+      "text": "Siblings",
+      "id": "p11",
+      "zh": "兄弟姐妹们",
+      "en": "Siblings"
+    },
+    {
+      "kind": "list",
+      "text": "In-laws",
+      "id": "p12",
+      "zh": "姻亲关系",
+      "en": "In-laws"
+    },
+    {
+      "kind": "list",
+      "text": "Teachers, neighbors, and service providers",
+      "id": "p13",
+      "zh": "老师,邻居们和服务提供者",
+      "en": "Teachers, neighbors, and service providers"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Shoppers ask about Mom more than Dad:",
+      "id": "p14",
+      "zh": "店主比爸爸更会问妈妈:",
+      "en": "Shoppers ask about Mom more than Dad:"
+    },
+    {
+      "kind": "list",
+      "text": "Gift queries for moms and mother figures outpace those for dads and father figures by roughly three to two.",
+      "id": "p15",
+      "zh": "为母亲和母亲索取礼物比为父亲和父亲索取的要快3到2个左右。",
+      "en": "Gift queries for moms and mother figures outpace those for dads and father figures by roughly three to two."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The most popular budgets by recipient:",
+      "id": "p16",
+      "zh": "最受欢迎的预算:",
+      "en": "The most popular budgets by recipient:"
+    },
+    {
+      "kind": "list",
+      "text": "$100 — Significant others",
+      "id": "p17",
+      "zh": "100美元——重大其他",
+      "en": "$100 — Significant others"
+    },
+    {
+      "kind": "list",
+      "text": "$50 — Moms, dads, in-laws, siblings, and kids and teens",
+      "id": "p18",
+      "zh": "50块,妈妈,父亲们姻亲,兄弟姐妹们,孩子们和青少年",
+      "en": "$50 — Moms, dads, in-laws, siblings, and kids and teens"
+    },
+    {
+      "kind": "list",
+      "text": "$25 — Group gift exchanges",
+      "id": "p19",
+      "zh": "25美元——集团礼品交换",
+      "en": "$25 — Group gift exchanges"
+    },
+    {
+      "kind": "list",
+      "text": "$25 — Bosses and coworkers",
+      "id": "p20",
+      "zh": "25美元——老板和同事",
+      "en": "$25 — Bosses and coworkers"
+    },
+    {
+      "kind": "list",
+      "text": "$20 — Teachers, neighbors, and service providers",
+      "id": "p21",
+      "zh": "20美元——教师,邻居们和服务提供者",
+      "en": "$20 — Teachers, neighbors, and service providers"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Try it in Gemini with these prompts:",
+      "id": "p22",
+      "zh": "在Gemini用这些提示试试:",
+      "en": "Try it in Gemini with these prompts:"
+    },
+    {
+      "kind": "list",
+      "text": "“Give me 5 creative gift ideas under $100 for an outdoorsy dad who has everything, and 5 thoughtful gift ideas under $100 for a mom who loves gardening and cozy weekends.”",
+      "id": "p23",
+      "zh": "“给我5个100美元以下的创意礼物 给一个拥有一切的户外父亲,给一个喜欢园艺和舒适周末的母亲,",
+      "en": "“Give me 5 creative gift ideas under $100 for an outdoorsy dad who has everything, and 5 thoughtful gift ideas under $100 for a mom who loves gardening and cozy weekends.”"
+    },
+    {
+      "kind": "list",
+      "text": "\" Suggest 5 crowd-pleasing Secret Santa gifts under $25 for a coworker, plus 5 upgraded options closer to $50 for an office or group gift exchange.\"",
+      "id": "p24",
+      "zh": "\" 建议给一名同事25美元以下的 5个聚众取乐的秘密圣诞老人礼物,加上5个升级的选项 接近50美元 一个办公室或团体礼品交换。\"",
+      "en": "\" Suggest 5 crowd-pleasing Secret Santa gifts under $25 for a coworker, plus 5 upgraded options closer to $50 for an office or group gift exchange.\""
+    },
+    {
+      "kind": "list",
+      "text": "\" Help me brainstorm a memorable holiday gift for my partner — mix tangible gifts with experience ideas we can enjoy together. My budget is $100.\"",
+      "id": "p25",
+      "zh": "\" 帮助我集思广益,为我的伙伴送一个难忘的节日礼物——把有形的礼物同我们可以一起享受的经验想法结合起来。我的预算是100美元。\"",
+      "en": "\" Help me brainstorm a memorable holiday gift for my partner — mix tangible gifts with experience ideas we can enjoy together. My budget is $100.\""
+    },
+    {
+      "kind": "list",
+      "text": "\" Build a holiday gift checklist for my MIL and FIL, sister, niece, boss, and next-door neighbor. Don’t go over $350 total.\"",
+      "id": "p26",
+      "zh": "\" 为我的MIL和FIL建立一个节日礼物清单,姐们儿外甥女,我说...头儿和邻居。不要超过350美元总数。",
+      "en": "\" Build a holiday gift checklist for my MIL and FIL, sister, niece, boss, and next-door neighbor. Don’t go over $350 total.\""
+    },
+    {
+      "kind": "heading",
+      "text": "2. Holiday travel planning",
+      "id": "p27",
+      "zh": "2. 联合国假日旅行规划",
+      "en": "2. Holiday travel planning"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Travelers are relying on Gemini to plan itineraries, find route stops, and organize seasonal getaways. Here’s where they’re headed and what they’re asking for:",
+      "id": "p28",
+      "zh": "旅行者依靠Gemini来规划行程寻找路线停止,组织季节性出走他们要求的是:",
+      "en": "Travelers are relying on Gemini to plan itineraries, find route stops, and organize seasonal getaways. Here’s where they’re headed and what they’re asking for:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Most popular trip types:",
+      "id": "p29",
+      "zh": "最受欢迎的旅行类型:",
+      "en": "Most popular trip types:"
+    },
+    {
+      "kind": "list",
+      "text": "Road trips and scenic drives",
+      "id": "p30",
+      "zh": "道路出行和风景驱动器",
+      "en": "Road trips and scenic drives"
+    },
+    {
+      "kind": "list",
+      "text": "International and overseas adventures",
+      "id": "p31",
+      "zh": "国际和海外探险",
+      "en": "International and overseas adventures"
+    },
+    {
+      "kind": "list",
+      "text": "U.S. city weekend getaways",
+      "id": "p32",
+      "zh": "美国.城市周末的出行",
+      "en": "U.S. city weekend getaways"
+    },
+    {
+      "kind": "list",
+      "text": "Camping and national parks",
+      "id": "p33",
+      "zh": "露营和国家公园",
+      "en": "Camping and national parks"
+    },
+    {
+      "kind": "list",
+      "text": "Cruises and all-inclusive beach resorts",
+      "id": "p34",
+      "zh": "游轮和包容各方的海滩度假村",
+      "en": "Cruises and all-inclusive beach resorts"
+    },
+    {
+      "kind": "list",
+      "text": "Theme parks and family attractions",
+      "id": "p35",
+      "zh": "主题公园和家庭景点",
+      "en": "Theme parks and family attractions"
+    },
+    {
+      "kind": "list",
+      "text": "Ski, snow, and mountain escapes",
+      "id": "p36",
+      "zh": "滑雪,雪花, 雪花, 雪花和山岳出逃,",
+      "en": "Ski, snow, and mountain escapes"
+    },
+    {
+      "kind": "paragraph",
+      "text": "What travelers ask Gemini to help with most:",
+      "id": "p37",
+      "zh": "旅行者要求Gemini帮助大部分:",
+      "en": "What travelers ask Gemini to help with most:"
+    },
+    {
+      "kind": "list",
+      "text": "Itineraries, routes, and stays",
+      "id": "p38",
+      "zh": "行程,路线,并留下来",
+      "en": "Itineraries, routes, and stays"
+    },
+    {
+      "kind": "list",
+      "text": "Budgets, deals, and points",
+      "id": "p39",
+      "zh": "预算交易,和点",
+      "en": "Budgets, deals, and points"
+    },
+    {
+      "kind": "list",
+      "text": "Packing, gear, and wardrobe",
+      "id": "p40",
+      "zh": "包装,齿轮,服装和服装",
+      "en": "Packing, gear, and wardrobe"
+    },
+    {
+      "kind": "list",
+      "text": "Kids and family logistics",
+      "id": "p41",
+      "zh": "儿童和家庭后勤",
+      "en": "Kids and family logistics"
+    },
+    {
+      "kind": "list",
+      "text": "Flights, airports, and TSA",
+      "id": "p42",
+      "zh": "飞行,机场,和 TSA 数据",
+      "en": "Flights, airports, and TSA"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Most popular trip budgets:",
+      "id": "p43",
+      "zh": "最受欢迎的出行预算:",
+      "en": "Most popular trip budgets:"
+    },
+    {
+      "kind": "list",
+      "text": "Under $1,000",
+      "id": "p44",
+      "zh": "1 000美元以下",
+      "en": "Under $1,000"
+    },
+    {
+      "kind": "list",
+      "text": "$1,000–$1,999",
+      "id": "p45",
+      "zh": "1 000至1 999美元",
+      "en": "$1,000–$1,999"
+    },
+    {
+      "kind": "list",
+      "text": "$5,000–$9,999",
+      "id": "p46",
+      "zh": "5 000-9 999美元",
+      "en": "$5,000–$9,999"
+    },
+    {
+      "kind": "list",
+      "text": "$3,000–$4,999",
+      "id": "p47",
+      "zh": "3 000美元 -- -- 4 999美元",
+      "en": "$3,000–$4,999"
+    },
+    {
+      "kind": "list",
+      "text": "$2,000–$2,999",
+      "id": "p48",
+      "zh": "2 000至2 999美元",
+      "en": "$2,000–$2,999"
+    },
+    {
+      "kind": "list",
+      "text": "$10,000 or more",
+      "id": "p49",
+      "zh": "10 000美元或以上",
+      "en": "$10,000 or more"
+    },
+    {
+      "kind": "paragraph",
+      "text": "How many days they want to travel for:",
+      "id": "p50",
+      "zh": "他们想旅行多少天?",
+      "en": "How many days they want to travel for:"
+    },
+    {
+      "kind": "list",
+      "text": "3–4 days",
+      "id": "p51",
+      "zh": "3至4天(3至4天)",
+      "en": "3–4 days"
+    },
+    {
+      "kind": "list",
+      "text": "8–10 days",
+      "id": "p52",
+      "zh": "8 -- 10天时间",
+      "en": "8–10 days"
+    },
+    {
+      "kind": "list",
+      "text": "5–6 days",
+      "id": "p53",
+      "zh": "5至6天时间",
+      "en": "5–6 days"
+    },
+    {
+      "kind": "list",
+      "text": "7 days",
+      "id": "p54",
+      "zh": "7天时间",
+      "en": "7 days"
+    },
+    {
+      "kind": "list",
+      "text": "1–2 days",
+      "id": "p55",
+      "zh": "1至2天时间",
+      "en": "1–2 days"
+    },
+    {
+      "kind": "list",
+      "text": "11–30 days",
+      "id": "p56",
+      "zh": "11-30天(11-30天)",
+      "en": "11–30 days"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Try it in Gemini:",
+      "id": "p57",
+      "zh": "在Gemini里试试:",
+      "en": "Try it in Gemini:"
+    },
+    {
+      "kind": "list",
+      "text": "\" Plan a 6-day holiday road trip from [starting city] to [destination] on a budget of $300 a day, and suggest fun stops every two hours with local diners and scenic viewpoints.\"",
+      "id": "p58",
+      "zh": "\" 计划以每天300美元的预算从[起 城市到[目的地]为期6天的假日道路旅行,并且建议每隔两小时就用当地餐馆和风景点停止玩耍\".",
+      "en": "\" Plan a 6-day holiday road trip from [starting city] to [destination] on a budget of $300 a day, and suggest fun stops every two hours with local diners and scenic viewpoints.\""
+    },
+    {
+      "kind": "list",
+      "text": "\" We’re deciding between a 4-day city weekend, a 4-day ski trip, a theme park trip, and a 7-day all-inclusive beach resort. Break down a realistic day-by-day budget for each so we can see where our money goes the furthest.\"",
+      "id": "p59",
+      "zh": "\"我们决定在4天的城市周末,4天的滑雪旅行,主题公园之行,以及一个七天的全能的海滩度假胜地将每一笔实际的预算逐日分解,",
+      "en": "\" We’re deciding between a 4-day city weekend, a 4-day ski trip, a theme park trip, and a 7-day all-inclusive beach resort. Break down a realistic day-by-day budget for each so we can see where our money goes the furthest.\""
+    },
+    {
+      "kind": "list",
+      "text": "\" Draft an 8-day holiday itinerary in [destination] for a multi-generational family trip under $4,500 total, balancing major sights with relaxed afternoon downtime.\"",
+      "id": "p60",
+      "zh": "\" 为多代家庭旅行起草为期8天的[目的地]假日行程,总费用为4 500美元;平衡主要景点与放松的下午休息时间\".",
+      "en": "\" Draft an 8-day holiday itinerary in [destination] for a multi-generational family trip under $4,500 total, balancing major sights with relaxed afternoon downtime.\""
+    },
+    {
+      "kind": "list",
+      "text": "\" Create a 5-day camping and national park itinerary in the Southwest for around $350 a day — and give me variations for a solo wellness retreat and for budget backpacking.\"",
+      "id": "p61",
+      "zh": "\"在西南建立为期5天的露营和国家公园行程,每天约350美元——并给我单人健康退场和预算背包的变数\".",
+      "en": "\" Create a 5-day camping and national park itinerary in the Southwest for around $350 a day — and give me variations for a solo wellness retreat and for budget backpacking.\""
+    },
+    {
+      "kind": "heading",
+      "text": "3. Kitchen ingredient swaps",
+      "id": "p62",
+      "zh": "3个P-4厨房原料交换",
+      "en": "3. Kitchen ingredient swaps"
+    },
+    {
+      "kind": "paragraph",
+      "text": "When home cooks realize mid-recipe that they’re out of an ingredient, they turn to Gemini for quick help. Looking specifically at ingredient-swap queries during Thanksgiving week (Nov. 22–27), here’s what tripped cooks up most:",
+      "id": "p63",
+      "zh": "当家庭厨师意识到自己没有配方时,他们向Gemini寻求快速的帮助。在感恩节周(Nov.22-27), (中文(简体) ).如此一来,",
+      "en": "When home cooks realize mid-recipe that they’re out of an ingredient, they turn to Gemini for quick help. Looking specifically at ingredient-swap queries during Thanksgiving week (Nov. 22–27), here’s what tripped cooks up most:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "When kitchen swaps peak:",
+      "id": "p64",
+      "zh": "当厨房互换高峰时 :",
+      "en": "When kitchen swaps peak:"
+    },
+    {
+      "kind": "list",
+      "text": "Thanksgiving Day, when swap questions ran nearly four times their typical daily level, peaking between 11 a.m. and noon ET",
+      "id": "p65",
+      "zh": "感恩节当交换问题 运行近四倍 他们的典型的日常水平,在上午11点之间达到峰值和中午 ET",
+      "en": "Thanksgiving Day, when swap questions ran nearly four times their typical daily level, peaking between 11 a.m. and noon ET"
+    },
+    {
+      "kind": "list",
+      "text": "Thanksgiving Eve, when they more than tripled and were busiest between 5 and 8 p.m. ET",
+      "id": "p66",
+      "zh": "感恩节前夕,晚上5点到8点之间最忙的时候ET 系统",
+      "en": "Thanksgiving Eve, when they more than tripled and were busiest between 5 and 8 p.m. ET"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Dishes that prompted the most swap questions:",
+      "id": "p67",
+      "zh": "引发最多互换问题的磁盘:",
+      "en": "Dishes that prompted the most swap questions:"
+    },
+    {
+      "kind": "list",
+      "text": "Turkey, holiday ham, and main roasts",
+      "id": "p68",
+      "zh": "土耳其节日火腿,和主要烤肉,",
+      "en": "Turkey, holiday ham, and main roasts"
+    },
+    {
+      "kind": "list",
+      "text": "Cookies, cakes, and other holiday baking",
+      "id": "p69",
+      "zh": "饼干,糕点,和其他节日烘焙",
+      "en": "Cookies, cakes, and other holiday baking"
+    },
+    {
+      "kind": "list",
+      "text": "Pumpkin, pecan, and other holiday pies and crusts",
+      "id": "p70",
+      "zh": "南瓜 南瓜 南瓜 南瓜 南瓜佩克纳,其他节日派和结壳",
+      "en": "Pumpkin, pecan, and other holiday pies and crusts"
+    },
+    {
+      "kind": "list",
+      "text": "Green bean casserole, mac and cheese, and other sides",
+      "id": "p71",
+      "zh": "绿豆锅,马克和起司,及其他方面",
+      "en": "Green bean casserole, mac and cheese, and other sides"
+    },
+    {
+      "kind": "list",
+      "text": "Gravy, roux, and pan drippings",
+      "id": "p72",
+      "zh": "肉酱,鲁克和锅倒地",
+      "en": "Gravy, roux, and pan drippings"
+    },
+    {
+      "kind": "list",
+      "text": "Mashed potatoes, sweet potatoes, and yams",
+      "id": "p73",
+      "zh": "马铃薯泥,甜马铃薯,红薯",
+      "en": "Mashed potatoes, sweet potatoes, and yams"
+    },
+    {
+      "kind": "list",
+      "text": "Stuffing and dressing",
+      "id": "p74",
+      "zh": "衣物和穿饰",
+      "en": "Stuffing and dressing"
+    },
+    {
+      "kind": "list",
+      "text": "Dinner rolls, biscuits, and cornbread",
+      "id": "p75",
+      "zh": "晚饭卷,饼干,和玉米饼",
+      "en": "Dinner rolls, biscuits, and cornbread"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Top five missing ingredients:",
+      "id": "p76",
+      "zh": "前5个缺失的成分:",
+      "en": "Top five missing ingredients:"
+    },
+    {
+      "kind": "list",
+      "text": "Chicken, turkey, or beef broth and stock",
+      "id": "p77",
+      "zh": "鸡肉火鸡或牛肉汤和库存",
+      "en": "Chicken, turkey, or beef broth and stock"
+    },
+    {
+      "kind": "list",
+      "text": "Butter",
+      "id": "p78",
+      "zh": "黄油",
+      "en": "Butter"
+    },
+    {
+      "kind": "list",
+      "text": "Herbs and holiday spices like sage, poultry seasoning, and pumpkin spice",
+      "id": "p79",
+      "zh": "草药和节日香料,像贤者,家禽养殖,南瓜香料 南瓜香料",
+      "en": "Herbs and holiday spices like sage, poultry seasoning, and pumpkin spice"
+    },
+    {
+      "kind": "list",
+      "text": "Heavy cream, whipping cream, and half-and-half",
+      "id": "p80",
+      "zh": "奶油, 奶油, 奶油, 奶油,鞭打奶油,和半个半",
+      "en": "Heavy cream, whipping cream, and half-and-half"
+    },
+    {
+      "kind": "list",
+      "text": "Milk",
+      "id": "p81",
+      "zh": "牛奶( 牛奶)",
+      "en": "Milk"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Try it in Gemini:",
+      "id": "p82",
+      "zh": "在Gemini里试试:",
+      "en": "Try it in Gemini:"
+    },
+    {
+      "kind": "list",
+      "text": "\" I’m making holiday gravy right now and realized I’m out of broth and cornstarch. What can I swap in using basic pantry staples so it still turns out rich and smooth?\"",
+      "id": "p83",
+      "zh": "「我现在正在做节日肉汁,我可以用什么来交换基本食品主食,",
+      "en": "\" I’m making holiday gravy right now and realized I’m out of broth and cornstarch. What can I swap in using basic pantry staples so it still turns out rich and smooth?\""
+    },
+    {
+      "kind": "list",
+      "text": "\" I’m in the middle of holiday baking: I have no eggs for my pie crust, I need a buttermilk substitute, and I’m short on baking powder and heavy cream. What can I use from my kitchen instead?\"",
+      "id": "p84",
+      "zh": "\" 我在节日中烘焙:我没有鸡蛋做我的馅饼地壳,我需要一个奶油牛奶替代品,我缺少烘焙粉和重奶油。我能用什么代替我的厨房?\"",
+      "en": "\" I’m in the middle of holiday baking: I have no eggs for my pie crust, I need a buttermilk substitute, and I’m short on baking powder and heavy cream. What can I use from my kitchen instead?\""
+    },
+    {
+      "kind": "list",
+      "text": "\" How can I adapt a classic pie recipe to be dairy-free and gluten-free for a guest with allergies, and what can I swap in if I run out of brown sugar or vanilla extract?\"",
+      "id": "p85",
+      "zh": "\" 我怎么能改用经典的馅饼配方,为过敏的客人提供无乳品和无口味的配方,如果我用光了褐色的糖或香草提取物, 我能交换什么?\"",
+      "en": "\" How can I adapt a classic pie recipe to be dairy-free and gluten-free for a guest with allergies, and what can I swap in if I run out of brown sugar or vanilla extract?\""
+    },
+    {
+      "kind": "list",
+      "text": "I have leftover [ingredient 1], [ingredient 2], and [ingredient 3] in the fridge. Give me 3 easy, crowd-pleasing recipes I can make with that combination in under 30 minutes.",
+      "id": "p86",
+      "zh": "我还有剩的,[引文2],和冰箱里的[引力3]。给我3个轻松点30分钟内我就能用这个配方来做 令人兴奋的食谱",
+      "en": "I have leftover [ingredient 1], [ingredient 2], and [ingredient 3] in the fridge. Give me 3 easy, crowd-pleasing recipes I can make with that combination in under 30 minutes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ready to tackle your own holiday to-do list? Open the Gemini app to try these prompts yourself.",
+      "id": "p87",
+      "zh": "准备好处理你自己的假期待办事宜了吗?打开Gemini应用程序来尝试这些提示",
+      "en": "Ready to tackle your own holiday to-do list? Open the Gemini app to try these prompts yourself."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "节日可以有很多的杂耍。现在,人们正在转向Gemini应用 帮助保持顶端 以各种方式。",
+      "en": "The holidays can be a lot to juggle. Right now, people are turning to the Gemini app for help keeping on top of it all — in all sorts of ways."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "以了解美国各地的思潮。本赛季,我们研究了总量,上个月的双子星应用数据三个节日主题突出:人们在和Gemini聊天 帮忙买礼物旅行规划,和最后一分钟的原料 在厨房交换。",
+      "en": "To see what’s top of mind across the U.S. this season, we looked at aggregate, de-identified Gemini app data from the past month 1. Three holiday themes stand out: People are chatting with Gemini for help with gift shopping, travel planning, and last-minute ingredient swaps in the kitchen."
+    },
+    {
+      "paragraphId": "p25",
+      "zh": "\" 帮助我集思广益,为我的伙伴送一个难忘的节日礼物——把有形的礼物同我们可以一起享受的经验想法结合起来。我的预算是100美元。",
+      "en": "\" Help me brainstorm a memorable holiday gift for my partner — mix tangible gifts with experience ideas we can enjoy together. My budget is $100.\""
+    },
+    {
+      "paragraphId": "p26",
+      "zh": "\" 为我的MIL和FIL建立一个节日礼物清单,姐们儿外甥女,我说...头儿和邻居。不要超过350美元总数。",
+      "en": "\" Build a holiday gift checklist for my MIL and FIL, sister, niece, boss, and next-door neighbor. Don’t go over $350 total.\""
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "675d72d247891103d8eec6ffb055efde407737a6d0edb8ed9cc6f253954f8533"
+}

@@ -3,8 +3,242 @@
   "id": "rss-a99dfdd20d85acbbb850",
   "url": "https://openai.com/business/customer-stories/shield",
   "sourceTitle": "Shield helps technicians hand off legacy portal work with OpenAI",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-19T17:16:49.270245+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-20T17:16:49.349780+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:39:34.231449+00:00",
+  "fetchedAt": "2026-12-04T03:39:36.359155+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/shield/",
+  "language": "en",
+  "originalTitle": "Shield helps technicians hand off legacy portal work with OpenAI",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "With GPT‑6 Astra, the agents in Shield’s Forge platform navigate legacy portals so technicians can focus on issues that need their attention.",
+      "id": "p1",
+      "zh": "与GPT ⁇ 6 Astra,因此技术人员可以专注于需要他们注意的问题。",
+      "en": "With GPT‑6 Astra, the agents in Shield’s Forge platform navigate legacy portals so technicians can focus on issues that need their attention."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Enterprise",
+      "id": "p2",
+      "zh": "公司规模 :企业",
+      "en": "Company size: Enterprise"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Technology",
+      "id": "p3",
+      "zh": "工业:技术",
+      "en": "Industry: Technology"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: North America",
+      "id": "p4",
+      "zh": "地区 :北美",
+      "en": "Region: North America"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: API",
+      "id": "p5",
+      "zh": "产品:API 互联网档案馆的存檔,存档日期2013-12-02.",
+      "en": "Products: API"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For many small and medium-sized businesses, an outsourced IT services provider handles everything from an employee locked out of their laptop to a misconfigured firewall that took the office offline.",
+      "id": "p6",
+      "zh": "对于许多中小型企业来说,一个外包的信息技术服务提供商处理所有事务,从一个被锁在笔记本上的雇员,到一个错位的防火墙,使办公室脱机。",
+      "en": "For many small and medium-sized businesses, an outsourced IT services provider handles everything from an employee locked out of their laptop to a misconfigured firewall that took the office offline."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Shield built Forge ⁠, an AI operating system for IT services providers. The platform brings together business data and customer context to help providers complete IT support tasks end to end. That means its agents also need to work in the older portals technicians use every day. With OpenAI’s GPT‑6 Astra, Shield can now hand supported browser tasks to agents instead of leaving a technician to log in and finish them manually.",
+      "id": "p7",
+      "zh": "盾牌造出福尔格信息技术服务供应商的AI操作系统。该平台汇集了商业数据和客户背景,帮助供应商完成IT支持任务至此结束.这意味着它的代理人也需要在每天使用的更老的门户上工作.在OpenAI的GPT ⁇ 6 Astra中,Shield现在可以将所支持的浏览器任务交给代理商,而不是留下技术员进行登录并手动完成.",
+      "en": "Shield built Forge ⁠, an AI operating system for IT services providers. The platform brings together business data and customer context to help providers complete IT support tasks end to end. That means its agents also need to work in the older portals technicians use every day. With OpenAI’s GPT‑6 Astra, Shield can now hand supported browser tasks to agents instead of leaving a technician to log in and finish them manually."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The only time you should have to bring in a human technician is if you need their judgment, not because you’re blocked on access.”",
+      "id": "p8",
+      "zh": "“你唯一需要引进一名技术员的时间是,如果你需要他们的判断,而不是因为你无法进入。",
+      "en": "“The only time you should have to bring in a human technician is if you need their judgment, not because you’re blocked on access.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Mayank Jain, Head of Technology, Shield",
+      "id": "p9",
+      "zh": "-马扬克·贾因,技术主管,盾牌",
+      "en": "—Mayank Jain, Head of Technology, Shield"
+    },
+    {
+      "kind": "heading",
+      "text": "Access as a bottleneck",
+      "id": "p10",
+      "zh": "作为瓶颈的进入",
+      "en": "Access as a bottleneck"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“If a customer is locked out of their computer or there’s a phishing attack, speed is paramount,” says Jain. “Whether you’re going to solve their issue or you’re going to escalate to a human, you want to do either as fast as possible.”",
+      "id": "p11",
+      "zh": "\" 如果一个客户被锁在电脑之外,或者出现钓鱼攻击,Jain说:“速度是至高无上的。”\"你是要解决他们的问题,还是要升级为人类,你希望尽可能快地这样做。”",
+      "en": "“If a customer is locked out of their computer or there’s a phishing attack, speed is paramount,” says Jain. “Whether you’re going to solve their issue or you’re going to escalate to a human, you want to do either as fast as possible.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Before using GPT‑6 Astra, Forge’s agents could get stuck at systems they could not access. Customers then had to wait for a technician to complete that step.",
+      "id": "p12",
+      "zh": "在使用GPT-6 Astra之前,Forge的智能体可能会被困在他们无法进入的系统里。然后顾客不得不等待技术员完成这一步骤。",
+      "en": "Before using GPT‑6 Astra, Forge’s agents could get stuck at systems they could not access. Customers then had to wait for a technician to complete that step."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Shield tried computer use, where an AI model reads the screen, clicks, and types, with earlier models. Jain says they were not reliable or fast enough. “Usually, a system that doesn’t have an API is an old-school system that also doesn’t look very nice and is very hard to use, even by a human,” Jain says.",
+      "id": "p13",
+      "zh": "盾曾尝试使用计算机,其中AI模型读取了屏幕,点击,和类型,与早期的模型。Jain说他们不够可靠或快“基本上,一个没有API的系统是一个旧的学校系统,它看起来也不怎么好,而且很难使用,Jain说,",
+      "en": "Shield tried computer use, where an AI model reads the screen, clicks, and types, with earlier models. Jain says they were not reliable or fast enough. “Usually, a system that doesn’t have an API is an old-school system that also doesn’t look very nice and is very hard to use, even by a human,” Jain says."
+    },
+    {
+      "kind": "heading",
+      "text": "Agents that work like a technician",
+      "id": "p14",
+      "zh": "做技术员的智能体",
+      "en": "Agents that work like a technician"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Technicians spend much of their day in portals that manage tickets, devices and software licenses. Many of those systems lack APIs, so an agent needs to navigate the screen much as a person would.",
+      "id": "p15",
+      "zh": "技术员整天在管理门票的门户里度过设备和软件许可证。其中许多系统缺乏API,因此,一个智能体需要导航 屏幕,就像一个人会。",
+      "en": "Technicians spend much of their day in portals that manage tickets, devices and software licenses. Many of those systems lack APIs, so an agent needs to navigate the screen much as a person would."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Forge’s AI Engineer assigns the work to a computer-use agent, and GPT‑6 Astra navigates the interface to complete supported tasks. Technicians decide which actions it can take on its own and where they need to review or approve the work.",
+      "id": "p16",
+      "zh": "Forge的AI工程师将工作分配给计算机使用代理人,和 GPT_6 Astra 导航接口以完成支持的任务 。技术员决定可以自行采取哪些行动,以及他们需要审查或批准哪些工作。",
+      "en": "Forge’s AI Engineer assigns the work to a computer-use agent, and GPT‑6 Astra navigates the interface to complete supported tasks. Technicians decide which actions it can take on its own and where they need to review or approve the work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Shield says these browser workflows are live, with thousands of runs each month across its IT providers. Phone calls, on-site work and remote-desktop tasks still need human involvement.",
+      "id": "p17",
+      "zh": "希尔德说这些浏览器的工作流程是实时的,每月有上千次运行 遍及其信息技术供应商电话现场工作和远程桌面任务仍然需要人的参与。",
+      "en": "Shield says these browser workflows are live, with thousands of runs each month across its IT providers. Phone calls, on-site work and remote-desktop tasks still need human involvement."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“GPT‑6 Astra allows our agents to embody what a technician does by logging into portals and legacy websites that might not have API access and performing tasks that only a human could six months ago,” says Mayank Jain, Head of Technology at Shield.",
+      "id": "p18",
+      "zh": "“GPT ⁇ 6 Astra允许我们的代理人通过登录可能无法访问API的门户网站和遗留网站来体现技术员的行为,并完成仅涉及人类的任务。可能六个月前 玛雅克·贾因说希尔德科技主管.",
+      "en": "“GPT‑6 Astra allows our agents to embody what a technician does by logging into portals and legacy websites that might not have API access and performing tasks that only a human could six months ago,” says Mayank Jain, Head of Technology at Shield."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“What shocked me the most was how natural GPT-6 Astra was with computer use. We’d seen models perform computer use before, but you could clearly see them stutter as they try to figure out how to navigate the UI. With GPT-6 Astra, it feels like you’re just watching a human click around.”",
+      "id": "p19",
+      "zh": "“最令我震惊的是GPT-6 Astra是如何自然地使用计算机的。我们以前见过模型使用过电脑,但你可以清楚地看到他们口吃 当他们试图找出 如何导航UI。与GPT-6阿斯特拉,似乎你只是看着人类的一击而过。",
+      "en": "“What shocked me the most was how natural GPT-6 Astra was with computer use. We’d seen models perform computer use before, but you could clearly see them stutter as they try to figure out how to navigate the UI. With GPT-6 Astra, it feels like you’re just watching a human click around.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Mayank Jain, Head of Technology, Shield",
+      "id": "p20",
+      "zh": "-马扬克·贾因,技术主管,盾牌",
+      "en": "—Mayank Jain, Head of Technology, Shield"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Jain says GPT‑6 Astra was 35-40% faster on average than the legacy models Shield had used for computer-use tasks. He also says customer satisfaction is higher on tickets where AI is used, with speed of resolution being a critical factor.",
+      "id": "p21",
+      "zh": "Jain表示GPT ⁇ 6 Astra平均比遗留模型Shield用于计算机使用任务的快了35-40%.他还说,在使用AI的门票上,顾客的满意度更高,解决速度是一个关键因素。",
+      "en": "Jain says GPT‑6 Astra was 35-40% faster on average than the legacy models Shield had used for computer-use tasks. He also says customer satisfaction is higher on tickets where AI is used, with speed of resolution being a critical factor."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Shield reports faster execution, fewer failures and fewer timeouts. Its teams also spend less time writing detailed instructions to an agent or helping it through a task.",
+      "id": "p22",
+      "zh": "希尔德报告执行得更快故障减少,超时减少。其团队也花费较少的时间给代理人写出详细的指示或帮助其完成某项任务.",
+      "en": "Shield reports faster execution, fewer failures and fewer timeouts. Its teams also spend less time writing detailed instructions to an agent or helping it through a task."
+    },
+    {
+      "kind": "heading",
+      "text": "What’s next",
+      "id": "p23",
+      "zh": "接下来是什么?",
+      "en": "What’s next"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Shield is testing remote-desktop workflows that would let agents perform more complex actions directly on a computer’s desktop.",
+      "id": "p24",
+      "zh": "Shield正在测试远程桌面工作流程,",
+      "en": "Shield is testing remote-desktop workflows that would let agents perform more complex actions directly on a computer’s desktop."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Jain says, “With GPT‑6 Astra, Forge is now truly an extension of our human technicians.”",
+      "id": "p25",
+      "zh": "Jain说:“与GPT_6 Astra合作,Forge现在是我们人类技术人员的真正延伸。”",
+      "en": "Jain says, “With GPT‑6 Astra, Forge is now truly an extension of our human technicians.”"
+    },
+    {
+      "kind": "heading",
+      "text": "Join the new era of work",
+      "id": "p26",
+      "zh": "加入新的工作时代",
+      "en": "Join the new era of work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More than 1 million businesses around the world are achieving meaningful results with OpenAI.",
+      "id": "p27",
+      "zh": "世界各地有100多万家企业在OpenAI公司取得了有意义的成果.",
+      "en": "More than 1 million businesses around the world are achieving meaningful results with OpenAI."
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p28",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p29",
+      "zh": "产品更新,实用指南,即将到来的事件,还有更多。",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "与GPT ⁇ 6 Astra,因此技术人员可以专注于需要他们注意的问题。",
+      "en": "With GPT‑6 Astra, the agents in Shield’s Forge platform navigate legacy portals so technicians can focus on issues that need their attention."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "盾牌造出福尔格信息技术服务供应商的AI操作系统。该平台汇集了商业数据和客户背景,帮助供应商完成IT支持任务至此结束.这意味着它的代理人也需要在每天使用的更老的门户上工作.在OpenAI的GPT ⁇ 6 Astra中,Shield现在可以将所支持的浏览器任务交给代理商,而不是留下技术员进行登录并手动完成.",
+      "en": "Shield built Forge ⁠, an AI operating system for IT services providers. The platform brings together business data and customer context to help providers complete IT support tasks end to end."
+    },
+    {
+      "paragraphId": "p16",
+      "zh": "Forge的AI工程师将工作分配给计算机使用代理人,和 GPT_6 Astra 导航接口以完成支持的任务 。技术员决定可以自行采取哪些行动,以及他们需要审查或批准哪些工作。",
+      "en": "Forge’s AI Engineer assigns the work to a computer-use agent, and GPT‑6 Astra navigates the interface to complete supported tasks. Technicians decide which actions it can take on its own and where they need to review or approve the work."
+    },
+    {
+      "paragraphId": "p18",
+      "zh": "“GPT ⁇ 6 Astra允许我们的代理人通过登录可能无法访问API的门户网站和遗留网站来体现技术员的行为,并完成仅涉及人类的任务。可能六个月前 玛雅克·贾因说希尔德科技主管.",
+      "en": "“GPT‑6 Astra allows our agents to embody what a technician does by logging into portals and legacy websites that might not have API access and performing tasks that only a human could six months ago,” says Mayank Jain, Head of Technology at Shield."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "e693db1dc337314c97b307baa572b1bbb871cc1de58bbd094e13effe5202463c"
 }

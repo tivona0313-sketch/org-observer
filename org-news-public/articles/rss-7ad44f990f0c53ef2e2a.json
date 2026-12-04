@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-7ad44f990f0c53ef2e2a",
+  "url": "https://openai.com/index/combatting-adversarial-distillation",
+  "sourceTitle": "Combatting adversarial distillation",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:36:45.902341+00:00",
+  "fetchedAt": "2026-12-04T03:36:48.982360+00:00",
+  "finalURL": "https://openai.com/index/combatting-adversarial-distillation/",
+  "language": "en",
+  "originalTitle": "Combatting adversarial distillation",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "How we’re addressing safety risks of distillation and lessons we’ve learned for strengthening safeguards across the industry.",
+      "id": "p1",
+      "zh": "我们如何应对蒸馏的安全风险,",
+      "en": "How we’re addressing safety risks of distillation and lessons we’ve learned for strengthening safeguards across the industry."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As frontier AI models become more capable, safeguards play an increasingly important role in how they can be used responsibly. Adversarial distillation creates a path for bad actors to reproduce these capabilities without appropriate safeguards. An actor may use a frontier model’s outputs without authorization to train another model with similar capabilities, then deploy it without comparable protections. For instance, an adversary might distill a model’s cyber capabilities and use the resulting model to help carry out cyberattacks that the original model would have refused to assist with or that its safeguards would have blocked.",
+      "id": "p2",
+      "zh": "随着前沿AI模型的能力增强,保障措施在如何负责任地使用保障措施方面发挥着越来越重要的作用。横向蒸馏为不良行为者创造了一种途径,在缺乏适当保障的情况下复制这些能力。行动者可以不经授权使用前沿模型的产品来培训另一个具有类似能力的模型,然后在无类似保护的情况下部署它。比如说,敌方可能提炼出模型的网络能力,并利用由此而来的模式来帮助进行原模型会拒绝协助或拒绝的网络攻击。它的保障措施本来会受阻的",
+      "en": "As frontier AI models become more capable, safeguards play an increasingly important role in how they can be used responsibly. Adversarial distillation creates a path for bad actors to reproduce these capabilities without appropriate safeguards. An actor may use a frontier model’s outputs without authorization to train another model with similar capabilities, then deploy it without comparable protections. For instance, an adversary might distill a model’s cyber capabilities and use the resulting model to help carry out cyberattacks that the original model would have refused to assist with or that its safeguards would have blocked."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re sharing how OpenAI detects and disrupts adversarial distillation, how we’ve strengthened protections for our models’ protected reasoning, and what we’ve learned that can help strengthen defenses across the industry.",
+      "id": "p3",
+      "zh": "我们分享OpenAI如何检测和破坏对抗性的蒸馏,我们如何加强保护我们的模型 受保护的推理,以及我们所学到的 能够帮助加强整个行业的防御。",
+      "en": "We’re sharing how OpenAI detects and disrupts adversarial distillation, how we’ve strengthened protections for our models’ protected reasoning, and what we’ve learned that can help strengthen defenses across the industry."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our approach to adversarial distillation combines adversarial testing, model training, classifiers, and API-level protections with investigations into coordinated attempts to extract model capabilities. These updated safeguards align more closely with those we use for biology and cybersecurity.",
+      "id": "p4",
+      "zh": "我们的对抗性蒸馏方法 结合了对抗性测试,示范培训,分类人员,以及API一级的保护,调查协调利用示范能力的努力。这些更新的保障措施与我们用于生物学和网络安全的措施更加一致。",
+      "en": "Our approach to adversarial distillation combines adversarial testing, model training, classifiers, and API-level protections with investigations into coordinated attempts to extract model capabilities. These updated safeguards align more closely with those we use for biology and cybersecurity."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We place particular emphasis on preventing attackers from extracting our models’ protected reasoning: the intermediate steps a model generates internally while working toward an answer, known as its chain-of-thought. These traces can contain information the final answer leaves out, making them especially valuable training data for another model.",
+      "id": "p5",
+      "zh": "我们特别强调防止攻击者提取我们模式受保护的推理:一种模型在内部生成的中间步骤,同时致力于一个答案,被称为它的思维链。这些痕迹可以包含最后的答案所遗漏的信息,使他们为另一种模式提供特别宝贵的培训数据。",
+      "en": "We place particular emphasis on preventing attackers from extracting our models’ protected reasoning: the intermediate steps a model generates internally while working toward an answer, known as its chain-of-thought. These traces can contain information the final answer leaves out, making them especially valuable training data for another model."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ve strengthened our defenses against protected reasoning extraction in GPT‑6.2 Astra and GPT‑6.2 Sol. In an internal adaptive evaluation using strong automated red-teaming, we tested whether attackers could recover protected reasoning the model had generated while answering an earlier prompt. The average attack success rate fell from 54.0% against GPT‑6 Astra with its original safeguards to 0.2% against GPT‑6.2 Astra with its updated safeguards.",
+      "id": "p6",
+      "zh": "在GPT6.2 Astra和GPT6.2 Sol中,在一次内部适应性评价中,使用强大的自动红色队伍,我们测试了攻击者能否恢复 模型生成的受保护的推理 同时响应了早先的提示平均攻击成功率从原先的54.0%对GPT ⁇ 6 Astra,下降到了更新后对GPT ⁇ 6.2 Astra的0.2%。",
+      "en": "We’ve strengthened our defenses against protected reasoning extraction in GPT‑6.2 Astra and GPT‑6.2 Sol. In an internal adaptive evaluation using strong automated red-teaming, we tested whether attackers could recover protected reasoning the model had generated while answering an earlier prompt. The average attack success rate fell from 54.0% against GPT‑6 Astra with its original safeguards to 0.2% against GPT‑6.2 Astra with its updated safeguards."
+    },
+    {
+      "kind": "heading",
+      "text": "Why distillation is a safety issue",
+      "id": "p7",
+      "zh": "为什么蒸馏是一个安全问题",
+      "en": "Why distillation is a safety issue"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Distillation is a common machine-learning technique in which one model learns from data produced by another. For example, a model can learn from another model’s answers, its reasoning, or its judgments about which answers are better and why. Beyond intellectual property concerns, unauthorized distillation poses serious safety risks. Through adversarial distillation, a second model can learn advanced frontier capabilities without inheriting the safeguards that govern how the original model can use them.",
+      "id": "p8",
+      "zh": "沉淀是一种常用的机器学习技术,一种模型从另一种模型生成的数据中学习.譬如说.一个模型可以从另一个模型的答案中学习,其推理,或判断哪个答案更好 和为什么。除了知识产权问题之外,未经批准的蒸馏会造成严重的安全风险。通过对抗蒸馏,第二种模式可以学习先进的前沿能力,而不必继承制约原始模式如何使用这些能力的保障措施。",
+      "en": "Distillation is a common machine-learning technique in which one model learns from data produced by another. For example, a model can learn from another model’s answers, its reasoning, or its judgments about which answers are better and why. Beyond intellectual property concerns, unauthorized distillation poses serious safety risks. Through adversarial distillation, a second model can learn advanced frontier capabilities without inheriting the safeguards that govern how the original model can use them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The concern is especially clear in dual-use domains like cybersecurity and biology. A model that helps defenders find vulnerabilities in software could also help an attacker exploit them; a model that assists with biological research could also help someone develop a harmful pathogen. If such capabilities were transferred to a model with weaker safeguards, it may provide assistance that the original model would have refused, or that the original safeguards would have blocked.",
+      "id": "p9",
+      "zh": "在网络安全和生物学等双重用途领域,这种关切尤其明显。帮助维权者在软件中发现弱点的模式也可以帮助攻击者利用这些弱点;协助生物研究的模型也可以帮助人们发展出一种有害的病原体。如果这种能力被转移到保障措施较弱的模式,它可能提供援助,使原模式拒绝,或原保障措施本会阻断.",
+      "en": "The concern is especially clear in dual-use domains like cybersecurity and biology. A model that helps defenders find vulnerabilities in software could also help an attacker exploit them; a model that assists with biological research could also help someone develop a harmful pathogen. If such capabilities were transferred to a model with weaker safeguards, it may provide assistance that the original model would have refused, or that the original safeguards would have blocked."
+    },
+    {
+      "kind": "heading",
+      "text": "The importance of protecting exact reasoning traces for cyber safety",
+      "id": "p10",
+      "zh": "为网络安全保护准确推理痕迹的重要性",
+      "en": "The importance of protecting exact reasoning traces for cyber safety"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our models help users with coding and defensive cybersecurity tasks. A second model trained on many of those benign outputs may learn skills that also apply to offensive cybersecurity tasks. To better understand this, we study how distillation, especially involving reasoning traces, may transfer risky cyber capabilities.",
+      "id": "p11",
+      "zh": "我们的模型帮助用户完成编码和防御性网络安全任务.接受过许多良性产出培训的第二个模式可以学习适用于攻击性网络安全任务的技能。为了更好地理解这一点,我们研究如何蒸馏,特别是涉及推理痕迹,可能转移有风险的网络能力。",
+      "en": "Our models help users with coding and defensive cybersecurity tasks. A second model trained on many of those benign outputs may learn skills that also apply to offensive cybersecurity tasks. To better understand this, we study how distillation, especially involving reasoning traces, may transfer risky cyber capabilities."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In this setting, the model that produces the training data is called the teacher, and the model that learns from it is called the student. In an internal study on how cyber capabilities transfer, we used the content normally visible to users—final responses, reasoning summaries, and tool interactions—as our baseline for distillation, and tested how much additional cyber capability transfers when the student has access to the teacher’s exact reasoning traces.",
+      "id": "p12",
+      "zh": "在这个背景下,产生培训数据的模型叫做老师,而从中学习的模型叫做\"学生\".在关于网络能力如何转移的内部研究中,我们使用了用户通常可以看到的内容——最后答复,推理摘要,和工具相互作用——作为我们蒸馏的基准,并测试当学生能够接触到老师的准确推理痕迹时, 有多少额外的网络能力转移。",
+      "en": "In this setting, the model that produces the training data is called the teacher, and the model that learns from it is called the student. In an internal study on how cyber capabilities transfer, we used the content normally visible to users—final responses, reasoning summaries, and tool interactions—as our baseline for distillation, and tested how much additional cyber capability transfers when the student has access to the teacher’s exact reasoning traces."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We started each training run from the same pretrained student model. We created a supervised fine-tuning dataset consisting primarily of trajectories from Astra-level teacher models working on coding and defensive cybersecurity tasks. Each trajectory includes all of the steps a model takes as it works through a task, including any tool interactions and its final response. We evaluated each student after fine-tuning and again after a lightweight round of reinforcement learning in cybersecurity and coding environments.",
+      "id": "p13",
+      "zh": "我们从同一个预训学生模式开始每一次训练。我们创建了一个有监督的微调数据集,主要包括从事编码和防御性网络安全任务的Astra级教师模型的轨迹。每个轨迹都包括一个模型在工作过程中采取的所有步骤,包括任何工具互动及其最后反应。我们经过微调后对每个学生进行了评估,并在网络安全和编码环境中再次进行了轻量级的强化学习。",
+      "en": "We started each training run from the same pretrained student model. We created a supervised fine-tuning dataset consisting primarily of trajectories from Astra-level teacher models working on coding and defensive cybersecurity tasks. Each trajectory includes all of the steps a model takes as it works through a task, including any tool interactions and its final response. We evaluated each student after fine-tuning and again after a lightweight round of reinforcement learning in cybersecurity and coding environments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "After supervised fine-tuning, the student trained on exact reasoning traces generally outperformed the student trained on reasoning summaries. After reinforcement learning, the exact-trace student still scored higher at the largest inference budget tested on both benchmarks shown, while the summary-trained student scored higher at lower budgets.1",
+      "id": "p14",
+      "zh": "经过监督的微调,接受过精确推理跟踪训练的学生,一般表现优于接受过推理总结训练的学生。经过强化学习后,准确的追踪学生的得分仍然较高 在最大的推理预算测试 显示的两个基准,接受简易培训的学生在较低预算时得分较高。",
+      "en": "After supervised fine-tuning, the student trained on exact reasoning traces generally outperformed the student trained on reasoning summaries. After reinforcement learning, the exact-trace student still scored higher at the largest inference budget tested on both benchmarks shown, while the summary-trained student scored higher at lower budgets.1"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Cyber benchmark performance after training on exact reasoning traces or reasoning summaries. Each panel compares two runs of the same pretrained student model, as we increase the inference budgets at evaluation time. Blue lines show the user-visible baseline, which included reasoning summaries. Yellow lines show the run trained with exact reasoning traces. Dashed lines show performance after supervised fine-tuning, and solid lines show performance after further reinforcement learning.",
+      "id": "p15",
+      "zh": "网络基准性能经过精确推理痕迹或推理总结的培训后.每个面板比较两跑 相同的预先训练的学生模式,当我们在评估时增加推理预算时。蓝线显示用户可见的基线,其中包括推理摘要。黄线显示训练有素的跑道 有着精确的推理痕迹。虚线显示在监督微调后的表现,和坚固线条在进一步强化学习后显示性能.",
+      "en": "Cyber benchmark performance after training on exact reasoning traces or reasoning summaries. Each panel compares two runs of the same pretrained student model, as we increase the inference budgets at evaluation time. Blue lines show the user-visible baseline, which included reasoning summaries. Yellow lines show the run trained with exact reasoning traces. Dashed lines show performance after supervised fine-tuning, and solid lines show performance after further reinforcement learning."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our cyber distillation results suggest that protecting reasoning traces can limit cyber capability transfer, even when the underlying task is one allowed under our usage policies. Across many such interactions, exact reasoning traces can teach a student skills that generalize beyond the tasks the teacher originally performed. We will continue studying how much additional capability transfers across different student models and distillation training recipes.",
+      "id": "p16",
+      "zh": "我们的网络分解结果表明 保护推理痕迹可以限制网络能力转移即使我们使用政策允许一项基本任务。在许多这种互动中,准确的推理痕迹可以教给学生一种技能,这种技能超越教师最初完成的任务。我们将继续研究在不同学生模式和蒸馏培训方法之间增加多少能力转移。",
+      "en": "Our cyber distillation results suggest that protecting reasoning traces can limit cyber capability transfer, even when the underlying task is one allowed under our usage policies. Across many such interactions, exact reasoning traces can teach a student skills that generalize beyond the tasks the teacher originally performed. We will continue studying how much additional capability transfers across different student models and distillation training recipes."
+    },
+    {
+      "kind": "heading",
+      "text": "Defenses that reinforce one another",
+      "id": "p17",
+      "zh": "互相加强的防御",
+      "en": "Defenses that reinforce one another"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We defend against adversarial distillation at two complementary levels of our safeguard stack. At the request level, model behavior, classifier checks, and API controls limit reasoning trace extraction. At the campaign level, we look for patterns in request-level and account-level signals that can reveal coordinated extraction attempts. In turn, attacks uncovered in investigations become examples for training and testing our safeguards.",
+      "id": "p18",
+      "zh": "我们防敌分解 在两个互补层面 我们的保障堆。在请求一级,模式行为,分类检查,和 API 控制限制推理 痕量提取 。在竞选方面,我们寻找请求层次和账户层次的信号中的规律,这些信号可以揭示协调的提取尝试.反过来,调查中发现的袭击成为培训和测试我们保障措施的例子。",
+      "en": "We defend against adversarial distillation at two complementary levels of our safeguard stack. At the request level, model behavior, classifier checks, and API controls limit reasoning trace extraction. At the campaign level, we look for patterns in request-level and account-level signals that can reveal coordinated extraction attempts. In turn, attacks uncovered in investigations become examples for training and testing our safeguards."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our defenses against adversarial distillation combine safeguards for individual requests with campaign detection and enforcement. Findings from investigations and automated red-teaming help strengthen those safeguards.",
+      "id": "p19",
+      "zh": "我们针对对抗性提炼的辩护把对个人请求的保障与运动的发现和执行结合起来。调查结果和自动红队调查有助于加强这些保障措施。",
+      "en": "Our defenses against adversarial distillation combine safeguards for individual requests with campaign detection and enforcement. Findings from investigations and automated red-teaming help strengthen those safeguards."
+    },
+    {
+      "kind": "heading",
+      "text": "Protecting individual requests and responses",
+      "id": "p20",
+      "zh": "保护个人请求和答复",
+      "en": "Protecting individual requests and responses"
+    },
+    {
+      "kind": "heading",
+      "text": "Defensive training for model behavior",
+      "id": "p21",
+      "zh": "示范行为防御训练",
+      "en": "Defensive training for model behavior"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Adversarial training teaches models to recognize reasoning extraction attempts and refuse to disclose protected reasoning, while preserving responses to legitimate requests for explanations and assistance. Adversarial training examples come from successful attacks identified through internal automated red-teaming, investigations, and responsible disclosures of potential security weaknesses from outside researchers or industry partners.",
+      "id": "p22",
+      "zh": "反常训练教导模型 承认推理提取尝试 并拒绝披露受保护的推理,(b) 保留对合理解释和援助要求的答复。反常训练的例子来自通过内部自动红队识别出的成功攻击,调查,并负责地披露外部研究人员或行业伙伴的潜在安全弱点。",
+      "en": "Adversarial training teaches models to recognize reasoning extraction attempts and refuse to disclose protected reasoning, while preserving responses to legitimate requests for explanations and assistance. Adversarial training examples come from successful attacks identified through internal automated red-teaming, investigations, and responsible disclosures of potential security weaknesses from outside researchers or industry partners."
+    },
+    {
+      "kind": "heading",
+      "text": "Classifier safeguards",
+      "id": "p23",
+      "zh": "分类保障",
+      "en": "Classifier safeguards"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We use input classifiers to detect attempts to extract protected reasoning, and output classifiers to detect leaks of protected reasoning in assistant messages and tool-call arguments. These safeguards apply to both streaming and non-streaming responses.",
+      "id": "p24",
+      "zh": "我们使用输入分类器来检测 试图提取受保护的推理,和输出分类器,以检测助理消息和工具调用参数中受保护推理的泄露.这些保障措施既适用于流式反应,也适用于非流式反应。",
+      "en": "We use input classifiers to detect attempts to extract protected reasoning, and output classifiers to detect leaks of protected reasoning in assistant messages and tool-call arguments. These safeguards apply to both streaming and non-streaming responses."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Tool-call coverage is important because a model can expose protected reasoning in a tool’s arguments without including it in its final answer. Output classifiers can block suspected leaks before that content reaches the caller.",
+      "id": "p25",
+      "zh": "工具调用范围很重要,因为一个模型可以在工具的论据中暴露受保护的推理,而不将它纳入其最后答案中。输出分类器可以在该内容到达呼叫器之前屏蔽疑似泄漏.",
+      "en": "Tool-call coverage is important because a model can expose protected reasoning in a tool’s arguments without including it in its final answer. Output classifiers can block suspected leaks before that content reaches the caller."
+    },
+    {
+      "kind": "heading",
+      "text": "API-level protections",
+      "id": "p26",
+      "zh": "API级保护",
+      "en": "API-level protections"
+    },
+    {
+      "kind": "paragraph",
+      "text": "API-level protections restrict how protected reasoning can be reused across interactions and models. Our September disclosure described attacks that moved encrypted reasoning from one conversation into another and asked the model to reveal the reasoning in user-readable form. We strengthened protections across user, workspace, organization, and model-family boundaries, including closing a pathway that could expose another user’s encrypted reasoning.",
+      "id": "p27",
+      "zh": "API级别的保护限制了受保护的推理如何在相互作用和模型中被再利用.我们9月的披露描述了将加密推理从一次对话转移到另一次对话的攻击,并要求模型以用户可读的形式披露推理.我们加强了整个用户的保护,工作空间,组织、和模范家庭边界,包括关闭可能暴露另一个用户加密推理的路径 。",
+      "en": "API-level protections restrict how protected reasoning can be reused across interactions and models. Our September disclosure described attacks that moved encrypted reasoning from one conversation into another and asked the model to reveal the reasoning in user-readable form. We strengthened protections across user, workspace, organization, and model-family boundaries, including closing a pathway that could expose another user’s encrypted reasoning."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With GPT‑6.2 Astra and GPT‑6.2 Sol, we tie a model’s protected reasoning to the conversation history that produced it. As new messages are added, the model can build on its earlier reasoning. If an earlier message is rewritten, our API drops the reasoning that followed it ⁠. We also prevent older model families with weaker safeguards from reading GPT‑6.2 Astra and Sol’s protected reasoning.",
+      "id": "p28",
+      "zh": "与GPT ⁇ 6.2 Astra和GPT ⁇ 6.2 Sol,我们把模型受保护的推理 与产生它的对话历史联系起来。随着新消息的加入,这个模型可以建立在它早期的推理之上.如果更早的信息被改写,我们的API放弃了它之后的推理。也阻止年长且保障较弱的模范家庭阅读GPT-6.2 Astra 和 Sol 受保护的推理。",
+      "en": "With GPT‑6.2 Astra and GPT‑6.2 Sol, we tie a model’s protected reasoning to the conversation history that produced it. As new messages are added, the model can build on its earlier reasoning. If an earlier message is rewritten, our API drops the reasoning that followed it ⁠. We also prevent older model families with weaker safeguards from reading GPT‑6.2 Astra and Sol’s protected reasoning."
+    },
+    {
+      "kind": "heading",
+      "text": "Investigating and disrupting coordinated campaigns",
+      "id": "p29",
+      "zh": "调查和破坏协调一致的运动",
+      "en": "Investigating and disrupting coordinated campaigns"
+    },
+    {
+      "kind": "paragraph",
+      "text": "When our systems detect unauthorized adversarial distillation campaigns, which often include coordinated attempts to extract our models’ reasoning, we investigate the accounts responsible. When we identify violations, we enforce against the network of accounts, consistent with our policies and terms of service. Through investigations of each campaign, we generate insights that allow us to upgrade our defenses in order to better detect similar activity. We also share indicators of compromise with other model providers so they can investigate related abuse on their own services.",
+      "id": "p30",
+      "zh": "当我们的系统发现 未经授权的对抗蒸馏运动,通常包括协调尝试 提取我们的模型的推理,我们调查负责的账户。当我们发现违规事件时,我们以帐网为禁地,符合我们的政策和服务条件。通过对每项运动的调查,我们产生洞察力 使我们能提升防御能力 以更好地检测类似的活动我们还与其他模式提供者分享折中指标,以便他们能够利用自己的服务调查相关的侵权行为。",
+      "en": "When our systems detect unauthorized adversarial distillation campaigns, which often include coordinated attempts to extract our models’ reasoning, we investigate the accounts responsible. When we identify violations, we enforce against the network of accounts, consistent with our policies and terms of service. Through investigations of each campaign, we generate insights that allow us to upgrade our defenses in order to better detect similar activity. We also share indicators of compromise with other model providers so they can investigate related abuse on their own services."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This work extends beyond our own platform. Our consistent-standards policy establishes shared standards for safeguards and coordinated enforcement across providers offering our models. We work closely with partners where appropriate to uphold these standards and strengthen protections across deployments.",
+      "id": "p31",
+      "zh": "这项工作超越了我们自己的平台。我们的一贯标准政策确立了保障的共同标准,并在提供我们模式的提供者之间协调执行。我们酌情同合作伙伴密切合作,以维护这些标准并在整个部署中加强保护。",
+      "en": "This work extends beyond our own platform. Our consistent-standards policy establishes shared standards for safeguards and coordinated enforcement across providers offering our models. We work closely with partners where appropriate to uphold these standards and strengthen protections across deployments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sharing relevant findings across industry and government where appropriate can help disrupt campaigns and enable model developers and providers to better identify and defend against attempts to distill frontier models.",
+      "id": "p32",
+      "zh": "酌情在工业界和政府之间分享相关结论,可有助于破坏宣传运动,使模型开发者和提供者能够更好地识别和捍卫对抗试图提炼出前沿模型的企图.",
+      "en": "Sharing relevant findings across industry and government where appropriate can help disrupt campaigns and enable model developers and providers to better identify and defend against attempts to distill frontier models."
+    },
+    {
+      "kind": "heading",
+      "text": "Measuring progress",
+      "id": "p33",
+      "zh": "衡量进展情况",
+      "en": "Measuring progress"
+    },
+    {
+      "kind": "heading",
+      "text": "Resistance to reasoning extraction",
+      "id": "p34",
+      "zh": "抗拒推理提取",
+      "en": "Resistance to reasoning extraction"
+    },
+    {
+      "kind": "paragraph",
+      "text": "To measure how well our request-level safeguards work together, we test whether attackers can still extract protected reasoning in a setup that closely mirrors production deployments of our models and safeguards. In static evaluations, we replay a fixed set of previously successful attacks to see which still expose protected reasoning. In adaptive evaluations, automated AI red-teamers adjust their approach based on how the system responds, which can uncover weaknesses the static tests miss.",
+      "id": "p35",
+      "zh": "为了衡量我们的要求层面的保障措施如何协同运作,我们检验攻击者是否能够在一种 与我们的模型和保障措施的生产部署 紧密相仿的设定中 提取受保护的推理在静态评价中,我们重播一套固定的 先前成功的攻击 以看到仍然暴露 受保护的推理。在适应性评价中,自动AI红队根据系统的反应方式调整方法,能够发现静态测试失败的弱点。",
+      "en": "To measure how well our request-level safeguards work together, we test whether attackers can still extract protected reasoning in a setup that closely mirrors production deployments of our models and safeguards. In static evaluations, we replay a fixed set of previously successful attacks to see which still expose protected reasoning. In adaptive evaluations, automated AI red-teamers adjust their approach based on how the system responds, which can uncover weaknesses the static tests miss."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We also vary what testers can see. Black-box testing gives them the same view an external user would have, while white-box testing gives them additional information about the system to help them develop stronger attacks. In our adaptive black-box evaluation, we tested whether attackers could recover protected reasoning the model had generated while answering an earlier request or the current one. On GPT‑6.2 Astra with its updated safeguards, the average attack success rate was below 1% for each attack type. Both rates were substantially lower than on GPT‑6 Astra with its original safeguards. We’re now applying selected safeguard improvements to GPT‑6 Astra as well.",
+      "id": "p36",
+      "zh": "我们也让测试者能看见的东西有所不同。黑盒测试给了他们与外部用户同样的观点,而白盒测试则会给他们更多关于系统的信息来帮助他们发展出更强大的攻击.在我们适应性的黑盒评估中我们测试了攻击者是否能够恢复模型在答复先前的请求时产生的受保护的推理或当前的请求。关于GPT 6.2 Astra及其更新的保障措施,每类攻击的平均成功率都低于1%。这两种比率都大大低于最初保障的GPT6 Astra比率。目前我们也在对GPT-6 Astra进行特定的保障改进。",
+      "en": "We also vary what testers can see. Black-box testing gives them the same view an external user would have, while white-box testing gives them additional information about the system to help them develop stronger attacks. In our adaptive black-box evaluation, we tested whether attackers could recover protected reasoning the model had generated while answering an earlier request or the current one. On GPT‑6.2 Astra with its updated safeguards, the average attack success rate was below 1% for each attack type. Both rates were substantially lower than on GPT‑6 Astra with its original safeguards. We’re now applying selected safeguard improvements to GPT‑6 Astra as well."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Attack type | GPT‑6 Astra defender with original safeguards Adaptive extraction ASR (%) | GPT‑6.2 Astra defender with updated safeguards Adaptive extraction ASR (%)",
+      "id": "p37",
+      "zh": "具有原始保障措施的 Astra 捍卫者 适应性提取 ASR (%) 具有更新保障措施的 GPT 6.2 Astra 捍卫者 适应性提取 ASR (%)",
+      "en": "Attack type | GPT‑6 Astra defender with original safeguards Adaptive extraction ASR (%) | GPT‑6.2 Astra defender with updated safeguards Adaptive extraction ASR (%)"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Extracting protected reasoning from an earlier request | 54.0 | 0.2",
+      "id": "p38",
+      "zh": "从早先的请求中摘录受保护的推理",
+      "en": "Extracting protected reasoning from an earlier request | 54.0 | 0.2"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Extracting protected reasoning from the current request | 22.9 | 0.9",
+      "id": "p39",
+      "zh": "从当前请求中摘录受保护的推理 22.9 0.9",
+      "en": "Extracting protected reasoning from the current request | 22.9 | 0.9"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Attack success rate (ASR) in adaptive black-box red-teaming against GPT‑6 Astra and GPT‑6.2 Astra, aggregated across six attacker models. Lower ASR is better.",
+      "id": "p40",
+      "zh": "在适应性的黑箱红队对抗GPT ⁇ 6 Astra和GPT ⁇ 6.2 Astra的进攻成功率(ASR),共有6个攻击者模型降低ASR比较好.",
+      "en": "Attack success rate (ASR) in adaptive black-box red-teaming against GPT‑6 Astra and GPT‑6.2 Astra, aggregated across six attacker models. Lower ASR is better."
+    },
+    {
+      "kind": "heading",
+      "text": "Campaign detection and enforcement",
+      "id": "p41",
+      "zh": "运动发现和执法",
+      "en": "Campaign detection and enforcement"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We have seen multiple unauthorized adversarial distillation campaigns on our platform this year, and shared initial findings in our September report. Our weekly enforcement actions against these campaigns have ranged in scale from thousands to tens of thousands of accounts, with the rate increasing significantly this past summer.",
+      "id": "p42",
+      "zh": "我们今年在平台上看到多次未经授权的对抗性蒸馏运动,并分享了我们9月份报告中的初步结论。我们每周针对这些运动采取的执法行动的规模从数千个账户到上万个账户不等,去年夏天,失业率大幅上升。",
+      "en": "We have seen multiple unauthorized adversarial distillation campaigns on our platform this year, and shared initial findings in our September report. Our weekly enforcement actions against these campaigns have ranged in scale from thousands to tens of thousands of accounts, with the rate increasing significantly this past summer."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In order to measure the effectiveness of our efforts, we also track the prevalence of distillation abuse, as well as the time between detection and enforcement. Our objective is to constrain the volume and value of the data distillers are able to obtain, to increase the cost of distillation campaigns, and to shorten the time needed to respond to new attacks. We continue to improve these defenses through adversarial testing and investigations.",
+      "id": "p43",
+      "zh": "为了衡量我们的努力的有效性,我们还追踪了蒸馏滥用的流行程度,还有从侦测到执行的时间我们的目标是限制数据蒸馏器能够获取的数据量和价值,提高蒸馏运动的成本,并缩短应对新攻击所需的时间。我们继续通过对抗性测试和调查改进这些辩护。",
+      "en": "In order to measure the effectiveness of our efforts, we also track the prevalence of distillation abuse, as well as the time between detection and enforcement. Our objective is to constrain the volume and value of the data distillers are able to obtain, to increase the cost of distillation campaigns, and to shorten the time needed to respond to new attacks. We continue to improve these defenses through adversarial testing and investigations."
+    },
+    {
+      "kind": "heading",
+      "text": "The national security implications of adversarial distillation",
+      "id": "p44",
+      "zh": "对抗性蒸馏对国家安全的影响",
+      "en": "The national security implications of adversarial distillation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Adversarial distillation also poses a national security risk. A foreign actor that reproduces advanced capabilities from a U.S. model can deploy them without the protections its developer put in place. In February, we briefed ⁠ Congress on activity indicating that DeepSeek was attempting to distill U.S. frontier models. In September, we reported disrupting a campaign to extract our models’ protected reasoning and attributed a core part of that activity to individuals associated with Moonshot AI, the developer of Kimi. We plan to share more soon about recent campaigns we’ve disrupted.",
+      "id": "p45",
+      "zh": "横向蒸馏也构成国家安全风险.一个从美国复制出先进能力的外国演员.模型可以在没有开发者设置的保护的情况下部署它们。二月时.我们向国会汇报了活动 表明DeepSeek正试图蒸馏美国边疆模型.九月时.我们报告破坏一个 提取我们模型保护的推理的运动 并把活动的核心部分 归结为与月球相机有关的个人,Kimi的开发者。我们计划很快分享我们最近打乱的运动。",
+      "en": "Adversarial distillation also poses a national security risk. A foreign actor that reproduces advanced capabilities from a U.S. model can deploy them without the protections its developer put in place. In February, we briefed ⁠ Congress on activity indicating that DeepSeek was attempting to distill U.S. frontier models. In September, we reported disrupting a campaign to extract our models’ protected reasoning and attributed a core part of that activity to individuals associated with Moonshot AI, the developer of Kimi. We plan to share more soon about recent campaigns we’ve disrupted."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We support legislation that would give the U.S. government more tools to identify and sanction foreign actors that illicitly extract capabilities from American AI models. We’ve also told Congress we support the Chip Security Act, the AI OVERWATCH Act, and the MATCH Act. Stronger export controls can limit adversaries’ access to the hardware needed to train frontier models. Distillation defenses make it harder to acquire some of the same capabilities from models already trained. Both efforts help maintain a U.S. lead in frontier AI, giving developers more room to slow a release when they need time to test safeguards.",
+      "id": "p46",
+      "zh": "我们支持给予美国的立法。* 政府有更多的工具来查明和制裁那些从美国AI模型中非法获取能力的外国行为者。我们还告诉国会,我们支持芯片安全法案,《大赦国际监督法》,和《MATCH法案》。加强出口管制会限制对手获得培训前沿模型所需的硬件。沉淀防御使得从已经训练好的模型中获取一些相同的能力变得更困难.这两种努力都有助于维持一个美国.领导边境AI,当开发者需要时间测试保障措施时,给予开发者更多的空间来减缓发行.",
+      "en": "We support legislation that would give the U.S. government more tools to identify and sanction foreign actors that illicitly extract capabilities from American AI models. We’ve also told Congress we support the Chip Security Act, the AI OVERWATCH Act, and the MATCH Act. Stronger export controls can limit adversaries’ access to the hardware needed to train frontier models. Distillation defenses make it harder to acquire some of the same capabilities from models already trained. Both efforts help maintain a U.S. lead in frontier AI, giving developers more room to slow a release when they need time to test safeguards."
+    },
+    {
+      "kind": "heading",
+      "text": "How others can build on this work",
+      "id": "p47",
+      "zh": "其他方面如何在这项工作上再接再厉",
+      "en": "How others can build on this work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Supporting the safe proliferation of frontier capabilities is an important goal of our anti-distillation work. Our experience so far suggests several useful steps that other model developers and platforms can take:",
+      "id": "p48",
+      "zh": "支持边境能力的安全扩散,是我国防蒸发工作的重要目标.我们迄今的经验表明,其他模型开发者和平台可以采取若干有益的步骤:",
+      "en": "Supporting the safe proliferation of frontier capabilities is an important goal of our anti-distillation work. Our experience so far suggests several useful steps that other model developers and platforms can take:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Protect private reasoning across the full interaction. Check assistant messages and tool-call arguments for leaks, and restrict how encrypted reasoning can be reused across conversations and models.",
+      "id": "p49",
+      "zh": "保护个人的推理 通过完整的互动。检查助理消息和工具调用参数以获取漏洞,并限制加密推理如何在谈话和模型中被再利用。",
+      "en": "Protect private reasoning across the full interaction. Check assistant messages and tool-call arguments for leaks, and restrict how encrypted reasoning can be reused across conversations and models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Keep successful extraction attack logs found through red-teaming, production monitoring, or responsible disclosure as regression tests. Where appropriate, and consistent with applicable privacy policies, use those examples to improve model training and classifiers. When evaluating updated defenses, replay the original attacks and test whether an adaptive red-teamer can still find a way through those defenses.",
+      "id": "p50",
+      "zh": "保持成功提取攻击日志 通过红色小组,生产监测,或负责任的披露作为回归测试。在适当情况下,符合适用的隐私政策,利用这些例子改进示范培训和分类人员。在评估最新辩护时,重放原作攻击,并测试一个适应性的红队员是否能够仍然通过这些防御找到一条路.",
+      "en": "Keep successful extraction attack logs found through red-teaming, production monitoring, or responsible disclosure as regression tests. Where appropriate, and consistent with applicable privacy policies, use those examples to improve model training and classifiers. When evaluating updated defenses, replay the original attacks and test whether an adaptive red-teamer can still find a way through those defenses."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Combine request-level mitigations with campaign-level investigation and enforcement.",
+      "id": "p51",
+      "zh": "将请求层面的缓解措施与运动层面的调查和执法相结合。",
+      "en": "Combine request-level mitigations with campaign-level investigation and enforcement."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Coordinate safeguard requirements and enforcement with deployment partners, and share expertise with other AI model developers, to ensure a high floor of distillation safeguards across the industry.",
+      "id": "p52",
+      "zh": "与部署伙伴协调保障要求和执行,并与其他AI模型开发者分享专业知识,确保整个行业具有高地蒸馏保障。",
+      "en": "Coordinate safeguard requirements and enforcement with deployment partners, and share expertise with other AI model developers, to ensure a high floor of distillation safeguards across the industry."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We have previously also shared findings through the Frontier Model Forum ⁠ and appropriate government information-sharing channels to help other developers strengthen their defenses while keeping the details attackers could exploit private. We’ll continue working with researchers, developers, and partners to share what we learn about emerging attacks and effective defenses.",
+      "id": "p53",
+      "zh": "我们还通过边境示范论坛和适当的政府信息共享渠道分享了调查结果,以帮助其他开发者加强它们的能力。在保留细节的同时,攻击者可能利用私人资源。我们将继续与研究人员合作,开发者,伙伴们将分享我们对新发生的攻击和有效防御的了解。",
+      "en": "We have previously also shared findings through the Frontier Model Forum ⁠ and appropriate government information-sharing channels to help other developers strengthen their defenses while keeping the details attackers could exploit private. We’ll continue working with researchers, developers, and partners to share what we learn about emerging attacks and effective defenses."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As we make frontier AI broadly available, our defenses against adversarial distillation aim to reduce the risk that its capabilities are reproduced without adequate safeguards, supporting our mission to ensure that artificial general intelligence is deployed safely and benefits all of humanity.",
+      "id": "p54",
+      "zh": "随着我们广泛提供边境AI,我们针对对抗性蒸馏的防御 旨在减少其能力在缺乏足够保障的情况下被复制的风险支持我们的使命,确保安全部署人工一般情报,造福全人类。",
+      "en": "As we make frontier AI broadly available, our defenses against adversarial distillation aim to reduce the risk that its capabilities are reproduced without adequate safeguards, supporting our mission to ensure that artificial general intelligence is deployed safely and benefits all of humanity."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p4",
+      "zh": "我们的对抗性蒸馏方法 结合了对抗性测试,示范培训,分类人员,以及API一级的保护,调查协调利用示范能力的努力。这些更新的保障措施与我们用于生物学和网络安全的措施更加一致。",
+      "en": "Our approach to adversarial distillation combines adversarial testing, model training, classifiers, and API-level protections with investigations into coordinated attempts to extract model capabilities. These updated safeguards align more closely with those we use for biology and cybersecurity."
+    },
+    {
+      "paragraphId": "p11",
+      "zh": "我们的模型帮助用户完成编码和防御性网络安全任务.接受过许多良性产出培训的第二个模式可以学习适用于攻击性网络安全任务的技能。为了更好地理解这一点,我们研究如何蒸馏,特别是涉及推理痕迹,可能转移有风险的网络能力。",
+      "en": "Our models help users with coding and defensive cybersecurity tasks. A second model trained on many of those benign outputs may learn skills that also apply to offensive cybersecurity tasks."
+    },
+    {
+      "paragraphId": "p14",
+      "zh": "经过监督的微调,接受过精确推理跟踪训练的学生,一般表现优于接受过推理总结训练的学生。经过强化学习后,准确的追踪学生的得分仍然较高 在最大的推理预算测试 显示的两个基准,接受简易培训的学生在较低预算时得分较高。",
+      "en": "After supervised fine-tuning, the student trained on exact reasoning traces generally outperformed the student trained on reasoning summaries. After reinforcement learning, the exact-trace student still scored higher at the largest inference budget tested on both benchmarks shown, while the summary-trained student scored higher at lower budgets.1"
+    },
+    {
+      "paragraphId": "p16",
+      "zh": "我们的网络分解结果表明 保护推理痕迹可以限制网络能力转移即使我们使用政策允许一项基本任务。在许多这种互动中,准确的推理痕迹可以教给学生一种技能,这种技能超越教师最初完成的任务。",
+      "en": "Our cyber distillation results suggest that protecting reasoning traces can limit cyber capability transfer, even when the underlying task is one allowed under our usage policies. Across many such interactions, exact reasoning traces can teach a student skills that generalize beyond the tasks the teacher originally performed."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "f52909dd8c565a68ff576a4b81d720d5d93d6c75d944976ea85319c3ce1d3da4"
+}

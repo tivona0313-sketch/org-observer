@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "provider": "LLM · deepseek-v4-pro",
-  "translationProvider": "llm:deepseek-v4-pro",
-  "generatedAt": "2026-11-20T04:56:35.936272+00:00",
-  "revision": "abfae151e6bda0873f2c203d2fb0d146b0c73088ce7cf3e458f9132e1b1839fc",
+  "provider": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "generatedAt": "2026-12-04T03:34:28.879614+00:00",
+  "revision": "1593084d21f8fe6d30b5a3316a3c7c71b4d6374e2d008051e8e49d9cd365c64c",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -399,6 +399,686 @@
         "takeaway": "Record management's judgments about the future separately from the changes that actually occur, and then continuously track subsequent organizational actions.",
         "question": "Are we providing employees with time, real tasks, and feedback for AI learning, rather than just making demands?",
         "caveat": "The forward-looking judgments in the 2025 open letter are not realized results; they should be continuously reassessed in light of subsequent facts."
+      }
+    },
+    "rss-4346a676d698d15a2edc": {
+      "original": {
+        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+        "sourceTitle": "Introducing mid-conversation instructions in the Gemini API",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "在GeminiAPI中引入中间对话指示",
+        "summary": "更新系统指令和工具进行中间对话,同时保留您的快速缓存 。",
+        "sourceTitle": "在GeminiAPI中引入中间对话指示",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+        "sourceTitle": "Introducing mid-conversation instructions in the Gemini API",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-b609acd62fea23332e1a": {
+      "original": {
+        "title": "The latest AI news we announced in November 2026",
+        "summary": "Here are Google’s latest AI updates from November 2026",
+        "sourceTitle": "The latest AI news we announced in November 2026",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "2026年11月我们公布的最新AI新闻",
+        "summary": "以下是Google从2026年11月起的最新AI更新:",
+        "sourceTitle": "2026年11月我们公布的最新AI新闻",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "The latest AI news we announced in November 2026",
+        "summary": "Here are Google’s latest AI updates from November 2026",
+        "sourceTitle": "The latest AI news we announced in November 2026",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-2ea956b89775aa4a05c9": {
+      "original": {
+        "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+        "summary": "Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
+        "sourceTitle": "Introducing MedGemma 2: our most advanced open model for healthcare",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "介绍 MedGemma 2:我们最先进的开放医疗模式",
+        "summary": "开发者可以使用MedGemma 2,我们最先进的开放模式 健康AI,为服务器或离线设备建立临床工具。",
+        "sourceTitle": "介绍 MedGemma 2:我们最先进的开放医疗模式",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+        "summary": "Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
+        "sourceTitle": "Introducing MedGemma 2: our most advanced open model for healthcare",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-f72d1d40936600152823": {
+      "original": {
+        "title": "3 Gemini holiday trends — and prompts to try",
+        "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+        "sourceTitle": "3 Gemini holiday trends — and prompts to try",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "3 Gemini节日趋势——促使人们尝试",
+        "summary": "看Gemini的趋势显示 2026年的节日礼物购物旅行计划,以及厨房的交换—— 再加上需要尝试的提示。",
+        "sourceTitle": "3 Gemini节日趋势——促使人们尝试",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "3 Gemini holiday trends — and prompts to try",
+        "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+        "sourceTitle": "3 Gemini holiday trends — and prompts to try",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-0852e11e180c877cfc00": {
+      "original": {
+        "title": "Stay ahead of culture with YouTube Insights.",
+        "summary": "Uncover real-time trending content, creators, products, and metrics with YouTube Insights—the evolution of Insights Finder.",
+        "sourceTitle": "Stay ahead of culture with YouTube Insights.",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "与YouTube Insights保持文化领先.",
+        "summary": "解封实时趋势 内容,创造者,产品,与YouTube Insights的衡量标准——Insights Finder的进化.",
+        "sourceTitle": "与YouTube Insights保持文化领先.",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Stay ahead of culture with YouTube Insights.",
+        "summary": "Uncover real-time trending content, creators, products, and metrics with YouTube Insights—the evolution of Insights Finder.",
+        "sourceTitle": "Stay ahead of culture with YouTube Insights.",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-945434b71ed25cba0649": {
+      "original": {
+        "title": "How we measure alignment",
+        "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+        "sourceTitle": "How we measure alignment",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "我们如何衡量校正",
+        "summary": "我们通过静态电华测量对齐,培训和部署期间的监测,和对抗性审计。我们解释每一种方法可以揭示哪些内容,以及其不足之处。",
+        "sourceTitle": "我们如何衡量校正",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "How we measure alignment",
+        "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+        "sourceTitle": "How we measure alignment",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-4cb875fa8c036c79f5f0": {
+      "original": {
+        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "sourceTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "因图伊特和OpenAI 建造了NightFalcon,以保障复杂的工作流程",
+        "summary": "NightFalcon将因图伊特的商业环境与OpenAI的网络能力结合起来,实现调查自动化并指导补救.",
+        "sourceTitle": "因图伊特和OpenAI 建造了NightFalcon,以保障复杂的工作流程",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "sourceTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-3e66faa090f5761e701a": {
+      "original": {
+        "title": "Pillsbury is rethinking access to its collective legal knowledge",
+        "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+        "sourceTitle": "Pillsbury is rethinking access to its collective legal knowledge",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "Pillsbury正在重新思考获得其集体法律知识的机会",
+        "summary": "AI首席官员Oz Benamram解释AI如何帮助律师利用该公司以前的工作,同时将法律判决掌握在他们手中。",
+        "sourceTitle": "Pillsbury正在重新思考获得其集体法律知识的机会",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Pillsbury is rethinking access to its collective legal knowledge",
+        "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+        "sourceTitle": "Pillsbury is rethinking access to its collective legal knowledge",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-8914fd3ef0b5b92c8744": {
+      "original": {
+        "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+        "sourceTitle": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "引入Gemini4 Live和Gemini4 Live Translate",
+        "summary": "Gemini4 Live和Gemini4 Live Translate带来更快的音频和活口翻译,2 000多个声音,主动录影带,和聪明的眼衣。",
+        "sourceTitle": "引入Gemini4 Live和Gemini4 Live Translate",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+        "sourceTitle": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-d75d27e44fe63040f902": {
+      "original": {
+        "title": "See what 14 builders are making with Gemini 4 models",
+        "summary": "See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more.",
+        "sourceTitle": "See what 14 builders are making with Gemini 4 models",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "看14个建筑师用Gemini4型",
+        "summary": "见14个项目的建设者 Gemini4碳,氢,与尼永,包括一个发光的 三维地球,a 巴黎光学实验室,还有更多。",
+        "sourceTitle": "看14个建筑师用Gemini4型",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "See what 14 builders are making with Gemini 4 models",
+        "summary": "See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more.",
+        "sourceTitle": "See what 14 builders are making with Gemini 4 models",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-e97a78d5cce1946162fa": {
+      "original": {
+        "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+        "summary": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+        "sourceTitle": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "我们宣布了新的能源,基础设施,和哥伦比亚县的社区投资,格鲁吉亚。",
+        "summary": "Google正投资170亿美元在一个新的乔治亚数据中心校园.看看这个项目如何创造出上千个就业机会,并为地方能源方案提供资金。",
+        "sourceTitle": "我们宣布了新的能源,基础设施,和哥伦比亚县的社区投资,格鲁吉亚。",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+        "summary": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+        "sourceTitle": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-b29cd02dde08de0185eb": {
+      "original": {
+        "title": "The demand for frontier intelligence",
+        "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+        "sourceTitle": "The demand for frontier intelligence",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "对边境情报的需求",
+        "summary": "OpenAI Economic Research研究了企业如何越来越多地使用前沿推理模型,以及各种作用和能力在使用上有何不同。",
+        "sourceTitle": "对边境情报的需求",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "The demand for frontier intelligence",
+        "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+        "sourceTitle": "The demand for frontier intelligence",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-1e64b36b869d8d72f4a2": {
+      "original": {
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+        "sourceTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "OpenAI 和 Salesforce 扩展伙伴关系,将 Salesforce 工作流程引入 ChatGPT 和 点",
+        "summary": "OpenAI 和 Salesforce 扩大其伙伴关系,以带来销售,营销,和通过更新的插件向 ChatGPT 和点提供收入操作工作流程。",
+        "sourceTitle": "OpenAI 和 Salesforce 扩展伙伴关系,将 Salesforce 工作流程引入 ChatGPT 和 点",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+        "sourceTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-b0b0d8a03e09294cc39e": {
+      "original": {
+        "title": "Momentic builds software tests that adapt as products change",
+        "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+        "sourceTitle": "Momentic builds software tests that adapt as products change",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "Momentic 构建随着产品变化而适应的软件测试",
+        "summary": "使用GPT-6.2 Sol和GPT-6 Luna,动力的代理测试工作流程,Bug -bash 应用程序,诊断失败,还有更多,解放工程师建设.",
+        "sourceTitle": "Momentic 构建随着产品变化而适应的软件测试",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Momentic builds software tests that adapt as products change",
+        "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+        "sourceTitle": "Momentic builds software tests that adapt as products change",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-aefb1c9234289f7ff7c5": {
+      "original": {
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "summary": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+        "sourceTitle": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "细胞Gemma :预测细胞反应以帮助加速癌症研究",
+        "summary": "CellGemma预测了人类细胞如何响应候选治疗方法来帮助研究者优先考虑癌症治疗策略.",
+        "sourceTitle": "细胞Gemma :预测细胞反应以帮助加速癌症研究",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "summary": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+        "sourceTitle": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-ed4b49109d16c92fc6d8": {
+      "original": {
+        "title": "4 artists debut works from our first Dataland residency",
+        "summary": "Four artists debut new artworks in \"Plus Ultra\" at DATALAND, created through an AI residency with Google Arts & Culture.",
+        "sourceTitle": "4 artists debut works from our first Dataland residency",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "4位艺术家的首作 来自我们的第一个Dataland居住区",
+        "summary": "四位艺术家在DATALAND的\"Plus Ultra\"中 首演了新作品,通过AI在Google Arts & Culture的居住权创建.",
+        "sourceTitle": "4位艺术家的首作 来自我们的第一个Dataland居住区",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "4 artists debut works from our first Dataland residency",
+        "summary": "Four artists debut new artworks in \"Plus Ultra\" at DATALAND, created through an AI residency with Google Arts & Culture.",
+        "sourceTitle": "4 artists debut works from our first Dataland residency",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-0578a492dd719d534746": {
+      "original": {
+        "title": "OpenAI and AWS expand partnership at re:Invent",
+        "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+        "sourceTitle": "OpenAI and AWS expand partnership at re:Invent",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "OpenAI 和 AWS 在 re: Invention 上扩展伙伴关系",
+        "summary": "OpenAI和AWS正在扩大其伙伴关系,以帮助企业加强网络防御并让AI投入生产.",
+        "sourceTitle": "OpenAI 和 AWS 在 re: Invention 上扩展伙伴关系",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "OpenAI and AWS expand partnership at re:Invent",
+        "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+        "sourceTitle": "OpenAI and AWS expand partnership at re:Invent",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-c342853d324ffd162b14": {
+      "original": {
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+        "sourceTitle": "Netomi unlocks the agentic web for the enterprise",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "Netomi 为企业解锁代理网络",
+        "summary": "Netomi的代理数字体验工作室利用OpenAI的前沿智能,在每一个客户探索时塑造出一个品牌的数字世界.",
+        "sourceTitle": "Netomi 为企业解锁代理网络",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+        "sourceTitle": "Netomi unlocks the agentic web for the enterprise",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-ed36a6f663ddfbb00cf6": {
+      "original": {
+        "title": "People must remain in control of the future",
+        "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+        "sourceTitle": "People must remain in control of the future",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "人民必须掌握未来",
+        "summary": "OpenAI为共享AI安全标准提出一个起点,以帮助确保人们随着AI能力增强而保持控制.",
+        "sourceTitle": "人民必须掌握未来",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "People must remain in control of the future",
+        "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+        "sourceTitle": "People must remain in control of the future",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-e724fb2f2e5608d5b589": {
+      "original": {
+        "title": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+        "summary": "Shah Rukh Khan headlined House of Instagram 2026 in Mumbai on Friday. Ahead of the release of his much-awaited film KING, he joined filmmaker Karan Johar on stage to talk about storytelling, reinvention, his enduring connection with audiences and three decades at the centre of pop culture. The post ‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Le…",
+        "sourceTitle": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+        "source": "Meta Newsroom"
+      },
+      "zh": {
+        "title": "国王的Shah Rukh Khan在Instagram:讲故事的教训,创造性冒险,和一首新歌发布",
+        "summary": "Shah Rukh Khan于星期五在孟买的Instagram 2026 头条大楼.在他期待已久的电影KING发行前,他加入了电影制片人Karan Johar 在舞台上谈论讲故事,重新创造,他与观众的持久联系 和30年的流行文化中心。在Instagram的「国王」(Shah Rukh Khan)一文:讲故事的勒...",
+        "sourceTitle": "国王的Shah Rukh Khan在Instagram:讲故事的教训,创造性冒险,和一首新歌发布",
+        "source": "Meta 新闻中心"
+      },
+      "en": {
+        "title": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+        "summary": "Shah Rukh Khan headlined House of Instagram 2026 in Mumbai on Friday. Ahead of the release of his much-awaited film KING, he joined filmmaker Karan Johar on stage to talk about storytelling, reinvention, his enduring connection with audiences and three decades at the centre of pop culture. The post ‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Le…",
+        "sourceTitle": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+        "source": "Meta Newsroom"
+      }
+    },
+    "rss-ac2f786b30f6d45772c4": {
+      "original": {
+        "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+        "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+        "sourceTitle": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "GPT-6模型显示内在蛋白质设计能力",
+        "summary": "GPT-6模型利用推理和代码设计出蛋白质结构和序列.实验室测试发现5个目标都有约束的证据.",
+        "sourceTitle": "GPT-6模型显示内在蛋白质设计能力",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+        "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+        "sourceTitle": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-a3c9028eefd69cfd15ff": {
+      "original": {
+        "title": "Clay helps sales teams win with Codex and ChatGPT",
+        "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+        "sourceTitle": "Clay helps sales teams win with Codex and ChatGPT",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "Clay 帮助销售团队在 Codex 和 ChatGPT 中获胜",
+        "summary": "ChatGPT和Codex集成帮助克莱的用户研究交易,并将数据转化为上市游戏,和GPT-6模型处理推理.",
+        "sourceTitle": "Clay 帮助销售团队在 Codex 和 ChatGPT 中获胜",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Clay helps sales teams win with Codex and ChatGPT",
+        "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+        "sourceTitle": "Clay helps sales teams win with Codex and ChatGPT",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-89a905d5eae9fa3ef5a8": {
+      "original": {
+        "title": "How iFood scales coding agents across 15,000 repositories",
+        "summary": "该来源未提供摘要，请打开原文阅读。",
+        "sourceTitle": "How iFood scales coding agents across 15,000 repositories",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "iFood 如何在 15 000 个储存库中进行编码",
+        "summary": "该来源未提供摘要，请打开原文阅读。",
+        "sourceTitle": "iFood 如何在 15 000 个储存库中进行编码",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "How iFood scales coding agents across 15,000 repositories",
+        "summary": "This source does not provide a summary; please open the original text to read.",
+        "sourceTitle": "How iFood scales coding agents across 15,000 repositories",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-7e14b56be67443085907": {
+      "original": {
+        "title": "How Intentful uses dots to make more time for growth",
+        "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+        "sourceTitle": "How Intentful uses dots to make more time for growth",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "如何有意地利用点来创造更多的增长时间",
+        "summary": "Marina Petrova的点Aria帮助研究网站和建立提案,并主动地标出信息并解决问题。",
+        "sourceTitle": "如何有意地利用点来创造更多的增长时间",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "How Intentful uses dots to make more time for growth",
+        "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+        "sourceTitle": "How Intentful uses dots to make more time for growth",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-7b9e1527ad48bc879bf0": {
+      "original": {
+        "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+        "summary": "Muse is now in the UK: a personal AI agent that doesn't just answer questions, but one that you can task to get things done on your behalf The post Introducing Muse in the UK: A Personal AI Agent You Control appeared first on Meta Newsroom .",
+        "sourceTitle": "Introducing Muse in the UK: A Personal AI Agent You Control",
+        "source": "Meta Newsroom"
+      },
+      "zh": {
+        "title": "在联合王国介绍Muse:个人人工智能智能体你控制",
+        "summary": "Muse现在在英国:一个不只回答问题的个人AI智能体在英国介绍Muse的文章:一个个人AI智能体你控制 首次出现在Meta新闻室。",
+        "sourceTitle": "在联合王国介绍Muse:个人人工智能智能体你控制",
+        "source": "Meta 新闻中心"
+      },
+      "en": {
+        "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+        "summary": "Muse is now in the UK: a personal AI agent that doesn't just answer questions, but one that you can task to get things done on your behalf The post Introducing Muse in the UK: A Personal AI Agent You Control appeared first on Meta Newsroom .",
+        "sourceTitle": "Introducing Muse in the UK: A Personal AI Agent You Control",
+        "source": "Meta Newsroom"
+      }
+    },
+    "rss-00b157b41f1fc84a3aeb": {
+      "original": {
+        "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+        "summary": "Muse, Meta’s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps you already use, from your email and calendar to the retailer apps you shop on. Handing t…",
+        "sourceTitle": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+        "source": "Meta Newsroom"
+      },
+      "zh": {
+        "title": "Muse Now Professional in the UK: 现在在英国可以使用:缪斯有用吗?你留在控制区",
+        "summary": "缪斯,Meta的个人AI代理商,现在,联合王国的成年人可以使用。把它当做是帮手 工作堆积起来,就像追取退款一样续订汽车保险或维持校历。为了完成这些工作,你可以将Muse连接到你已经使用的应用程序上,从您的电子邮件和日历到零售商 应用您购买。正在处理...",
+        "sourceTitle": "Muse Now Professional in the UK: 现在在英国可以使用:缪斯有用吗?你留在控制区",
+        "source": "Meta 新闻中心"
+      },
+      "en": {
+        "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+        "summary": "Muse, Meta’s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps you already use, from your email and calendar to the retailer apps you shop on. Handing t…",
+        "sourceTitle": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+        "source": "Meta Newsroom"
+      }
+    },
+    "rss-10878202550bbbf922d1": {
+      "original": {
+        "title": "Connected intelligence for in-house legal",
+        "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
+        "sourceTitle": "Connected intelligence for in-house legal",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "内部法律方面的连接情报",
+        "summary": "看着OpenAI的\"史黛西·王\"和\"克雷格·布鲁尼\",玛丽·奥卡罗尔,LECG,以及Cooley的Richard Segal探索AI如何帮助内部法律团队连接商业环境,建立可重复使用的工作流程,并从外部顾问那里获得更多的资源。",
+        "sourceTitle": "内部法律方面的连接情报",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Connected intelligence for in-house legal",
+        "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
+        "sourceTitle": "Connected intelligence for in-house legal",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-1259b534687dd8b31711": {
+      "original": {
+        "title": "Richpanel helps companies automate 50% of support in 30 days",
+        "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+        "sourceTitle": "Richpanel helps companies automate 50% of support in 30 days",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "Richpanel帮助公司在30天内实现50%的支持自动化",
+        "summary": "Richpanel使用GPT-6 Astra和GPT-6.1 Sol为其AI辅助剂配备了工具和程序,和GPT -6卢娜的谈话。",
+        "sourceTitle": "Richpanel帮助公司在30天内实现50%的支持自动化",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Richpanel helps companies automate 50% of support in 30 days",
+        "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+        "sourceTitle": "Richpanel helps companies automate 50% of support in 30 days",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-7eab091a475df40e9bbf": {
+      "original": {
+        "title": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
+        "summary": "We brought researchers together for the Open Source AI For Science Summit, where they shared how they’re using AI to accelerate scientific discovery. The post Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine appeared first on Meta Newsroom .",
+        "sourceTitle": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
+        "source": "Meta Newsroom"
+      },
+      "zh": {
+        "title": "研究人员正在利用 Meta 的 开放- 重量 AI 模型来改变医学",
+        "summary": "我们召集研究人员参加科学开放源码AI峰会,他们分享了如何利用AI加速科学发现。在Meta Newsroom上首次出现。",
+        "sourceTitle": "研究人员正在利用 Meta 的 开放- 重量 AI 模型来改变医学",
+        "source": "Meta 新闻中心"
+      },
+      "en": {
+        "title": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
+        "summary": "We brought researchers together for the Open Source AI For Science Summit, where they shared how they’re using AI to accelerate scientific discovery. The post Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine appeared first on Meta Newsroom .",
+        "sourceTitle": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
+        "source": "Meta Newsroom"
+      }
+    },
+    "rss-1a10f1676d46fc01a909": {
+      "original": {
+        "title": "Perplexity and Intelligence",
+        "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+        "sourceTitle": "Perplexity and Intelligence",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "困惑和智力",
+        "summary": "复杂度如何衡量AI模型的进展,以及为什么它能帮助开发者建立评估新兴能力的共同方法。",
+        "sourceTitle": "困惑和智力",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Perplexity and Intelligence",
+        "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+        "sourceTitle": "Perplexity and Intelligence",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-7ad44f990f0c53ef2e2a": {
+      "original": {
+        "title": "Combatting adversarial distillation",
+        "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+        "sourceTitle": "Combatting adversarial distillation",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "对抗性蒸馏",
+        "summary": "OpenAI对对抗式蒸馏的分层方法结合了模型训练,保障措施,检测,和强制措施,防止能力提取。",
+        "sourceTitle": "对抗性蒸馏",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Combatting adversarial distillation",
+        "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+        "sourceTitle": "Combatting adversarial distillation",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-8145fefb47ff1ca9fa55": {
+      "original": {
+        "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+        "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
+        "sourceTitle": "Hebbia sees improvements in financial research with GPT-6 Astra",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "Hebbia认为GPT-6 Astra在金融研究方面有所改进。",
+        "summary": "Hebbia测试了GPT-6 Astra用于金融研究.其发布前评价发现,来源覆盖面有所扩大,引文相关性,和列报质量。",
+        "sourceTitle": "Hebbia认为GPT-6 Astra在金融研究方面有所改进。",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+        "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
+        "sourceTitle": "Hebbia sees improvements in financial research with GPT-6 Astra",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-c1a2af93db54bfcf7c21": {
+      "original": {
+        "title": "Can AI help scientists identify promising drug candidates?",
+        "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
+        "sourceTitle": "Can AI help scientists identify promising drug candidates?",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "AI能帮助科学家确定有前途的药物候选人吗?",
+        "summary": "MedChem Bench评价AI模型如何解释分子结构,从实验证据来看,并在早期药物发现中选择化合物。",
+        "sourceTitle": "AI能帮助科学家确定有前途的药物候选人吗?",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Can AI help scientists identify promising drug candidates?",
+        "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
+        "sourceTitle": "Can AI help scientists identify promising drug candidates?",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-585b84b1937546daaf84": {
+      "original": {
+        "title": "Advancing Science Together: Highlights From the Open Source AI for Science Summit",
+        "summary": "We brought researchers from universities, hospitals, and industry together for the Open Source AI for Science Summit, an event built around using open source AI to accelerate scientific discovery. The post Advancing Science Together: Highlights From the Open Source AI for Science Summit appeared first on Meta Newsroom .",
+        "sourceTitle": "Advancing Science Together: Highlights From the Open Source AI for Science Summit",
+        "source": "Meta Newsroom"
+      },
+      "zh": {
+        "title": "共同推进科学:来自科学峰会开放源码AI的要点",
+        "summary": "我们带来了来自大学的研究人员,医院,与工业界一起参加科学峰会的开放源码AI,利用开源AI来加速科学发现文章“共同推进科学”:《科学峰会开放源码AI》的要点首先出现在Meta新闻室。",
+        "sourceTitle": "共同推进科学:来自科学峰会开放源码AI的要点",
+        "source": "Meta 新闻中心"
+      },
+      "en": {
+        "title": "Advancing Science Together: Highlights From the Open Source AI for Science Summit",
+        "summary": "We brought researchers from universities, hospitals, and industry together for the Open Source AI for Science Summit, an event built around using open source AI to accelerate scientific discovery. The post Advancing Science Together: Highlights From the Open Source AI for Science Summit appeared first on Meta Newsroom .",
+        "sourceTitle": "Advancing Science Together: Highlights From the Open Source AI for Science Summit",
+        "source": "Meta Newsroom"
       }
     },
     "rss-63610b904de29506452a": {

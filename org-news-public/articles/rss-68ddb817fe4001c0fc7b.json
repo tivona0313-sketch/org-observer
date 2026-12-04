@@ -3,8 +3,221 @@
   "id": "rss-68ddb817fe4001c0fc7b",
   "url": "https://openai.com/index/advancing-chip-design-with-our-models",
   "sourceTitle": "Advancing chip design with OpenAI models",
-  "status": "unavailable",
-  "attemptedAt": "2026-11-19T22:58:08.050828+00:00",
-  "error": "http_403",
-  "nextAttempt": "2026-11-20T22:58:08.094580+00:00"
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:37:20.217282+00:00",
+  "fetchedAt": "2026-12-04T03:37:23.422139+00:00",
+  "finalURL": "https://openai.com/index/advancing-chip-design-with-our-models/",
+  "language": "en",
+  "originalTitle": "Advancing chip design with OpenAI models",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "OpenAI’s models are quickly improving the chips that power AI. In August,⁠ we shared how OpenAI engineers used our frontier models to accelerate the development of our first custom inference chip, Jalapeño. Here, we look more closely at the expert-level design improvements behind the Jalapeño gains and how we’re applying the same approach to deliver significant gains on third-party hardware with AMD.",
+      "id": "p1",
+      "zh": "OpenAI的模型正在迅速改进这种能动AI的芯片.8月,我们分享了 OpenAI 工程师如何使用我们的前沿模型 加速开发我们的第一个定制推理芯片,贾拉佩尼奥.在这里,我们更仔细地审视了哈拉佩尼奥成果背后的专家级设计改进,以及我们如何运用同样的方法为第三方带来重大收益。带有AMD的硬件.",
+      "en": "OpenAI’s models are quickly improving the chips that power AI. In August,⁠ we shared how OpenAI engineers used our frontier models to accelerate the development of our first custom inference chip, Jalapeño. Here, we look more closely at the expert-level design improvements behind the Jalapeño gains and how we’re applying the same approach to deliver significant gains on third-party hardware with AMD."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To measure our model’s ability at end to end chip design tasks, we evaluated successive generations on two open-source processor designs with interesting findings. And to ground capability development in trusted evaluators, we’re working with Synopsys to integrate frontier intelligence with the electronic design automation (EDA) tools that engineers already use to design and verify chips.",
+      "id": "p2",
+      "zh": "为了衡量我们的模型在结束芯片设计任务时的能力,我们用两个开源处理器设计 评估了几代人并且为了让受信任的评审人员掌握能力,我们与Synophs合作, 将前沿情报与工程师已经用来设计和验证芯片的电子设计自动化(EDA)工具结合起来。",
+      "en": "To measure our model’s ability at end to end chip design tasks, we evaluated successive generations on two open-source processor designs with interesting findings. And to ground capability development in trusted evaluators, we’re working with Synopsys to integrate frontier intelligence with the electronic design automation (EDA) tools that engineers already use to design and verify chips."
+    },
+    {
+      "kind": "heading",
+      "text": "Improving Jalapeño’s compute blocks",
+      "id": "p3",
+      "zh": "改进Jalapeño的计算块",
+      "en": "Improving Jalapeño’s compute blocks"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We started using GPT‑o3 mini to help design Jalapeño in early 2025. Even that early model found ways to make nontrivial PPA improvements, such as:",
+      "id": "p4",
+      "zh": "2025年初,我们开始使用GPT ⁇ o3微型来帮助设计哈拉佩尼奥.即使早期的模型 找到方法 使非三角 PPA 改进,例如:",
+      "en": "We started using GPT‑o3 mini to help design Jalapeño in early 2025. Even that early model found ways to make nontrivial PPA improvements, such as:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the vector unit, which manages and executes parallel computing tasks, the savings came from floating-point adders and multipliers, conversion functions, reduction logic, and the special-function unit. The models explored both alternative logic implementations and how to divide computations across pipeline stages, finding opportunities to share hardware and reduce intermediate storage.",
+      "id": "p5",
+      "zh": "在矢量单位中,管理和执行并行的计算任务,积蓄来自浮点加分和倍数,转换函数,还原逻辑,和特殊职能单位。这些模型探索了备选逻辑执行方法以及如何将计算划分为各个管道阶段,寻找分享硬件和减少中间存储的机会。",
+      "en": "In the vector unit, which manages and executes parallel computing tasks, the savings came from floating-point adders and multipliers, conversion functions, reduction logic, and the special-function unit. The models explored both alternative logic implementations and how to divide computations across pipeline stages, finding opportunities to share hardware and reduce intermediate storage."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the matrix unit, an arithmetic component, improvements accumulated across floating-point adders, multipliers, and low-precision dot-product circuits. One multiplier redesign used about 15% less cell area in synthesis while reducing latency from two clock cycles to one. A separate adder redesign reduced cell area by about 15% while retaining its two-cycle latency. Further improvements to dot-product logic and pipeline organization contributed additional savings across the block.",
+      "id": "p6",
+      "zh": "在矩阵单元中,算术成分,通过浮点添加器累积的改进,乘数,和低精度点产品电路。一次倍数重新设计在合成中使用了大约15%的细胞面积,同时将间隔从两个时钟周期降低到一个.单独的加法重新设计将单元格面积减少了约15%,同时保留其两周期的间隔。进一步改进点产品逻辑和管道组织有助于在整个区块内实现额外节约。",
+      "en": "In the matrix unit, an arithmetic component, improvements accumulated across floating-point adders, multipliers, and low-precision dot-product circuits. One multiplier redesign used about 15% less cell area in synthesis while reducing latency from two clock cycles to one. A separate adder redesign reduced cell area by about 15% while retaining its two-cycle latency. Further improvements to dot-product logic and pipeline organization contributed additional savings across the block."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Across the broader Jalapeño design effort, the team estimates that model proposed changes reduced standard-cell area by about 13% in the vector unit and 10% in the matrix unit. These optimizations were silicon proven during Jalapeño’s silicon bring-up⁠.",
+      "id": "p7",
+      "zh": "在更广泛的哈拉佩尼奥设计中,团队估计,模型提出的改变将矢量单位的标准细胞面积减少了约13%,矩阵单位减少了10%。在Jalapeño的硅提炼过程中,这些优化得到了硅的证明。",
+      "en": "Across the broader Jalapeño design effort, the team estimates that model proposed changes reduced standard-cell area by about 13% in the vector unit and 10% in the matrix unit. These optimizations were silicon proven during Jalapeño’s silicon bring-up⁠."
+    },
+    {
+      "kind": "heading",
+      "text": "Our collaboration with AMD",
+      "id": "p8",
+      "zh": "我们和AMD的合作",
+      "en": "Our collaboration with AMD"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We have partnered with AMD on PPA improvements and seen up to 14% improvement relative to heavily optimized baselines on the flagship GPU IP. Our model identified further improvements by rewriting the code that describes the chip’s circuits (SystemVerilog RTL). This represents roughly a year of progress achieved in less than 5 months–unprecedented results at the frontier of chip design. AMD has already included some of these changes in a recent design it sent for manufacturing, and added others to its production design files for use in future versions.",
+      "id": "p9",
+      "zh": "我们与AMD合作改进了PPA, 比起旗舰GPU IP的高度优化基线,改进了14%。我们的模型通过重写描述芯片电路的代码(SystemVerilog RTL)确定了进一步的改进.这大约代表了在不到5个月----芯片设计领域前所未有的成果----中取得的进展的一年。AMD已经将其中一些变化纳入了它最近发送给制造厂的设计中,并添加到其制作设计文档中,供未来版本使用.",
+      "en": "We have partnered with AMD on PPA improvements and seen up to 14% improvement relative to heavily optimized baselines on the flagship GPU IP. Our model identified further improvements by rewriting the code that describes the chip’s circuits (SystemVerilog RTL). This represents roughly a year of progress achieved in less than 5 months–unprecedented results at the frontier of chip design. AMD has already included some of these changes in a recent design it sent for manufacturing, and added others to its production design files for use in future versions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ve observed the model reason about RTL at the level of an expert microarchitect. The model can rewrite circuits that perform calculations, control operations, or move data. It used Synopsys tools to verify that each rewrite preserved the block’s behavior and to evaluate the trade-offs in power, performance, and area.",
+      "id": "p10",
+      "zh": "我们从专家微architect的层面上观察了RTL的模型原因。该模型可以重写执行计算工作的电路,控制操作,或移动数据。它使用Synopsys工具来验证每个重写都保留了街区的行为,并评价权力的取舍,表现,和面积。",
+      "en": "We’ve observed the model reason about RTL at the level of an expert microarchitect. The model can rewrite circuits that perform calculations, control operations, or move data. It used Synopsys tools to verify that each rewrite preserved the block’s behavior and to evaluate the trade-offs in power, performance, and area."
+    },
+    {
+      "kind": "paragraph",
+      "text": "AMD also verified single-digit percentage gains in PPA across key blocks of its upcoming next-generation flagship CPU using designs written by our model. Looking ahead, we expect further PPA improvements on top of GPU and CPU relative to the most optimized baseline.",
+      "id": "p11",
+      "zh": "AMD还用我们模型所写的设计,在即将到来的下一代旗舰CPU的各个关键块上,验证了PPA中单数百分数的增益。展望未来,我们期望PPA在GPU和CPU之上相对于最优化的基线有进一步的改进.",
+      "en": "AMD also verified single-digit percentage gains in PPA across key blocks of its upcoming next-generation flagship CPU using designs written by our model. Looking ahead, we expect further PPA improvements on top of GPU and CPU relative to the most optimized baseline."
+    },
+    {
+      "kind": "heading",
+      "text": "Optimizing RISC-V cores",
+      "id": "p12",
+      "zh": "优化RISC-V核心",
+      "en": "Optimizing RISC-V cores"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our results on Jalapeño and AMD’s chips show that models can make improvements in production designs. To measure the progression in chip design capabilities from one model generation to the next, we tested each model on two open-source 32-bit RISC-V cores. PicoRV32 is a compact core designed for reprogrammable chips called FPGAs. OpenTitan uses Ibex as the embedded processor in its security chip. Each is a complete processor core for embedded, microcontroller class workloads.",
+      "id": "p13",
+      "zh": "Jalapeño和AMD的芯片结果显示,模型可以改进生产设计。为了衡量芯片设计能力从一个模型生成到下一个模型的进度,我们在两个开源的32位RISC-V核心上测试了每个模型.PicoRV32是一个为可重制芯片而设计的紧凑芯片,称为FPGA.OpenTitan在其安全芯片中将Ibex作为嵌入式处理器.每个都是嵌入式的完整处理器核心,微控制器类工作量.",
+      "en": "Our results on Jalapeño and AMD’s chips show that models can make improvements in production designs. To measure the progression in chip design capabilities from one model generation to the next, we tested each model on two open-source 32-bit RISC-V cores. PicoRV32 is a compact core designed for reprogrammable chips called FPGAs. OpenTitan uses Ibex as the embedded processor in its security chip. Each is a complete processor core for embedded, microcontroller class workloads."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We gave each model the original hardware description for each core and asked it to increase throughput (the number of instructions the core can execute per second). For example, a change might let a core finish an instruction in fewer clock cycles but make each cycle take longer. Measuring throughput captures both effects.",
+      "id": "p14",
+      "zh": "我们给每个模型提供了每个核心的原始硬件描述,并要求它增加吞吐量(核心每秒可以执行的指示数量).譬如说.一个变化可能让核心在更短的时钟周期中完成一个指令,但使每个周期需要更长的时间.测量吞吐量能捕捉到两种效果.",
+      "en": "We gave each model the original hardware description for each core and asked it to increase throughput (the number of instructions the core can execute per second). For example, a change might let a core finish an instruction in fewer clock cycles but make each cycle take longer. Measuring throughput captures both effects."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We checked each design’s outputs in simulation. Designs scored zero if they failed a check or used more than 16 times the original core’s area. For designs that passed, we measured instructions per clock cycle on workloads hidden from the models. We took the geometric mean across those workloads and multiplied it by the maximum clock frequency estimated with Yosys. That gave us an estimate of instructions per second. For each core, we assigned the best throughput we observed under the same constraints a score of 1.0. The charts show the average score across runs, including those that scored zero.",
+      "id": "p15",
+      "zh": "我们检查了每个设计在模拟中的产出。如果检查失败或使用了超过原始核心区域16倍的设计得分为零。对于过去的设计,我们测量了每个时钟周期 隐藏在模型中的工作量我们用几何平均值来计算这些工作量,并乘以约西斯估计的最大时钟频率。估计每秒有指示对于每个核心,我们给在同样的限制下观察到的最佳吞吐量 分配了1.0分图表显示平均得分横跨,包括那些得分为零的人。",
+      "en": "We checked each design’s outputs in simulation. Designs scored zero if they failed a check or used more than 16 times the original core’s area. For designs that passed, we measured instructions per clock cycle on workloads hidden from the models. We took the geometric mean across those workloads and multiplied it by the maximum clock frequency estimated with Yosys. That gave us an estimate of instructions per second. For each core, we assigned the best throughput we observed under the same constraints a score of 1.0. The charts show the average score across runs, including those that scored zero."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With a comparable budget of about 112,000 tokens per run, GPT‑6.2 Astra had the highest average score on both cores. GPT‑6.1 Sol also outscored GPT‑5.6 Sol on both.",
+      "id": "p16",
+      "zh": "可比预算约为每次11.2万令令牌,GPT ⁇ 6.2 Astra在两个核心上的平均分都最高.GPT ⁇ 6.1 Sol的得分也超过了GPT ⁇ 5.6 Sol的得分。",
+      "en": "With a comparable budget of about 112,000 tokens per run, GPT‑6.2 Astra had the highest average score on both cores. GPT‑6.1 Sol also outscored GPT‑5.6 Sol on both."
+    },
+    {
+      "kind": "paragraph",
+      "text": "On the existing PicoRV32 core, GPT‑6.2 Astra has the highest mean score at the larger comparable budgets. Around 112,000 tokens, its score is about twice GPT‑6 Astra’s.",
+      "id": "p17",
+      "zh": "在现有的PicoRV32核心上,GPT6.2 Astra在较大的可比预算中的中分最高.大约112,000个纪念品,其得分大约为GPT%6 Astra的两倍.",
+      "en": "On the existing PicoRV32 core, GPT‑6.2 Astra has the highest mean score at the larger comparable budgets. Around 112,000 tokens, its score is about twice GPT‑6 Astra’s."
+    },
+    {
+      "kind": "paragraph",
+      "text": "On the existing Ibex core, GPT‑6.2 Astra’s mean score continues to climb across the higher budgets it reaches. GPT‑6 Astra and GPT‑6.1 Sol are closer together.",
+      "id": "p18",
+      "zh": "在现有的Ibex核心上,GPT6.2 Astra的中分继续攀升,GPT ⁇ 6 Astra和GPT ⁇ 6.1 Sol更相近.",
+      "en": "On the existing Ibex core, GPT‑6.2 Astra’s mean score continues to climb across the higher budgets it reaches. GPT‑6 Astra and GPT‑6.1 Sol are closer together."
+    },
+    {
+      "kind": "heading",
+      "text": "Designing a RISC-V core from a specification",
+      "id": "p19",
+      "zh": "从规格设计 RISC-V 核心",
+      "en": "Designing a RISC-V core from a specification"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For the second task, we gave each model written requirements and templates from the open-source code showing how the core connects to the rest of the system. The model chose how data would move through the core and how to divide the work into stages. For each core, we kept the correctness checks, memory and cache settings, and throughput objectives the same as in the RTL optimization task.",
+      "id": "p20",
+      "zh": "对于第二项任务,我们给出了每个模型的书面要求和模板 来自开源代码 显示核心如何连接到系统的其他部分。该模型选择了数据如何通过核心移动以及如何将工作分成几个阶段。对于每个核心,我们保持正确的检查,内存和缓存设置,和通过量目标与RTL优化任务相同。",
+      "en": "For the second task, we gave each model written requirements and templates from the open-source code showing how the core connects to the rest of the system. The model chose how data would move through the core and how to divide the work into stages. For each core, we kept the correctness checks, memory and cache settings, and throughput objectives the same as in the RTL optimization task."
+    },
+    {
+      "kind": "paragraph",
+      "text": "At about 112,000 tokens per run, all five models scored higher when they designed a core from written requirements than when they tried to improve the existing design. That held for both PicoRV32 and Ibex. GPT‑6.2 Astra gained more on Ibex than on PicoRV32. The full evaluation included 9,881 scored runs across both tasks, both cores, and all token budgets.",
+      "id": "p21",
+      "zh": "每跑约11.2万令牌,所有5个模型在根据书面要求设计出核心时的得分都高于试图改进现有设计时的得分.这为PicoRV32和Ibex两部都保留了下来.GPT-6.2 Astra在Ibex上得到的比PicoRV32上多.全面评价包括9 881分贯穿两个任务,两个核心,和所有象征性的预算。",
+      "en": "At about 112,000 tokens per run, all five models scored higher when they designed a core from written requirements than when they tried to improve the existing design. That held for both PicoRV32 and Ibex. GPT‑6.2 Astra gained more on Ibex than on PicoRV32. The full evaluation included 9,881 scored runs across both tasks, both cores, and all token budgets."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Starting from a PicoRV32 specification, GPT‑6.2 Astra passes a mean score of 0.7 near 112,000 tokens and scores higher at the next two observed budgets.",
+      "id": "p22",
+      "zh": "从PicoRV32规格开始,GPT ⁇ 6.2 Astra通过平均分0.7接近11.2万令令牌,并在后两个观察预算中得分较高.",
+      "en": "Starting from a PicoRV32 specification, GPT‑6.2 Astra passes a mean score of 0.7 near 112,000 tokens and scores higher at the next two observed budgets."
+    },
+    {
+      "kind": "paragraph",
+      "text": "On Ibex, GPT‑6.2 Astra averages about 0.75 near 112,000 tokens when designing from a specification. Its curve stays above the others at larger shared budgets.",
+      "id": "p23",
+      "zh": "在Ibex岛上,GPT-6.2 Astra在设计规格时,平均约0.75个近112,000个令牌.其曲线高于其他曲线,在更大的分担预算中。",
+      "en": "On Ibex, GPT‑6.2 Astra averages about 0.75 near 112,000 tokens when designing from a specification. Its curve stays above the others at larger shared budgets."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Starting from written requirements gives the models room to omit features found in the original cores, such as performance counters and additional instructions. Those features may do little to improve throughput on the test workloads, which could explain part of the score advantage. Requiring those features, setting a tighter limit on circuit area, and checking timing after physical synthesis would make the test more representative of production chip design.",
+      "id": "p24",
+      "zh": "从书面要求开始 给模型空间 忽略在原始核心中发现的特性,例如性能计数器和补充说明。这些特点对提高测试工作量的吞吐量可能无济于事,这可以解释部分的分数优势。需要这些特征,在电路区域设置更严格的限制,并且检查物理合成后的时机,将使试验更能代表生产芯片设计。",
+      "en": "Starting from written requirements gives the models room to omit features found in the original cores, such as performance counters and additional instructions. Those features may do little to improve throughput on the test workloads, which could explain part of the score advantage. Requiring those features, setting a tighter limit on circuit area, and checking timing after physical synthesis would make the test more representative of production chip design."
+    },
+    {
+      "kind": "heading",
+      "text": "What’s next",
+      "id": "p25",
+      "zh": "接下来是什么?",
+      "en": "What’s next"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We have demonstrated that our models can explore new processor architectures in RISC-V evals and contributed net new improvements on top of sophisticated production designs such as Jalapeño and AMD’s next generation flagship GPU and CPU. To ground model development in trusted evaluators and broaden the design challenges addressed, we’re partnering with Synopsys to train GPT‑Synopsys⁠, a new model, to use Synopsys electronic design automation (EDA) tools the way expert chip designers do.",
+      "id": "p26",
+      "zh": "我们已经证明,我们的模型可以在RISC-V evals中探索新的处理器架构,并在尖端生产设计的基础上促进新的净改进。作为Jalapeño和AMD的下一代旗舰GPU和CPU.使可信任的评价人员能够开发模型,并扩大所处理的设计挑战,我们与Synopsys合作培养GPT-Synopsys-,一个新的模式,使用 Synopsys 电子设计自动化(EDA)工具,就像专家芯片设计者那样。",
+      "en": "We have demonstrated that our models can explore new processor architectures in RISC-V evals and contributed net new improvements on top of sophisticated production designs such as Jalapeño and AMD’s next generation flagship GPU and CPU. To ground model development in trusted evaluators and broaden the design challenges addressed, we’re partnering with Synopsys to train GPT‑Synopsys⁠, a new model, to use Synopsys electronic design automation (EDA) tools the way expert chip designers do."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "OpenAI的模型正在迅速改进这种能动AI的芯片.8月,我们分享了 OpenAI 工程师如何使用我们的前沿模型 加速开发我们的第一个定制推理芯片,贾拉佩尼奥.在这里,我们更仔细地审视了哈拉佩尼奥成果背后的专家级设计改进,以及我们如何运用同样的方法为第三方带来重大收益。带有AMD的硬件.",
+      "en": "OpenAI’s models are quickly improving the chips that power AI. In August,⁠ we shared how OpenAI engineers used our frontier models to accelerate the development of our first custom inference chip, Jalapeño."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "为了衡量我们的模型在结束芯片设计任务时的能力,我们用两个开源处理器设计 评估了几代人并且为了让受信任的评审人员掌握能力,我们与Synophs合作, 将前沿情报与工程师已经用来设计和验证芯片的电子设计自动化(EDA)工具结合起来。",
+      "en": "To measure our model’s ability at end to end chip design tasks, we evaluated successive generations on two open-source processor designs with interesting findings. And to ground capability development in trusted evaluators, we’re working with Synopsys to integrate frontier intelligence with the electronic design automation (EDA) tools that engineers already use to design and verify chips."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "我们与AMD合作改进了PPA, 比起旗舰GPU IP的高度优化基线,改进了14%。我们的模型通过重写描述芯片电路的代码(SystemVerilog RTL)确定了进一步的改进.这大约代表了在不到5个月----芯片设计领域前所未有的成果----中取得的进展的一年。",
+      "en": "We have partnered with AMD on PPA improvements and seen up to 14% improvement relative to heavily optimized baselines on the flagship GPU IP. Our model identified further improvements by rewriting the code that describes the chip’s circuits (SystemVerilog RTL)."
+    },
+    {
+      "paragraphId": "p13",
+      "zh": "Jalapeño和AMD的芯片结果显示,模型可以改进生产设计。为了衡量芯片设计能力从一个模型生成到下一个模型的进度,我们在两个开源的32位RISC-V核心上测试了每个模型.PicoRV32是一个为可重制芯片而设计的紧凑芯片,称为FPGA.OpenTitan在其安全芯片中将Ibex作为嵌入式处理器.每个都是嵌入式的完整处理器核心,微控制器类工作量.",
+      "en": "Our results on Jalapeño and AMD’s chips show that models can make improvements in production designs. To measure the progression in chip design capabilities from one model generation to the next, we tested each model on two open-source 32-bit RISC-V cores."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "3b08c1e5df1b3635ba7c9f80f3627f60a4736aee47aa4ea522227496a598936a"
 }

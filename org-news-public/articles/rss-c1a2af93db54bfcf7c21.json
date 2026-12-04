@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-c1a2af93db54bfcf7c21",
+  "url": "https://openai.com/index/introducing-medchembench",
+  "sourceTitle": "Can AI help scientists identify promising drug candidates?",
+  "status": "ready",
+  "attemptedAt": "2026-12-04T03:36:59.632167+00:00",
+  "fetchedAt": "2026-12-04T03:37:01.918595+00:00",
+  "finalURL": "https://openai.com/index/introducing-medchembench/",
+  "language": "en",
+  "originalTitle": "Can AI help scientists identify promising drug candidates?",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Introducing MedChemBench, a benchmark that tests how well AI models read molecular structures, interpret experimental results, and choose which compounds to test next.",
+      "id": "p1",
+      "zh": "介绍MedChem Bench,测试AI模型如何读取分子结构的基准,解读实验结果,并选择下一步要测试的化合物。",
+      "en": "Introducing MedChemBench, a benchmark that tests how well AI models read molecular structures, interpret experimental results, and choose which compounds to test next."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re introducing MedChemBench, a benchmark that evaluates AI models on reasoning tasks drawn from medicinal chemistry research. It tests whether models can connect a molecule’s structure with experimental evidence to explain results, compare compounds, and predict their properties. Building AI that can reliably support this work is one step towards helping scientists develop better medicines.",
+      "id": "p2",
+      "zh": "我们介绍MedChem Bench,用于评价从药用化学研究中得出的推理任务的AI模型的基准。它测试模型是否能够将分子的结构与实验证据联系起来,以解释结果,比较化合物,并预测他们的属性。建立能可靠地支持这项工作的AI是帮助科学家开发更好药物的一个步骤.",
+      "en": "We’re introducing MedChemBench, a benchmark that evaluates AI models on reasoning tasks drawn from medicinal chemistry research. It tests whether models can connect a molecule’s structure with experimental evidence to explain results, compare compounds, and predict their properties. Building AI that can reliably support this work is one step towards helping scientists develop better medicines."
+    },
+    {
+      "kind": "paragraph",
+      "text": "One of the hardest parts of this work is that improving one property of a molecule can make another worse. A compound might act strongly against a disease related protein but be poorly absorbed or break down too quickly in the body. Medicinal chemists work through these tradeoffs by designing, making, and testing related compounds, then deciding what to try next. For AI to help, it needs to connect changes in molecular structure with experimental evidence and reason about what compounds are worth pursuing.",
+      "id": "p3",
+      "zh": "这项工作最难的一部份是改善一分子的特性可以使另一种情况更糟糕.一种化合物可能会对一种与疾病有关的蛋白质产生强烈作用,但在体内吸收不良或破损过快.药用化学家通过设计制作,和试验相关化合物,然后决定接下来要尝试什么。为了大赦国际的帮助,它需要将分子结构的变化与实验证据和关于值得追求的化合物的理由联系起来.",
+      "en": "One of the hardest parts of this work is that improving one property of a molecule can make another worse. A compound might act strongly against a disease related protein but be poorly absorbed or break down too quickly in the body. Medicinal chemists work through these tradeoffs by designing, making, and testing related compounds, then deciding what to try next. For AI to help, it needs to connect changes in molecular structure with experimental evidence and reason about what compounds are worth pursuing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "MedChemBench measures these abilities through 99 problems drawn from published research. At the xhigh reasoning setting, GPT‑6.2 Astra earned 84.5% of the available credit, compared with 83.3% for GPT‑6 Astra, 82.0% for GPT‑6.1 Sol, and 58.2% for GPT‑5.6 Sol. GPT‑6 Astra was strongest at reconstructing molecular structures and explaining experimental evidence. Selecting compounds and predicting their numerical properties proved harder for that model.",
+      "id": "p4",
+      "zh": "MedChem Bench通过从已发表的研究中得出的99个问题来测量这些能力.在x高的推理设置中,GPT-6.2 Astra获得84.5%的可用信贷;与GPT-6 Astra的83.3%相比,82%的GPT-6.1 Sol,和58.2%的GPT ⁇ 5.6 Sol.GPT ⁇ 6 Astra在重建分子结构并解释实验证据方面表现得最强.该模型更难选择化合物并预测其数值性质。",
+      "en": "MedChemBench measures these abilities through 99 problems drawn from published research. At the xhigh reasoning setting, GPT‑6.2 Astra earned 84.5% of the available credit, compared with 83.3% for GPT‑6 Astra, 82.0% for GPT‑6.1 Sol, and 58.2% for GPT‑5.6 Sol. GPT‑6 Astra was strongest at reconstructing molecular structures and explaining experimental evidence. Selecting compounds and predicting their numerical properties proved harder for that model."
+    },
+    {
+      "kind": "heading",
+      "text": "What MedChemBench grades",
+      "id": "p5",
+      "zh": "医学化学本科的成绩",
+      "en": "What MedChemBench grades"
+    },
+    {
+      "kind": "paragraph",
+      "text": "MedChemBench draws on 117 papers and patents and includes 761 distinct molecular structures. For most problems, models receive the context available at a chosen point in a research program: the biological target, the researchers’ goals, the compounds studied so far, and selected experimental findings.",
+      "id": "p6",
+      "zh": "MedChem Bench借鉴了117篇论文和专利,并包括了761个独特的分子结构.对于大多数问题,模型在研究计划中的选定点上接收到可用的上下文 :生物目标,研究人员的目标,迄今研究的化合物,和选定的实验结论。",
+      "en": "MedChemBench draws on 117 papers and patents and includes 761 distinct molecular structures. For most problems, models receive the context available at a chosen point in a research program: the biological target, the researchers’ goals, the compounds studied so far, and selected experimental findings."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The benchmark evaluates four components:",
+      "id": "p7",
+      "zh": "基准评价了四个组成部分:",
+      "en": "The benchmark evaluates four components:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Molecular structures. Correct atom connections and specified stereochemistry in molecules assembled from the drawings and chemical groups provided.",
+      "id": "p8",
+      "zh": "分子结构.从所提供的图纸和化学组别组装的分子中正确原子连接和指定立体化学。",
+      "en": "Molecular structures. Correct atom connections and specified stereochemistry in molecules assembled from the drawings and chemical groups provided."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scientific reasoning. Explanations supported by the supplied evidence, such as the reasons for choosing one compound over another.",
+      "id": "p9",
+      "zh": "科学推理.得到提供的证据支持的解释,例如选择一种化合物而不是另一种化合物的理由。",
+      "en": "Scientific reasoning. Explanations supported by the supplied evidence, such as the reasons for choosing one compound over another."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ranking and selection. Compound rankings and choices that meet the stated requirements.",
+      "id": "p10",
+      "zh": "排名与选拔.符合所述要求的复合排列和选择。",
+      "en": "Ranking and selection. Compound rankings and choices that meet the stated requirements."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Property predictions. Agreement with the numerical values and categories reported in the source material, including measured and calculated molecular properties.",
+      "id": "p11",
+      "zh": "地产预测.与源材料中报告的数值和类别一致,包括测量和计算出的分子性质。",
+      "en": "Property predictions. Agreement with the numerical values and categories reported in the source material, including measured and calculated molecular properties."
+    },
+    {
+      "kind": "heading",
+      "text": "Prediction across competing properties",
+      "id": "p12",
+      "zh": "跨相竞属性的预测",
+      "en": "Prediction across competing properties"
+    },
+    {
+      "kind": "paragraph",
+      "text": "One MedChemBench problem draws on research into inhibitors of PRMT5, a protein studied in cancer drug discovery. The model receives molecular structures and results from earlier experiments. It must predict how three related compounds will behave: how strongly they block PRMT5 in cells, how readily they cross a cell barrier, and how quickly liver enzymes break them down in a laboratory assay. Later experiments, withheld from the model, showed a tradeoff. Compound 23 blocked PRMT5 in cells at a lower concentration, while compound 24 crossed the cell barrier more readily and broke down more slowly in the liver-enzyme assay.",
+      "id": "p13",
+      "zh": "一个MedChem Bench问题利用了对PRMT5抑制剂的研究。a蛋白质在癌症药物发现中被研究过.该模型接收了分子结构以及早期实验的结果.它必须预测三种相关化合物将如何表现:他们是如何强烈地阻断 PRMT5在细胞,他们有多容易越过细胞屏障肝酶在实验室的化验中分解得多么快后来的实验,从模型中扣下,显示一个取舍。23号化合物在较低浓度的细胞中阻断了PRMT5,而第24号复合体则更方便地越过了细胞屏障,在肝脏-酶分析中更缓慢地破裂.",
+      "en": "One MedChemBench problem draws on research into inhibitors of PRMT5, a protein studied in cancer drug discovery. The model receives molecular structures and results from earlier experiments. It must predict how three related compounds will behave: how strongly they block PRMT5 in cells, how readily they cross a cell barrier, and how quickly liver enzymes break them down in a laboratory assay. Later experiments, withheld from the model, showed a tradeoff. Compound 23 blocked PRMT5 in cells at a lower concentration, while compound 24 crossed the cell barrier more readily and broke down more slowly in the liver-enzyme assay."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Predicting these properties together tests whether a model can connect molecular structures with several aspects of compound behavior. This reflects a central challenge in medicinal chemistry: stronger activity against a target does not necessarily come with better permeability or slower breakdown. The benchmark checks whether the model reconstructs the molecular structures correctly and how closely its predictions match experimental measurements. Predictions receive partial credit based on their closeness to the measured values. Measurements already supplied in the prompt must also be reproduced correctly.",
+      "id": "p14",
+      "zh": "预测这些属性一起测试一个模型是否能够将分子结构与复合行为的若干方面相连接.这反映了药用化学中的一个中心挑战:与目标相对的更强活不一定带来更好的通透性或更慢的分解.基准检查模型是否正确重建了分子结构,以及其预测与实验测量的相近程度.预测额根据其与所计量值的相近程度而获得部分信用.迅速提供的计量也必须正确复制。",
+      "en": "Predicting these properties together tests whether a model can connect molecular structures with several aspects of compound behavior. This reflects a central challenge in medicinal chemistry: stronger activity against a target does not necessarily come with better permeability or slower breakdown. The benchmark checks whether the model reconstructs the molecular structures correctly and how closely its predictions match experimental measurements. Predictions receive partial credit based on their closeness to the measured values. Measurements already supplied in the prompt must also be reproduced correctly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Small chemical changes can produce different property profiles. The task asks models to connect the structures with evidence about their behavior.",
+      "id": "p15",
+      "zh": "小的化学变化可以产生不同的属性剖面.任务要求模型将结构与他们行为的证据相连接.",
+      "en": "Small chemical changes can produce different property profiles. The task asks models to connect the structures with evidence about their behavior."
+    },
+    {
+      "kind": "heading",
+      "text": "Testing spatial reasoning in medicinal chemistry",
+      "id": "p16",
+      "zh": "药用化学中的空间推理测试",
+      "en": "Testing spatial reasoning in medicinal chemistry"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Before a model can reason about a compound’s properties, it needs to identify the molecule correctly. Chemical drawings encode atom connections, ring structures, and stereochemistry.",
+      "id": "p17",
+      "zh": "在模型能够解释一个化合物的特性之前,它需要正确识别分子。化学图纸编码原子连接,环形结构,和立体化学。",
+      "en": "Before a model can reason about a compound’s properties, it needs to identify the molecule correctly. Chemical drawings encode atom connections, ring structures, and stereochemistry."
+    },
+    {
+      "kind": "paragraph",
+      "text": "MedChemBench tests whether models preserve this information when reconstructing molecules from the drawings and chemical groups provided.",
+      "id": "p18",
+      "zh": "MedChem Bench测试模型在从所提供的图纸和化学组重建分子时是否保留了这一信息.",
+      "en": "MedChemBench tests whether models preserve this information when reconstructing molecules from the drawings and chemical groups provided."
+    },
+    {
+      "kind": "paragraph",
+      "text": "One problem asks models to assemble a molecule from a central structure and two attached groups while preserving an 18-atom ring. At the highest reasoning setting shared by all eleven models (xhigh), GPT‑6 Astra reconstructed this compound correctly in all ten responses. GPT‑5.6 Sol and GPT‑5.6 Luna failed across all ten responses.",
+      "id": "p19",
+      "zh": "一个问题要求模型在保留一个18-原子环的同时,将一个分子从一个中心结构和两个附着的组集合起来.在所有11个模型(x高)共用的最高推理设置中,GPT ⁇ 6 Astra在所有10个响应中正确重建了这个大院.GPT ⁇ 5.6 Sol和GPT ⁇ 5.6 Luna在所有10个答复中都失败了。",
+      "en": "One problem asks models to assemble a molecule from a central structure and two attached groups while preserving an 18-atom ring. At the highest reasoning setting shared by all eleven models (xhigh), GPT‑6 Astra reconstructed this compound correctly in all ten responses. GPT‑5.6 Sol and GPT‑5.6 Luna failed across all ten responses."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the illustrated answers, GPT‑5.6 Sol produced a 15-atom ring, while GPT‑5.6 Luna split the molecule into two disconnected fragments.",
+      "id": "p20",
+      "zh": "在所说明的答案中,GPT ⁇ 5.6 Sol生产出一个15原子环,而GPT ⁇ 5.6 Luna将分子分解为两个断开的碎片.",
+      "en": "In the illustrated answers, GPT‑5.6 Sol produced a 15-atom ring, while GPT‑5.6 Luna split the molecule into two disconnected fragments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These errors change the identity of the molecule being analyzed. This example tests a foundation of medicinal chemistry reasoning: whether the model can accurately represent the compound before interpreting its behavior.",
+      "id": "p21",
+      "zh": "这些错误改变了被分析的分子的特性.这个例子检验了药用化学推理的基础:模型是否能够在解释其行为之前准确代表化合物.",
+      "en": "These errors change the identity of the molecule being analyzed. This example tests a foundation of medicinal chemistry reasoning: whether the model can accurately represent the compound before interpreting its behavior."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Figure 1. The same input, different molecules",
+      "id": "p22",
+      "zh": "图1同样的投入,不同分子",
+      "en": "Figure 1. The same input, different molecules"
+    },
+    {
+      "kind": "paragraph",
+      "text": "These selected answers for compound 17 show a correct reconstruction, a smaller ring, and disconnected fragments.",
+      "id": "p23",
+      "zh": "这些17号院的答案 显示重建是正确的一个较小的戒指,和断开的碎片。",
+      "en": "These selected answers for compound 17 show a correct reconstruction, a smaller ring, and disconnected fragments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "While measuring the benchmark for structure components, Astra earned 95.4% of the available credit at xhigh. This result shows strong performance on reconstructing the molecular structures supplied in the tasks.",
+      "id": "p24",
+      "zh": "在衡量结构组成部分的基准时,Astra在x高处获得95.4%的可用信贷。这一结果表明,在重建任务中提供的分子结构方面表现强劲。",
+      "en": "While measuring the benchmark for structure components, Astra earned 95.4% of the available credit at xhigh. This result shows strong performance on reconstructing the molecular structures supplied in the tasks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We evaluated eleven GPT models at different reasoning-effort settings. Across the full benchmark, Astra earned 83.3% of the available credit at the shared xhigh setting, compared with 82.0% for GPT‑6.1 Sol, 75.1% for GPT‑6.1 Terra, and 58.2% for GPT‑5.6 Sol. At max effort, GPT‑6 Astra reached 83.8%. Higher reasoning settings improved scores, while large differences between models remained. The figure below plots performance against output tokens.",
+      "id": "p25",
+      "zh": "我们在不同的推理-努力设置中评价了11个GBT模型.在整个基准中,Astra在共享x高位设置时获得83.3%的可用信用,与GPT6.1 Sol的82.0%相比,75.1%用于GPT-6.1 Terra,和58.2%的GPT ⁇ 5.6 Sol.尽最大的努力GPT ⁇ 6 Astra达到83.8%.更高的推理设置提高了分数,模型之间的巨大差异依然存在。下图对照产出符号绘制性能图。",
+      "en": "We evaluated eleven GPT models at different reasoning-effort settings. Across the full benchmark, Astra earned 83.3% of the available credit at the shared xhigh setting, compared with 82.0% for GPT‑6.1 Sol, 75.1% for GPT‑6.1 Terra, and 58.2% for GPT‑5.6 Sol. At max effort, GPT‑6 Astra reached 83.8%. Higher reasoning settings improved scores, while large differences between models remained. The figure below plots performance against output tokens."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Figure 2. Performance versus token usage",
+      "id": "p26",
+      "zh": "图2性能与象征性使用",
+      "en": "Figure 2. Performance versus token usage"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Each point represents a model at one reasoning setting, showing 51 combinations across nine models from GPT‑5.6 onward. Scores are averaged across 99 problems; bars show 95% uncertainty intervals. Tokens include reasoning and the final answer.",
+      "id": "p27",
+      "zh": "每一个点代表一个模型 在一个推理环境,显示从GPT ⁇ 5.6上跨出9个型号的51个组合.在99个问题上平均得分;栏显示95%的不确定性间隔。托肯斯包括推理和最后的答案.",
+      "en": "Each point represents a model at one reasoning setting, showing 51 combinations across nine models from GPT‑5.6 onward. Scores are averaged across 99 problems; bars show 95% uncertainty intervals. Tokens include reasoning and the final answer."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The component results separate four abilities: reconstructing molecules, explaining findings, selecting compounds, and predicting measurements. This shows where models are strongest and where errors remain.",
+      "id": "p28",
+      "zh": "该部分结果将四种能力分开:重建分子,解释调查结果,选择化合物,并预测测量结果。这表明模型最强之处和错误依然存在之处。",
+      "en": "The component results separate four abilities: reconstructing molecules, explaining findings, selecting compounds, and predicting measurements. This shows where models are strongest and where errors remain."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Figure 3. Component performance versus token usage",
+      "id": "p29",
+      "zh": "图3构成部分性能与象征性使用",
+      "en": "Figure 3. Component performance versus token usage"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Component scores across reasoning settings. Token use is averaged over all 99 problems, as in Figure 2; bars show 95% uncertainty intervals.",
+      "id": "p30",
+      "zh": "组件得分跨推理设置.平均使用99个问题,如图2;栏显示95%的不确定性间隔。",
+      "en": "Component scores across reasoning settings. Token use is averaged over all 99 problems, as in Figure 2; bars show 95% uncertainty intervals."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra’s clearest strengths were in reconstructing molecular structures and explaining the scientific evidence. In selected reasoning examples from our preprint, Astra correctly identified structural changes and weighed their possible effects on protein binding, absorption, and metabolism.",
+      "id": "p31",
+      "zh": "Astra最明显的长处是重建分子结构和解释科学证据。在我们的预印本上的一些推理例子Astra正确识别出结构变化,并权衡其可能对蛋白质绑定的影响,匀支,和新陈代谢。",
+      "en": "Astra’s clearest strengths were in reconstructing molecular structures and explaining the scientific evidence. In selected reasoning examples from our preprint, Astra correctly identified structural changes and weighed their possible effects on protein binding, absorption, and metabolism."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Where selection and prediction remain difficult, Astra earned 95.4% of the available structure credit at xhigh, but only about half the credit for selecting compounds and predicting numerical properties. These categories use different tasks and scoring rules, but the results show substantial room to improve predictions and compound choices.",
+      "id": "p32",
+      "zh": "如果选择和预测仍然困难,Astra在x高的可用结构信贷中赚取了95.4%,但用于选择化合物和预测数字属性的功率只有大约一半。这些类别使用不同的任务和评分规则,但结果显示,在改进预测和复合选择方面有很大的空间。",
+      "en": "Where selection and prediction remain difficult, Astra earned 95.4% of the available structure credit at xhigh, but only about half the credit for selecting compounds and predicting numerical properties. These categories use different tasks and scoring rules, but the results show substantial room to improve predictions and compound choices."
+    },
+    {
+      "kind": "heading",
+      "text": "Where we go from here",
+      "id": "p33",
+      "zh": "我们从何而去",
+      "en": "Where we go from here"
+    },
+    {
+      "kind": "paragraph",
+      "text": "These results do not establish whether models can discover new drugs or improve laboratory decisions. Prior exposure to the published sources cannot be ruled out, and each response was a single attempt without tools, feedback, or new experiments. While the benchmark evaluates reasoning from historical evidence rather than real-world drug discovery, its results help identify where models are advancing and where challenges remain. We believe MedChemBench will support continued progress and look forward to sharing updates as our models advance to serve the field.",
+      "id": "p34",
+      "zh": "这些结果不能确定模型是否能够发现出新的药物或改进实验室的决定。不能排除事先接触已公布的资料来源,每一次答复都是一次尝试,没有工具,反馈,或新的实验。虽然基准从历史证据而不是现实世界的毒品发现来评价推理,其结果有助于确定哪些模式正在取得进展,哪些挑战仍然存在。我们相信,MedChem Bench将支持继续取得进展,并期待着随着我们为外地服务的模型的推进,分享最新情况。",
+      "en": "These results do not establish whether models can discover new drugs or improve laboratory decisions. Prior exposure to the published sources cannot be ruled out, and each response was a single attempt without tools, feedback, or new experiments. While the benchmark evaluates reasoning from historical evidence rather than real-world drug discovery, its results help identify where models are advancing and where challenges remain. We believe MedChemBench will support continued progress and look forward to sharing updates as our models advance to serve the field."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p2",
+      "zh": "我们介绍MedChem Bench,用于评价从药用化学研究中得出的推理任务的AI模型的基准。它测试模型是否能够将分子的结构与实验证据联系起来,以解释结果,比较化合物,并预测他们的属性。",
+      "en": "We’re introducing MedChemBench, a benchmark that evaluates AI models on reasoning tasks drawn from medicinal chemistry research. It tests whether models can connect a molecule’s structure with experimental evidence to explain results, compare compounds, and predict their properties."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "MedChem Bench通过从已发表的研究中得出的99个问题来测量这些能力.在x高的推理设置中,GPT-6.2 Astra获得84.5%的可用信贷;与GPT-6 Astra的83.3%相比,82%的GPT-6.1 Sol,和58.2%的GPT ⁇ 5.6 Sol.GPT ⁇ 6 Astra在重建分子结构并解释实验证据方面表现得最强.该模型更难选择化合物并预测其数值性质。",
+      "en": "MedChemBench measures these abilities through 99 problems drawn from published research. At the xhigh reasoning setting, GPT‑6.2 Astra earned 84.5% of the available credit, compared with 83.3% for GPT‑6 Astra, 82.0% for GPT‑6.1 Sol, and 58.2% for GPT‑5.6 Sol."
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "MedChem Bench借鉴了117篇论文和专利,并包括了761个独特的分子结构.对于大多数问题,模型在研究计划中的选定点上接收到可用的上下文 :生物目标,研究人员的目标,迄今研究的化合物,和选定的实验结论。",
+      "en": "MedChemBench draws on 117 papers and patents and includes 761 distinct molecular structures. For most problems, models receive the context available at a chosen point in a research program: the biological target, the researchers’ goals, the compounds studied so far, and selected experimental findings."
+    },
+    {
+      "paragraphId": "p13",
+      "zh": "一个MedChem Bench问题利用了对PRMT5抑制剂的研究。a蛋白质在癌症药物发现中被研究过.该模型接收了分子结构以及早期实验的结果.它必须预测三种相关化合物将如何表现:他们是如何强烈地阻断 PRMT5在细胞,他们有多容易越过细胞屏障肝酶在实验室的化验中分解得多么快后来的实验,从模型中扣下,显示一个取舍。",
+      "en": "One MedChemBench problem draws on research into inhibitors of PRMT5, a protein studied in cancer drug discovery. The model receives molecular structures and results from earlier experiments."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "bdb15ed873815bd5b548dbe94b98ceb97b15524c235faa8d618c426b6973e7ae"
+}

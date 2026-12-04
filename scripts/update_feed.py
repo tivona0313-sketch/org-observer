@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch official RSS once and atomically update the published snapshot."""
+"""Fetch official RSS and atomically update the published feed snapshot."""
 import argparse
 import importlib.util
 import json
@@ -7,9 +7,6 @@ import os
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from translate_feed import prepare_bilingual, write_snapshots
-from update_content import update_content
-
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("org_news_server", ROOT / "org-news/server.py")
 collector = importlib.util.module_from_spec(spec)
@@ -27,7 +24,19 @@ def next_schedule(current):
                 return candidate.isoformat()
 
 
-def refresh(output, *, retranslate=False):
+def write_feed_snapshot(path, payload):
+    temporary = path.with_suffix(".tmp")
+    try:
+        temporary.write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+        temporary.replace(path)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
+def refresh(output):
     old = {"articles": [], "sources": []}
     if output.exists():
         old = json.loads(output.read_text(encoding="utf-8"))
@@ -62,9 +71,14 @@ def refresh(output, *, retranslate=False):
         # A local validation run must not claim a live cloud scheduler.
         "deploymentMode": "github-actions" if os.environ.get("GITHUB_ACTIONS") == "true" else "static-snapshot",
     }
-    bilingual = prepare_bilingual(payload["articles"], output.parent, retranslate=retranslate)
-    write_snapshots(output, payload, bilingual)
-    update_content(output.parent, payload["articles"], retranslate=retranslate)
+    # A separate translation run adds this marker back once it has translated
+    # the exact article set. Do not claim that a fresh RSS snapshot is aligned
+    # with an older bilingual cache.
+    payload.pop("bilingualRevision", None)
+    # Feed collection must remain available when the optional translation
+    # service is paused or out of credit. New entries render in their source
+    # language until the separate translation workflow is run.
+    write_feed_snapshot(output, payload)
     print(f'Updated {output.name}: {len(payload["articles"])} articles; {succeeded}/4 sources succeeded')
     return payload
 
@@ -72,6 +86,5 @@ def refresh(output, *, retranslate=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "org-news-public/feed.json")
-    parser.add_argument("--retranslate", action="store_true")
     args = parser.parse_args()
-    refresh(args.output.resolve(), retranslate=args.retranslate)
+    refresh(args.output.resolve())

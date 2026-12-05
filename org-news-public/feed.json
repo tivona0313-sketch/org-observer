@@ -34,6 +34,23 @@
       "sourceId": "meta"
     },
     {
+      "id": "rss-d5586bff1aad9fb6a4c5",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "date": "2026-12-04",
+      "categories": [
+        "人才结构",
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Sierra completes 3 months of work in 2 days with Codex",
+      "sourceId": "openai"
+    },
+    {
       "id": "rss-4346a676d698d15a2edc",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
@@ -3809,35 +3826,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-04T23:05:37.659045+00:00",
-      "lastSuccess": "2026-12-04T23:05:37.810923+00:00",
+      "attemptedAt": "2026-12-05T05:15:40.116524+00:00",
+      "lastSuccess": "2026-12-05T05:15:40.230578+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-04T23:05:37.659794+00:00",
-      "lastSuccess": "2026-12-04T23:05:37.826802+00:00",
+      "attemptedAt": "2026-12-05T05:15:40.116949+00:00",
+      "lastSuccess": "2026-12-05T05:15:40.394517+00:00",
       "count": 10
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-04T23:05:37.660561+00:00",
-      "lastSuccess": "2026-12-04T23:05:37.798624+00:00",
+      "attemptedAt": "2026-12-05T05:15:40.117260+00:00",
+      "lastSuccess": "2026-12-05T05:15:40.243538+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-04T23:05:37.661276+00:00",
-      "lastSuccess": "2026-12-04T23:05:38.946651+00:00",
+      "attemptedAt": "2026-12-05T05:15:40.117601+00:00",
+      "lastSuccess": "2026-12-05T05:15:41.249895+00:00",
       "count": 4
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-04T23:05:38.948062+00:00",
-  "nextRefresh": "2026-12-05T04:17:00+00:00",
+  "lastRefresh": "2026-12-05T05:15:41.250700+00:00",
+  "nextRefresh": "2026-12-05T10:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "cd9a58e51fbfe15fb486a177e39c69c8d5b383264f527afc7c51c1d56b76eb9c"
+  "bilingualRevision": "d0c96183f3ae48fd214d56f61eafb052407ca965a37fc5155ab833699356eee6"
 }

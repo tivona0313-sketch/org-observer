@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T23:06:20.093412+00:00",
+  "updatedAt": "2026-12-05T05:15:51.736084+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -78,6 +78,13 @@
       "sourceTitle": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
       "contentHash": "ce992898708bc41e3747994ab79198aaeed0a2376c25c86131b41728b2fec1cf",
       "fetchedAt": "2026-12-04T17:17:21.611879+00:00"
+    },
+    "rss-d5586bff1aad9fb6a4c5": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "sourceTitle": "Sierra completes 3 months of work in 2 days with Codex",
+      "contentHash": "f8a740ec1c473f42462a0889a02c09ab45b465c7fd206529a86ad30cae81d635",
+      "fetchedAt": "2026-12-05T05:15:44.673235+00:00"
     },
     "rss-4346a676d698d15a2edc": {
       "status": "ready",

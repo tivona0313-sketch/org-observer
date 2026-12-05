@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-d5586bff1aad9fb6a4c5",
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "sourceTitle": "Sierra completes 3 months of work in 2 days with Codex",
+  "status": "ready",
+  "attemptedAt": "2026-12-05T05:15:42.529688+00:00",
+  "fetchedAt": "2026-12-05T05:15:44.673235+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
+  "language": "en",
+  "originalTitle": "Sierra completes 3 months of work in 2 days with Codex",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "id": "p1",
+      "zh": "Sierra使用 Codex 来构建和扩展一个内部AI平台,帮助员工找到答案,筹备会议,舰船代码,还有更多",
+      "en": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Startup",
+      "id": "p2",
+      "zh": "公司规模 :启动",
+      "en": "Company size: Startup"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Technology",
+      "id": "p3",
+      "zh": "工业:技术",
+      "en": "Industry: Technology"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: Codex",
+      "id": "p4",
+      "zh": "产品:代码",
+      "en": "Products: Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Results",
+      "id": "p5",
+      "zh": "结果",
+      "en": "Results"
+    },
+    {
+      "kind": "paragraph",
+      "text": "1 week",
+      "id": "p6",
+      "zh": "1个星期",
+      "en": "1 week"
+    },
+    {
+      "kind": "paragraph",
+      "text": "To get an end-to-end cloud agent running with Codex",
+      "id": "p7",
+      "zh": "用 Codex 运行端到端的云代理",
+      "en": "To get an end-to-end cloud agent running with Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Results",
+      "id": "p8",
+      "zh": "结果",
+      "en": "Results"
+    },
+    {
+      "kind": "paragraph",
+      "text": "90%",
+      "id": "p9",
+      "zh": "90% (%)",
+      "en": "90%"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Of the team using Pinecone within 3 months of launch",
+      "id": "p10",
+      "zh": "在发射后3个月内使用Pinecone的队伍中",
+      "en": "Of the team using Pinecone within 3 months of launch"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Results",
+      "id": "p11",
+      "zh": "结果",
+      "en": "Results"
+    },
+    {
+      "kind": "paragraph",
+      "text": "2 days",
+      "id": "p12",
+      "zh": "2天时间",
+      "en": "2 days"
+    },
+    {
+      "kind": "paragraph",
+      "text": "To build role-based access control vs. an estimated 3 months without Codex",
+      "id": "p13",
+      "zh": "建立基于角色的访问控制 vs.估计有3个月没有编码",
+      "en": "To build role-based access control vs. an estimated 3 months without Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sierra ⁠ builds AI agents that help companies like DIRECTV and Rocket Mortgage deliver better customer experiences and grow their businesses. To put the same technology to work internally, Sierra built an AI platform called Pinecone to help transform employees’ everyday work.",
+      "id": "p14",
+      "zh": "Sierra QQ建立AI代理,帮助DIRECTV和火箭抵押等公司提供更好的客户经验并发展业务.为了让同样的技术在内部运作Sierra建立了一个名为Pinecone的AI平台,以帮助改变雇员的日常工作。",
+      "en": "Sierra ⁠ builds AI agents that help companies like DIRECTV and Rocket Mortgage deliver better customer experiences and grow their businesses. To put the same technology to work internally, Sierra built an AI platform called Pinecone to help transform employees’ everyday work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Allen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues used Codex ⁠ both to build Pinecone and to handle employees’ tasks within it. Three months after Pinecone’s internal launch, more than 90% of Sierra was using it.",
+      "id": "p15",
+      "zh": "陈艾伦Sierra的AI加速小组的工程师,他的同僚们用Codex  ⁇ 来建造皮内科内,Pinecone内部发射三个月后,超过90%的Sierra使用过它。",
+      "en": "Allen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues used Codex ⁠ both to build Pinecone and to handle employees’ tasks within it. Three months after Pinecone’s internal launch, more than 90% of Sierra was using it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Codex has been there the whole way for us.”",
+      "id": "p16",
+      "zh": "“Codex对我们来说是一路的。”",
+      "en": "“Codex has been there the whole way for us.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "— Allen Chen, Engineer, AI Acceleration, Sierra",
+      "id": "p17",
+      "zh": "-陈艾伦,工程师AI加速,塞拉利昂",
+      "en": "— Allen Chen, Engineer, AI Acceleration, Sierra"
+    },
+    {
+      "kind": "heading",
+      "text": "Getting a cloud agent running in a week with Codex",
+      "id": "p18",
+      "zh": "用 Codex 在一周内运行一个云代理",
+      "en": "Getting a cloud agent running in a week with Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sierra knew how much work goes into building an agent harness, the software around a model that manages how it uses tools and carries out tasks, because the company had spent its early years developing one for its customers.",
+      "id": "p19",
+      "zh": "Sierra知道建造毒剂控制带需要多少工作软件围绕着一个模型,它管理如何使用工具并执行任务,因为公司早年就为客户开发了这种软件。",
+      "en": "Sierra knew how much work goes into building an agent harness, the software around a model that manages how it uses tools and carries out tasks, because the company had spent its early years developing one for its customers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Allen says building an agent harness can take entire teams months. His team wanted to move faster by using an existing harness, freeing up engineering capacity for Sierra-specific features. Those included ways to keep internal and customer data separate and custom tools for testing and evaluating agents.",
+      "id": "p20",
+      "zh": "艾伦说,建造一个智能体吊带需要整个团队几个月的时间.他的团队想用现有的绳索加快行动速度,* 释放Sierra具体特征的工程能力。其中包括如何将内部数据和客户数据与测试和评价代理人的定制工具分开。",
+      "en": "Allen says building an agent harness can take entire teams months. His team wanted to move faster by using an existing harness, freeing up engineering capacity for Sierra-specific features. Those included ways to keep internal and customer data separate and custom tools for testing and evaluating agents."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The team connected Pinecone to Codex’s agent harness through the Codex app server. Pinecone relies on the app server to manage tools, MCP connections and skills, start and stop threads, create side threads, and steer work in progress.",
+      "id": "p21",
+      "zh": "团队通过Codex应用服务器将Pinecone连接到Codex的代理吊带上.Pinecone依靠应用服务器来管理工具,MCP的连接和技能,开始和停止线程,创建侧线程,并指导正在进行的工作。",
+      "en": "The team connected Pinecone to Codex’s agent harness through the Codex app server. Pinecone relies on the app server to manage tools, MCP connections and skills, start and stop threads, create side threads, and steer work in progress."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We knew that we didn’t want to invest most of our resources in building something that already existed in open source that Codex had already optimized and made available as a great product for us.”",
+      "id": "p22",
+      "zh": "“我们知道,我们不想将我们的大部分资源投入到 已经存在于开放源码中的东西上。对我们来说,这是伟大的产品。”",
+      "en": "“We knew that we didn’t want to invest most of our resources in building something that already existed in open source that Codex had already optimized and made available as a great product for us.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "— Allen Chen, Engineer, AI Acceleration, Sierra",
+      "id": "p23",
+      "zh": "-陈艾伦,工程师AI加速,塞拉利昂",
+      "en": "— Allen Chen, Engineer, AI Acceleration, Sierra"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The team mapped out much of the sandbox infrastructure and product in a couple of days. Using the Codex app server, it had an end-to-end cloud agent running in just one week. The team then used Pinecone to accelerate further development.",
+      "id": "p24",
+      "zh": "团队在几天内绘制了大部分沙盒基础设施和产品.使用 Codex 应用程序服务器,它有一个端到端的云代理 运行在仅仅一个星期。球队随后利用皮内科内加速了进一步的发展.",
+      "en": "The team mapped out much of the sandbox infrastructure and product in a couple of days. Using the Codex app server, it had an end-to-end cloud agent running in just one week. The team then used Pinecone to accelerate further development."
+    },
+    {
+      "kind": "heading",
+      "text": "Bringing agents into everyday work at Sierra",
+      "id": "p25",
+      "zh": "在Sierra的日常工作",
+      "en": "Bringing agents into everyday work at Sierra"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development. Beyond supporting open enrollment and answering internal product and data questions, Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages.",
+      "id": "p26",
+      "zh": "整个塞拉的队伍现在都依靠皮内康了包括上市,人力资源,金融,和代理人的开发。除了支持开放入学和回答内部产品和数据问题之外,Pinecone生成会议说明和议程,帮助团队做好准备并保持正轨.也帮助员工在代码评论和Slack消息上停留.",
+      "en": "Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development. Beyond supporting open enrollment and answering internal product and data questions, Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As adoption grew, requests for features and reliability improvements followed. Pinecone was becoming essential to daily operations, and its permissions needed to keep pace. “Our whole company now depends on it,” Allen says.",
+      "id": "p27",
+      "zh": "随着收养的增长,要求改进特性和可靠性。皮内康正变得对日常运作至关重要,和它的许可需要跟上步伐。Allen说,“我们整个公司现在都靠它了。”",
+      "en": "As adoption grew, requests for features and reliability improvements followed. Pinecone was becoming essential to daily operations, and its permissions needed to keep pace. “Our whole company now depends on it,” Allen says."
+    },
+    {
+      "kind": "heading",
+      "text": "Shipping a major platform upgrade in two days",
+      "id": "p28",
+      "zh": "两天后运送一个大型平台升级",
+      "en": "Shipping a major platform upgrade in two days"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Building role-based access control for Pinecone was essential but would require major changes throughout the platform. Allen needed to define roles and permissions, apply them at each relevant point, give employees a way to request access, and let administrators manage users.",
+      "id": "p29",
+      "zh": "建立基于角色的Pinecone接入控制至关重要,但需要在整个平台进行重大变革。艾伦需要定义角色和权限,在每一相关点适用,给员工一个要求访问的途径,并让管理员管理用户。",
+      "en": "Building role-based access control for Pinecone was essential but would require major changes throughout the platform. Allen needed to define roles and permissions, apply them at each relevant point, give employees a way to request access, and let administrators manage users."
+    },
+    {
+      "kind": "paragraph",
+      "text": "He estimates that this work would have taken at least a quarter without Codex. Refactoring the entire product and manually checking that nothing had been missed could itself have taken weeks, before accounting for the code changes.",
+      "id": "p30",
+      "zh": "他估计,没有Codex,这项工作至少需要四分之一的时间.重新生产整个产品 并手动检查 没有任何遗漏 本身可能要花几周的时间,在计算代码更改之前。",
+      "en": "He estimates that this work would have taken at least a quarter without Codex. Refactoring the entire product and manually checking that nothing had been missed could itself have taken weeks, before accounting for the code changes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "But with Codex, Allen says he completed the role-based access-control overhaul in two days. Pinecone and Codex helped him draw architecture diagrams and lay out the hundreds of steps. Once he approved the plan, Codex delegated work to sub-agents that produced the pull requests in parallel.",
+      "id": "p31",
+      "zh": "但随着Codex,艾伦说,他在两天内完成了基于角色的准入控制检修.Pinecone和Codex帮助他绘制了建筑图,并铺设了数百个台阶.一旦他批准了这个计划Codex将工作委托给同时产生拉力请求的子代理.",
+      "en": "But with Codex, Allen says he completed the role-based access-control overhaul in two days. Pinecone and Codex helped him draw architecture diagrams and lay out the hundreds of steps. Once he approved the plan, Codex delegated work to sub-agents that produced the pull requests in parallel."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Allen then asked the Codex orchestrator to verify each pull request using browser tools in Sierra’s development environment. It returned a report with a testing matrix showing the scenarios it had checked. Allen directed the workflow through planning, implementation, and verification.",
+      "id": "p32",
+      "zh": "艾伦随后要求Codex管弦乐师在Sierra的开发环境中使用浏览器工具验证每个拉力请求.它退回了一份报告,其中附有一个测试矩阵,显示它所检查的情景。艾伦通过规划指导工作流程,执行,和核查。",
+      "en": "Allen then asked the Codex orchestrator to verify each pull request using browser tools in Sierra’s development environment. It returned a report with a testing matrix showing the scenarios it had checked. Allen directed the workflow through planning, implementation, and verification."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The two-day overhaul covered 80 permissions, major code changes, access-request and administration tools, testing, and rollout across Sierra.",
+      "id": "p33",
+      "zh": "两天的检修覆盖了80个许可重大代码更改,获取-请求和管理工具,测试,并展开 整个塞拉。",
+      "en": "The two-day overhaul covered 80 permissions, major code changes, access-request and administration tools, testing, and rollout across Sierra."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“With Codex, I was able to output over a hundred pull requests and 50,000 lines of code and have it agentically verified with browser use all within just two days.”",
+      "id": "p34",
+      "zh": "\" 与Codex,我能够输出超过100个拉动请求和50 000行代码,并在短短两天内用浏览器进行代理核查。”",
+      "en": "“With Codex, I was able to output over a hundred pull requests and 50,000 lines of code and have it agentically verified with browser use all within just two days.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "— Allen Chen, Engineer, AI Acceleration, Sierra",
+      "id": "p35",
+      "zh": "-陈艾伦,工程师AI加速,塞拉利昂",
+      "en": "— Allen Chen, Engineer, AI Acceleration, Sierra"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Codex helped Sierra get Pinecone running quickly, and then helped Allen deliver the changes it needed as adoption grew. “Pinecone and Codex have completely transformed the way that everybody at Sierra works,” Allen says. “So it’s hard to imagine what work used to be like before agents.”",
+      "id": "p36",
+      "zh": "Codex帮助Sierra让Pinecone快速运行,然后帮助艾伦实现随着收养的增长而需要的变革。“Pinecone和Codex彻底改变了Sierra每个人的工作方式,”Allen说。“所以很难想象在智能体之前的工作是怎样的。",
+      "en": "Codex helped Sierra get Pinecone running quickly, and then helped Allen deliver the changes it needed as adoption grew. “Pinecone and Codex have completely transformed the way that everybody at Sierra works,” Allen says. “So it’s hard to imagine what work used to be like before agents.”"
+    },
+    {
+      "kind": "heading",
+      "text": "OpenAI <3 startups",
+      "id": "p37",
+      "zh": "OpenAI < 3 启动",
+      "en": "OpenAI <3 startups"
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p38",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p39",
+      "zh": "产品更新,实用指南,即将发生的事件,还有更多",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "Sierra使用 Codex 来构建和扩展一个内部AI平台,帮助员工找到答案,筹备会议,舰船代码,还有更多",
+      "en": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+    },
+    {
+      "paragraphId": "p14",
+      "zh": "Sierra QQ建立AI代理,帮助DIRECTV和火箭抵押等公司提供更好的客户经验并发展业务.为了让同样的技术在内部运作Sierra建立了一个名为Pinecone的AI平台,以帮助改变雇员的日常工作。",
+      "en": "Sierra ⁠ builds AI agents that help companies like DIRECTV and Rocket Mortgage deliver better customer experiences and grow their businesses. To put the same technology to work internally, Sierra built an AI platform called Pinecone to help transform employees’ everyday work."
+    },
+    {
+      "paragraphId": "p15",
+      "zh": "陈艾伦Sierra的AI加速小组的工程师,他的同僚们用Codex  ⁇ 来建造皮内科内,Pinecone内部发射三个月后,超过90%的Sierra使用过它。",
+      "en": "Allen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues used Codex ⁠ both to build Pinecone and to handle employees’ tasks within it. Three months after Pinecone’s internal launch, more than 90% of Sierra was using it."
+    },
+    {
+      "paragraphId": "p21",
+      "zh": "团队通过Codex应用服务器将Pinecone连接到Codex的代理吊带上.Pinecone依靠应用服务器来管理工具,MCP的连接和技能,开始和停止线程,创建侧线程,并指导正在进行的工作。",
+      "en": "The team connected Pinecone to Codex’s agent harness through the Codex app server. Pinecone relies on the app server to manage tools, MCP connections and skills, start and stop threads, create side threads, and steer work in progress."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "f8a740ec1c473f42462a0889a02c09ab45b465c7fd206529a86ad30cae81d635"
+}

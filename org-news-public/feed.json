@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "id": "rss-84fae09eadbea80e34d7",
+      "title": "One-year update on Meta’s compliance with Australia’s social media ban",
+      "summary": "From December 2025 to 30 November 2026, we removed access to more than 1.5 million Facebook and Instagram accounts in Australia that we assessed as belonging to people under 16. Throughout 2026, we’ve strengthened AI detection, made reporting easier and improved measures to prevent re-registration. We continue to test and refine these measures to improve our…",
+      "company": "Meta",
+      "source": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
+      "date": "2026-12-07",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "One-year update on Meta’s compliance with Australia’s social media ban",
+      "sourceId": "meta"
+    },
+    {
       "id": "rss-7dd96501f27b5a89d487",
       "title": "Expanding AI access for California’s public servants",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
@@ -3826,35 +3842,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-06T22:47:22.407738+00:00",
-      "lastSuccess": "2026-12-06T22:47:22.509267+00:00",
+      "attemptedAt": "2026-12-07T06:42:08.976386+00:00",
+      "lastSuccess": "2026-12-07T06:42:09.054692+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-06T22:47:22.408182+00:00",
-      "lastSuccess": "2026-12-06T22:47:22.588333+00:00",
+      "attemptedAt": "2026-12-07T06:42:08.977000+00:00",
+      "lastSuccess": "2026-12-07T06:42:09.194271+00:00",
       "count": 10
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-06T22:47:22.408534+00:00",
-      "lastSuccess": "2026-12-06T22:47:22.530764+00:00",
+      "attemptedAt": "2026-12-07T06:42:08.977399+00:00",
+      "lastSuccess": "2026-12-07T06:42:09.082190+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-06T22:47:22.408860+00:00",
-      "lastSuccess": "2026-12-06T22:47:23.583993+00:00",
+      "attemptedAt": "2026-12-07T06:42:08.977792+00:00",
+      "lastSuccess": "2026-12-07T06:42:10.323512+00:00",
       "count": 4
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-06T22:47:23.584755+00:00",
-  "nextRefresh": "2026-12-07T04:17:00+00:00",
+  "lastRefresh": "2026-12-07T06:42:10.324685+00:00",
+  "nextRefresh": "2026-12-07T10:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "d0c96183f3ae48fd214d56f61eafb052407ca965a37fc5155ab833699356eee6"
+  "bilingualRevision": "01a17a76061ec1647e0f8ce3523e855671442cc6cde9e266637825e6e917a8f6"
 }

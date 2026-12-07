@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-05T05:15:42.498451+00:00",
-  "revision": "d0c96183f3ae48fd214d56f61eafb052407ca965a37fc5155ab833699356eee6",
+  "generatedAt": "2026-12-07T06:42:12.054653+00:00",
+  "revision": "01a17a76061ec1647e0f8ce3523e855671442cc6cde9e266637825e6e917a8f6",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -399,6 +399,26 @@
         "takeaway": "Record management's judgments about the future separately from the changes that actually occur, and then continuously track subsequent organizational actions.",
         "question": "Are we providing employees with time, real tasks, and feedback for AI learning, rather than just making demands?",
         "caveat": "The forward-looking judgments in the 2025 open letter are not realized results; they should be continuously reassessed in light of subsequent facts."
+      }
+    },
+    "rss-84fae09eadbea80e34d7": {
+      "original": {
+        "title": "One-year update on Meta’s compliance with Australia’s social media ban",
+        "summary": "From December 2025 to 30 November 2026, we removed access to more than 1.5 million Facebook and Instagram accounts in Australia that we assessed as belonging to people under 16. Throughout 2026, we’ve strengthened AI detection, made reporting easier and improved measures to prevent re-registration. We continue to test and refine these measures to improve our…",
+        "sourceTitle": "One-year update on Meta’s compliance with Australia’s social media ban",
+        "source": "Meta Newsroom"
+      },
+      "zh": {
+        "title": "Meta遵守澳大利亚社交媒体禁令的最新情况一年",
+        "summary": "从2025年12月到2026年11月30日,我们取消了澳大利亚超过150万个Facebook和Instagram账户的访问,我们评估这些账户属于16岁以下的人。整个2026年,我们加强了人工智能检测,使报告更容易和改进防止重新登记的措施。我们继续测试和完善这些措施,以改进我们的.",
+        "sourceTitle": "Meta遵守澳大利亚社交媒体禁令的最新情况一年",
+        "source": "Meta 新闻中心"
+      },
+      "en": {
+        "title": "One-year update on Meta’s compliance with Australia’s social media ban",
+        "summary": "From December 2025 to 30 November 2026, we removed access to more than 1.5 million Facebook and Instagram accounts in Australia that we assessed as belonging to people under 16. Throughout 2026, we’ve strengthened AI detection, made reporting easier and improved measures to prevent re-registration. We continue to test and refine these measures to improve our…",
+        "sourceTitle": "One-year update on Meta’s compliance with Australia’s social media ban",
+        "source": "Meta Newsroom"
       }
     },
     "rss-7dd96501f27b5a89d487": {

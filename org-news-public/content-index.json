@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T22:47:29.739892+00:00",
+  "updatedAt": "2026-12-07T06:42:21.899068+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,13 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-84fae09eadbea80e34d7": {
+      "status": "ready",
+      "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
+      "sourceTitle": "One-year update on Meta’s compliance with Australia’s social media ban",
+      "contentHash": "752b89ed9bb430eb22accd03cd836a36065292fb9e2a34150a29a95e0479571b",
+      "fetchedAt": "2026-12-07T06:42:17.370176+00:00"
     },
     "rss-7dd96501f27b5a89d487": {
       "status": "ready",

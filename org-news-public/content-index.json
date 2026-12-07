@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T06:42:21.899068+00:00",
+  "updatedAt": "2026-12-07T15:21:38.071859+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -71,6 +71,13 @@
       "sourceTitle": "One-year update on Meta’s compliance with Australia’s social media ban",
       "contentHash": "752b89ed9bb430eb22accd03cd836a36065292fb9e2a34150a29a95e0479571b",
       "fetchedAt": "2026-12-07T06:42:17.370176+00:00"
+    },
+    "rss-38c3d23e09275581e911": {
+      "status": "ready",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "sourceTitle": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "contentHash": "1d96785ebe5dcaac33ddc1fce9eb5dea43d3385fefd461713572882a8bf97978",
+      "fetchedAt": "2026-12-07T15:21:32.028489+00:00"
     },
     "rss-7dd96501f27b5a89d487": {
       "status": "ready",

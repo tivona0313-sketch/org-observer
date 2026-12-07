@@ -3,7 +3,7 @@
     {
       "id": "rss-84fae09eadbea80e34d7",
       "title": "One-year update on Meta’s compliance with Australia’s social media ban",
-      "summary": "From December 2025 to 30 November 2026, we removed access to more than 1.5 million Facebook and Instagram accounts in Australia that we assessed as belonging to people under 16. Throughout 2026, we’ve strengthened AI detection, made reporting easier and improved measures to prevent re-registration. We continue to test and refine these measures to improve our…",
+      "summary": "Ahead of the first anniversary of Australia’s social media ban on 10 December, we’re sharing our latest account removal figures and the improvements we’ve made this year. In our January 2026 update, we said that ongoing compliance would be “a multi-layered process that we will continue to refine.” Understanding age online is not a one-off check. We’ve contin…",
       "company": "Meta",
       "source": "Meta Newsroom",
       "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
@@ -14,6 +14,24 @@
       "type": "官方订阅",
       "live": true,
       "sourceTitle": "One-year update on Meta’s compliance with Australia’s social media ban",
+      "sourceId": "meta"
+    },
+    {
+      "id": "rss-38c3d23e09275581e911",
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it done. And from today, Meta’s personal AI agent is available in the EU. It’s simple to use. Chat with Muse in the app or directly in WhatsApp, t…",
+      "company": "Meta",
+      "source": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "date": "2026-12-07",
+      "categories": [
+        "人才标准",
+        "运营模式",
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Meet Muse: Your Personal AI Agent, Now in the EU",
       "sourceId": "meta"
     },
     {
@@ -3842,35 +3860,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-07T06:42:08.976386+00:00",
-      "lastSuccess": "2026-12-07T06:42:09.054692+00:00",
+      "attemptedAt": "2026-12-07T15:21:20.983467+00:00",
+      "lastSuccess": "2026-12-07T15:21:21.077637+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-07T06:42:08.977000+00:00",
-      "lastSuccess": "2026-12-07T06:42:09.194271+00:00",
+      "attemptedAt": "2026-12-07T15:21:20.984044+00:00",
+      "lastSuccess": "2026-12-07T15:21:21.165440+00:00",
       "count": 10
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-07T06:42:08.977399+00:00",
-      "lastSuccess": "2026-12-07T06:42:09.082190+00:00",
+      "attemptedAt": "2026-12-07T15:21:20.984438+00:00",
+      "lastSuccess": "2026-12-07T15:21:21.098279+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-07T06:42:08.977792+00:00",
-      "lastSuccess": "2026-12-07T06:42:10.323512+00:00",
+      "attemptedAt": "2026-12-07T15:21:20.984850+00:00",
+      "lastSuccess": "2026-12-07T15:21:22.143714+00:00",
       "count": 4
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-07T06:42:10.324685+00:00",
-  "nextRefresh": "2026-12-07T10:17:00+00:00",
+  "lastRefresh": "2026-12-07T15:21:22.144704+00:00",
+  "nextRefresh": "2026-12-07T16:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "01a17a76061ec1647e0f8ce3523e855671442cc6cde9e266637825e6e917a8f6"
+  "bilingualRevision": "f0c81a6e46d927336eadf3115d7e1c05ff049a353ae36c36f5096f960a148786"
 }

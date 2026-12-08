@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T15:21:38.071859+00:00",
+  "updatedAt": "2026-12-08T05:02:36.307729+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -78,6 +78,13 @@
       "sourceTitle": "Meet Muse: Your Personal AI Agent, Now in the EU",
       "contentHash": "1d96785ebe5dcaac33ddc1fce9eb5dea43d3385fefd461713572882a8bf97978",
       "fetchedAt": "2026-12-07T15:21:32.028489+00:00"
+    },
+    "rss-cc0676b033594f75df68": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "sourceTitle": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "contentHash": "56ef3d6949ec3ed8202b0b004b6532f383925cff8f8615fbec1310d244d7c138",
+      "fetchedAt": "2026-12-08T05:01:54.930731+00:00"
     },
     "rss-7dd96501f27b5a89d487": {
       "status": "ready",

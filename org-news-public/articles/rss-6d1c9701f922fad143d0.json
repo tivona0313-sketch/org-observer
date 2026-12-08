@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-6d1c9701f922fad143d0",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+  "sourceTitle": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+  "status": "ready",
+  "attemptedAt": "2026-12-08T21:57:05.571189+00:00",
+  "fetchedAt": "2026-12-08T21:57:09.961374+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+  "language": "en",
+  "originalTitle": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+  "author": "Kate Trono",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Every day, people open Gemini to bring real projects to life, from event invites and room redesigns to flyers and edits of your favorite pics. We’ve heard from you what matters most: tools that make it easier to get started and give you the control to shape every detail.",
+      "id": "p1",
+      "zh": "每天都会人们打开Gemini 带来真正的项目生命,从活动邀请 和房间重新设计 传单和编辑 你最喜欢的照片。我们从你那里听说了最重要的事情:工具,可以更容易地启动,并给予你控制,以塑造每个细节。",
+      "en": "Every day, people open Gemini to bring real projects to life, from event invites and room redesigns to flyers and edits of your favorite pics. We’ve heard from you what matters most: tools that make it easier to get started and give you the control to shape every detail."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Starting today, we're introducing a redesigned image experience in Gemini alongside the release of our best image model yet, Nano Banana 3, built to help you bring ideas to life and put precision editing right at your fingertips. Nano Banana 3 brings a better understanding of what’s in an image, iterative creative control, precise object-level edits, transparent backgrounds, and higher-quality outputs.",
+      "id": "p2",
+      "zh": "从今天开始,我们在Gemini引入了重新设计的图像体验, 同时发布我们最好的图像模型,纳诺香蕉3,用来帮助你把想法带入生命 并把精准的编辑放在你的指尖上。Nano Banana 3 更能理解画面中的内容,迭代创意控制,精确对象级别编辑,透明背景,以及质量更高的产出。",
+      "en": "Starting today, we're introducing a redesigned image experience in Gemini alongside the release of our best image model yet, Nano Banana 3, built to help you bring ideas to life and put precision editing right at your fingertips. Nano Banana 3 brings a better understanding of what’s in an image, iterative creative control, precise object-level edits, transparent backgrounds, and higher-quality outputs."
+    },
+    {
+      "kind": "heading",
+      "text": "A new way to create and edit images in Gemini",
+      "id": "p3",
+      "zh": "在Gemini创建和编辑图像的新方式",
+      "en": "A new way to create and edit images in Gemini"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re making it way more intuitive to create and edit images across every stage of the process:",
+      "id": "p4",
+      "zh": "我们让这个过程的每个阶段都更直观地创造和编辑图像:",
+      "en": "We’re making it way more intuitive to create and edit images across every stage of the process:"
+    },
+    {
+      "kind": "list",
+      "text": "Inspiration built-in. If you’re not sure where to start when creating images, we’re making it easier for inspiration to strike so you don't have to start from scratch. Choose a template or style from our new gallery and bring these to your images. Plus, get more from your prompts. You can create up to four images at once — or up to 10 for Google AI Pro and Ultra subscribers — to quickly compare different layouts, angles, and creative directions side by side.",
+      "id": "p5",
+      "zh": "灵感内置。如果你不知道在创建图像时应该从哪里开始,我们让灵感更容易发动,从我们的新画廊中选择一个模板或样式, 并把这些带入您的图像 。还有...从你的提示得到更多的。你可以同时创建最多4个图像——或者最多10个Google AI Pro和Ultra用户的图像——以快速比较不同的布局,角度,则和创造性的方向并肩而行。",
+      "en": "Inspiration built-in. If you’re not sure where to start when creating images, we’re making it easier for inspiration to strike so you don't have to start from scratch. Choose a template or style from our new gallery and bring these to your images. Plus, get more from your prompts. You can create up to four images at once — or up to 10 for Google AI Pro and Ultra subscribers — to quickly compare different layouts, angles, and creative directions side by side."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Create your custom style. When you have a distinct look you want to apply to your creations, no need to re-prompt the same aesthetic every time. Upload a few reference images or save your favorite colors and fonts in Gemini to build a custom style. Then @mention it using tags like @stylename or @mybrand and Gemini applies that look across any type of image you want to create or edit, from invites and social posts to flyers or slide presentations. You can even share your style with others. Create your own, choose from pre-populated styles, or styles co-created with Don Toliver, Shawna X, Katharine T Jacobs, Studio Brasch, Bruna Bismara, and more.",
+      "id": "p6",
+      "zh": "创建您的自定义样式 。当你有一个鲜明的外表 你想应用到你的创作,没必要每次都重提同样的美学上传一些参考图像或保存您最喜欢的Gemini颜色和字体来构建自定义风格.然后, @mention 它使用标签, 如 @ stylename 或 @mybrand和Gemini应用,从邀请函和社会帖子到传单或幻灯片演示。你甚至可以和别人分享你的风格.创造你自己,从预先流行的风格中选择,或者与唐·托利弗共同创作的风格,萧娜十世卡塔琳・特・雅各布斯,布拉斯克工作室,布鲁娜・比斯马拉,还有更多。",
+      "en": "Create your custom style. When you have a distinct look you want to apply to your creations, no need to re-prompt the same aesthetic every time. Upload a few reference images or save your favorite colors and fonts in Gemini to build a custom style. Then @mention it using tags like @stylename or @mybrand and Gemini applies that look across any type of image you want to create or edit, from invites and social posts to flyers or slide presentations. You can even share your style with others. Create your own, choose from pre-populated styles, or styles co-created with Don Toliver, Shawna X, Katharine T Jacobs, Studio Brasch, Bruna Bismara, and more."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Beyond bringing inspiration for your images, we teamed up with these artists in collaborative sessions to put Nano Banana 3 to the test, showing how it can amplify creativity and unlock whole new ways of working. Katharine T Jacobs has a unique process of using UV light exposure in her artwork and uses Gemini to help “minimize troubleshooting” along the way.",
+      "id": "p7",
+      "zh": "除了给你的影像带来灵感之外我们和这些艺术家合作 合作让纳诺香蕉3号测试,展示它如何扩展创造力,解开全新的工作方式.Katharine T Jacobs在艺术作品中采用了紫外光照射,",
+      "en": "Beyond bringing inspiration for your images, we teamed up with these artists in collaborative sessions to put Nano Banana 3 to the test, showing how it can amplify creativity and unlock whole new ways of working. Katharine T Jacobs has a unique process of using UV light exposure in her artwork and uses Gemini to help “minimize troubleshooting” along the way."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Smarter, intuitive editing to tweak, restyle, resize, or erase. No more settling for \"close enough.\" We’re introducing an immersive editing experience that gives you more granular control over every element in your image. When you’re executing on a clear artistic vision, Gemini can identify individual objects on your canvas, so you can select and edit specific elements while keeping the rest of your vision intact.",
+      "id": "p8",
+      "zh": "更聪明一点直观编辑到微软,重塑风格,调整大小,或去除 。 (笑声)不再为“足够接近”而沉迷。 我们引入了浸润的编辑经验, 使你对图像中的每一个元素拥有更多的颗粒控制力。当你执行一个清晰的艺术愿景时,Gemini可以在你的画布上识别单个物体,因此,您可以选择和编辑特定元素,同时将其余的视觉保持完整。",
+      "en": "Smarter, intuitive editing to tweak, restyle, resize, or erase. No more settling for \"close enough.\" We’re introducing an immersive editing experience that gives you more granular control over every element in your image. When you’re executing on a clear artistic vision, Gemini can identify individual objects on your canvas, so you can select and edit specific elements while keeping the rest of your vision intact."
+    },
+    {
+      "kind": "paragraph",
+      "text": "You can also now generate images with transparent backgrounds out of the box. This makes it easy to create stickers, icons, and design assets.",
+      "id": "p9",
+      "zh": "您也可以在框外生成具有透明背景的图像 。这很容易制造出贴纸,图标,和设计资产。",
+      "en": "You can also now generate images with transparent backgrounds out of the box. This makes it easy to create stickers, icons, and design assets."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The experiences in the image gallery and editor are unlocked by Nano Banana 3: elegant typographic control, color accuracy, transparency, character consistency and real-world knowledge. When all these improvements come together, they enable new experiences for everyday people all the way up to creative professionals.",
+      "id": "p10",
+      "zh": "纳诺·香蕉3号解锁了图像画廊和编辑室的经验:高雅的打字控件,颜色精度,透明度,字符一致性和现实世界知识。当所有这些改进合在一起时,它们可以让日常人 获得新的体验,直到创造力的专业人员。",
+      "en": "The experiences in the image gallery and editor are unlocked by Nano Banana 3: elegant typographic control, color accuracy, transparency, character consistency and real-world knowledge. When all these improvements come together, they enable new experiences for everyday people all the way up to creative professionals."
+    },
+    {
+      "kind": "heading",
+      "text": "Try Nano Banana 3 today",
+      "id": "p11",
+      "zh": "今天试试纳米香蕉3号",
+      "en": "Try Nano Banana 3 today"
+    },
+    {
+      "kind": "paragraph",
+      "text": "As with all images created or edited in Gemini, outputs include an imperceptible SynthID watermark alongside C2PA Content Credentials so you can easily verify how an image was made.",
+      "id": "p12",
+      "zh": "就像所有在Gemini创建或编辑的图像一样,输出包括一个无法识别的合成ID水印, 与 C2PA 内容证书相并列, 这样您就可以很容易地验证图像是如何生成的 。",
+      "en": "As with all images created or edited in Gemini, outputs include an imperceptible SynthID watermark alongside C2PA Content Credentials so you can easily verify how an image was made."
+    },
+    {
+      "kind": "paragraph",
+      "text": "All Gemini users 18 and older have access to Nano Banana 3, though limits vary depending on your subscription. Check out the reimagined image experience, rolling out in Gemini today.",
+      "id": "p13",
+      "zh": "所有Gemini使用者 18岁及18岁以上的人都可以使用Nano Banana3,不过,限制因您的订阅而不同。检查一下重新想象的图像体验,今日在Gemini推出.",
+      "en": "All Gemini users 18 and older have access to Nano Banana 3, though limits vary depending on your subscription. Check out the reimagined image experience, rolling out in Gemini today."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p2",
+      "zh": "从今天开始,我们在Gemini引入了重新设计的图像体验, 同时发布我们最好的图像模型,纳诺香蕉3,用来帮助你把想法带入生命 并把精准的编辑放在你的指尖上。Nano Banana 3 更能理解画面中的内容,迭代创意控制,精确对象级别编辑,透明背景,以及质量更高的产出。",
+      "en": "Starting today, we're introducing a redesigned image experience in Gemini alongside the release of our best image model yet, Nano Banana 3, built to help you bring ideas to life and put precision editing right at your fingertips. Nano Banana 3 brings a better understanding of what’s in an image, iterative creative control, precise object-level edits, transparent backgrounds, and higher-quality outputs."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "除了给你的影像带来灵感之外我们和这些艺术家合作 合作让纳诺香蕉3号测试,展示它如何扩展创造力,解开全新的工作方式.Katharine T Jacobs在艺术作品中采用了紫外光照射,",
+      "en": "Beyond bringing inspiration for your images, we teamed up with these artists in collaborative sessions to put Nano Banana 3 to the test, showing how it can amplify creativity and unlock whole new ways of working. Katharine T Jacobs has a unique process of using UV light exposure in her artwork and uses Gemini to help “minimize troubleshooting” along the way."
+    },
+    {
+      "paragraphId": "p10",
+      "zh": "纳诺·香蕉3号解锁了图像画廊和编辑室的经验:高雅的打字控件,颜色精度,透明度,字符一致性和现实世界知识。当所有这些改进合在一起时,它们可以让日常人 获得新的体验,直到创造力的专业人员。",
+      "en": "The experiences in the image gallery and editor are unlocked by Nano Banana 3: elegant typographic control, color accuracy, transparency, character consistency and real-world knowledge. When all these improvements come together, they enable new experiences for everyday people all the way up to creative professionals."
+    },
+    {
+      "paragraphId": "p13",
+      "zh": "所有Gemini使用者 18岁及18岁以上的人都可以使用Nano Banana3,不过,限制因您的订阅而不同。检查一下重新想象的图像体验,今日在Gemini推出.",
+      "en": "All Gemini users 18 and older have access to Nano Banana 3, though limits vary depending on your subscription. Check out the reimagined image experience, rolling out in Gemini today."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "1e0054916104b1856f706517554ca642ace9d9cb3bc37c578ac419dea1a42b8e"
+}

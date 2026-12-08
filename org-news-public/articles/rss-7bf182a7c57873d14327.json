@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-7bf182a7c57873d14327",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "sourceTitle": "Nano Banana 3 brings precise creative control to your images",
+  "status": "ready",
+  "attemptedAt": "2026-12-08T21:57:12.080095+00:00",
+  "fetchedAt": "2026-12-08T21:57:15.862113+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "language": "en",
+  "originalTitle": "Nano Banana 3 brings precise creative control to your images",
+  "author": "Bea Alessio",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Today we’re introducing Nano Banana 3 — our best image model yet, built to give people more precision and control over their creations. It directly addresses top user feedback from the past year, introducing more granular controls, transparent backgrounds, reliable character consistency, and high-quality multi-turn edits.",
+      "id": "p1",
+      "zh": "今天我们介绍Nano Banana 3——我们最好的形象模型,让人们更精确 更能控制他们的创造它直接处理去年用户最大的反馈,引入更多的颗粒控制器,透明背景,可靠的字符一致性,和高质量的多回合编辑。",
+      "en": "Today we’re introducing Nano Banana 3 — our best image model yet, built to give people more precision and control over their creations. It directly addresses top user feedback from the past year, introducing more granular controls, transparent backgrounds, reliable character consistency, and high-quality multi-turn edits."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Nano Banana 3 lets you tweak, build, and polish your work step by step. Swap a poster headline without breaking the layout, move a product while the lighting adjusts automatically, recolor an asset with exact hex codes, or export clean logos on transparent backgrounds.",
+      "id": "p2",
+      "zh": "Nano Banana 三号,让你调整,建造,一步一步地擦亮你的工作。在不打破布局的情况下 交换海报头条,当灯光自动调整时移动产品,重新描绘一个有精确六分码的资产,或者在透明背景上导出干净的标志。",
+      "en": "Nano Banana 3 lets you tweak, build, and polish your work step by step. Swap a poster headline without breaking the layout, move a product while the lighting adjusts automatically, recolor an asset with exact hex codes, or export clean logos on transparent backgrounds."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Here are all the new capabilities that are available within the Nano Banana 3 API, with specific features varying by product.",
+      "id": "p3",
+      "zh": "这是纳米香蕉3号API的所有新能力具体特点因产品而异。",
+      "en": "Here are all the new capabilities that are available within the Nano Banana 3 API, with specific features varying by product."
+    },
+    {
+      "kind": "heading",
+      "text": "What’s new in Nano Banana 3?",
+      "id": "p4",
+      "zh": "Nano Banana 3有什么新情况?",
+      "en": "What’s new in Nano Banana 3?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Nano Banana 3 has a better understanding of what's in an image. It recognizes the individual objects, subjects and details, and can separate them into distinct pieces. That means you can change one piece at a time, instead of starting over every time you want something different.",
+      "id": "p5",
+      "zh": "Nano Banana 3对形象中的内容有更好的理解.它承认个别物体,主题和细节,并把它分割成若干块。这意味着你可以一次改变一块,而不是从每次你想要不同的东西开始。",
+      "en": "Nano Banana 3 has a better understanding of what's in an image. It recognizes the individual objects, subjects and details, and can separate them into distinct pieces. That means you can change one piece at a time, instead of starting over every time you want something different."
+    },
+    {
+      "kind": "list",
+      "text": "Isolate anything with a tap or prompt: Nano Banana 3 uses spatial understanding to identify and isolate the pixel boundaries of objects from a simple tap, doodle, or prompt description. This lets users target and edit a single object while keeping the rest of the scene completely untouched.",
+      "id": "p6",
+      "zh": "用水龙头或即时隔离任何东西:Nano Banana 3利用空间理解来识别和隔离物体的像素边界与简单的水龙头,达多,或即时描述。这样可以让用户瞄准并编辑一个单一对象,同时保持场景的其余部分完全不受影响.",
+      "en": "Isolate anything with a tap or prompt: Nano Banana 3 uses spatial understanding to identify and isolate the pixel boundaries of objects from a simple tap, doodle, or prompt description. This lets users target and edit a single object while keeping the rest of the scene completely untouched."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Split any image into layers: Prompt a flat image into separate layers: the background, the objects, and the text. Nano Banana 3 fills in what was hidden behind each piece, so you can work on one layer without disturbing the others.",
+      "id": "p7",
+      "zh": "将任意图像分割成多层 :将平面图像导出为独立的图层 :背景情况,物体,和文本。 和文本。Nano Banana 3 填入每个作品背后隐藏的内容,这样你就可以在一个层次上工作 而不打扰其他的。",
+      "en": "Split any image into layers: Prompt a flat image into separate layers: the background, the objects, and the text. Nano Banana 3 fills in what was hidden behind each piece, so you can work on one layer without disturbing the others."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Color and font control: Recolor an object with a specific hex code, or restyle text by naming a font.",
+      "id": "p8",
+      "zh": "颜色和字体控制 :重新显示一个有特定六进制码的物体,或通过命名字体来重排文字样式。",
+      "en": "Color and font control: Recolor an object with a specific hex code, or restyle text by naming a font."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Make any background transparent: Create stickers, icons, and assets on transparent backgrounds, or pull subjects out of existing images.",
+      "id": "p9",
+      "zh": "使背景透明:创建标签,图标,和具有透明背景的资产,或从已有图像中取出对象。",
+      "en": "Make any background transparent: Create stickers, icons, and assets on transparent backgrounds, or pull subjects out of existing images."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Live editable text and scene-aware effects:",
+      "id": "p10",
+      "zh": "现场可编辑文本和场景感知效果 :",
+      "en": "Live editable text and scene-aware effects:"
+    },
+    {
+      "kind": "list",
+      "text": "Fully editable text: Rewrite, restyle, or reposition copy directly inside the vector file.",
+      "id": "p11",
+      "zh": "完全可编辑文本 :重写,重塑风格,或将副本直接放在矢量文件内。",
+      "en": "Fully editable text: Rewrite, restyle, or reposition copy directly inside the vector file."
+    },
+    {
+      "kind": "list",
+      "text": "Adaptive scene effects: Shadows shift dynamically, labels conform to curved surfaces, and reflections react to background elements like water.",
+      "id": "p12",
+      "zh": "适应场景效果 :暗影在动态地移动,标签符合曲线表面,和反射对水等背景元素的反应.",
+      "en": "Adaptive scene effects: Shadows shift dynamically, labels conform to curved surfaces, and reflections react to background elements like water."
+    },
+    {
+      "kind": "heading",
+      "text": "What’s improved in Nano Banana 3?",
+      "id": "p13",
+      "zh": "Nano Banana 3有什么改进?",
+      "en": "What’s improved in Nano Banana 3?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We also worked on the things you rely on most, wherever you use Nano Banana 3.",
+      "id": "p14",
+      "zh": "我们也在研究你最依赖的东西凡用纳米香蕉三.",
+      "en": "We also worked on the things you rely on most, wherever you use Nano Banana 3."
+    },
+    {
+      "kind": "list",
+      "text": "Multi-turn consistency: Refine your scene step by step. The model follows evolving requests more closely while the rest of the composition stays the same.",
+      "id": "p15",
+      "zh": "多回合一致性 :一步一步地完善你的场景.该模式更密切地遵循不断演变的要求,而其余的组成则保持不变。",
+      "en": "Multi-turn consistency: Refine your scene step by step. The model follows evolving requests more closely while the rest of the composition stays the same."
+    },
+    {
+      "kind": "list",
+      "text": "Subject consistency: Keep characters and products recognizable from scene to scene.",
+      "id": "p16",
+      "zh": "主题一致性 :使角色和产品能够从现场辨认到现场.",
+      "en": "Subject consistency: Keep characters and products recognizable from scene to scene."
+    },
+    {
+      "kind": "list",
+      "text": "Text rendering and localization: Render crisp, legible text, or translate copy inside existing visuals.",
+      "id": "p17",
+      "zh": "文本渲染和本地化 :温柔的,可读文本,或在现有视觉中翻译副本。",
+      "en": "Text rendering and localization: Render crisp, legible text, or translate copy inside existing visuals."
+    },
+    {
+      "kind": "list",
+      "text": "Visual quality and upscaling: Experience richer lighting, finer textures, and improved instruction following across native 1K and 2K outputs, with options to upscale up to 4K and 8K.",
+      "id": "p18",
+      "zh": "视觉质量和提升:经验丰富 照明,更细的纹理,并改进了当地1K和2K产出的教学,带有可升级至4K和8K的选项。",
+      "en": "Visual quality and upscaling: Experience richer lighting, finer textures, and improved instruction following across native 1K and 2K outputs, with options to upscale up to 4K and 8K."
+    },
+    {
+      "kind": "list",
+      "text": "Brand and style control: Keep a style consistent across images using multiple reference images, so a set of visuals follows the same design system.",
+      "id": "p19",
+      "zh": "品牌和风格控制 :使用多个参考图像在图像之间保持风格一致,所以一组视觉 遵循相同的设计系统。",
+      "en": "Brand and style control: Keep a style consistent across images using multiple reference images, so a set of visuals follows the same design system."
+    },
+    {
+      "kind": "list",
+      "text": "Real-world knowledge: Grounded in the Gemini model’s real-world knowledge and web search, Nano Banana 3 more accurately renders specific subjects and real-world concepts.",
+      "id": "p20",
+      "zh": "现实世界知识:扎根于双子星模式的 现实世界知识和网络搜索,Nano Banana 3更准确地将具体主题和现实世界的概念放在一起。",
+      "en": "Real-world knowledge: Grounded in the Gemini model’s real-world knowledge and web search, Nano Banana 3 more accurately renders specific subjects and real-world concepts."
+    },
+    {
+      "kind": "list",
+      "text": "Aspect ratios: Adapt images to different aspect ratios.",
+      "id": "p21",
+      "zh": "光谱比 :使图像适应不同侧面比例。",
+      "en": "Aspect ratios: Adapt images to different aspect ratios."
+    },
+    {
+      "kind": "heading",
+      "text": "Building with and for creatives",
+      "id": "p22",
+      "zh": "创造力和创造力",
+      "en": "Building with and for creatives"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Nano Banana 3 was built to push the boundaries of design and creative development, amplifying human craft and serving as a tool for creators. We’ve listened to what creatives, builders, and designers need to help shape this model, and we’re excited to bring these capabilities directly into the products where they already live and work. We’re starting with integrations rolling out in platforms like Adobe, Figma Weave, Comfy, and Unreal Engine, so users can explore even more freely within their existing workflows.",
+      "id": "p23",
+      "zh": "Nano Banana 3是为了推动设计和创造性发展的界限而建造的,扩大人类的手艺,并充当创作者的工具.我们聆听了这些创意,建筑师,设计师需要帮助塑造这个模型,我们兴奋地把这些能力 直接带到他们已经生活和工作的产品中。我们从Adobe等平台的整合开始,法格玛编织,舒适,和不真实的引擎,这样用户就可以在其现有的工作流程内更自由地探索.",
+      "en": "Nano Banana 3 was built to push the boundaries of design and creative development, amplifying human craft and serving as a tool for creators. We’ve listened to what creatives, builders, and designers need to help shape this model, and we’re excited to bring these capabilities directly into the products where they already live and work. We’re starting with integrations rolling out in platforms like Adobe, Figma Weave, Comfy, and Unreal Engine, so users can explore even more freely within their existing workflows."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With spatial intelligence, native layering, and precise brand control, the model opens up new creative avenues across disciplines — from architecture and fashion to game design, typography, and beyond.",
+      "id": "p24",
+      "zh": "有了空间智能,土生土长,和精确的品牌控制,该模型开辟了跨学科的新创意渠道——从建筑和时尚到游戏设计,印刷技术,及更远.",
+      "en": "With spatial intelligence, native layering, and precise brand control, the model opens up new creative avenues across disciplines — from architecture and fashion to game design, typography, and beyond."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re collaborating closely with leading creatives across some of these domains, like Zaha Hadid Architects and Temi Coker, to build with Nano Banana 3 in real-world creative workflows. We look forward to sharing more of what they create in the coming months.",
+      "id": "p25",
+      "zh": "我们正与一些领域的主要创造者密切合作,就像扎哈·哈迪德建筑师和泰米·科克在现实世界的创意工作流程中与纳诺·香蕉3一起构建.我们期待着在今后几个月中分享它们创造的更多成果。",
+      "en": "We’re collaborating closely with leading creatives across some of these domains, like Zaha Hadid Architects and Temi Coker, to build with Nano Banana 3 in real-world creative workflows. We look forward to sharing more of what they create in the coming months."
+    },
+    {
+      "kind": "heading",
+      "text": "What partners are saying",
+      "id": "p26",
+      "zh": "伙伴们在说什么",
+      "en": "What partners are saying"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re already seeing developers, creative platforms, and enterprise teams integrate Nano Banana 3 into their products. Here’s what early partners are saying:",
+      "id": "p27",
+      "zh": "我们已经看到开发商,创意平台,企业团队将\"纳米香蕉3\"纳入其产品.早期的合作伙伴说:",
+      "en": "We’re already seeing developers, creative platforms, and enterprise teams integrate Nano Banana 3 into their products. Here’s what early partners are saying:"
+    },
+    {
+      "kind": "heading",
+      "text": "Providing clear ways to verify content",
+      "id": "p28",
+      "zh": "提供核实内容的明确方式",
+      "en": "Providing clear ways to verify content"
+    },
+    {
+      "kind": "paragraph",
+      "text": "As image models become more capable, we believe it’s critical to give people the tools they need to verify whether an image was created or edited with AI. Every image generated or edited with Nano Banana 3 carries our imperceptible SynthID watermark and C2PA Content Credentials, making it possible to see a visual’s origin and edit history. You can check image origin directly in the Gemini app, Google Search, and Gemini in Chrome, or upload media to SynthID Detector.",
+      "id": "p29",
+      "zh": "随着图像模型的能力增强,提供人们所需的工具, 以核实一个图像是用人工智能创建或编辑的,每张与\"纳诺香蕉3\"一起生成或编辑的图像 都带有我们无法识别的合成水印和C2PA内容证书,能够查看视觉的起源和编辑历史。您可以直接在Gemini应用程序中检查图像来源,谷歌搜索系统,和在克罗姆的Gemini,或上传媒体到合成ID检测器。",
+      "en": "As image models become more capable, we believe it’s critical to give people the tools they need to verify whether an image was created or edited with AI. Every image generated or edited with Nano Banana 3 carries our imperceptible SynthID watermark and C2PA Content Credentials, making it possible to see a visual’s origin and edit history. You can check image origin directly in the Gemini app, Google Search, and Gemini in Chrome, or upload media to SynthID Detector."
+    },
+    {
+      "kind": "heading",
+      "text": "Try Nano Banana 3",
+      "id": "p30",
+      "zh": "试试纳米香蕉3",
+      "en": "Try Nano Banana 3"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Starting today, Nano Banana 3 is rolling out globally:",
+      "id": "p31",
+      "zh": "从今天开始,Nano Banana 3在全球推出:",
+      "en": "Starting today, Nano Banana 3 is rolling out globally:"
+    },
+    {
+      "kind": "list",
+      "text": "For everyone 1 : Try it in the Gemini app, Google Search, and Gemini Notebook. If you’re a Google AI Pro, Ultra, or AI Pro for Education subscriber, try it in the Google Pics app and inside Google Docs, Slides, and Drive.",
+      "id": "p32",
+      "zh": "对每个人来说:在Gemini应用中试试看谷歌搜索系统,和Gemini笔记本。如果你是Google AI Pro的话,超强,或 AI Pro for Education 订阅者,在Google Pics应用软件和Google Docs内部尝试一下,幻灯片,开车",
+      "en": "For everyone 1 : Try it in the Gemini app, Google Search, and Gemini Notebook. If you’re a Google AI Pro, Ultra, or AI Pro for Education subscriber, try it in the Google Pics app and inside Google Docs, Slides, and Drive."
+    },
+    {
+      "kind": "list",
+      "text": "For creatives and designers: Try it in Google Flow with access to additional tools for Google AI Pro and Ultra subscribers, or try it in the creative tools you already use like Adobe, Comfy, Figma Weave, and many more.",
+      "id": "p33",
+      "zh": "对于创作者和设计者:在Google Flow中尝试,为Google AI Pro和Ultra订阅者获取额外的工具,或者用你用过的创意工具来试试,就像Adobe,舒适,法格玛编织,还有更多",
+      "en": "For creatives and designers: Try it in Google Flow with access to additional tools for Google AI Pro and Ultra subscribers, or try it in the creative tools you already use like Adobe, Comfy, Figma Weave, and many more."
+    },
+    {
+      "kind": "list",
+      "text": "For builders: Try it in Google Antigravity, build with the Gemini API paid tier, and try it in Google AI Studio with a paid API key or if you’re a Google AI Pro or Ultra subscriber.",
+      "id": "p34",
+      "zh": "对于建造者:试试Google反重力与GeminiAPI 付费级别相建,若您是Google AI Pro或Ultra订阅者,",
+      "en": "For builders: Try it in Google Antigravity, build with the Gemini API paid tier, and try it in Google AI Studio with a paid API key or if you’re a Google AI Pro or Ultra subscriber."
+    },
+    {
+      "kind": "list",
+      "text": "For enterprises: Try it in Gemini for business via the API and rolling out to the agent, in the Google Pics app and inside Google Docs, Slides, and Drive for select Google Workspace Business and Enterprise subscriptions, and in Google Ads.",
+      "id": "p35",
+      "zh": "对于企业:在Gemini试试通过API做生意,然后向经纪人推出,在Google Pics应用软件和Google Docs内部,幻灯片,并驱动选择 Google 工作空间商业和企业订阅,在Google广告。",
+      "en": "For enterprises: Try it in Gemini for business via the API and rolling out to the agent, in the Google Pics app and inside Google Docs, Slides, and Drive for select Google Workspace Business and Enterprise subscriptions, and in Google Ads."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Nano Banana 3 turns image generation into a true editing workflow. We look forward to seeing how users push the boundaries of what’s possible.",
+      "id": "p36",
+      "zh": "Nano Banana 3将图像生成转化为真实的编辑工作流程.我们期待看到用户如何推动可能的界限。",
+      "en": "Nano Banana 3 turns image generation into a true editing workflow. We look forward to seeing how users push the boundaries of what’s possible."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "今天我们介绍Nano Banana 3——我们最好的形象模型,让人们更精确 更能控制他们的创造它直接处理去年用户最大的反馈,引入更多的颗粒控制器,透明背景,可靠的字符一致性,和高质量的多回合编辑。",
+      "en": "Today we’re introducing Nano Banana 3 — our best image model yet, built to give people more precision and control over their creations. It directly addresses top user feedback from the past year, introducing more granular controls, transparent backgrounds, reliable character consistency, and high-quality multi-turn edits."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "Nano Banana 三号,让你调整,建造,一步一步地擦亮你的工作。在不打破布局的情况下 交换海报头条,当灯光自动调整时移动产品,重新描绘一个有精确六分码的资产,或者在透明背景上导出干净的标志。",
+      "en": "Nano Banana 3 lets you tweak, build, and polish your work step by step. Swap a poster headline without breaking the layout, move a product while the lighting adjusts automatically, recolor an asset with exact hex codes, or export clean logos on transparent backgrounds."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "这是纳米香蕉3号API的所有新能力具体特点因产品而异。",
+      "en": "Here are all the new capabilities that are available within the Nano Banana 3 API, with specific features varying by product."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "Nano Banana 3对形象中的内容有更好的理解.它承认个别物体,主题和细节,并把它分割成若干块。这意味着你可以一次改变一块,而不是从每次你想要不同的东西开始。",
+      "en": "Nano Banana 3 has a better understanding of what's in an image. It recognizes the individual objects, subjects and details, and can separate them into distinct pieces."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "d4951c4e6ae10b73381e2b8a52d120e812e53b93a879241070e58ff795383a91"
+}

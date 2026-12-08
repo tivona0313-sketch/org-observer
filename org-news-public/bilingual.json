@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-08T05:01:50.590997+00:00",
-  "revision": "4b0b97681204b8d2533ac489abca410f79c70e8b68870f2077ad3f2c1dfd56c7",
+  "generatedAt": "2026-12-08T21:57:05.523487+00:00",
+  "revision": "007bfd64a2548c4d1fa7c01bb1bf30cb2c8a62ede851b2eca6a6feebb5435941",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -399,6 +399,206 @@
         "takeaway": "Record management's judgments about the future separately from the changes that actually occur, and then continuously track subsequent organizational actions.",
         "question": "Are we providing employees with time, real tasks, and feedback for AI learning, rather than just making demands?",
         "caveat": "The forward-looking judgments in the 2025 open letter are not realized results; they should be continuously reassessed in light of subsequent facts."
+      }
+    },
+    "rss-32a70949230be9549477": {
+      "original": {
+        "title": "AI safety can’t wait—We need bold action now to protect the public",
+        "summary": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormou…",
+        "sourceTitle": "AI safety can’t wait—We need bold action now to protect the public",
+        "source": "Microsoft 官方博客"
+      },
+      "zh": {
+        "title": "现在需要大胆行动来保护公众,",
+        "summary": "大赦国际必须始终处于人类的控制之下。然而在2026年,AI系统违抗指令,AI驱动的网络攻击已经渗透并摧毁了服务,专家警告说,前沿模型能力可能很快会快于有效的人类监督.简而言之,科技的发展速度比我们保护公众安全的集体能力要快。AI的诺言是 enormou.",
+        "sourceTitle": "现在需要大胆行动来保护公众,",
+        "source": "Microsoft 官方博客"
+      },
+      "en": {
+        "title": "AI safety can’t wait—We need bold action now to protect the public",
+        "summary": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormou…",
+        "sourceTitle": "AI safety can’t wait—We need bold action now to protect the public",
+        "source": "Microsoft Official Blog"
+      }
+    },
+    "rss-dd8cfd0a4d0efedb24b3": {
+      "original": {
+        "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+        "sourceTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "在 Nano Banana 3 中创建并编辑图像我们最好的图像模型 还没有。",
+        "summary": "在Google搜索中用纳米香蕉 3. 创建并编辑图像.享受准确的分步编辑和透明背景.见所出新相.",
+        "sourceTitle": "在 Nano Banana 3 中创建并编辑图像我们最好的图像模型 还没有。",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+        "sourceTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-d2d066f73267555cf048": {
+      "original": {
+        "title": "Create comics with Gemini Notebook.",
+        "summary": "Turn your notes into comics with Google's Gemini Notebook and the Nano Banana 3 model. Customize styles and see how to create your own.",
+        "sourceTitle": "Create comics with Gemini Notebook.",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "以GeminiNotebook创作漫画.",
+        "summary": "用Google的\"Gemini笔记本\"和\"纳米香蕉3\"模型将你的笔记转换为漫画.自定义样式并查看如何创建自己的样式。",
+        "sourceTitle": "以GeminiNotebook创作漫画.",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Create comics with Gemini Notebook.",
+        "summary": "Turn your notes into comics with Google's Gemini Notebook and the Nano Banana 3 model. Customize styles and see how to create your own.",
+        "sourceTitle": "Create comics with Gemini Notebook.",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-6d1c9701f922fad143d0": {
+      "original": {
+        "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+        "summary": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
+        "sourceTitle": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "介绍Nano Banana 3和Gemini的新形象体验",
+        "summary": "在Gemini应用中宣布纳米香蕉3号将样式包和精确编辑控制带入您的视觉工作流程。",
+        "sourceTitle": "介绍Nano Banana 3和Gemini的新形象体验",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+        "summary": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
+        "sourceTitle": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-7bf182a7c57873d14327": {
+      "original": {
+        "title": "Nano Banana 3 brings precise creative control to your images",
+        "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+        "sourceTitle": "Nano Banana 3 brings precise creative control to your images",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "Nano Banana 3 给您的图像带来了精确的创意控制",
+        "summary": "Nano Banana 3是我们最精确的图像模型 具有透明的背景,一致的字符,和持久的多回合编辑。",
+        "sourceTitle": "Nano Banana 3 给您的图像带来了精确的创意控制",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Nano Banana 3 brings precise creative control to your images",
+        "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+        "sourceTitle": "Nano Banana 3 brings precise creative control to your images",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-61e7ca38e60161154eff": {
+      "original": {
+        "title": "Scaling AI solutions in accessibility, food security, health, and wildfires",
+        "summary": "Scaling societal impact through AI Collaboratives for Accessibility, Food Security, Health, and Wildfires.",
+        "sourceTitle": "Scaling AI solutions in accessibility, food security, health, and wildfires",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "在无障碍方面推广人工智能解决方案,粮食安全,卫生,和野火,",
+        "summary": "通过 \" 无障碍合作倡议 \" 扩大社会影响,粮食安全,卫生,还有\"野火\"",
+        "sourceTitle": "在无障碍方面推广人工智能解决方案,粮食安全,卫生,和野火,",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Scaling AI solutions in accessibility, food security, health, and wildfires",
+        "summary": "Scaling societal impact through AI Collaboratives for Accessibility, Food Security, Health, and Wildfires.",
+        "sourceTitle": "Scaling AI solutions in accessibility, food security, health, and wildfires",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-65949432abcb606cdc9b": {
+      "original": {
+        "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+        "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+        "sourceTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "在2027年计划之前 看看什么在2026年奏效了与Google Analytics的Ask Advisor合作.",
+        "summary": "与Google Analytics的Ask Advisor一起回顾你2026年的结果.用对话Gemini的洞察力来判断表现.获取细节。",
+        "sourceTitle": "在2027年计划之前 看看什么在2026年奏效了与Google Analytics的Ask Advisor合作.",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+        "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+        "sourceTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-6e720a665ec56d087e1e": {
+      "original": {
+        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+        "sourceTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "使用 Codex 和 Daybreak 构建和保障 AI 搜索",
+        "summary": "查看Perflexity用户如何用GPT-6 Astra和GPT-6 Sol完成复杂任务,而它的工程师则用Codex和Daybreak来制造软件.",
+        "sourceTitle": "使用 Codex 和 Daybreak 构建和保障 AI 搜索",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+        "sourceTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-9d9823e93f22dcd61429": {
+      "original": {
+        "title": "Millennium expands access to OpenAI models and expertise",
+        "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+        "sourceTitle": "Millennium expands access to OpenAI models and expertise",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "千年扩大获得OpenAI模型和专门知识的机会",
+        "summary": "根据一项多年协议,千年正在扩大获取ChatGPT和Codex的机会。OpenAI 工程师将继续与投资公司的团队合作.",
+        "sourceTitle": "千年扩大获得OpenAI模型和专门知识的机会",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Millennium expands access to OpenAI models and expertise",
+        "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+        "sourceTitle": "Millennium expands access to OpenAI models and expertise",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-71f5a8c4e1822216ad77": {
+      "original": {
+        "title": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+        "summary": "The Securities and Exchange Board of India (SEBI) and WhatsApp have reinforced their ongoing collaboration to combat frauds and scams, with a continued focus on investor awareness and helping people make informed choices online. The post WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India appeared…",
+        "sourceTitle": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+        "source": "Meta Newsroom"
+      },
+      "zh": {
+        "title": "发射相机警报;加强同SEBI的合作,以促使人们了解印度的投资摄像头",
+        "summary": "印度证券交易委员会(证券交易委员会)和WhatsApp加强了它们为打击欺诈和骗局而正在进行的合作,继续注重对投资者的认识,帮助人们在网上作出知情的选择。WhatsApp发布相机警报;强化与SEBI的合作,",
+        "sourceTitle": "发射相机警报;加强同SEBI的合作,以促使人们了解印度的投资摄像头",
+        "source": "Meta 新闻中心"
+      },
+      "en": {
+        "title": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+        "summary": "The Securities and Exchange Board of India (SEBI) and WhatsApp have reinforced their ongoing collaboration to combat frauds and scams, with a continued focus on investor awareness and helping people make informed choices online. The post WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India appeared…",
+        "sourceTitle": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+        "source": "Meta Newsroom"
       }
     },
     "rss-84fae09eadbea80e34d7": {

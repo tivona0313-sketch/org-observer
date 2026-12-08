@@ -1,6 +1,167 @@
 {
   "articles": [
     {
+      "id": "rss-32a70949230be9549477",
+      "title": "AI safety can’t wait—We need bold action now to protect the public",
+      "summary": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormou…",
+      "company": "Microsoft",
+      "source": "Microsoft 官方博客",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "date": "2026-12-08",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "AI safety can’t wait—We need bold action now to protect the public",
+      "sourceId": "microsoft"
+    },
+    {
+      "id": "rss-dd8cfd0a4d0efedb24b3",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "date": "2026-12-08",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-d2d066f73267555cf048",
+      "title": "Create comics with Gemini Notebook.",
+      "summary": "Turn your notes into comics with Google's Gemini Notebook and the Nano Banana 3 model. Customize styles and see how to create your own.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+      "date": "2026-12-08",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Create comics with Gemini Notebook.",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-6d1c9701f922fad143d0",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "summary": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "date": "2026-12-08",
+      "categories": [
+        "运营模式",
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-7bf182a7c57873d14327",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "date": "2026-12-08",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Nano Banana 3 brings precise creative control to your images",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-61e7ca38e60161154eff",
+      "title": "Scaling AI solutions in accessibility, food security, health, and wildfires",
+      "summary": "Scaling societal impact through AI Collaboratives for Accessibility, Food Security, Health, and Wildfires.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/ai-collaboratives-updates/",
+      "date": "2026-12-08",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Scaling AI solutions in accessibility, food security, health, and wildfires",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-65949432abcb606cdc9b",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "date": "2026-12-08",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-6e720a665ec56d087e1e",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "date": "2026-12-08",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-9d9823e93f22dcd61429",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "date": "2026-12-08",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Millennium expands access to OpenAI models and expertise",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-71f5a8c4e1822216ad77",
+      "title": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+      "summary": "The Securities and Exchange Board of India (SEBI) and WhatsApp have reinforced their ongoing collaboration to combat frauds and scams, with a continued focus on investor awareness and helping people make informed choices online. The post WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India appeared…",
+      "company": "Meta",
+      "source": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
+      "date": "2026-12-08",
+      "categories": [
+        "组织文化"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+      "sourceId": "meta"
+    },
+    {
       "id": "rss-84fae09eadbea80e34d7",
       "title": "One-year update on Meta’s compliance with Australia’s social media ban",
       "summary": "Ahead of the first anniversary of Australia’s social media ban on 10 December, we’re sharing our latest account removal figures and the improvements we’ve made this year. In our January 2026 update, we said that ongoing compliance would be “a multi-layered process that we will continue to refine.” Understanding age online is not a one-off check. We’ve contin…",
@@ -3876,35 +4037,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-08T05:01:47.206010+00:00",
-      "lastSuccess": "2026-12-08T05:01:47.286449+00:00",
+      "attemptedAt": "2026-12-08T21:56:59.381254+00:00",
+      "lastSuccess": "2026-12-08T21:56:59.490382+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-08T05:01:47.206804+00:00",
-      "lastSuccess": "2026-12-08T05:01:47.332368+00:00",
-      "count": 10
+      "attemptedAt": "2026-12-08T21:56:59.382110+00:00",
+      "lastSuccess": "2026-12-08T21:56:59.719097+00:00",
+      "count": 12
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-08T05:01:47.207335+00:00",
-      "lastSuccess": "2026-12-08T05:01:47.309118+00:00",
+      "attemptedAt": "2026-12-08T21:56:59.382609+00:00",
+      "lastSuccess": "2026-12-08T21:56:59.528404+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-08T05:01:47.207864+00:00",
-      "lastSuccess": "2026-12-08T05:01:48.410075+00:00",
+      "attemptedAt": "2026-12-08T21:56:59.383139+00:00",
+      "lastSuccess": "2026-12-08T21:57:00.523819+00:00",
       "count": 4
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-08T05:01:48.411424+00:00",
-  "nextRefresh": "2026-12-08T10:17:00+00:00",
+  "lastRefresh": "2026-12-08T21:57:00.525114+00:00",
+  "nextRefresh": "2026-12-08T22:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "4b0b97681204b8d2533ac489abca410f79c70e8b68870f2077ad3f2c1dfd56c7"
+  "bilingualRevision": "007bfd64a2548c4d1fa7c01bb1bf30cb2c8a62ede851b2eca6a6feebb5435941"
 }

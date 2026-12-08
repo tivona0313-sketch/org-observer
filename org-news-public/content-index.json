@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T05:02:36.307729+00:00",
+  "updatedAt": "2026-12-08T21:58:29.171101+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,76 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-32a70949230be9549477": {
+      "status": "ready",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "sourceTitle": "AI safety can’t wait—We need bold action now to protect the public",
+      "contentHash": "891573c3222be2c5ac76579d4563efa56aafb15d5c7680bfff251a4aa1e2d2a8",
+      "fetchedAt": "2026-12-08T21:57:08.122342+00:00"
+    },
+    "rss-dd8cfd0a4d0efedb24b3": {
+      "status": "ready",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "sourceTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "contentHash": "3f54ce6772b60ae31484e5042ff0d2102193b4c07de8e422e3855d80d10a1b84",
+      "fetchedAt": "2026-12-08T21:57:10.167103+00:00"
+    },
+    "rss-d2d066f73267555cf048": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+      "sourceTitle": "Create comics with Gemini Notebook.",
+      "contentHash": "4ae5c78bcbdba8af085ab712145dee65863baba6d560130b5b9c8389289243a3",
+      "fetchedAt": "2026-12-08T21:57:09.997412+00:00"
+    },
+    "rss-6d1c9701f922fad143d0": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "sourceTitle": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "contentHash": "1e0054916104b1856f706517554ca642ace9d9cb3bc37c578ac419dea1a42b8e",
+      "fetchedAt": "2026-12-08T21:57:09.961374+00:00"
+    },
+    "rss-7bf182a7c57873d14327": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "sourceTitle": "Nano Banana 3 brings precise creative control to your images",
+      "contentHash": "d4951c4e6ae10b73381e2b8a52d120e812e53b93a879241070e58ff795383a91",
+      "fetchedAt": "2026-12-08T21:57:15.862113+00:00"
+    },
+    "rss-61e7ca38e60161154eff": {
+      "status": "ready",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/ai-collaboratives-updates/",
+      "sourceTitle": "Scaling AI solutions in accessibility, food security, health, and wildfires",
+      "contentHash": "f0b11a4e9b5d8a3eea4816b65779fbd20c28334c9756b50da05281b5925b28f8",
+      "fetchedAt": "2026-12-08T21:57:19.438185+00:00"
+    },
+    "rss-65949432abcb606cdc9b": {
+      "status": "ready",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "sourceTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "contentHash": "9d937064a309dc0ff20d7b2eb686f432ad12f49976599e92b01a2bef8be66b5f",
+      "fetchedAt": "2026-12-08T21:57:20.652915+00:00"
+    },
+    "rss-6e720a665ec56d087e1e": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "sourceTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "contentHash": "a90e8ed8bdfc5fff12c16b2ede94bde797f5f3cdd7d52f8b1072c966bf922262",
+      "fetchedAt": "2026-12-08T21:57:25.616167+00:00"
+    },
+    "rss-9d9823e93f22dcd61429": {
+      "status": "ready",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "sourceTitle": "Millennium expands access to OpenAI models and expertise",
+      "contentHash": "a2f9d88194dbf10a590b779885ddf0e687ded95a14ccb5c33698a8e721e4bd3d",
+      "fetchedAt": "2026-12-08T21:57:30.455070+00:00"
+    },
+    "rss-71f5a8c4e1822216ad77": {
+      "status": "ready",
+      "url": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
+      "sourceTitle": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+      "contentHash": "ff2c5a4b96986a744436b3637e7fd6189944fb51dd19cfb7042f373a02aed87f",
+      "fetchedAt": "2026-12-08T21:57:41.115613+00:00"
     },
     "rss-84fae09eadbea80e34d7": {
       "status": "ready",

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-d2d066f73267555cf048",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+  "sourceTitle": "Create comics with Gemini Notebook.",
+  "status": "ready",
+  "attemptedAt": "2026-12-08T21:57:05.570194+00:00",
+  "fetchedAt": "2026-12-08T21:57:09.997412+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+  "language": "en",
+  "originalTitle": "Create comics with Gemini Notebook.",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Turn your notes or ideas into comics that tell a story or explain a core concept using our latest image model, Nano Banana 3. Create your own:",
+      "id": "p1",
+      "zh": "把你的笔记或想法变成漫画, 讲述一个故事或解释一个核心概念 使用我们最新的图像模型,纳诺香蕉 3.创建自己的 :",
+      "en": "Turn your notes or ideas into comics that tell a story or explain a core concept using our latest image model, Nano Banana 3. Create your own:"
+    },
+    {
+      "kind": "list",
+      "text": "Open Gemini Notebook on the web or mobile (Android or iOS).",
+      "id": "p2",
+      "zh": "在网络或移动(Android或iOS)上打开Gemini笔记本.",
+      "en": "Open Gemini Notebook on the web or mobile (Android or iOS)."
+    },
+    {
+      "kind": "list",
+      "text": "In a new or existing notebook, go to the Studio panel and select “Comic.”",
+      "id": "p3",
+      "zh": "在新的或现有的笔记本中,转到工作室的面板,然后选择“Comic ”。",
+      "en": "In a new or existing notebook, go to the Studio panel and select “Comic.”"
+    },
+    {
+      "kind": "list",
+      "text": "Choose a visual style, language, format, and length.",
+      "id": "p4",
+      "zh": "选择视觉风格,语言,格式,则和长度。",
+      "en": "Choose a visual style, language, format, and length."
+    },
+    {
+      "kind": "list",
+      "text": "To make changes, open your comic, and select “Revise.”",
+      "id": "p5",
+      "zh": "为了做出改变,打开你的漫画,并选择“Revise”。",
+      "en": "To make changes, open your comic, and select “Revise.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Tip: Try portrait mode on mobile for smooth, page-by-page scrolling.",
+      "id": "p6",
+      "zh": "提示 :在移动时尝试肖像模式以平滑,逐页滚动。",
+      "en": "Tip: Try portrait mode on mobile for smooth, page-by-page scrolling."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "把你的笔记或想法变成漫画, 讲述一个故事或解释一个核心概念 使用我们最新的图像模型,纳诺香蕉 3.创建自己的 :",
+      "en": "Turn your notes or ideas into comics that tell a story or explain a core concept using our latest image model, Nano Banana 3. Create your own:"
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "4ae5c78bcbdba8af085ab712145dee65863baba6d560130b5b9c8389289243a3"
+}

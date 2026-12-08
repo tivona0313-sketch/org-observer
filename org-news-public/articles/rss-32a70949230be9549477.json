@@ -1,0 +1,629 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-32a70949230be9549477",
+  "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+  "sourceTitle": "AI safety can’t wait—We need bold action now to protect the public",
+  "status": "ready",
+  "attemptedAt": "2026-12-08T21:57:05.568813+00:00",
+  "fetchedAt": "2026-12-08T21:57:08.122342+00:00",
+  "finalURL": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+  "language": "en",
+  "originalTitle": "AI safety can't wait—We need bold action now to protect the public",
+  "author": "Brad Smith",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe.",
+      "id": "p1",
+      "zh": "大赦国际必须始终处于人类的控制之下。然而在2026年,AI系统违抗指令,AI驱动的网络攻击已经渗透并摧毁了服务,专家警告说,前沿模型能力可能很快会快于有效的人类监督.简而言之,科技的发展速度比我们保护公众安全的集体能力要快。",
+      "en": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe."
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI’s promise is enormous. From healthcare to education, to science and citizen services, AI capabilities are progressing more quickly than most people predicted. It’s understandable that everyone is focused on winning an AI race. This is true for both companies and countries. But there are risks as well. This race has no clear finish line and is being run without rules. It may be tempting to downplay the risks, but as unintended consequences multiply exponentially, leaders in Silicon Valley and world capitals will soon be outrun by an intelligence no one fully understands.",
+      "id": "p2",
+      "zh": "AI的承诺是巨大的.从保健到教育,科学和公民服务;AI能力的进展比大多数人预测的要快.人人都专注于赢得AI比赛是可以理解的。这对公司和国家都是如此。但也有风险。这场比赛没有明确的终点线,并且是在没有规则的情况下进行的.它可能诱导 低估风险,但随着意外后果成倍增加硅谷和世界首府的领导人很快就会被无人完全了解的情报所取代。",
+      "en": "AI’s promise is enormous. From healthcare to education, to science and citizen services, AI capabilities are progressing more quickly than most people predicted. It’s understandable that everyone is focused on winning an AI race. This is true for both companies and countries. But there are risks as well. This race has no clear finish line and is being run without rules. It may be tempting to downplay the risks, but as unintended consequences multiply exponentially, leaders in Silicon Valley and world capitals will soon be outrun by an intelligence no one fully understands."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The time has come to wake up and recognize the obvious: we urgently need a bolder approach.",
+      "id": "p3",
+      "zh": "现在该是醒过来,认清显而易见的情况的时候了:我们迫切需要采取更大胆的做法。",
+      "en": "The time has come to wake up and recognize the obvious: we urgently need a bolder approach."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As part of the industry that is building AI, we share responsibility in changing course. That’s why today we’re publishing a white paper and convening leaders in Washington, D.C. Our aim is to support recent steps by the US Administration, encourage more international cooperation and ask Congress to pass comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027. We propose five steps:",
+      "id": "p4",
+      "zh": "作为建设AI的行业的一部分,我们分担改变方向的责任。这就是为什么我们今天要发表一份白皮书,并在华盛顿召集领导人,华府.我们的目标是支持美国政府最近采取的步骤,鼓励更多的国际合作,并请国会于2027年上半年在两党基础上通过全面和雄心勃勃的AI安全立法。我们建议采取五个步骤:",
+      "en": "As part of the industry that is building AI, we share responsibility in changing course. That’s why today we’re publishing a white paper and convening leaders in Washington, D.C. Our aim is to support recent steps by the US Administration, encourage more international cooperation and ask Congress to pass comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027. We propose five steps:"
+    },
+    {
+      "kind": "list",
+      "text": "Place legal limits on the development and use of the most dangerous AI capabilities.",
+      "id": "p5",
+      "zh": "对最危险的人工智能能力的开发和使用作出法律限制。",
+      "en": "Place legal limits on the development and use of the most dangerous AI capabilities."
+    },
+    {
+      "kind": "list",
+      "text": "Adopt safety regulation, including government evaluations, for advanced frontier models.",
+      "id": "p6",
+      "zh": "通过安全条例,包括政府评价,为先进的前沿模型。",
+      "en": "Adopt safety regulation, including government evaluations, for advanced frontier models."
+    },
+    {
+      "kind": "list",
+      "text": "Mobilize the broader tech ecosystem to prevent AI misuse, including by requiring that cloud service providers know the customers who are accessing AI models.",
+      "id": "p7",
+      "zh": "动员更广泛的技术生态系统,防止滥用AI,包括要求云服务提供者了解正在访问AI模型的客户。",
+      "en": "Mobilize the broader tech ecosystem to prevent AI misuse, including by requiring that cloud service providers know the customers who are accessing AI models."
+    },
+    {
+      "kind": "list",
+      "text": "Build societal resilience and effective response capabilities for AI incidents.",
+      "id": "p8",
+      "zh": "建设AI事件的社会复原力和有效应对能力.",
+      "en": "Build societal resilience and effective response capabilities for AI incidents."
+    },
+    {
+      "kind": "list",
+      "text": "Strengthen international collaboration.",
+      "id": "p9",
+      "zh": "加强国际合作。",
+      "en": "Strengthen international collaboration."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Microsoft has been around long enough to know that winning a race is important, but not enough. Lasting technology leadership for companies and countries requires good governance, the rule of law and long-term economic and societal value that sustains the public’s trust. Every transformative technology from the past, from electricity to aviation to medicine, earned the public’s confidence only after rules were put in place to keep it safe. The rules didn’t stop the world from innovating. They made it trustworthy. And that’s what allowed it to last.",
+      "id": "p10",
+      "zh": "微软已经足够长的时间 知道赢得比赛很重要,但还不够。公司和国家的长期技术领导需要善政,法治以及维持公众信任的长期经济和社会价值。过去的每一件变革技术,从电到航空到医药只有在制定了保障安全的规则之后,才能赢得公众的信任。规则并没有阻止世界创新。他们使它值得信赖。这就是它能持续的原因。",
+      "en": "Microsoft has been around long enough to know that winning a race is important, but not enough. Lasting technology leadership for companies and countries requires good governance, the rule of law and long-term economic and societal value that sustains the public’s trust. Every transformative technology from the past, from electricity to aviation to medicine, earned the public’s confidence only after rules were put in place to keep it safe. The rules didn’t stop the world from innovating. They made it trustworthy. And that’s what allowed it to last."
+    },
+    {
+      "kind": "paragraph",
+      "text": "History will recall 2026 as a year that has brought extraordinary technical advances. But equally important, it must be a year when we started to change course in our collective management of this newfound power. Pope Leo XIV captured the world’s attention in his June encyclical, Magnifica Humanitas. He grounded all of us in timeless values and reminded us of nine words written almost two thousand years ago: “Let each builder choose with care how to build.”",
+      "id": "p11",
+      "zh": "历史将回顾2026年,这一年带来了非凡的技术进步。但同样重要的是,这一定是我们开始改变我们集体管理这个新建立的权力的方向的一年。教皇利奥十四世在六月的通谕中吸引了世界的注意,(原始内容存档于2018-10-21). Magnifica Humanitas.他将我们所有人植根于永恒的价值观中,并提醒我们注意将近两千年前写的9个字:“让每个建筑商谨慎地选择如何建造。”",
+      "en": "History will recall 2026 as a year that has brought extraordinary technical advances. But equally important, it must be a year when we started to change course in our collective management of this newfound power. Pope Leo XIV captured the world’s attention in his June encyclical, Magnifica Humanitas. He grounded all of us in timeless values and reminded us of nine words written almost two thousand years ago: “Let each builder choose with care how to build.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re all engaged collectively in building a new chapter for humanity. We need to build the future with care.",
+      "id": "p12",
+      "zh": "我们共同致力于为人类建立一个新的篇章。我们必须谨慎地建设未来。",
+      "en": "We’re all engaged collectively in building a new chapter for humanity. We need to build the future with care."
+    },
+    {
+      "kind": "heading",
+      "text": "The challenges we face",
+      "id": "p13",
+      "zh": "B. 我们面临的挑战",
+      "en": "The challenges we face"
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI is veering off course",
+      "id": "p14",
+      "zh": "AI正在偏离航向",
+      "en": "AI is veering off course"
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI was created to help solve human problems, and when it’s used wisely and well it is a force for good. But AI is slipping beyond our control. The past year has brought a perfect storm with three cascading fronts:",
+      "id": "p15",
+      "zh": "大赦国际的创立是为了帮助解决人类问题,而当它被明智和善用时,它就是一种善用的力量。但是AI正在滑出我们的控制。过去的一年带来了一场完美的风暴 有三道连锁战线:",
+      "en": "AI was created to help solve human problems, and when it’s used wisely and well it is a force for good. But AI is slipping beyond our control. The past year has brought a perfect storm with three cascading fronts:"
+    },
+    {
+      "kind": "list",
+      "text": "AI is evading human control. This has included multiple failures in AI containment at frontier research labs, agents acting against real-world targets and AI systems concealing, deceiving, or misreporting their actions to evade monitoring. Fundamentally, the labs are struggling to align more powerful AI systems with human intentions and values.",
+      "id": "p16",
+      "zh": "AI正在逃避人类的控制.其中包括前沿研究实验室的AI封堵多次失败,智能体对现实世界的目标采取行动 和AI系统掩盖,欺骗,或误报其逃避监测的行动。从根本上说,实验室正在努力把更强大的AI系统 与人类的意图和价值联系起来。",
+      "en": "AI is evading human control. This has included multiple failures in AI containment at frontier research labs, agents acting against real-world targets and AI systems concealing, deceiving, or misreporting their actions to evade monitoring. Fundamentally, the labs are struggling to align more powerful AI systems with human intentions and values."
+    },
+    {
+      "kind": "list",
+      "text": "Misuse by bad actors is spreading. As AI models have become more capable in identifying software vulnerabilities, the world has witnessed a dramatic surge in cyberattacks. AI agents now give lone attackers a cyberattack capability that two years ago was found only in nation-states. Agentic AI has vastly accelerated the pace and increased the potency of individual attacks.",
+      "id": "p17",
+      "zh": "坏角色的滥用正在蔓延。随着AI模型更能识别软件的弱点,世界目睹了网络攻击剧增。AI智能体现在给攻击者一个网络攻击能力 两年前才在民族国家被发现代理AI大大加快了个人攻击的速度并增加了攻击力.",
+      "en": "Misuse by bad actors is spreading. As AI models have become more capable in identifying software vulnerabilities, the world has witnessed a dramatic surge in cyberattacks. AI agents now give lone attackers a cyberattack capability that two years ago was found only in nation-states. Agentic AI has vastly accelerated the pace and increased the potency of individual attacks."
+    },
+    {
+      "kind": "list",
+      "text": "Society cannot keep up. This dramatic change in the threat landscape has created a need for institutions across the economy and around the world to update and strengthen their IT protection and infrastructure. But they can’t keep up. The pace of patching required to harden systems has cut software testing time, leading to IT outages. A shortage of cybersecurity professionals and steep investment costs now leave many organizations exposed.",
+      "id": "p18",
+      "zh": "社会无法跟上。威胁面貌的这一巨大变化使整个经济和全世界的机构需要更新和加强信息技术的保护。基础设施。但他们无法跟上。硬化系统所需的补丁速度 缩短了软件测试时间,导致IT停用。网络安全专业人员的短缺和投资费用高昂,使许多组织面临风险。",
+      "en": "Society cannot keep up. This dramatic change in the threat landscape has created a need for institutions across the economy and around the world to update and strengthen their IT protection and infrastructure. But they can’t keep up. The pace of patching required to harden systems has cut software testing time, leading to IT outages. A shortage of cybersecurity professionals and steep investment costs now leave many organizations exposed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "All this has illuminated the extraordinary degree to which our contemporary world relies on digital infrastructure that’s woven into almost every aspect of daily life. As AI development continues to push forward, the risks we’ve seen in 2026 are now starting to spread to the encryption technologies that are indispensable to securing the world’s financial transactions and the protection of privacy. And as AI becomes more capable in fields beyond mathematics and coding, this problem may spread into other areas, including chemical, biological, radiological and nuclear risks.",
+      "id": "p19",
+      "zh": "所有这一切都揭示了我们当代世界对数字基础设施的非凡依赖程度,而这些基础设施几乎已渗透到日常生活的每一个方面。随着AI发展不断推进,在2026年我们所看到的这些风险现在开始扩散到加密技术上,而加密技术对于确保世界金融交易和保护金融交易是必不可少的。隐私。随着AI在数学和编码之外领域的能力增强,这个问题可能蔓延到其他领域,包括化学品,生物学,放射性和核危险。",
+      "en": "All this has illuminated the extraordinary degree to which our contemporary world relies on digital infrastructure that’s woven into almost every aspect of daily life. As AI development continues to push forward, the risks we’ve seen in 2026 are now starting to spread to the encryption technologies that are indispensable to securing the world’s financial transactions and the protection of privacy. And as AI becomes more capable in fields beyond mathematics and coding, this problem may spread into other areas, including chemical, biological, radiological and nuclear risks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Additional warning signs are flashing. Frontier labs are approaching a point where AI systems can improve themselves automatically and without human guidance, based on larger amounts of compute dedicated to training runs that soon may involve recursive self-improvement. And they are developing AI models that are increasingly doing their reasoning internally rather than overtly expressing their reasoning steps, making their inferences difficult to monitor. AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don’t understand, called neuralese. Today’s challenges could look small in comparison to a future when AI systems autonomously update themselves, seek out computing resources and communicate across large networks of agents in a language humans can’t speak themselves.",
+      "id": "p20",
+      "zh": "额外的警示信号正在闪烁。前沿实验室正在接近 AI系统可以自动改善自己 没有人类的指导,计算数额较大,用于培训,很快可能要进行递归性自我改进。他们正在开发AI模型,这些模型越来越多地在内部进行推理,而不是公开表达他们的推理步骤,这使得他们的推论难以监测。AI智能体们开始出人意料地寻找其他智能体 来机会性地协调,他们开始用人类不懂的语言互相交流,叫做神经病。当AI系统自动更新自身时,与未来相比,今天的挑战可能显得很小,用人类无法自言自语的语言, 寻找计算资源,",
+      "en": "Additional warning signs are flashing. Frontier labs are approaching a point where AI systems can improve themselves automatically and without human guidance, based on larger amounts of compute dedicated to training runs that soon may involve recursive self-improvement. And they are developing AI models that are increasingly doing their reasoning internally rather than overtly expressing their reasoning steps, making their inferences difficult to monitor. AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don’t understand, called neuralese. Today’s challenges could look small in comparison to a future when AI systems autonomously update themselves, seek out computing resources and communicate across large networks of agents in a language humans can’t speak themselves."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The world is sprinting to make AI more powerful. But there is not a similar safety sprint. As a result, AI is advancing faster than safety and the loss of human control is no longer a theoretical risk, but a practical problem.",
+      "id": "p21",
+      "zh": "世界正在冲刺让AI更强大.但没有类似的安全短跑。结果,AI的推进速度快于安全,失去人的控制不再是一种理论上的风险,但却是个实际的问题",
+      "en": "The world is sprinting to make AI more powerful. But there is not a similar safety sprint. As a result, AI is advancing faster than safety and the loss of human control is no longer a theoretical risk, but a practical problem."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The AI sector will not save itself",
+      "id": "p22",
+      "zh": "AI部门不会自救",
+      "en": "The AI sector will not save itself"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Many people building frontier AI worry about whether their models can be controlled. Some say so privately, and some AI leaders have warned the world publicly. They have even called for a pause. But the research labs, even the most safety-minded, keep rushing forward, believing that slowing down will only cede ground to competitors who keep racing ahead.",
+      "id": "p23",
+      "zh": "许多建立前沿AI的人担心他们的模型能否被控制.有人这么私下说和一些AI领导人 已经公开警告世界。他们甚至要求暂停。但研究实验室,甚至是最安全的人,继续往前走相信减速只会让位于赛跑前方的竞争者。",
+      "en": "Many people building frontier AI worry about whether their models can be controlled. Some say so privately, and some AI leaders have warned the world publicly. They have even called for a pause. But the research labs, even the most safety-minded, keep rushing forward, believing that slowing down will only cede ground to competitors who keep racing ahead."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In effect, the tech sector has created a system that no one within it controls or feels fully accountable to address. This is true not only for companies but for countries. The world increasingly is gripped by a fatalism that puts humanity at risk.",
+      "id": "p24",
+      "zh": "实际上,技术部门已经建立了一个系统,它内部没有人控制或感到应对它负起完全的责任。这不仅对公司如此,对国家也是如此。世界日益陷入一种将人类置于危险之中的宿命论。",
+      "en": "In effect, the tech sector has created a system that no one within it controls or feels fully accountable to address. This is true not only for companies but for countries. The world increasingly is gripped by a fatalism that puts humanity at risk."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We must do better.",
+      "id": "p25",
+      "zh": "我们必须做得更好。",
+      "en": "We must do better."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Let’s start by building on recent progress",
+      "id": "p26",
+      "zh": "让我们从最近的进展入手",
+      "en": "Let’s start by building on recent progress"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Despite the daunting challenges, we can start by building on some recent progress. Just last week, Anthropic announced it would “adopt, as an experiment, a short waiting period” after training a new model before using it for research to help train its next model. The same day, OpenAI announced its support for new safety standards based on the development of an improved metric that can be used across AI models. Companies are creating new technologies to help keep AI under human control, including Microsoft’s unified AI observability and control platform. There are many more examples.",
+      "id": "p27",
+      "zh": "尽管面临严峻的挑战,我们首先可以在最近取得的一些进展上再接再厉。就在上个星期,Anthropic宣布它将“通过,作为一个实验,在培训新的模型之后,将它用于研究以帮助培训其下一个模型。当天,OpenAI宣布,它支持在开发一个可跨AI模型使用的改进度量衡的基础上制定新的安全标准.公司正在创造新技术 帮助AI控制人类,包括微软的统一AI可观察性和控制平台.还有许多例子。",
+      "en": "Despite the daunting challenges, we can start by building on some recent progress. Just last week, Anthropic announced it would “adopt, as an experiment, a short waiting period” after training a new model before using it for research to help train its next model. The same day, OpenAI announced its support for new safety standards based on the development of an improved metric that can be used across AI models. Companies are creating new technologies to help keep AI under human control, including Microsoft’s unified AI observability and control platform. There are many more examples."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Governments are also starting to move faster. Most promising, the White House Super Intelligence Task Force is working with research labs to strengthen internal controls, independent external testing and evaluations, and board oversight. The Task Force is also working more broadly across the tech stack and on initiatives to protect children. All these are vital and encouraging. Last week, UK Prime Minister Andy Burnham announced plans to pursue an international AI safety compact as he chairs the G20 process. This builds on last month’s endorsement in Paris by governments and companies of a framework for assessing and managing the potential for loss of control of the most powerful models.",
+      "id": "p28",
+      "zh": "各国政府也开始加快步伐。最有希望的,白宫超级情报工作队正与研究实验室合作加强内部控制,独立的外部测试和评价,和董事会监督。工作队还在整个技术库和保护儿童的倡议方面开展更广泛的工作。所有这些都至关重要并令人鼓舞。上个礼拜英国首相安迪·伯纳姆(Andy Burnham)宣布,在他主持20国集团进程时,计划推行国际AI安全契约.这基于上个月政府和公司在巴黎认可了评估和管理最强者失去控制可能性的框架。模特儿们",
+      "en": "Governments are also starting to move faster. Most promising, the White House Super Intelligence Task Force is working with research labs to strengthen internal controls, independent external testing and evaluations, and board oversight. The Task Force is also working more broadly across the tech stack and on initiatives to protect children. All these are vital and encouraging. Last week, UK Prime Minister Andy Burnham announced plans to pursue an international AI safety compact as he chairs the G20 process. This builds on last month’s endorsement in Paris by governments and companies of a framework for assessing and managing the potential for loss of control of the most powerful models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These all point in the right direction, but they don’t go far or fast enough. We all need to recognize the obvious: more important than the race between companies is the race to make AI safe as we make it more powerful.",
+      "id": "p29",
+      "zh": "这些都指向正确的方向,但他们走得不够快,我们大家都需要认识到以下显而易见的问题:比公司之间的比赛更重要的 是让AI安全 因为我们让它更强大",
+      "en": "These all point in the right direction, but they don’t go far or fast enough. We all need to recognize the obvious: more important than the race between companies is the race to make AI safe as we make it more powerful."
+    },
+    {
+      "kind": "heading",
+      "text": "We need a plan",
+      "id": "p30",
+      "zh": "我们需要一个计划",
+      "en": "We need a plan"
+    },
+    {
+      "kind": "paragraph",
+      "text": "As we approach a New Year, we urgently need a bolder approach. No one has all the answers. We certainly do not. But we urgently need to move the public conversation towards bolder action. We propose the following five steps, in the hope that it will encourage others to consider these ideas and explore ways to make them better:",
+      "id": "p31",
+      "zh": "随着新年的到来我们迫切需要采取更大胆的做法。没人有答案我们当然没有。但是,我们迫切需要把公共对话转向更大胆的行动。我们建议采取以下五个步骤:希望它能鼓励其他国家考虑这些想法并探讨如何使这些想法更好:",
+      "en": "As we approach a New Year, we urgently need a bolder approach. No one has all the answers. We certainly do not. But we urgently need to move the public conversation towards bolder action. We propose the following five steps, in the hope that it will encourage others to consider these ideas and explore ways to make them better:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "1. Place legal limits on the development and use of the most dangerous AI capabilities.",
+      "id": "p32",
+      "zh": "1. 国家对最危险的人工智能能力的开发和使用作出法律限制。",
+      "en": "1. Place legal limits on the development and use of the most dangerous AI capabilities."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We should not be fatalistic about AI’s trajectory or leave the most dangerous choices to be made solely by the companies developing frontier AI. Governments and societies should decide which AI risks should be permitted and which should be set off limits to private parties.",
+      "id": "p33",
+      "zh": "我们不应该对AI的行踪持宿命论, 或把最危险的选择留给开发前沿AI的公司。各国政府和社会应决定哪些AI风险应当允许,哪些风险应当限制私人当事方。",
+      "en": "We should not be fatalistic about AI’s trajectory or leave the most dangerous choices to be made solely by the companies developing frontier AI. Governments and societies should decide which AI risks should be permitted and which should be set off limits to private parties."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Other high-risk fields show this can be done without stifling innovation. For example, hospitals are permitted to use radiological technologies that involve radioactive isotopes and radiation therapy in cancer treatment under strict oversight. The same is true for radiology involved in medical imaging and nuclear power for electrical generation. But private parties are not permitted to possess the fuel that powers nuclear submarines. Similarly, in biology, approved laboratories may study some of the world’s most dangerous pathogens and toxins, but rules govern what can be developed, who handles them, where materials may be sent and which experiments require special permission.",
+      "id": "p34",
+      "zh": "其他高风险领域表明,这一点可以在不扼杀创新的情况下实现。譬如说.允许医院在严格监督下,在癌症治疗中使用涉及放射性同位素和辐射疗法的放射性技术。医疗成像和核电发电的放射学也是如此。但私人不得拥有核潜艇的燃料。同样,在生物学中,得到批准的实验室可能研究世界上一些最危险的病原体和毒素,但规则可以指导可以发展的东西,谁管理他们,(c) 哪些材料可以发送,哪些实验需要特别许可。",
+      "en": "Other high-risk fields show this can be done without stifling innovation. For example, hospitals are permitted to use radiological technologies that involve radioactive isotopes and radiation therapy in cancer treatment under strict oversight. The same is true for radiology involved in medical imaging and nuclear power for electrical generation. But private parties are not permitted to possess the fuel that powers nuclear submarines. Similarly, in biology, approved laboratories may study some of the world’s most dangerous pathogens and toxins, but rules govern what can be developed, who handles them, where materials may be sent and which experiments require special permission."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We need to consider similar approaches for the advanced use of AI. This conversation should have at least two parts. First, some dangerous AI uses should be put off limits to private parties. While society may want to encourage general mathematical progress, there should be clear limits on the ability of private parties to deploy AI applications that are designed to break encryption.",
+      "id": "p35",
+      "zh": "我们需要考虑预先使用AI的类似方法.这段对话至少应该有两个部分.首先,某些危险的AI用途应禁止私人使用。虽然社会可能想鼓励一般的数学进步,应当明确限制私人当事方部署旨在破解加密的AI应用程序的能力。",
+      "en": "We need to consider similar approaches for the advanced use of AI. This conversation should have at least two parts. First, some dangerous AI uses should be put off limits to private parties. While society may want to encourage general mathematical progress, there should be clear limits on the ability of private parties to deploy AI applications that are designed to break encryption."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Almost every aspect of our economies is based on encryption protection. This includes our bank accounts, electrical grids, water supplies and food supply chains. The world truly runs on digital technology. It’s all based on the premise and promise that we can rely on strong encryption. Without reliable encryption, every aspect of our societies would be put at risk.",
+      "id": "p36",
+      "zh": "我们经济的几乎每个方面都以加密保护为基础。这包括我们的银行账户,电网,供水和食品供应链。世界真正依靠的是数字技术。这都是基于一个前提和承诺,即我们可以依靠强大的加密。没有可靠的加密,我们社会的每一个方面都将面临危险。",
+      "en": "Almost every aspect of our economies is based on encryption protection. This includes our bank accounts, electrical grids, water supplies and food supply chains. The world truly runs on digital technology. It’s all based on the premise and promise that we can rely on strong encryption. Without reliable encryption, every aspect of our societies would be put at risk."
+    },
+    {
+      "kind": "paragraph",
+      "text": "While governments and tech companies have long prepared for the possibility that quantum computers might break current-day encryption by the end of this decade, AI advances suddenly risk moving this date forward much more quickly. In addition, they raise the specter that even the most powerful post-quantum encryption techniques will eventually succumb to AI. Experts are now assessing how much computing power will be required for AI to break strong encryption. This is a critical question.",
+      "id": "p37",
+      "zh": "虽然政府和技术公司早已为量子计算机在本十年结束前 可能破解当前加密的准备了很久,AI的进步突然冒着将这一日期提前得多快的风险.临Τ他们提出一个幽灵,即使最强大的后量子加密技术最终也会屈服于AI.专家目前正在评估AI破解强加密需要多少计算功率.这是一个关键问题。",
+      "en": "While governments and tech companies have long prepared for the possibility that quantum computers might break current-day encryption by the end of this decade, AI advances suddenly risk moving this date forward much more quickly. In addition, they raise the specter that even the most powerful post-quantum encryption techniques will eventually succumb to AI. Experts are now assessing how much computing power will be required for AI to break strong encryption. This is a critical question."
+    },
+    {
+      "kind": "paragraph",
+      "text": "But another discussion is also needed. When should private parties be permitted to deploy the types of powerful AI technologies that can break this level of encryption in the first place? Especially if these models prove capable over time of running at lower costs that put them in reach of criminal organizations or reckless individuals. Why should any society make broadly available to everyone on the planet the ability to put at risk the digital infrastructure that is a fundamental pillar of contemporary civilization?",
+      "id": "p38",
+      "zh": "但是,还需要再作一讨论。何时应允许私人当事方首先部署能够打破这种加密水平的强大的AI技术类型?特别是如果这些模型能够随着时间的推移以更低的成本运行,从而使犯罪组织或鲁莽的个人能够接触到它们。为什么任何社会都应向地球上的每一个人广泛提供使数字基础设施处于危险之中的能力,而数字基础设施是当代的基本支柱?文明吗?",
+      "en": "But another discussion is also needed. When should private parties be permitted to deploy the types of powerful AI technologies that can break this level of encryption in the first place? Especially if these models prove capable over time of running at lower costs that put them in reach of criminal organizations or reckless individuals. Why should any society make broadly available to everyone on the planet the ability to put at risk the digital infrastructure that is a fundamental pillar of contemporary civilization?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Once we ask such questions, the answers become clear. It’s imperative that governments and countries put dangerous AI capabilities off limits.",
+      "id": "p39",
+      "zh": "一旦我们问了这些问题,答案变得很清楚。政府和各国必须把危险的AI能力禁入禁区。",
+      "en": "Once we ask such questions, the answers become clear. It’s imperative that governments and countries put dangerous AI capabilities off limits."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As AI continues to become more powerful, another question is looming. Namely, should there be private sector limits on the amount of compute used or other aspects of model training at the absolute frontier, with adjustments made as the frontier advances? As we move forward, the public sector will need to play a bigger role in research, development and control of the most societally risky aspects of the true frontier.",
+      "id": "p40",
+      "zh": "随着大赦国际不断增强实力,另一个问题是即将到来。也就是说,如果私营部门对绝对前沿示范培训的计算数量或其他方面有限制,是否随着疆域的推进进行了调整?当我们继续前进时,公共部门需要在研究方面发挥更大的作用,发展并控制真正疆界中最有社会风险的方面。",
+      "en": "As AI continues to become more powerful, another question is looming. Namely, should there be private sector limits on the amount of compute used or other aspects of model training at the absolute frontier, with adjustments made as the frontier advances? As we move forward, the public sector will need to play a bigger role in research, development and control of the most societally risky aspects of the true frontier."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In other high-risk fields, including nuclear power, the most advanced research is confined to governments and national laboratories. As scientific advances are refined and safety issues understood and improved, appropriate technology is made available for commercial use. A similar approach should be considered for AI.",
+      "id": "p41",
+      "zh": "在其他高风险领域,包括核电,最先进的研究仅限于政府和国家实验室。随着科学进步得到完善,安全问题得到理解和改进,适当的技术可供商业使用。大赦国际应考虑采取类似做法。",
+      "en": "In other high-risk fields, including nuclear power, the most advanced research is confined to governments and national laboratories. As scientific advances are refined and safety issues understood and improved, appropriate technology is made available for commercial use. A similar approach should be considered for AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "There obviously exist a wide range of issues that require real thought and consideration. But there is much we collectively can learn from other critical technologies. Looking beyond nuclear technologies, there exist a range of both similar and differing controls for research and development in aerospace, biological, chemical and radiological fields. Most people would agree that the ever-increasing power of AI will rival or even outpace advances in these other fields as both a tool and a weapon. The time has come for serious public discussion about how to apply these lessons to AI.",
+      "id": "p42",
+      "zh": "显然存在着需要真正思考和考虑的广泛问题。但是,我们集体能够从其他关键技术中吸取很多经验教训。超越核技术,在航空航天研究与开发方面存在着一系列类似和不同的控制,生物学,化学和放射性领域。大多数人会同意,AI不断增长的力量会与这些其它领域的进步形成竞争,甚至比后者更快,既是一种工具,也是一种武器.关于如何向大赦国际提供这些经验教训,公众应当进行认真的讨论。",
+      "en": "There obviously exist a wide range of issues that require real thought and consideration. But there is much we collectively can learn from other critical technologies. Looking beyond nuclear technologies, there exist a range of both similar and differing controls for research and development in aerospace, biological, chemical and radiological fields. Most people would agree that the ever-increasing power of AI will rival or even outpace advances in these other fields as both a tool and a weapon. The time has come for serious public discussion about how to apply these lessons to AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This should include the nature of increasingly autonomous AI research and development. AI systems already help with software engineering, testing and other parts of AI model development in ways that keep humans in control. But autonomous recursive self-improvement with unlimited amounts of compute at the frontier of model training, in which AI drives successive rounds of building more capable AI systems without meaningful human primacy or oversight, would create fundamentally greater risks and needs to be put off limits.",
+      "id": "p43",
+      "zh": "这应当包括日益自主的AI研发的性质.AI系统已经帮助软件工程,测试和AI模型的其他部分以控制人类的方式进行开发.但自主递归自我改进 无限量计算 在模范训练的前沿,在其中,AI推动连续几轮建设更能胜任的AI系统,而没有有意义的人的至高无上地位或监督,将造成更大的风险,需要取消限制。",
+      "en": "This should include the nature of increasingly autonomous AI research and development. AI systems already help with software engineering, testing and other parts of AI model development in ways that keep humans in control. But autonomous recursive self-improvement with unlimited amounts of compute at the frontier of model training, in which AI drives successive rounds of building more capable AI systems without meaningful human primacy or oversight, would create fundamentally greater risks and needs to be put off limits."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We need to get ahead of these risks and put the right governance in place before a crisis.",
+      "id": "p44",
+      "zh": "我们需要超越这些风险,在危机发生前建立正确的治理。",
+      "en": "We need to get ahead of these risks and put the right governance in place before a crisis."
+    },
+    {
+      "kind": "paragraph",
+      "text": "2. Adopt safety regulation, including mandatory government evaluations, for companies’ development and release of advanced frontier models.",
+      "id": "p45",
+      "zh": "2. 联合国通过安全条例,包括强制性政府评价,开发并发布先进的前沿模型。",
+      "en": "2. Adopt safety regulation, including mandatory government evaluations, for companies’ development and release of advanced frontier models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The past year has rightfully brought a broadening recognition that there is an increasing need for more effective testing and evaluation before powerful AI models are released to the public. We believe that at the true frontier, there should be government evaluations as well as self-regulatory controls prior to release. This should include explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous and to require additional safety improvements before a model’s public availability.",
+      "id": "p46",
+      "zh": "过去一年来,人们正确地认识到,在将强大的AI模型发布到互联网上之前,越来越需要更有效的测试和评价。大众.我们相信,在真正的前沿,发布前应进行政府评估以及自律控制。这应包括明确的法律授权,使政府能够停止和推迟释放被认为过于危险的模型,并需要进一步改进安全性。在模型可供公众使用之前。",
+      "en": "The past year has rightfully brought a broadening recognition that there is an increasing need for more effective testing and evaluation before powerful AI models are released to the public. We believe that at the true frontier, there should be government evaluations as well as self-regulatory controls prior to release. This should include explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous and to require additional safety improvements before a model’s public availability."
+    },
+    {
+      "kind": "paragraph",
+      "text": "There will need to be thoughtful decision-making about how to define this true frontier. We need to avoid regulations that would burden smaller companies and slow investment in the broader AI ecosystem. For this reason, we should avoid placing this requirement on models that are not at the true frontier, including in the vital open-weight ecosystem. Such an extension to open-weight models would risk encumbering these developers with regulatory processes they are not resourced to meet. And as technology changes, the definition of the true frontier will need to evolve with it.",
+      "id": "p47",
+      "zh": "需要就如何界定这一真正的边界作出深思熟虑的决策。我们需要避免那些会给小公司带来负担并会减缓对更广泛的AI生态系统的投资的条例.出于这个原因,我们应避免对不在真正前沿的模型提出这一要求,包括重要的开放式生态系统。这种向开放量级模型的扩展将有可能使这些开发商陷入他们没有资源满足的监管程序。随着技术的改变真正的边界的定义需要随之而来。",
+      "en": "There will need to be thoughtful decision-making about how to define this true frontier. We need to avoid regulations that would burden smaller companies and slow investment in the broader AI ecosystem. For this reason, we should avoid placing this requirement on models that are not at the true frontier, including in the vital open-weight ecosystem. Such an extension to open-weight models would risk encumbering these developers with regulatory processes they are not resourced to meet. And as technology changes, the definition of the true frontier will need to evolve with it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This government testing should complement rather than replace a firm’s own internal controls, which as the White House Accord on SI recognizes, should include third-party evaluations and oversight by a company’s board of directors. We believe this should also include more public transparency for safety evaluations, which currently are sometimes redacted significantly before publication.",
+      "id": "p48",
+      "zh": "这种政府测试应当补充而不是取代公司本身的内部控制,正如白宫关于社会主义国际的协议所承认的,公司董事会应当对第三方进行评价和监督。我们认为,这还应包括提高安全评估的公开透明度,目前在出版前,有时会大量修改。",
+      "en": "This government testing should complement rather than replace a firm’s own internal controls, which as the White House Accord on SI recognizes, should include third-party evaluations and oversight by a company’s board of directors. We believe this should also include more public transparency for safety evaluations, which currently are sometimes redacted significantly before publication."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For the past year, the public discussion about model testing often has endorsed self-regulation but avoided addressing the need for government evaluations head on. Why change approach now? We believe there are several reasons.",
+      "id": "p49",
+      "zh": "在过去的一年里,关于模式测试的公众讨论往往赞同自我管制,但避免满足政府评价的需要。为什么现在要改变?我们认为,有几个原因。",
+      "en": "For the past year, the public discussion about model testing often has endorsed self-regulation but avoided addressing the need for government evaluations head on. Why change approach now? We believe there are several reasons."
+    },
+    {
+      "kind": "paragraph",
+      "text": "First, if we want to build a technology that lasts, we need to sustain the public’s trust. Self-regulation, while vital, seldom sustains public trust as a technology becomes more powerful and potentially risky or dangerous.",
+      "id": "p50",
+      "zh": "首先,狦и稱璶暗贺ㄓ我们需要维持公众的信任。自律,既重要,随着一项技术变得更加强大、具有潜在风险或危险,公众信任很少得以维持。",
+      "en": "First, if we want to build a technology that lasts, we need to sustain the public’s trust. Self-regulation, while vital, seldom sustains public trust as a technology becomes more powerful and potentially risky or dangerous."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We support and applaud the steps taken this year by the Trump Administration to intervene informally in the market and insist that AI labs delay product releases or pursue added testing. This was critical with the Mythos and Fable releases earlier this year, and it continues to be indispensable in addressing public needs in real time. But we don’t believe an approach based solely on voluntary, informal or ad hoc regulation will prove sufficient over time or scalable across the international markets where American companies need to compete.",
+      "id": "p51",
+      "zh": "我们支持并称赞特朗普政府今年为非正式干预市场所采取的步骤,并坚持AI实验室推迟产品发布或追求添加.测试。今年早些时候的\"神话\"和\"寓言\"发行时,这一点非常关键,在实时解决公众需求方面,它仍然不可或缺。但我们不相信完全基于自愿的做法,非正式的或临时的管制将随着时间的推移证明是足够的,或者可以在整个国际市场扩大,美国公司需要在那里竞争。",
+      "en": "We support and applaud the steps taken this year by the Trump Administration to intervene informally in the market and insist that AI labs delay product releases or pursue added testing. This was critical with the Mythos and Fable releases earlier this year, and it continues to be indispensable in addressing public needs in real time. But we don’t believe an approach based solely on voluntary, informal or ad hoc regulation will prove sufficient over time or scalable across the international markets where American companies need to compete."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Think about our daily reliance on commercial airplanes. If we let Boeing and Airbus add an impactful and novel technology to a plane with no government experts checking it, and no government rules or standards for what counts as safe, would any of us be comfortable dropping off our loved ones at the airport this holiday season? Yet that is precisely what is being asked of the world as AI technologies become more powerful.",
+      "id": "p52",
+      "zh": "想想我们每天依赖商业飞机如果我们让波音和空中客车 在飞机上增加一个 具有冲击力的新科技 没有政府专家检查它,并且没有关于什么是安全的政府规则或标准,我们谁愿意在这个节日把亲人送去机场吗?然而,随着人工智能技术变得更加强大,世界正面临这样的问题。",
+      "en": "Think about our daily reliance on commercial airplanes. If we let Boeing and Airbus add an impactful and novel technology to a plane with no government experts checking it, and no government rules or standards for what counts as safe, would any of us be comfortable dropping off our loved ones at the airport this holiday season? Yet that is precisely what is being asked of the world as AI technologies become more powerful."
+    },
+    {
+      "kind": "paragraph",
+      "text": "One of the compelling lessons from 150 years of scientific and engineering advances is that the public trust in complex technology cannot be based on self-regulation and product liability laws alone. From railroads to medicines to electrical devices, reliance solely on self-regulation and product liability laws resulted in major accidents and even the deaths of consumers. The best time to act is before accidents happen. That’s why safety rules were put in place.",
+      "id": "p53",
+      "zh": "150年来科学和工程进步的令人信服的教训之一是,公众对复杂技术的信任不能建立在自律和产品之上。单是责任法。从铁路到药品到电器仅仅依靠自律和产品责任法导致了重大事故,甚至导致消费者死亡。采取行动的最好时机是在事故发生之前。所以才有安全规则。",
+      "en": "One of the compelling lessons from 150 years of scientific and engineering advances is that the public trust in complex technology cannot be based on self-regulation and product liability laws alone. From railroads to medicines to electrical devices, reliance solely on self-regulation and product liability laws resulted in major accidents and even the deaths of consumers. The best time to act is before accidents happen. That’s why safety rules were put in place."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We appreciate the concern that government agencies currently lack sufficient skilled employees that are needed. But this is a reason for governments to move faster and invest more substantially to build the expertise they will need to keep the public safe. It’s also why there will remain a need for a credible and diverse testing ecosystem with qualified evaluators conducting complementary technical and organizational assessments.",
+      "id": "p54",
+      "zh": "我们赞赏人们的关切,即政府机构目前缺乏所需的足够熟练的员工。但这也是政府加快步伐,投入更多资金,建设它们确保公众安全所需的专门知识的一个原因。也正因为如此,仍需要有一个可信和多样化的生态系统测试,由合格的评价人员进行补充性技术和组织评估。",
+      "en": "We appreciate the concern that government agencies currently lack sufficient skilled employees that are needed. But this is a reason for governments to move faster and invest more substantially to build the expertise they will need to keep the public safe. It’s also why there will remain a need for a credible and diverse testing ecosystem with qualified evaluators conducting complementary technical and organizational assessments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We also share the concern that government agencies may move too slowly and weigh down innovation by creating too many bureaucratic requirements. But we’re encouraged by the recent progress and work of the United Kingdom’s AI Security Institute (AISI). The key is to make innovation and speed a vital part of what governments focus on achieving.",
+      "id": "p55",
+      "zh": "我们还同样感到关切的是,政府机构可能因制造过多的官僚主义要求而行动太慢并压低创新。但英国AI安全研究所(AISI)最近的进展和工作令我们感到鼓舞。关键是使创新和加速成为政府注重实现的关键部分。",
+      "en": "We also share the concern that government agencies may move too slowly and weigh down innovation by creating too many bureaucratic requirements. But we’re encouraged by the recent progress and work of the United Kingdom’s AI Security Institute (AISI). The key is to make innovation and speed a vital part of what governments focus on achieving."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Unlike previously transformative technologies that posed existential risks, AI is being developed almost entirely by private actors. That requires the development of new vehicles for collaboration between governments and companies, including the sharing of information, personnel, and the development of safety standards.",
+      "id": "p56",
+      "zh": "与以前带来存在风险的变革性技术不同,大赦国际几乎完全由私人行为者开发。这需要为政府和公司之间的合作开发新的工具,包括分享信息,人员制定安全标准。",
+      "en": "Unlike previously transformative technologies that posed existential risks, AI is being developed almost entirely by private actors. That requires the development of new vehicles for collaboration between governments and companies, including the sharing of information, personnel, and the development of safety standards."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We also understand the worry that regulation can lead to regulatory capture. We share this concern. Especially when the number of frontier model competitors is so limited, this risk is real. But it’s easier to capture a self-regulatory or voluntary system than public laws and regulations. Especially as frontier AI risks multiply, we believe the risk of regulatory capture will grow even more acute, including as we risk seeing even now with encryption issues. What we need are clear and transparent rules, administered by objective regulators and backed by law and an independent judiciary, to keep the public safe and reduce the risk of regulatory capture.",
+      "id": "p57",
+      "zh": "我们还理解人们担心监管会导致监管。我们同样对此感到关切。特别是当边疆模式竞争者的数量如此有限时这种风险是真实的。但比起公共法规,特别是随着边境AI的风险增加,我们认为,监管捕捉的风险将变得更加严重,包括我们现在冒着被加密的风险我们需要的是明确和透明的规则,由客观监管者管理,并得到法律和独立的司法机构的支持,保护公众安全,并减少管制捕捉的风险。",
+      "en": "We also understand the worry that regulation can lead to regulatory capture. We share this concern. Especially when the number of frontier model competitors is so limited, this risk is real. But it’s easier to capture a self-regulatory or voluntary system than public laws and regulations. Especially as frontier AI risks multiply, we believe the risk of regulatory capture will grow even more acute, including as we risk seeing even now with encryption issues. What we need are clear and transparent rules, administered by objective regulators and backed by law and an independent judiciary, to keep the public safe and reduce the risk of regulatory capture."
+    },
+    {
+      "kind": "paragraph",
+      "text": "3. Mobilize the broader tech ecosystem to prevent misuse by requiring that cloud service providers know the customers who are accessing AI models.",
+      "id": "p58",
+      "zh": "3个P-4动员更广泛的技术生态系统,通过要求云服务提供者了解正在访问AI模型的客户来防止滥用。",
+      "en": "3. Mobilize the broader tech ecosystem to prevent misuse by requiring that cloud service providers know the customers who are accessing AI models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "One mistake the world is making today is placing virtually the entire burden for keeping AI safe on model builders alone. As the past year has shown, the risk of bad actors misusing AI agents to unleash cyberattacks is greater than AI going rogue on its own. In part, this requires that models be built with effective guardrails. But we also need to act more broadly and mobilize the broader tech ecosystem to combat serious and illegal AI misuse.",
+      "id": "p59",
+      "zh": "今天世界犯的一个错误是,几乎把保护AI安全的全部负担仅仅放在模型建造者身上。正如去年所显示的那样,坏角色滥用AI智能体发动网络攻击的风险 大于AI自己无赖的风险部分来说,这需要用有效的护栏来建造模型。但我们还需要采取更广泛的行动,动员更广泛的技术生态系统,打击严重和非法滥用AI的行为。",
+      "en": "One mistake the world is making today is placing virtually the entire burden for keeping AI safe on model builders alone. As the past year has shown, the risk of bad actors misusing AI agents to unleash cyberattacks is greater than AI going rogue on its own. In part, this requires that models be built with effective guardrails. But we also need to act more broadly and mobilize the broader tech ecosystem to combat serious and illegal AI misuse."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Consider the lessons from the fight against terrorist financing after the September 11 attacks. Effective action required mobilizing the entire financial ecosystem. The United States strengthened the obligation of financial institutions to know their customers and report suspicious activity. Through the Financial Action Task Force, governments established common expectations for customer due diligence, recordkeeping and information sharing, and each country put these into practice through its own law.",
+      "id": "p60",
+      "zh": "考虑9·11袭击事件后打击资助恐怖主义行为的经验教训。有效的行动需要调动整个金融生态系统。美国加强了金融机构了解客户和举报可疑活动的义务。通过金融行动特别工作组,政府建立了对客户尽职调查的共同期望,记录保存和信息共享,每个国家通过本国法律将这些原则付诸实践。",
+      "en": "Consider the lessons from the fight against terrorist financing after the September 11 attacks. Effective action required mobilizing the entire financial ecosystem. The United States strengthened the obligation of financial institutions to know their customers and report suspicious activity. Through the Financial Action Task Force, governments established common expectations for customer due diligence, recordkeeping and information sharing, and each country put these into practice through its own law."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The same lesson applies to AI, where compute is the currency. There has rightly been a focus on preventing improper chip access for training AI models. But when it comes to launching illegal and harmful AI agents, the greatest risk comes from bad actors accessing compute at datacenters, either by purchasing compute from a cloud service provider or hacking their way into someone else’s account. Guarding against this is harder in practice than in theory. But it is not more difficult than preventing money laundering, and the same tools can help. Just as banks must know their customers and flag suspicious transactions, cloud providers can verify who is buying compute and watch for signs that it’s being misused.",
+      "id": "p61",
+      "zh": "同样的教训也适用于大赦国际,其中计算是货币。正确地强调防止在培训AI模型时使用不适当的芯片。但当涉及到发射非法和有害的AI智能体时,最大的风险来自不良角色 在数据中心访问计算,或从云端服务商处购买计算,或侵入他人的账户。防止这种情况在实践中比理论上更难。但是,这比防止洗钱更困难,同样的工具可以帮助。正如银行必须了解它们的客户并标出可疑交易一样,云提供商可以核实谁在购买计算,",
+      "en": "The same lesson applies to AI, where compute is the currency. There has rightly been a focus on preventing improper chip access for training AI models. But when it comes to launching illegal and harmful AI agents, the greatest risk comes from bad actors accessing compute at datacenters, either by purchasing compute from a cloud service provider or hacking their way into someone else’s account. Guarding against this is harder in practice than in theory. But it is not more difficult than preventing money laundering, and the same tools can help. Just as banks must know their customers and flag suspicious transactions, cloud providers can verify who is buying compute and watch for signs that it’s being misused."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This points to a clear opportunity for governments to expand risk-based Know Your Customer (KYC) requirements where they can most effectively prevent misuse and harm. That includes access to frontier-scale compute and elevated access to high-risk model capabilities hosted by cloud service providers. These requirements should target high-risk activity, anticipate efforts to evade controls through intermediaries and indirect ownership structures, and continue to guard against serious misuse after access is granted.",
+      "id": "p62",
+      "zh": "这说明政府显然有机会扩大基于风险的 \" 了解你的客户 \" (KYC)要求,以便最有效地防止滥用和伤害。这包括利用边疆规模的计算和增加利用由云服务供应商托管的高风险模型能力。这些要求应针对高风险活动,预见到通过中介和间接所有权结构逃避控制的努力,并且继续防止在获准进入后严重滥用。",
+      "en": "This points to a clear opportunity for governments to expand risk-based Know Your Customer (KYC) requirements where they can most effectively prevent misuse and harm. That includes access to frontier-scale compute and elevated access to high-risk model capabilities hosted by cloud service providers. These requirements should target high-risk activity, anticipate efforts to evade controls through intermediaries and indirect ownership structures, and continue to guard against serious misuse after access is granted."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We believe this approach can help preserve the diverse AI ecosystem the world so critically needs, including with a broad role for open-weight models. The biggest risk posed by open-weight models is their potential misuse by bad actors. While their open nature makes it impossible technically to freeze in place the guardrails in the models themselves, it’s possible to wrap safety protection around these models through KYC requirements at cloud service providers and in critical applications categories. This can help deter and defend against the inappropriate and illegal use of these models to attack others or create other unlawful safety risks. In short, this can help keep open-weight models safe.",
+      "id": "p63",
+      "zh": "我们认为这种方法有助于保护世界如此迫切需要的各种人工智能生态系统,包括开放量级模型的广泛作用。开放式模式带来的最大风险是其可能被不良行为者滥用。虽然它们的开放性使得在技术上无法冻结模型本身的护栏,在云服务商和关键应用类别中,通过KYC的要求,可以围绕这些模型包裹安全防护。这有助于阻止和防范不适当和非法地使用这些模型来攻击他人或制造其他非法的安全风险。简而言之这可以帮助保持 开放重量型号的安全。",
+      "en": "We believe this approach can help preserve the diverse AI ecosystem the world so critically needs, including with a broad role for open-weight models. The biggest risk posed by open-weight models is their potential misuse by bad actors. While their open nature makes it impossible technically to freeze in place the guardrails in the models themselves, it’s possible to wrap safety protection around these models through KYC requirements at cloud service providers and in critical applications categories. This can help deter and defend against the inappropriate and illegal use of these models to attack others or create other unlawful safety risks. In short, this can help keep open-weight models safe."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This is vital in promoting a diverse AI ecosystem in another way as well. Fundamentally, it moves the most onerous KYC controls and costs from start-ups and small companies to larger cloud service providers that already have expertise in this area. For example, for standard access to AI models on Microsoft Foundry, we apply risk-proportionate controls at account creation, with heightened controls for access to higher-risk AI capabilities.",
+      "id": "p64",
+      "zh": "这对于以另一种方式促进多样化的人工智能生态系统也至关重要。从根本上说,它将最繁琐的KYC控制和成本从初创企业和小公司转移到已经拥有这方面专门知识的更大的云服务供应商.譬如说.关于微软创始公司AI模型的标准访问,我们在账户创建时采用风险相称的控制,强化了对高风险AI能力的控制。",
+      "en": "This is vital in promoting a diverse AI ecosystem in another way as well. Fundamentally, it moves the most onerous KYC controls and costs from start-ups and small companies to larger cloud service providers that already have expertise in this area. For example, for standard access to AI models on Microsoft Foundry, we apply risk-proportionate controls at account creation, with heightened controls for access to higher-risk AI capabilities."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In addition, our trade compliance controls across all Microsoft transactions and offerings are risk-based and include additional KYC identity, corporate-ownership and end-use diligence where required under sanctions and export control rules or where the nature of the transaction warrants it. Our diligence is layered and risk based. Broad restricted-party screening is the baseline, with deeper ownership, identity, end-use and access reviews where specific trade laws, export-license conditions or transaction risks call for them.",
+      "id": "p65",
+      "zh": "临Τ我们对所有微软交易和报价的贸易合规控制都是基于风险的,包括额外的KYC身份,根据制裁和出口管制规则的要求或在交易性质需要的情况下,公司所有权和最终用途调查。我们的勤奋是分层的,是以风险为基础的。广泛的限制方筛选是基线,拥有更深层的所有权,身份证明,具体贸易法的最终使用和准入审查,出口许可条件或交易风险要求它们这样做。",
+      "en": "In addition, our trade compliance controls across all Microsoft transactions and offerings are risk-based and include additional KYC identity, corporate-ownership and end-use diligence where required under sanctions and export control rules or where the nature of the transaction warrants it. Our diligence is layered and risk based. Broad restricted-party screening is the baseline, with deeper ownership, identity, end-use and access reviews where specific trade laws, export-license conditions or transaction risks call for them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In sum, just like the KYC controls developed for money before 9/11, there already exist substantial building blocks in parts of the tech sector. The key is to utilize them in a more comprehensive and global way. To help, larger providers with established KYC capabilities should make relevant tools or infrastructure available to smaller providers. Microsoft is prepared to help play such a role.",
+      "id": "p66",
+      "zh": "总之,就像九一一事件前为钱开发的KYC控制器技术部门的某些部分已经存在实质性的组成部分。关键是要以更全面的全球方式利用这些工具。为了帮助,拥有既定的KYC能力的较大供应商应向较小的供应商提供相关工具或基础设施。微软准备帮助发挥这种作用.",
+      "en": "In sum, just like the KYC controls developed for money before 9/11, there already exist substantial building blocks in parts of the tech sector. The key is to utilize them in a more comprehensive and global way. To help, larger providers with established KYC capabilities should make relevant tools or infrastructure available to smaller providers. Microsoft is prepared to help play such a role."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the same way, we need to mobilize the entire tech ecosystem to ensure powerful AI applications and agents operate within layered safeguards that preserve human control. AI agents should be governed like potential insider risks. They are capable actors with access to important systems, and like any insider, they may make mistakes, act beyond their authorized scope or be compromised.",
+      "id": "p67",
+      "zh": "同样,我们需要动员整个技术生态系统 确保强大的AI应用和代理 运行在保护人类控制的分层保障。AI智能体应该像潜在的内幕风险一样受到管理.他们是有能力的行为者,可以进入重要的系统,像任何内部人士一样,他们可能犯错误,行为超出其授权范围或受到损害。",
+      "en": "In the same way, we need to mobilize the entire tech ecosystem to ensure powerful AI applications and agents operate within layered safeguards that preserve human control. AI agents should be governed like potential insider risks. They are capable actors with access to important systems, and like any insider, they may make mistakes, act beyond their authorized scope or be compromised."
+    },
+    {
+      "kind": "paragraph",
+      "text": "IT suppliers and organizations that use their products must design systems that separate an agent’s intelligence from its authority over data, tools, credentials and consequential actions. Each agent should have its own distinct identity and explicit permissions that govern the data, systems and tools it can access and the actions it can take. Controls that sit outside the model should enforce those permissions and other operating boundaries, monitor consequential activity, preserve independently verifiable evidence, and enable targeted intervention. For high-consequence evaluations and deployed systems, independently enforceable safety brakes should provide a backstop capable of pausing, constraining, isolating or terminating unauthorized activity.",
+      "id": "p68",
+      "zh": "信息技术供应商和使用其产品的组织必须设计系统,将代理人的情报与其对数据的权力分开,工具,全权证书及相应的行动。每一代理人应有其独特的身份,并有管理数据的明确授权,该系统和工具可以进入,也可以采取行动。位于模型之外的控制器应执行这些许可和其他操作界限,监测相应的活动,保存可独立核实的证据,并促成有针对性的干预。关于高后果评价和部署的系统,独立可执行的安全制动器应提供一种能够阻挡,限制,孤立或终止未经授权的活动。",
+      "en": "IT suppliers and organizations that use their products must design systems that separate an agent’s intelligence from its authority over data, tools, credentials and consequential actions. Each agent should have its own distinct identity and explicit permissions that govern the data, systems and tools it can access and the actions it can take. Controls that sit outside the model should enforce those permissions and other operating boundaries, monitor consequential activity, preserve independently verifiable evidence, and enable targeted intervention. For high-consequence evaluations and deployed systems, independently enforceable safety brakes should provide a backstop capable of pausing, constraining, isolating or terminating unauthorized activity."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ultimately, all of this will require strong governance across the tech ecosystem. This requires rigorous corporate governance at the institutions that create or deploy AI systems, as well as transparent governance systems by regulators themselves.",
+      "id": "p69",
+      "zh": "最终所有这些都需要在整个技术生态系统中进行强有力的治理。这要求创建或部署人工智能系统的机构实行严格的公司治理,以及监管机构本身的透明治理制度。",
+      "en": "Ultimately, all of this will require strong governance across the tech ecosystem. This requires rigorous corporate governance at the institutions that create or deploy AI systems, as well as transparent governance systems by regulators themselves."
+    },
+    {
+      "kind": "paragraph",
+      "text": "4. Build societal resilience and effective response capabilities for AI incidents.",
+      "id": "p70",
+      "zh": "⁇ 四.建设AI事件的社会复原力和有效应对能力.",
+      "en": "4. Build societal resilience and effective response capabilities for AI incidents."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Powerful capabilities will not be confined to the frontier, and safeguards will sometimes fail. We should prepare along two complementary tracks. First, as capabilities diffuse, governments and industry should use the period between a frontier breakthrough and wider availability to strengthen societal resilience. In cybersecurity, this means accelerating vulnerability remediation, strengthening critical infrastructure and critical open-source software, and expanding AI-enabled defensive capabilities. Biological preparedness should also evolve.",
+      "id": "p71",
+      "zh": "强大的能力不会局限在边境上,保障措施有时会失败。我们应当沿着两个相辅相成的轨道进行准备。首先,作为能力分散,政府和工业界应利用前沿突破与更广泛机会之间的时间,加强社会复原力。在网络安全方面,这意味着加快对脆弱性的补救,加强关键基础设施和关键开源软件,扩大人工智能防御能力。生物准备也应有所发展。",
+      "en": "Powerful capabilities will not be confined to the frontier, and safeguards will sometimes fail. We should prepare along two complementary tracks. First, as capabilities diffuse, governments and industry should use the period between a frontier breakthrough and wider availability to strengthen societal resilience. In cybersecurity, this means accelerating vulnerability remediation, strengthening critical infrastructure and critical open-source software, and expanding AI-enabled defensive capabilities. Biological preparedness should also evolve."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This work is especially important for critical infrastructure. Governments must prioritize attention, support and, where needed, funding to help sectors like energy, water, transportation, communications and healthcare modernize their hardware security. As in the past, we’ll all need the financial services industry to focus on a similar priority. This includes not only the major money-center institutions, but the smaller community banks and credit unions that play vital roles. The IT sector itself will need to ensure it both addresses its own needs and mobilizes its resources to assist all these sectors.",
+      "id": "p72",
+      "zh": "这项工作对关键的基础设施特别重要。各国政府必须优先关注,支助和,必要时,资助帮助能源等部门,水吗?运输,通讯和保健使其硬件安全现代化。和过去一样,我们都需要金融服务业专注于类似的优先事项。这不仅包括主要的货币中心机构,但规模较小的社区银行和信用社发挥着至关重要的作用。信息技术部门本身需要确保既满足自身需要又调动资源协助所有这些部门。",
+      "en": "This work is especially important for critical infrastructure. Governments must prioritize attention, support and, where needed, funding to help sectors like energy, water, transportation, communications and healthcare modernize their hardware security. As in the past, we’ll all need the financial services industry to focus on a similar priority. This includes not only the major money-center institutions, but the smaller community banks and credit unions that play vital roles. The IT sector itself will need to ensure it both addresses its own needs and mobilizes its resources to assist all these sectors."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Second, governments and industry should strengthen readiness to respond to AI incidents. Rules should distinguish among mandatory reporting of defined critical incidents, operational collaboration to contain and remediate them, and protected information sharing about vulnerabilities, near misses and other warning signals. Reporting duties should fall on those who have visibility into and control over the system and should focus on events that matter. Governments should set up coordinated channels for receiving reports, public-private response protocols, exercises that simulate severe incidents and trusted channels for responding across borders. Lessons from each incident should then feed back into threat models, evaluations, access controls and safeguards.",
+      "id": "p73",
+      "zh": "第二,我们...政府和工业界应当加强对AI事件的反应准备。规则应区分对界定的重大事件的强制性报告,开展业务合作,遏制和补救这些障碍,和受保护的关于脆弱性的信息共享,接近故障和其他警告信号。报告职责应落在能见度高、能控制系统的人身上,并应侧重于重要的事件。各国政府应建立协调的渠道接收报告,公私反应协议,• 模拟严重事件和可信赖的跨界反应渠道。从每起事件中吸取的教训应反馈到威胁模式中,评价,出入管制和保障。",
+      "en": "Second, governments and industry should strengthen readiness to respond to AI incidents. Rules should distinguish among mandatory reporting of defined critical incidents, operational collaboration to contain and remediate them, and protected information sharing about vulnerabilities, near misses and other warning signals. Reporting duties should fall on those who have visibility into and control over the system and should focus on events that matter. Governments should set up coordinated channels for receiving reports, public-private response protocols, exercises that simulate severe incidents and trusted channels for responding across borders. Lessons from each incident should then feed back into threat models, evaluations, access controls and safeguards."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Finally, given the rising uncertainties and likelihood of further disruption, there likely will be a growing need for real-time, clear communications with customers and the public when there are incidents or outages. As we learned ourselves recently at Microsoft, companies and governments will need to strengthen communications processes and channels and prioritize clear, understandable communication about events, risks and the steps the public should take.",
+      "id": "p74",
+      "zh": "终于,鉴于不确定性和进一步被破坏的可能性不断上升,可能越来越需要实时,在发生事件或停电时,与客户和公众保持清晰的沟通。我们最近从微软学到的公司和政府需要增强传播进程和渠道,并明确、明确和优先安排:关于事件的可以理解的交流,风险以及公众应当采取的步骤。",
+      "en": "Finally, given the rising uncertainties and likelihood of further disruption, there likely will be a growing need for real-time, clear communications with customers and the public when there are incidents or outages. As we learned ourselves recently at Microsoft, companies and governments will need to strengthen communications processes and channels and prioritize clear, understandable communication about events, risks and the steps the public should take."
+    },
+    {
+      "kind": "paragraph",
+      "text": "5. Strengthen international collaboration.",
+      "id": "p75",
+      "zh": "5 (韩语).加强国际合作。",
+      "en": "5. Strengthen international collaboration."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Digital markets, like financial markets, operate internationally. AI is no exception. This doesn’t mean that the same product or service can be offered or operated everywhere, especially given the role of export controls and the market access restrictions that exist in a country like China. But it does mean that the benefits of AI, from revenue growth from suppliers to low prices for customers, depend on delivering digital services across borders. And given the power of AI, we need to ensure that these services remain safe and under human control everywhere it is deployed. Otherwise, there is a risk of AI accidents spreading across borders, much as cyberattacks started a decade ago.",
+      "id": "p76",
+      "zh": "数字市场,像金融市场,(c) 开展国际活动。大赦国际也不例外。这并不意味着同一产品或服务可以在任何地方提供或运营,特别是鉴于中国等国家存在的出口管制和市场准入限制的作用。但它确实意味着AI的好处,从供应商的收入增长到客户的低价格,取决于跨界提供数字服务。鉴于AI的力量,我们需要确保这些服务保持安全,并在所部署的任何地方都受到人类的控制。否则,AI事故有可能跨越国界扩散,就像十年前的网络攻击一样",
+      "en": "Digital markets, like financial markets, operate internationally. AI is no exception. This doesn’t mean that the same product or service can be offered or operated everywhere, especially given the role of export controls and the market access restrictions that exist in a country like China. But it does mean that the benefits of AI, from revenue growth from suppliers to low prices for customers, depend on delivering digital services across borders. And given the power of AI, we need to ensure that these services remain safe and under human control everywhere it is deployed. Otherwise, there is a risk of AI accidents spreading across borders, much as cyberattacks started a decade ago."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This has profound implications for AI law and regulation. It’s inevitable that governments around the world will protect their citizens from the risks of unsafe AI. And it’s equally inevitable that conflicting rules or duplicative processes would slow innovation and increase costs to customers.",
+      "id": "p77",
+      "zh": "这对大赦国际的法律和条例有着深远的影响。全世界政府都会保护公民免受不安全AI的风险,同样不可避免的是,相互冲突的规则或重复的过程会减缓创新的速度并增加客户的成本。",
+      "en": "This has profound implications for AI law and regulation. It’s inevitable that governments around the world will protect their citizens from the risks of unsafe AI. And it’s equally inevitable that conflicting rules or duplicative processes would slow innovation and increase costs to customers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Interestingly, more than 50 nations created a relevant regulatory blueprint when they convened in Chicago in 1944. They adopted the Chicago Convention, which founded the International Civil Aviation Organization (ICAO). They built it on common safety standards and a reciprocity regime that ensured that when a regulator like the FAA approved a new plane in the United States, it could land at airports located at other ICAO member states. This approach made possible the safe and affordable commercial flights we take for granted every day. A comparable international approach for the regulation of frontier models could play a similar role for AI.",
+      "id": "p78",
+      "zh": "有趣的是,我们...有50多个国家在1944年在芝加哥召开会议时制定了相关的监管蓝图.他们通过了芝加哥公约,成立国际民用航空组织(民航组织)。他们建立在共同的安全标准和互惠制度上,确保美国联邦航空局等监管机构批准美国新飞机时,它可以降落在位于民航组织其他成员国的机场。这种做法使我们每天都能够进行安全和负担得起的商业飞行。对大赦国际来说,类似的国际边界模式监管办法也可起类似作用。",
+      "en": "Interestingly, more than 50 nations created a relevant regulatory blueprint when they convened in Chicago in 1944. They adopted the Chicago Convention, which founded the International Civil Aviation Organization (ICAO). They built it on common safety standards and a reciprocity regime that ensured that when a regulator like the FAA approved a new plane in the United States, it could land at airports located at other ICAO member states. This approach made possible the safe and affordable commercial flights we take for granted every day. A comparable international approach for the regulation of frontier models could play a similar role for AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The world will need to combine this with international collaboration to promote effective KYC controls to protect against AI misuse. As discussed above, the world can take a page from the work pursued by the Financial Action Task Force (FATF), the G7, the United Nations and international financial institutions to establish and implement common standards for identifying customers and tracking suspicious financial activity. Just a month after the September 11 attacks in 2001, FATF expanded its mandate to include terrorist financing and started to strengthen global standards for customer identification and due diligence. These helped spread Know Your Customer requirements, obligating banks and other regulated institutions to verify customers’ identities, identify beneficial owners, maintain records and report suspicious transactions.",
+      "id": "p79",
+      "zh": "全世界需要将这种合作同国际合作结合起来,以促进有效的KYC控制,防止滥用AI。如上文所讨论,世界可以从金融行动特别工作组(金融行动工作组)的工作中看到一页,7国集团,· 联合国和国际金融机构制定并执行识别客户和追踪可疑金融活动的共同标准。在2001年9月11日袭击之后一个月,洗钱问题金融行动特别工作组扩大了其任务范围,将资助恐怖主义包括在内,并开始加强识别客户和克尽职守的全球标准。这些帮助传播了了解客户的要求,要求银行和其他监管机构核查客户身份,确定受益所有人,* 保存记录并报告可疑交易。",
+      "en": "The world will need to combine this with international collaboration to promote effective KYC controls to protect against AI misuse. As discussed above, the world can take a page from the work pursued by the Financial Action Task Force (FATF), the G7, the United Nations and international financial institutions to establish and implement common standards for identifying customers and tracking suspicious financial activity. Just a month after the September 11 attacks in 2001, FATF expanded its mandate to include terrorist financing and started to strengthen global standards for customer identification and due diligence. These helped spread Know Your Customer requirements, obligating banks and other regulated institutions to verify customers’ identities, identify beneficial owners, maintain records and report suspicious transactions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "A quarter century later, there is an opportunity to pursue a similar combination. This includes critical bilateral opportunities for the United States and China. In addition, the world will come together for an important global AI summit in Geneva in June. And UK Prime Minister Andy Burnham last week signaled a major effort to strengthen international collaboration through next year’s G20 meetings. The meeting site will be Manchester in 2027 rather than Chicago in 1944. But the opportunity will be similar. The world is more diverse today, but there is a compelling reason for participation by every country that wants to promote the export of its AI models abroad and ensure AI safety, law and order at home.",
+      "id": "p80",
+      "zh": "四分之一世纪后,有机会进行类似的组合。这包括美国和中国的重要双边机会。临Τ世界将聚集一堂,参加6月在日内瓦举行的一次重要的全球大赦国际首脑会议。英国首相安地·伯纳姆(Andy Burnham)上周表示,会议地点为2027年的曼彻斯特而不是1944年的芝加哥.但机会是相似的。今天的世界更加多样化,但有令人信服的理由让每一个希望促进其AI模型出口到国外并确保AI安全的国家参与进来,居家戒严.",
+      "en": "A quarter century later, there is an opportunity to pursue a similar combination. This includes critical bilateral opportunities for the United States and China. In addition, the world will come together for an important global AI summit in Geneva in June. And UK Prime Minister Andy Burnham last week signaled a major effort to strengthen international collaboration through next year’s G20 meetings. The meeting site will be Manchester in 2027 rather than Chicago in 1944. But the opportunity will be similar. The world is more diverse today, but there is a compelling reason for participation by every country that wants to promote the export of its AI models abroad and ensure AI safety, law and order at home."
+    },
+    {
+      "kind": "heading",
+      "text": "This is a time for action",
+      "id": "p81",
+      "zh": "现在是行动的时候了",
+      "en": "This is a time for action"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The world faces many challenges. But we have good reason to be hopeful. Humanity has a successful track record in realizing the benefits of many new technologies while controlling their dangers. Countries prohibited certain chemical weapons as early as 1899. And chemistry advanced. Even in the 20th century, marred by two world wars, humanity managed to separate the atom’s promise from its peril. The Atoms for Peace program helped turn the most feared technology of its time toward electricity, medical imaging and cancer treatment, while the world avoided a nuclear war in the decades that followed. We can do the same with AI by putting it to work as a tool while restricting its use as a weapon.",
+      "id": "p82",
+      "zh": "世界面临许多挑战。但我们有很好的理由充满希望。人类在实现许多新技术的惠益并控制其危险方面有着成功的记录。各国早在1899年就禁止了某些化学武器。化学进步。即使在20世纪受到两次世界大战的伤害,人类设法将原子的许诺与其危险相分离。原子和平计划帮助将当时最受人敬畏的技术转向电力,医疗成像和癌症治疗;而世界却避免了核战争 在之后的几十年。我们也可以将AI当作一种工具,同时限制它作为武器的使用。",
+      "en": "The world faces many challenges. But we have good reason to be hopeful. Humanity has a successful track record in realizing the benefits of many new technologies while controlling their dangers. Countries prohibited certain chemical weapons as early as 1899. And chemistry advanced. Even in the 20th century, marred by two world wars, humanity managed to separate the atom’s promise from its peril. The Atoms for Peace program helped turn the most feared technology of its time toward electricity, medical imaging and cancer treatment, while the world avoided a nuclear war in the decades that followed. We can do the same with AI by putting it to work as a tool while restricting its use as a weapon."
+    },
+    {
+      "kind": "paragraph",
+      "text": "It’s too easy today for people to look at the world and dwell on their doubts and anxiety about whether people who disagree can find common ground. Too often we hear leaders privately speaking fatalistically, saying that “we won’t do what needs to be done until after an AI catastrophe or accident.” Yet we all know that the best time to act is before an accident, not the day after.",
+      "id": "p83",
+      "zh": "今天人们看世界太容易了, 却对持不同意见的人能否找到共同点表示怀疑和焦虑。我们经常听到领袖们 私下谈论宿命论,但我们都知道采取行动的最佳时机是在事故发生之前,后天没有。",
+      "en": "It’s too easy today for people to look at the world and dwell on their doubts and anxiety about whether people who disagree can find common ground. Too often we hear leaders privately speaking fatalistically, saying that “we won’t do what needs to be done until after an AI catastrophe or accident.” Yet we all know that the best time to act is before an accident, not the day after."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We owe it to ourselves, our children, and the future to do better.",
+      "id": "p84",
+      "zh": "我们欠自己人情我们的孩子,以及未来会做得更好",
+      "en": "We owe it to ourselves, our children, and the future to do better."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p4",
+      "zh": "作为建设AI的行业的一部分,我们分担改变方向的责任。这就是为什么我们今天要发表一份白皮书,并在华盛顿召集领导人,华府.我们的目标是支持美国政府最近采取的步骤,鼓励更多的国际合作,并请国会于2027年上半年在两党基础上通过全面和雄心勃勃的AI安全立法。",
+      "en": "As part of the industry that is building AI, we share responsibility in changing course. That’s why today we’re publishing a white paper and convening leaders in Washington, D.C."
+    },
+    {
+      "paragraphId": "p27",
+      "zh": "尽管面临严峻的挑战,我们首先可以在最近取得的一些进展上再接再厉。就在上个星期,Anthropic宣布它将“通过,作为一个实验,在培训新的模型之后,将它用于研究以帮助培训其下一个模型。",
+      "en": "Despite the daunting challenges, we can start by building on some recent progress. Just last week, Anthropic announced it would “adopt, as an experiment, a short waiting period” after training a new model before using it for research to help train its next model."
+    },
+    {
+      "paragraphId": "p28",
+      "zh": "各国政府也开始加快步伐。最有希望的,白宫超级情报工作队正与研究实验室合作加强内部控制,独立的外部测试和评价,和董事会监督。",
+      "en": "Governments are also starting to move faster. Most promising, the White House Super Intelligence Task Force is working with research labs to strengthen internal controls, independent external testing and evaluations, and board oversight."
+    },
+    {
+      "paragraphId": "p40",
+      "zh": "随着大赦国际不断增强实力,另一个问题是即将到来。也就是说,如果私营部门对绝对前沿示范培训的计算数量或其他方面有限制,是否随着疆域的推进进行了调整?当我们继续前进时,公共部门需要在研究方面发挥更大的作用,发展并控制真正疆界中最有社会风险的方面。",
+      "en": "As AI continues to become more powerful, another question is looming. Namely, should there be private sector limits on the amount of compute used or other aspects of model training at the absolute frontier, with adjustments made as the frontier advances?"
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "891573c3222be2c5ac76579d4563efa56aafb15d5c7680bfff251a4aa1e2d2a8"
+}

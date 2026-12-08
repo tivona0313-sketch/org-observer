@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-dd8cfd0a4d0efedb24b3",
+  "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "sourceTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "status": "ready",
+  "attemptedAt": "2026-12-08T21:57:05.568153+00:00",
+  "fetchedAt": "2026-12-08T21:57:10.167103+00:00",
+  "finalURL": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "language": "en",
+  "originalTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Starting today, our best and most precise image model yet — Nano Banana 3 — is rolling out globally in Google Search. 1",
+      "id": "p1",
+      "zh": "从今天开始,我们的最佳和最精确的图像模型——\"纳米香蕉3\"——正在Google Search全球推出.1个",
+      "en": "Starting today, our best and most precise image model yet — Nano Banana 3 — is rolling out globally in Google Search. 1"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Nano Banana 3 was built to give people more precision and control, so you can edit and refine your images until they look just right. It also brings big improvements across instruction following, character consistency, and real-world knowledge, as well as support for transparent backgrounds — making it easier than ever to get the exact image you want, right in Search.",
+      "id": "p2",
+      "zh": "Nano Banana 3的建造是为了让人们更加精确和控制,所以,你可以编辑和完善你的图像,直到它们看起来是正确的。它还为以下各项教学带来重大改进:字符一致性,与真知灼见,以及对透明背景的支持——使获得你想要的准确形象变得比以往任何时候都容易,正在寻找中。",
+      "en": "Nano Banana 3 was built to give people more precision and control, so you can edit and refine your images until they look just right. It also brings big improvements across instruction following, character consistency, and real-world knowledge, as well as support for transparent backgrounds — making it easier than ever to get the exact image you want, right in Search."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To get started, simply ask Search to create an image. You can also tap the plus (+) menu in the Search box (or within AI Mode) to upload an image and make edits, or select the Create option in Google Lens.",
+      "id": "p3",
+      "zh": "为了开始仅要求搜索创建图像 。也可以在搜索框(或在AI模式内)上传一幅图像并进行编辑,或选择 Google Lens 中的“创建”选项。",
+      "en": "To get started, simply ask Search to create an image. You can also tap the plus (+) menu in the Search box (or within AI Mode) to upload an image and make edits, or select the Create option in Google Lens."
+    },
+    {
+      "kind": "paragraph",
+      "text": "From mocking up a room refresh to visualizing a tricky concept, Search can help you bring your ideas to life.",
+      "id": "p4",
+      "zh": "从嘲弄一个新房间到想象一个棘手的概念,搜索可以帮助你 将你的想法复活。",
+      "en": "From mocking up a room refresh to visualizing a tricky concept, Search can help you bring your ideas to life."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "从今天开始,我们的最佳和最精确的图像模型——\"纳米香蕉3\"——正在Google Search全球推出.1个",
+      "en": "Starting today, our best and most precise image model yet — Nano Banana 3 — is rolling out globally in Google Search. 1"
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "Nano Banana 3的建造是为了让人们更加精确和控制,所以,你可以编辑和完善你的图像,直到它们看起来是正确的。它还为以下各项教学带来重大改进:字符一致性,与真知灼见,以及对透明背景的支持——使获得你想要的准确形象变得比以往任何时候都容易,正在寻找中。",
+      "en": "Nano Banana 3 was built to give people more precision and control, so you can edit and refine your images until they look just right. It also brings big improvements across instruction following, character consistency, and real-world knowledge, as well as support for transparent backgrounds — making it easier than ever to get the exact image you want, right in Search."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "为了开始仅要求搜索创建图像 。也可以在搜索框(或在AI模式内)上传一幅图像并进行编辑,或选择 Google Lens 中的“创建”选项。",
+      "en": "To get started, simply ask Search to create an image. You can also tap the plus (+) menu in the Search box (or within AI Mode) to upload an image and make edits, or select the Create option in Google Lens."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "从嘲弄一个新房间到想象一个棘手的概念,搜索可以帮助你 将你的想法复活。",
+      "en": "From mocking up a room refresh to visualizing a tricky concept, Search can help you bring your ideas to life."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "3f54ce6772b60ae31484e5042ff0d2102193b4c07de8e422e3855d80d10a1b84"
+}

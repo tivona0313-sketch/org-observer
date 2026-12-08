@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-61e7ca38e60161154eff",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/ai-collaboratives-updates/",
+  "sourceTitle": "Scaling AI solutions in accessibility, food security, health, and wildfires",
+  "status": "ready",
+  "attemptedAt": "2026-12-08T21:57:15.815021+00:00",
+  "fetchedAt": "2026-12-08T21:57:19.438185+00:00",
+  "finalURL": "https://blog.google/company-news/outreach-and-initiatives/google-org/ai-collaboratives-updates/",
+  "language": "en",
+  "originalTitle": "Scaling AI solutions in accessibility, food security, health, and wildfires",
+  "author": "Joseph Hassine",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Google.org started AI Collaboratives in 2024, and we’ve contributed over $100 million since, bringing together nonprofits, researchers, governments, funders, and Google’s technical experts to develop AI solutions for some of society’s most urgent challenges. Today, we're sharing more about what the first two Collaboratives have accomplished, and announcing new AI Collaboratives focused on health and accessibility.",
+      "id": "p1",
+      "zh": "Google.org于2024年开始AI合作,我们捐了1亿多美元,召集非盈利者,研究人员,各国政府,资助者,以及Google的技术专家,为一些社会最紧迫的挑战制定AI解决方案.今天,我们...我们分享更多关于前两个合作组织的成就,并宣布了新的AI合作组织侧重于健康和无障碍。",
+      "en": "Google.org started AI Collaboratives in 2024, and we’ve contributed over $100 million since, bringing together nonprofits, researchers, governments, funders, and Google’s technical experts to develop AI solutions for some of society’s most urgent challenges. Today, we're sharing more about what the first two Collaboratives have accomplished, and announcing new AI Collaboratives focused on health and accessibility."
+    },
+    {
+      "kind": "heading",
+      "text": "Building solutions together",
+      "id": "p2",
+      "zh": "共同制定解决方案",
+      "en": "Building solutions together"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Members within each AI Collaborative receive funding, access to frontier technology, and support from peer organizations. Our initial AI Collaboratives, focused on food security and wildfires, show that AI’s potential to address complex, global issues can be realized faster through collaboration and shared innovation. Here’s how some Collaborative members are putting this into action.",
+      "id": "p3",
+      "zh": "每一研究所的成员都得到资助,获得前沿技术的机会;以及同级组织的支持。我们最初的AI合作者,重点是粮食安全和野火,表明大赦国际处理复杂问题的潜力,通过合作和共同创新,可以更快地解决全球问题。有些合作成员将此事付诸行动,",
+      "en": "Members within each AI Collaborative receive funding, access to frontier technology, and support from peer organizations. Our initial AI Collaboratives, focused on food security and wildfires, show that AI’s potential to address complex, global issues can be realized faster through collaboration and shared innovation. Here’s how some Collaborative members are putting this into action."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Shared infrastructure creates larger impact: Some of the biggest opportunities come from bridging disparate tools and investing in foundational infrastructure that many organizations can use. UC San Diego is building Wildfire Commons, an open platform that makes wildfire satellite data, models, and technologies easier to discover, test, and integrate.",
+      "id": "p4",
+      "zh": "共享的基础设施产生更大的影响:一些最大的机会来自连接不同的工具和投资于许多组织可以使用的基础基础设施。UC圣迭戈正在建造\"野火公会\"一个开放的平台 制造野火卫星数据,型号,和更容易发现的技术,测试,和整合。",
+      "en": "Shared infrastructure creates larger impact: Some of the biggest opportunities come from bridging disparate tools and investing in foundational infrastructure that many organizations can use. UC San Diego is building Wildfire Commons, an open platform that makes wildfire satellite data, models, and technologies easier to discover, test, and integrate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Progress accelerates when organizations build on each other's work: Organizations tackling similar challenges often duplicate efforts. Making progress visible lets partners share and adapt solutions instead of starting from scratch. Watch Duty integrated fire-progression models from Collaborative members Pyregence and UC San Diego directly into its platform to support wildfire tracking. Google.org Fellows also collaborated with the team to build a Gemini-powered transcription tool — enabling reporters to quickly detect the 2026 Railroad Fire in Washington and alert nearby communities.",
+      "id": "p5",
+      "zh": "如果各组织在彼此工作的基础上再接再厉,进展就会加快:应对类似挑战的组织往往重复努力。取得明显进展可以让合作伙伴分享和调整解决办法,而不是从零开始。从合作成员Pyregence和圣地亚哥联合公司直接进入其平台,支持野生火灾跟踪,观察值班综合火灾推进模型。Google.org Fellows还同小组合作,建立了一个Gemini动力的转录工具——使记者能够迅速发现2026年华盛顿铁路火灾,警告附近的社区。",
+      "en": "Progress accelerates when organizations build on each other's work: Organizations tackling similar challenges often duplicate efforts. Making progress visible lets partners share and adapt solutions instead of starting from scratch. Watch Duty integrated fire-progression models from Collaborative members Pyregence and UC San Diego directly into its platform to support wildfire tracking. Google.org Fellows also collaborated with the team to build a Gemini-powered transcription tool — enabling reporters to quickly detect the 2026 Railroad Fire in Washington and alert nearby communities."
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI works best when it's shaped by the people using it: A technically impressive model can still fall short in the real world if it doesn't account for the needs of those it’s supposed to help. TomorrowNow integrates Google’s WeatherNext and other weather forecasting models into its AI-powered Global Access Platform, which supports African governments in reaching over 6 million farmers across Africa with guidance that helps them make better farming decisions, improve yields and livelihoods, and strengthen food security in their local communities.",
+      "id": "p6",
+      "zh": "当人工智能被使用它的人塑造时,人工智能效果最好:一个技术上令人印象深刻的模型在现实世界中仍然可能不够,如果它不考虑那些它应该帮助的人的需求的话。明天将Google的WatherNext和其他天气预报模型整合到其AI驱动的全球访问平台中,支持非洲各国政府向非洲各地600多万农民提供指导,帮助他们作出更好的农业决策,提高产量和生计,并加强当地社区的粮食安全。",
+      "en": "AI works best when it's shaped by the people using it: A technically impressive model can still fall short in the real world if it doesn't account for the needs of those it’s supposed to help. TomorrowNow integrates Google’s WeatherNext and other weather forecasting models into its AI-powered Global Access Platform, which supports African governments in reaching over 6 million farmers across Africa with guidance that helps them make better farming decisions, improve yields and livelihoods, and strengthen food security in their local communities."
+    },
+    {
+      "kind": "heading",
+      "text": "Introducing new Collaboratives",
+      "id": "p7",
+      "zh": "引入新的协作机制",
+      "en": "Introducing new Collaboratives"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Two new Collaboratives are now underway:",
+      "id": "p8",
+      "zh": "目前正在开展两个新的协作:",
+      "en": "Two new Collaboratives are now underway:"
+    },
+    {
+      "kind": "list",
+      "text": "The AI Collaborative: Health aims to improve public health and patient outcomes at scale.",
+      "id": "p9",
+      "zh": "大赦国际合作组织:健康旨在大规模地改善公共卫生和病人的结果。",
+      "en": "The AI Collaborative: Health aims to improve public health and patient outcomes at scale."
+    },
+    {
+      "kind": "list",
+      "text": "The AI Collaborative: Accessibility brings together disability organizations, researchers, and developers to build alongside people with disabilities, so the tools reflect their needs, priorities, and lived experiences.",
+      "id": "p10",
+      "zh": "大赦国际合作组织:无障碍环境使残疾人组织聚集在一起,研究人员,与残疾人一起建设的开发商,所以工具反映了他们的需要,优先事项,和生前的经历。",
+      "en": "The AI Collaborative: Accessibility brings together disability organizations, researchers, and developers to build alongside people with disabilities, so the tools reflect their needs, priorities, and lived experiences."
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI Collaborative: Health",
+      "id": "p11",
+      "zh": "AI 合作组织:卫生",
+      "en": "AI Collaborative: Health"
+    },
+    {
+      "kind": "paragraph",
+      "text": "As healthcare needs continue to grow across many African countries, supporting the healthcare workforce with the right tools to provide quality care — with clinical support, reliable data, and essential supplies — is more important than ever. With an initial focus in Ghana and Malawi, the AI Collaborative: Health aims to support the creation and deployment of AI tools for primary and community health care, health intelligence, and disease tracking. Grounded in evidence, designed with strong safeguards, and built to protect patient privacy, these tools will help public health officials and health workers make informed decisions and deliver better care. The initiative brings together Google.org, Emerson Collective, the Global Fund, and the Gates Foundation with local Ministries of Health, researchers, technical experts and nonprofits.",
+      "id": "p12",
+      "zh": "由于许多非洲国家的保健需求继续增长,* 以适当的工具支持保健工作人员提供优质护理——提供临床支助,可靠的数据,和基本供应——比以往任何时候都更加重要。在加纳和马拉维,大赦国际合作组织:保健旨在支持建立和部署初级和社区保健的AI工具;健康情报,和疾病追踪。证据确凿,* 设计有强有力的保障措施,并且为保护病人的隐私而建造,这些工具将有助于公共卫生官员和卫生工作者作出知情决定并提供更好的护理。该举措汇集了Google.org,爱默生集体,全球基金,与地方卫生部合作的盖茨基金会,研究人员,技术专家和非营利组织。",
+      "en": "As healthcare needs continue to grow across many African countries, supporting the healthcare workforce with the right tools to provide quality care — with clinical support, reliable data, and essential supplies — is more important than ever. With an initial focus in Ghana and Malawi, the AI Collaborative: Health aims to support the creation and deployment of AI tools for primary and community health care, health intelligence, and disease tracking. Grounded in evidence, designed with strong safeguards, and built to protect patient privacy, these tools will help public health officials and health workers make informed decisions and deliver better care. The initiative brings together Google.org, Emerson Collective, the Global Fund, and the Gates Foundation with local Ministries of Health, researchers, technical experts and nonprofits."
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI Collaborative: Accessibility",
+      "id": "p13",
+      "zh": "AI 合作组织:无障碍",
+      "en": "AI Collaborative: Accessibility"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More than one billion people — about 16% of the world's population — live with a disability, and almost everyone will experience a temporary or permanent disability at some point in their life. People with disabilities usually have to adapt to technology that wasn't built with their needs in mind. The AI Collaborative: Accessibility aims to flip the burden from the user to the system by centering people with disabilities and the aging population from the outset, engaging them as builders and decision-makers rather than just testers. This Collaborative is creating shared datasets, open tools, and co-designed assistive solutions that make technology accessible by design.",
+      "id": "p14",
+      "zh": "超过10亿人——约占世界人口的16%——生活在残疾之中,几乎每个人都会在生命的某个阶段经历暂时或永久的残疾。残疾人通常必须适应没有考虑到他们需要的技术。大赦国际合作组织:无障碍的目的是从一开始就将残疾人和老龄人口集中起来,把用户的负担转向系统,让他们成为建设者和决策者,而不仅仅是试验者。这个合作组织正在创建共享数据集,打开工具,和共同设计的辅助性解决方案,使技术能够通过设计获得。",
+      "en": "More than one billion people — about 16% of the world's population — live with a disability, and almost everyone will experience a temporary or permanent disability at some point in their life. People with disabilities usually have to adapt to technology that wasn't built with their needs in mind. The AI Collaborative: Accessibility aims to flip the burden from the user to the system by centering people with disabilities and the aging population from the outset, engaging them as builders and decision-makers rather than just testers. This Collaborative is creating shared datasets, open tools, and co-designed assistive solutions that make technology accessible by design."
+    },
+    {
+      "kind": "heading",
+      "text": "What's next",
+      "id": "p15",
+      "zh": "接下来呢?",
+      "en": "What's next"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The goal of AI Collaboratives is to build practical, trusted AI tools alongside the people who will use them. Co-funding, open-source solutions, and strong connections between organizations working on similar challenges can shorten the time it takes to move from scientific discovery to real-world use.",
+      "id": "p16",
+      "zh": "AI合作组织的目标是建设实用的,AI工具与使用它们的人一样值得信任.共同供资,开源解决方案,从事类似挑战工作的各组织之间的密切联系可以缩短从科学发现转向现实世界使用所需的时间。",
+      "en": "The goal of AI Collaboratives is to build practical, trusted AI tools alongside the people who will use them. Co-funding, open-source solutions, and strong connections between organizations working on similar challenges can shorten the time it takes to move from scientific discovery to real-world use."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "Google.org于2024年开始AI合作,我们捐了1亿多美元,召集非盈利者,研究人员,各国政府,资助者,以及Google的技术专家,为一些社会最紧迫的挑战制定AI解决方案.今天,我们...我们分享更多关于前两个合作组织的成就,并宣布了新的AI合作组织侧重于健康和无障碍。",
+      "en": "Google.org started AI Collaboratives in 2024, and we’ve contributed over $100 million since, bringing together nonprofits, researchers, governments, funders, and Google’s technical experts to develop AI solutions for some of society’s most urgent challenges. Today, we're sharing more about what the first two Collaboratives have accomplished, and announcing new AI Collaboratives focused on health and accessibility."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "如果各组织在彼此工作的基础上再接再厉,进展就会加快:应对类似挑战的组织往往重复努力。取得明显进展可以让合作伙伴分享和调整解决办法,而不是从零开始。",
+      "en": "Progress accelerates when organizations build on each other's work: Organizations tackling similar challenges often duplicate efforts. Making progress visible lets partners share and adapt solutions instead of starting from scratch."
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "当人工智能被使用它的人塑造时,人工智能效果最好:一个技术上令人印象深刻的模型在现实世界中仍然可能不够,如果它不考虑那些它应该帮助的人的需求的话。明天将Google的WatherNext和其他天气预报模型整合到其AI驱动的全球访问平台中,支持非洲各国政府向非洲各地600多万农民提供指导,帮助他们作出更好的农业决策,提高产量和生计,并加强当地社区的粮食安全。",
+      "en": "AI works best when it's shaped by the people using it: A technically impressive model can still fall short in the real world if it doesn't account for the needs of those it’s supposed to help. TomorrowNow integrates Google’s WeatherNext and other weather forecasting models into its AI-powered Global Access Platform, which supports African governments in reaching over 6 million farmers across Africa with guidance that helps them make better farming decisions, improve yields and livelihoods, and strengthen food security in their local communities."
+    },
+    {
+      "paragraphId": "p12",
+      "zh": "由于许多非洲国家的保健需求继续增长,* 以适当的工具支持保健工作人员提供优质护理——提供临床支助,可靠的数据,和基本供应——比以往任何时候都更加重要。在加纳和马拉维,大赦国际合作组织:保健旨在支持建立和部署初级和社区保健的AI工具;健康情报,和疾病追踪。",
+      "en": "As healthcare needs continue to grow across many African countries, supporting the healthcare workforce with the right tools to provide quality care — with clinical support, reliable data, and essential supplies — is more important than ever. With an initial focus in Ghana and Malawi, the AI Collaborative: Health aims to support the creation and deployment of AI tools for primary and community health care, health intelligence, and disease tracking."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "f0b11a4e9b5d8a3eea4816b65779fbd20c28334c9756b50da05281b5925b28f8"
+}

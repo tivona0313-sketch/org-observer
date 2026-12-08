@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-6e720a665ec56d087e1e",
+  "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "sourceTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "status": "ready",
+  "attemptedAt": "2026-12-08T21:57:23.199242+00:00",
+  "fetchedAt": "2026-12-08T21:57:25.616167+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
+  "language": "en",
+  "originalTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak.",
+      "id": "p1",
+      "zh": "迷惑的用户与GPT-6 Astra和GPT-6 Sol完成长距离工作,而它的工程师们则用\"代码\"和\"日出\"来建造.",
+      "en": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Startup",
+      "id": "p2",
+      "zh": "公司规模 :启动",
+      "en": "Company size: Startup"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: North America",
+      "id": "p3",
+      "zh": "地区 :北美",
+      "en": "Region: North America"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Technology",
+      "id": "p4",
+      "zh": "工业:技术",
+      "en": "Industry: Technology"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: API, Codex",
+      "id": "p5",
+      "zh": "产品:API, (英语).代码",
+      "en": "Products: API, Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Perplexity ⁠ is a work agent that aims to help users “get to done,” says Nate Kupp, Perplexity’s VP of Engineering for Enterprise and Infrastructure. To support that mission, he’s helping build Perplexity’s agentic platform for knowledge work: Computer.",
+      "id": "p6",
+      "zh": "Nate Kupp表示,Percusity的\"企业与基础设施工程的VP\"(英语:VP of Engineering for Entertainment and Basics).为了支持这一任务,他正在帮助建立Perusity的代理性知识工作平台:电脑",
+      "en": "Perplexity ⁠ is a work agent that aims to help users “get to done,” says Nate Kupp, Perplexity’s VP of Engineering for Enterprise and Infrastructure. To support that mission, he’s helping build Perplexity’s agentic platform for knowledge work: Computer."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Computer coordinates models, including GPT‑6 Astra⁠ and GPT‑6 Sol⁠, to help users complete tasks from writing software to creating documents. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems.",
+      "id": "p7",
+      "zh": "计算机坐标模型,包括GPT ⁇ 6 Astra ⁇ 和GPT ⁇ 6 Sol ⁇ ;帮助用户完成从编写软件到创建文档的任务。Percomsity的团队使用Codex和GPT ⁇ 6模型来构建其软件,而\"黎明\"则有助于发现跨系统的安全问题.",
+      "en": "Computer coordinates models, including GPT‑6 Astra⁠ and GPT‑6 Sol⁠, to help users complete tasks from writing software to creating documents. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We’ve been very excited about the performance of GPT-6 Sol and GPT-6 Astra, especially on coding and software tasks.”",
+      "id": "p8",
+      "zh": "\" 我们对GPT-6 Sol和GPT-6 Astra的表演感到非常兴奋,特别是编码和软件任务。”",
+      "en": "“We’ve been very excited about the performance of GPT-6 Sol and GPT-6 Astra, especially on coding and software tasks.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Nate Kupp, VP of Engineering for Enterprise and Infrastructure, Perplexity",
+      "id": "p9",
+      "zh": "-纳特·库普企业和基础设施工程副总裁,迷惑性",
+      "en": "—Nate Kupp, VP of Engineering for Enterprise and Infrastructure, Perplexity"
+    },
+    {
+      "kind": "heading",
+      "text": "Completing long-horizon tasks with GPT‑6",
+      "id": "p10",
+      "zh": "完成与 GPT 6 的长距离任务",
+      "en": "Completing long-horizon tasks with GPT‑6"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task.",
+      "id": "p11",
+      "zh": "“我们的目标是帮助用户完成这项工作,即使是非常复杂的,Nate说,为了完成这项工作,电脑给用户一个模型的选择,包括GPT ⁇ 6 Astra和GPT ⁇ 6 Sol.用户也可以有计算机为他们选择的模型,将智能水平与任务要求相匹配。",
+      "en": "“Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Perplexity strives to give users access to the newest model capabilities, and Nate welcomes the launch of GPT‑6.1 Sol. “We’re always trying to push the frontier of performance and quality and lower costs,” he says.",
+      "id": "p12",
+      "zh": "令人困惑的是,为了使用户能够获得最新的模型能力,内特对GPT6.1 Sol的推出表示欢迎.他说,“我们总是在努力推动业绩和质量以及降低成本的前沿。”",
+      "en": "Perplexity strives to give users access to the newest model capabilities, and Nate welcomes the launch of GPT‑6.1 Sol. “We’re always trying to push the frontier of performance and quality and lower costs,” he says."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ultrafast mode offers another way for Perplexity to improve the user experience, particularly in finance, legal, and other workflows where Nate says performance is especially important.",
+      "id": "p13",
+      "zh": "Ultrafast模式为迷惑提供了另一种改善用户体验的方法,特别是在金融领域,法律方面,以及内特说表现特别重要的其他工作流程.",
+      "en": "Ultrafast mode offers another way for Perplexity to improve the user experience, particularly in finance, legal, and other workflows where Nate says performance is especially important."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Perplexity’s engineering team uses Codex⁠ and OpenAI models like GPT‑6 Astra for all software development, including writing code and tests, reviewing code, and examining the security implications of a pull request, according to Nate.",
+      "id": "p14",
+      "zh": "Perplexity的工程团队使用 Codex 和 OpenAI 模型,如 GPT-6 Astra 用于所有软件开发,包括书写代码和测试,审查代码,并审查拉动请求所涉安全问题,根据内特。",
+      "en": "Perplexity’s engineering team uses Codex⁠ and OpenAI models like GPT‑6 Astra for all software development, including writing code and tests, reviewing code, and examining the security implications of a pull request, according to Nate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "He adds that the team can increasingly “take the entire end-to-end software engineering lifecycle and hand more and more of it to coding agents.”",
+      "id": "p15",
+      "zh": "他补充说,团队可以越来越多地“将整个端到端软件工程生命周期,并越来越多地将其中一部分交给编码代理”。",
+      "en": "He adds that the team can increasingly “take the entire end-to-end software engineering lifecycle and hand more and more of it to coding agents.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Engineers primarily run Codex across a fleet of remote development instances. “Engineers are producing code just from their phones on the go and even directly from Slack, triggering work and then having Codex go and spit out pull requests,” says Nate.",
+      "id": "p16",
+      "zh": "工程师们主要通过一组远程开发案例来运行 Codex.\"工程师正在制作代码 仅从其手机上,甚至直接从Slack,开始工作,然后让Codex去吐出拉出请求,\"内特说.",
+      "en": "Engineers primarily run Codex across a fleet of remote development instances. “Engineers are producing code just from their phones on the go and even directly from Slack, triggering work and then having Codex go and spit out pull requests,” says Nate."
+    },
+    {
+      "kind": "heading",
+      "text": "Strengthening platform security with Cyber and Daybreak",
+      "id": "p17",
+      "zh": "通过网络和日出加强平台安全",
+      "en": "Strengthening platform security with Cyber and Daybreak"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Perplexity has been testing Cyber models and the Daybreak⁠ cybersecurity platform in extensive security reviews of its product and infrastructure.",
+      "id": "p18",
+      "zh": "在对网络产品和基础设施进行广泛安全审查时,人们一直在测试网络模型和 \" 日间突破 \" 网络安全平台。",
+      "en": "Perplexity has been testing Cyber models and the Daybreak⁠ cybersecurity platform in extensive security reviews of its product and infrastructure."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Cyber and Daybreak have been a huge value to our security team.”",
+      "id": "p19",
+      "zh": "“Cyber和Daybreak对我们的安全小组来说是一个巨大的价值。”",
+      "en": "“Cyber and Daybreak have been a huge value to our security team.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Nate Kupp, VP of Engineering for Enterprise and Infrastructure, Perplexity",
+      "id": "p20",
+      "zh": "-纳特·库普企业和基础设施工程副总裁,迷惑性",
+      "en": "—Nate Kupp, VP of Engineering for Enterprise and Infrastructure, Perplexity"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Daybreak helps the security team “connect the dots across many systems,” says Nate. An individual system may not appear to have a security issue on its own, but looking at several systems together can reveal something the team needs to address.",
+      "id": "p21",
+      "zh": "Nate说, 黎明帮助安全小组“连接许多系统的各个点”。单个系统本身可能似乎没有安全问题,但看几个系统在一起,可以揭示出团队需要解决的问题.",
+      "en": "Daybreak helps the security team “connect the dots across many systems,” says Nate. An individual system may not appear to have a security issue on its own, but looking at several systems together can reveal something the team needs to address."
+    },
+    {
+      "kind": "paragraph",
+      "text": "From completing complex tasks to building and reviewing the platform behind them, Perplexity’s work with OpenAI technology supports its goal of helping users ‘get to done.’",
+      "id": "p22",
+      "zh": "从完成复杂任务到建立和审查其背后的平台,OpenAI技术的工作支持了帮助用户“完成”的目标。",
+      "en": "From completing complex tasks to building and reviewing the platform behind them, Perplexity’s work with OpenAI technology supports its goal of helping users ‘get to done.’"
+    },
+    {
+      "kind": "heading",
+      "text": "OpenAI <3 startups",
+      "id": "p23",
+      "zh": "OpenAI < 3 启动",
+      "en": "OpenAI <3 startups"
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p24",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p25",
+      "zh": "产品更新,实用指南,即将到来的事件,还有更多。",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    },
+    {
+      "kind": "heading",
+      "text": "Keep reading",
+      "id": "p26",
+      "zh": "继续读",
+      "en": "Keep reading"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sierra completes 3 months of work in 2 days with Codex",
+      "id": "p27",
+      "zh": "Sierra在2天内完成了3个月的工作",
+      "en": "Sierra completes 3 months of work in 2 days with Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Startup",
+      "id": "p28",
+      "zh": "启动",
+      "en": "Startup"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "迷惑的用户与GPT-6 Astra和GPT-6 Sol完成长距离工作,而它的工程师们则用\"代码\"和\"日出\"来建造.",
+      "en": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak."
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "Nate Kupp表示,Percusity的\"企业与基础设施工程的VP\"(英语:VP of Engineering for Entertainment and Basics).为了支持这一任务,他正在帮助建立Perusity的代理性知识工作平台:电脑",
+      "en": "Perplexity ⁠ is a work agent that aims to help users “get to done,” says Nate Kupp, Perplexity’s VP of Engineering for Enterprise and Infrastructure. To support that mission, he’s helping build Perplexity’s agentic platform for knowledge work: Computer."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "计算机坐标模型,包括GPT ⁇ 6 Astra ⁇ 和GPT ⁇ 6 Sol ⁇ ;帮助用户完成从编写软件到创建文档的任务。Percomsity的团队使用Codex和GPT ⁇ 6模型来构建其软件,而\"黎明\"则有助于发现跨系统的安全问题.",
+      "en": "Computer coordinates models, including GPT‑6 Astra⁠ and GPT‑6 Sol⁠, to help users complete tasks from writing software to creating documents. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems."
+    },
+    {
+      "paragraphId": "p14",
+      "zh": "Perplexity的工程团队使用 Codex 和 OpenAI 模型,如 GPT-6 Astra 用于所有软件开发,包括书写代码和测试,审查代码,并审查拉动请求所涉安全问题,根据内特。",
+      "en": "Perplexity’s engineering team uses Codex⁠ and OpenAI models like GPT‑6 Astra for all software development, including writing code and tests, reviewing code, and examining the security implications of a pull request, according to Nate."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "a90e8ed8bdfc5fff12c16b2ede94bde797f5f3cdd7d52f8b1072c966bf922262"
+}

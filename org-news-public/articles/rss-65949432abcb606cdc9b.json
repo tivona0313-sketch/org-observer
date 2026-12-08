@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-65949432abcb606cdc9b",
+  "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "sourceTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "status": "ready",
+  "attemptedAt": "2026-12-08T21:57:18.148000+00:00",
+  "fetchedAt": "2026-12-08T21:57:20.652915+00:00",
+  "finalURL": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "language": "en",
+  "originalTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Before you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights.",
+      "id": "p1",
+      "zh": "在你锁定你的2027计划之前知道什么在2026年实际有效,和为什么。问Google Analytics的顾问是一个代理商,用Gemini能力积累的对话经验——一年终审查伙伴,帮助发现明确的学习和见解。",
+      "en": "Before you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For example you could say, \"Show me 2026 revenue by month and which age groups convert best.\" Then ask why: \"Why did our full-funnel conversion rate fall during Cyber Week, and where did shoppers drop off?\" Ask Advisor diagnoses the change rather than just reporting it, and you can keep asking follow-ups to learn more and more.",
+      "id": "p2",
+      "zh": "比如说,你可以说,\"按月显示2026年的收入,哪个年龄组的转换最好\",然后问为什么:\"为什么我们的全隧道转换率 下降在网络周,以及店主们从哪里来的?\" 问顾问 判断变化 而不是仅仅报告它,你可以继续要求后续 学习越来越多的。",
+      "en": "For example you could say, \"Show me 2026 revenue by month and which age groups convert best.\" Then ask why: \"Why did our full-funnel conversion rate fall during Cyber Week, and where did shoppers drop off?\" Ask Advisor diagnoses the change rather than just reporting it, and you can keep asking follow-ups to learn more and more."
+    },
+    {
+      "kind": "paragraph",
+      "text": "If you’re looking ahead toward next year, just ask: \"How do I create an audience?\", or \"How many data streams do I have?\".",
+      "id": "p3",
+      "zh": "如果你在展望明年,只是问:\"我该如何创造观众?\"或\"我有多少数据流?\"",
+      "en": "If you’re looking ahead toward next year, just ask: \"How do I create an audience?\", or \"How many data streams do I have?\"."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ask Advisor is available in beta in Google Analytics for English-language properties. Find more prompting tips in the Help Center.",
+      "id": "p4",
+      "zh": "Ask Advisor在谷歌分析(Google Analytics)中以β提供英语属性.在帮助中心找到更多提示",
+      "en": "Ask Advisor is available in beta in Google Analytics for English-language properties. Find more prompting tips in the Help Center."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "在你锁定你的2027计划之前知道什么在2026年实际有效,和为什么。问Google Analytics的顾问是一个代理商,用Gemini能力积累的对话经验——一年终审查伙伴,帮助发现明确的学习和见解。",
+      "en": "Before you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "比如说,你可以说,\"按月显示2026年的收入,哪个年龄组的转换最好\",然后问为什么:\"为什么我们的全隧道转换率 下降在网络周,以及店主们从哪里来的?\" 问顾问 判断变化 而不是仅仅报告它,你可以继续要求后续 学习越来越多的。",
+      "en": "For example you could say, \"Show me 2026 revenue by month and which age groups convert best.\" Then ask why: \"Why did our full-funnel conversion rate fall during Cyber Week, and where did shoppers drop off?\" Ask Advisor diagnoses the change rather than just reporting it, and you can keep asking follow-ups to learn more and more."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "如果你在展望明年,只是问:\"我该如何创造观众?\"或\"我有多少数据流?\"",
+      "en": "If you’re looking ahead toward next year, just ask: \"How do I create an audience?\", or \"How many data streams do I have?\"."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "Ask Advisor在谷歌分析(Google Analytics)中以β提供英语属性.在帮助中心找到更多提示",
+      "en": "Ask Advisor is available in beta in Google Analytics for English-language properties. Find more prompting tips in the Help Center."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "9d937064a309dc0ff20d7b2eb686f432ad12f49976599e92b01a2bef8be66b5f"
+}

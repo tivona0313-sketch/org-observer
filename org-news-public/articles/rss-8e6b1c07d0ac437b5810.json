@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-8e6b1c07d0ac437b5810",
+  "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "sourceTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "status": "ready",
+  "attemptedAt": "2026-12-10T00:55:29.715425+00:00",
+  "fetchedAt": "2026-12-10T00:55:32.603369+00:00",
+  "finalURL": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+  "language": "en",
+  "originalTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "We recently shared advances in model capabilities that are accelerating the use of AI in physical engineering. We’re now working with partners to apply these capabilities to real-world problems. Today, we’re sharing what we’ve learned from our collaboration with Mazda.",
+      "id": "p1",
+      "zh": "我们最近分享了模型能力方面的进展,这些模型能力正在加速在物理工程中使用AI.现在,我们正与伙伴们合作,将这些能力应用于现实世界的问题。今天,我们...我们分享我们与马兹达合作的教训。",
+      "en": "We recently shared advances in model capabilities that are accelerating the use of AI in physical engineering. We’re now working with partners to apply these capabilities to real-world problems. Today, we’re sharing what we’ve learned from our collaboration with Mazda."
+    },
+    {
+      "kind": "heading",
+      "text": "Inside Mazda’s design process",
+      "id": "p2",
+      "zh": "在马兹达的设计过程中",
+      "en": "Inside Mazda’s design process"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our Forward Deployed Engineers worked alongside Mazda’s aerodynamics and crash safety teams to understand their engineering challenges and explore how AI could work within their existing tools, workflows, and design constraints.",
+      "id": "p3",
+      "zh": "我们前方部署的工程师们与马兹达的空气动力学和坠机安全小组一起工作,以了解他们的工程挑战并探索AI如何在他们内部工作.现有工具,工作流程,和设计方面的限制。",
+      "en": "Our Forward Deployed Engineers worked alongside Mazda’s aerodynamics and crash safety teams to understand their engineering challenges and explore how AI could work within their existing tools, workflows, and design constraints."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With Mazda’s crash safety team, we set out to design a crash can, a component that sits behind the bumper and crumples to absorb energy during a collision. We started with a simple rectangular blank and asked Astra to find a shape that would absorb as much energy as possible while keeping the peak force it transmits to the rest of the vehicle below a specified limit.",
+      "id": "p4",
+      "zh": "与马兹达的坠机安全团队,我们开始设计一个坠机罐,位于保险杠后方的部件 碰撞时能吸收能量我们从一个简单的长方形空白开始,要求Astra找到一个能尽量吸收能量的形状,同时保持它传递给其余部分的峰值力.低于规定限值的车辆。",
+      "en": "With Mazda’s crash safety team, we set out to design a crash can, a component that sits behind the bumper and crumples to absorb energy during a collision. We started with a simple rectangular blank and asked Astra to find a shape that would absorb as much energy as possible while keeping the peak force it transmits to the rest of the vehicle below a specified limit."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We first incorporated Mazda’s design and simulation guidelines into Codex skills. Astra then used those skills to autonomously explore different crash can shapes in Siemens NX, prepare them for simulation using HyperMesh to divide the digital models into smaller elements (a process called meshing), and run complex crash simulations. By analyzing how the part folded during the simulation, Astra could decide where and how to change the three-dimensional shape of the crash can for the next iteration. After dozens of iterations, Astra found a design that, in simulation, absorbed nearly twice as much energy as the rectangular blank while weighing less and transmitting the same peak force.",
+      "id": "p5",
+      "zh": "我们首先将Mazda的设计和模拟准则纳入了Codex技能。Astra然后利用这些技能自主地探索了不同的相撞方式,在西门子NX中可以形成形状,利用HyperMesh将数字模型分为较小的元件(称为 meshing)来进行模拟,并运行复杂的相撞模拟。通过分析部分如何在模拟期间折叠,Astra可以决定坠机的三维外形在何地和如何改变,用于下一个迭代.经过几十次重复,Astra找到了一个设计,在模拟中吸收了近两倍于长方形空白的能量,同时重量更轻并传递出同样的峰值力.",
+      "en": "We first incorporated Mazda’s design and simulation guidelines into Codex skills. Astra then used those skills to autonomously explore different crash can shapes in Siemens NX, prepare them for simulation using HyperMesh to divide the digital models into smaller elements (a process called meshing), and run complex crash simulations. By analyzing how the part folded during the simulation, Astra could decide where and how to change the three-dimensional shape of the crash can for the next iteration. After dozens of iterations, Astra found a design that, in simulation, absorbed nearly twice as much energy as the rectangular blank while weighing less and transmitting the same peak force."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra autonomously designs and meshes a crash can, then simulates an impact. It analyzes how the part crumples and uses what it learns to iterate on the design to absorb more energy.",
+      "id": "p6",
+      "zh": "自动设计 和密歇根崩溃可以,然后模拟撞击。它分析部分如何弯曲并用它所学到的东西来在设计上去吸收更多的能量.",
+      "en": "Astra autonomously designs and meshes a crash can, then simulates an impact. It analyzes how the part crumples and uses what it learns to iterate on the design to absorb more energy."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We applied a similar approach with Mazda’s aerodynamics team to reduce vehicle drag. We started with the face upper, a panel that connects the grille and the hood. As air flows up and over the nose of the car, it can pull away from the surface, leading to turbulence, energy loss, and ultimately increased drag on the vehicle.",
+      "id": "p7",
+      "zh": "我们对马兹达的空气动力学团队采用了类似的方法来减少车辆拖曳.我们从脸上方开始一个连接烤箱和引擎盖的面板。当空气在汽车的鼻子上飘起它能从地表拉出,导致动荡,能源损失,并且最终增加了对车辆的拖曳。",
+      "en": "We applied a similar approach with Mazda’s aerodynamics team to reduce vehicle drag. We started with the face upper, a panel that connects the grille and the hood. As air flows up and over the nose of the car, it can pull away from the surface, leading to turbulence, energy loss, and ultimately increased drag on the vehicle."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We worked with Astra to explore face upper shapes that would help the airflow stay attached to the surface. To compare designs, we used the local total-pressure deficit as an indicator of how much energy was lost as air passed over the nose.",
+      "id": "p8",
+      "zh": "我们和阿斯特拉合作探索了能帮助气流固定在地表的上方形状.为了比较设计我们用当地总压力的不足 来表示空气从鼻子上流过 损失了多少能量",
+      "en": "We worked with Astra to explore face upper shapes that would help the airflow stay attached to the surface. To compare designs, we used the local total-pressure deficit as an indicator of how much energy was lost as air passed over the nose."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra autonomously reshaped the panel, ran OpenFOAM simulations of the front of the car, and analyzed the airflow to guide the next iteration. In about 24 hours, it tested dozens of designs and found one with a 12.8% lower local pressure deficit than the production panel. Along the way, Astra generated visualizations and reports to help engineers and designers understand why some shapes performed better than others.",
+      "id": "p9",
+      "zh": "Astra自主地重塑了面板,运行了OpenFOAM模拟车的前部,并分析出气流来引导接下来的迭代.大约24小时后它测试了几十个设计 发现一个比生产板低12.8%的地方压力赤字。一路走来,Astra生成了可视化和报告来帮助工程师和设计师理解为什么有些外形表现优于其他外形.",
+      "en": "Astra autonomously reshaped the panel, ran OpenFOAM simulations of the front of the car, and analyzed the airflow to guide the next iteration. In about 24 hours, it tested dozens of designs and found one with a 12.8% lower local pressure deficit than the production panel. Along the way, Astra generated visualizations and reports to help engineers and designers understand why some shapes performed better than others."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“‘Does it have to look like that?’ Our designers often ask us when we find a shape that improves airflow. By exploring and simulating dozens of variations, Astra in Codex helps us understand which features matter for aerodynamics and where designers have room to explore. That’s why the value of Astra and collaborating with OpenAI goes beyond task automation and shortening development cycles: it is helping us bring together Mazda’s distinctive design and aerodynamic performance without treating either as a compromise.”",
+      "id": "p10",
+      "zh": "我们的设计者常常问我们,当我们找到改善气流的形状时。通过探索和模拟数十种变体,Astra in Codex 帮助我们了解哪些特征对空气动力学有重要意义,设计者有空间探索的地方.因此Astra和OpenAI合作的价值超越任务自动化和缩短开发周期:它有助于我们把马兹达独特的设计和空气动力性能集中起来,而不把两者都当作一种妥协。",
+      "en": "“‘Does it have to look like that?’ Our designers often ask us when we find a shape that improves airflow. By exploring and simulating dozens of variations, Astra in Codex helps us understand which features matter for aerodynamics and where designers have room to explore. That’s why the value of Astra and collaborating with OpenAI goes beyond task automation and shortening development cycles: it is helping us bring together Mazda’s distinctive design and aerodynamic performance without treating either as a compromise.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Akihiro Nakata, Principal Engineer, Mazda",
+      "id": "p11",
+      "zh": "中田秋弘 中田秋弘 中田秋弘 中田秋弘首席工程师,玛兹达",
+      "en": "—Akihiro Nakata, Principal Engineer, Mazda"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mazda then used STAR-CCM+ to run higher-fidelity simulations of how air flowed around the entire car over time. The improvement at the nose held up, but, unexpectedly, total drag on the vehicle increased. Mazda’s engineers’ analysis explained why: the airflow off the nose retained more energy and was redirected around the sides of the car and eventually curled around the rear of the vehicle, disrupting the wake behind the car. This led to added drag at the rear, which outweighed the gains at the front. This finding prompted us to explore whole-vehicle optimization using AI agents working as a team.",
+      "id": "p12",
+      "zh": "马兹达后又用STAR-CCM+来运行更真实的模拟,以了解整个车厢的空气在一段时间内是如何流动的.鼻子的改善,不过,出乎意料地,车辆总拖力增加。马兹达的工程师分析解释了原因:鼻子外的气流保留了更多的能量,并被绕到车的侧面,最终在车后部卷曲而来,扰乱了车后方的警醒这导致在后方增加了拖拽,这超过了前方的收益。这个发现促使我们探索使用AI代理团队工作的全车辆优化.",
+      "en": "Mazda then used STAR-CCM+ to run higher-fidelity simulations of how air flowed around the entire car over time. The improvement at the nose held up, but, unexpectedly, total drag on the vehicle increased. Mazda’s engineers’ analysis explained why: the airflow off the nose retained more energy and was redirected around the sides of the car and eventually curled around the rear of the vehicle, disrupting the wake behind the car. This led to added drag at the rear, which outweighed the gains at the front. This finding prompted us to explore whole-vehicle optimization using AI agents working as a team."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra reshapes the panel between the grille and the hood to help reduce airflow separation, a major contributor to drag, at the nose. After each simulation, Astra analyzes where the airflow loses energy to decide what to change next.",
+      "id": "p13",
+      "zh": "Astra重塑了烤箱和引擎盖之间的面板,以帮助减少气流分离,一个主要贡献者拖入,在鼻子边。每次模拟后Astra分析出气流失去能量的地方,以决定下一步要改变什么.",
+      "en": "Astra reshapes the panel between the grille and the hood to help reduce airflow separation, a major contributor to drag, at the nose. After each simulation, Astra analyzes where the airflow loses energy to decide what to change next."
+    },
+    {
+      "kind": "heading",
+      "text": "Optimizing designs with teams of agents",
+      "id": "p14",
+      "zh": "优化与代理团队的设计",
+      "en": "Optimizing designs with teams of agents"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The challenges we explored with Mazda share a common underlying structure. The goal is to find a design that performs better in simulation while meeting engineering constraints. For the nose panel, this meant reducing the local pressure deficit while keeping the mounting points fixed and limiting how far the panel could extend.",
+      "id": "p15",
+      "zh": "我们与马兹达共同探讨的挑战有一个共同的基本结构。目标是在满足工程限制的同时,找到一个在模拟中表现更好的设计.对于鼻子面板,这意味着减少当地压力赤字,同时使起重点固定下来,并限制小组可以延伸多远。",
+      "en": "The challenges we explored with Mazda share a common underlying structure. The goal is to find a design that performs better in simulation while meeting engineering constraints. For the nose panel, this meant reducing the local pressure deficit while keeping the mounting points fixed and limiting how far the panel could extend."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Optimizing an entire vehicle requires evaluating how dozens of components interact, not just how they perform individually. This makes it an ideal problem for teams of AI agents, who can work to explore design possibilities in parallel while coordinating to account for their interactions.",
+      "id": "p16",
+      "zh": "优化整个飞行器需要评估数十个组件的相互作用,不只是他们个人的表现。这给AI智能体团队带来了一个理想的问题,他们可以同时探索设计的可能性,同时进行协调,以说明他们之间的相互作用。",
+      "en": "Optimizing an entire vehicle requires evaluating how dozens of components interact, not just how they perform individually. This makes it an ideal problem for teams of AI agents, who can work to explore design possibilities in parallel while coordinating to account for their interactions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We applied this approach to optimizing the aerodynamics of a 2017 Mazda CX-5 by assembling four teams of four agents, each powered by an internal OpenAI model and all working toward reducing total vehicle drag. Each team developed its own design, with a lead agent coordinating three agents exploring different regions of the car.",
+      "id": "p17",
+      "zh": "我们用这种方法优化了2017年Mazda CX-5的空气动力学 通过四组四个代理每个都由内部OpenAI型号提供动力 并且都致力于减少车辆拖曳总量每个团队都有自己的设计由一主导剂协调 3名代理商探索汽车的不同区域。",
+      "en": "We applied this approach to optimizing the aerodynamics of a 2017 Mazda CX-5 by assembling four teams of four agents, each powered by an internal OpenAI model and all working toward reducing total vehicle drag. Each team developed its own design, with a lead agent coordinating three agents exploring different regions of the car."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Teams worked in parallel, with agents able to:",
+      "id": "p18",
+      "zh": "各小组并行工作,具有下列能力的人员:",
+      "en": "Teams worked in parallel, with agents able to:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Explore new designs. Modify geometry, explore alternative shapes, and build on promising designs from their own or other teams.",
+      "id": "p19",
+      "zh": "探索新设计.修改几何,探索其他形状,并依靠他们自己的团队或其他团队有希望的设计。",
+      "en": "Explore new designs. Modify geometry, explore alternative shapes, and build on promising designs from their own or other teams."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Evaluate performance. Run simulations to estimate overall vehicle drag, check design constraints, and compare results against previous designs.",
+      "id": "p20",
+      "zh": "评估业绩。运行模拟 估计整个车辆拖动,检查设计限制,并将结果与以前的设计进行比较。",
+      "en": "Evaluate performance. Run simulations to estimate overall vehicle drag, check design constraints, and compare results against previous designs."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Share findings. Communicate designs, results, and observations through a shared message board, enabling teams to build on one another’s discoveries.",
+      "id": "p21",
+      "zh": "分享发现。交流设计,结果,和通过共享留言板观测,使各小组能够利用彼此的发现。",
+      "en": "Share findings. Communicate designs, results, and observations through a shared message board, enabling teams to build on one another’s discoveries."
+    },
+    {
+      "kind": "paragraph",
+      "text": "When one team shared a design extending the rear spoiler and reshaping the rear corners, another team reproduced those changes and combined them with its own nose and wheel modifications. The agents then tested an alternative spoiler shape, compared results, and selected the more promising design for a longer OpenFOAM simulation, which estimated 9.3% lower drag than the baseline CX-5 design.",
+      "id": "p22",
+      "zh": "当一个团队分享一个设计 延伸后方破坏器 并重塑后方角,另一组复制了这些改动,并将这些改动与自己的鼻子和轮子改装结合起来。智能体们测试了另一种破坏者形状比较结果,并选择了更有希望的设计 更长时间的OpenFOAM模拟,它估计比基线CX-5设计低了9.3%。",
+      "en": "When one team shared a design extending the rear spoiler and reshaping the rear corners, another team reproduced those changes and combined them with its own nose and wheel modifications. The agents then tested an alternative spoiler shape, compared results, and selected the more promising design for a longer OpenFOAM simulation, which estimated 9.3% lower drag than the baseline CX-5 design."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As agents explored more designs in parallel, simulation time increasingly became the bottleneck. This led us to explore evaluating more candidates efficiently while still grounding the optimization in accurate physics simulations.",
+      "id": "p23",
+      "zh": "随着代理商探索 更多的设计平行,模拟时间越来越成为瓶颈。这促使我们探索如何有效地评价更多的候选人,同时在准确的物理模拟中仍然将优化作为基础。",
+      "en": "As agents explored more designs in parallel, simulation time increasingly became the bottleneck. This led us to explore evaluating more candidates efficiently while still grounding the optimization in accurate physics simulations."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Teams of AI agents work together to explore aerodynamic changes to a Mazda CX-5. One team finds a favorable rear spoiler and corner change, and communicates it to other teams on a shared message board. Another team then combines it with a nose and wheel configuration it was working on.",
+      "id": "p24",
+      "zh": "AI智能体团队合作探索空气动力学改变为Mazda CX-5.一支队伍找到一个有利的后方破坏者 和转角的改变,并在共享留言板上传达给其他团队.另一支队伍随后将它与它正在研究的鼻子和轮子配置结合起来.",
+      "en": "Teams of AI agents work together to explore aerodynamic changes to a Mazda CX-5. One team finds a favorable rear spoiler and corner change, and communicates it to other teams on a shared message board. Another team then combines it with a nose and wheel configuration it was working on."
+    },
+    {
+      "kind": "heading",
+      "text": "Accelerating optimization with surrogates",
+      "id": "p25",
+      "zh": "以代用词加速优化",
+      "en": "Accelerating optimization with surrogates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "With AI-powered engineering, generating new designs becomes faster and less costly, and the bottleneck shifts to evaluating those designs through high-fidelity physics simulations. These can take days or weeks per design. To address this, we explored whether AI agents can predict how designs will perform based on past simulation data.",
+      "id": "p26",
+      "zh": "有了AI的动力工程,产生新的设计变得更快、成本更低,和瓶颈的转变 通过高真实度物理模拟来评估这些设计。这些设计需要几天或几周的时间。为了解决这个问题,我们探索了AI代理能否根据过去的模拟数据预测设计将如何进行.",
+      "en": "With AI-powered engineering, generating new designs becomes faster and less costly, and the bottleneck shifts to evaluating those designs through high-fidelity physics simulations. These can take days or weeks per design. To address this, we explored whether AI agents can predict how designs will perform based on past simulation data."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We used the open-source DrivAerML dataset (Ashton et al., 2024 ⁠) that consists of high-fidelity CFD simulations of 500 geometrically varied versions of the DrivAer reference car. We evaluated Astra in two settings:",
+      "id": "p27",
+      "zh": "我们使用了开源 DriverAerML 数据集(Ashton等人,2024 QQ),由高纯度CFD模拟500个几何变异的DrivAer参考车组成.我们在两个场合评价了Astra:",
+      "en": "We used the open-source DrivAerML dataset (Ashton et al., 2024 ⁠) that consists of high-fidelity CFD simulations of 500 geometrically varied versions of the DrivAer reference car. We evaluated Astra in two settings:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Zero-shot prediction: Given a test car’s shape, Astra predicted pressure and wall shear stress (friction from airflow) across its surface, without access to the dataset’s training examples.",
+      "id": "p28",
+      "zh": "零镜头预测:鉴于一辆测试车的形状,Astra预测其表面的压力和壁剪应力(来自气流的冷冻),无法访问数据集的训练实例。",
+      "en": "Zero-shot prediction: Given a test car’s shape, Astra predicted pressure and wall shear stress (friction from airflow) across its surface, without access to the dataset’s training examples."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Build a predictive model: Given simulation data from a set of training cars, Astra built a surrogate, a model that approximates simulation results, to predict pressure and wall shear stress on the test cars.",
+      "id": "p29",
+      "zh": "构建一个预测模型:根据一组训练车的模拟数据,阿斯特拉建立了一个代孕者,模拟结果的近似模型,以预测试验车的压力和壁剪应力。",
+      "en": "Build a predictive model: Given simulation data from a set of training cars, Astra built a surrogate, a model that approximates simulation results, to predict pressure and wall shear stress on the test cars."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Its average error in predicting vehicle drag fell from 5.7% in zero-shot mode to 1.14% using a surrogate trained on simulation data from 67 cars, and to 0.95% with 400 cars, outperforming a dedicated NVIDIA DoMINO ⁠ surrogate model trained on this dataset.",
+      "id": "p30",
+      "zh": "它在预测车辆拖曳方面的平均误差从零射模式的5.7%下降到1.14%,使用67辆汽车的模拟数据训练的代用设备,和0.95%与400辆汽车,超过一个专门 NVIDIA DOMINO 的代理模型 。",
+      "en": "Its average error in predicting vehicle drag fell from 5.7% in zero-shot mode to 1.14% using a surrogate trained on simulation data from 67 cars, and to 0.95% with 400 cars, outperforming a dedicated NVIDIA DoMINO ⁠ surrogate model trained on this dataset."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Astra can predict the flow fields around vehicles directly, and it can leverage past simulation data to build state-of-the-art surrogate models.",
+      "id": "p31",
+      "zh": "Astra可以直接预测车辆周围的流量场,它可以利用过去的模拟数据来构建最先进的代孕模型.",
+      "en": "Astra can predict the flow fields around vehicles directly, and it can leverage past simulation data to build state-of-the-art surrogate models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Using the predictive model it built, Astra explored over 1,200 design trials in four hours of active search and found a design with a predicted 8% reduction in whole-vehicle drag relative to the baseline.",
+      "id": "p32",
+      "zh": "利用它构建的预测模型Astra在4小时的主动搜索中探索了1,200多起设计试验,并发现了一个设计,相对于基线,预计整车拖力会减少8%.",
+      "en": "Using the predictive model it built, Astra explored over 1,200 design trials in four hours of active search and found a design with a predicted 8% reduction in whole-vehicle drag relative to the baseline."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With access to a trained surrogate, Astra can rapidly optimize car geometry without being bottlenecked by simulation times. The accuracy and domain of validity of the surrogate become the bottleneck.",
+      "id": "p33",
+      "zh": "与训练有素的代孕,Astra可以快速地优化汽车几何,而不会被模拟时间所束缚.取而代之的准确性和有效性领域成为了瓶颈.",
+      "en": "With access to a trained surrogate, Astra can rapidly optimize car geometry without being bottlenecked by simulation times. The accuracy and domain of validity of the surrogate become the bottleneck."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Faster predictive models allow agents to explore thousands of designs, but optimizing against an approximation introduces a new challenge: agents may find designs that exploit the surrogate’s errors rather than improve real aerodynamic performance. A key research direction is teaching agents when to trust approximate predictions, when to invest in high-fidelity simulations, and how to use both to efficiently discover better physical designs.",
+      "id": "p34",
+      "zh": "更快的预测模型可以让毒剂探索上千种设计,但优化与近似相比带来了新的挑战:代理商可能找到利用代理商错误的设计,而不是改善真正的空气动力性能。一个关键的研究方向是教人何时相信近似预测,什么时候投资 高诚实的模拟,以及如何利用两者来有效发现更好的物理设计.",
+      "en": "Faster predictive models allow agents to explore thousands of designs, but optimizing against an approximation introduces a new challenge: agents may find designs that exploit the surrogate’s errors rather than improve real aerodynamic performance. A key research direction is teaching agents when to trust approximate predictions, when to invest in high-fidelity simulations, and how to use both to efficiently discover better physical designs."
+    },
+    {
+      "kind": "heading",
+      "text": "Turning workflows into training tasks",
+      "id": "p35",
+      "zh": "将工作流程转化为培训任务",
+      "en": "Turning workflows into training tasks"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our work with Mazda raised a broader question: Can models use simulations to improve designs across other engineering domains? To explore this, we created simulation optimization tasks spanning fluid dynamics, structural mechanics, and robotics, and added them as training tasks for an internal model.",
+      "id": "p36",
+      "zh": "我们与马兹达的合作提出了一个更广泛的问题:模型能否利用模拟改进其他工程领域的设计?为了探索这个我们创造了模拟优化任务 跨越流体动力学,结构力学,和机器人,并将其作为内部模式的培训任务。",
+      "en": "Our work with Mazda raised a broader question: Can models use simulations to improve designs across other engineering domains? To explore this, we created simulation optimization tasks spanning fluid dynamics, structural mechanics, and robotics, and added them as training tasks for an internal model."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We evaluated performance on a set of tasks the model had not seen during training, such as reducing drag on a car, designing a bicycle frame that withstands different loads, and building a robotic hand that can manipulate objects. The model outputs were graded with simulation tools on how well they met the task’s functional objectives. When given more time to reason, the internal model’s average performance rose from 0.26 to 0.52 while Astra’s stayed between 0.21 and 0.25. We see this as unlocking exciting frontier capabilities for our next generation of models.",
+      "id": "p37",
+      "zh": "我们评价了一套任务的业绩 模式在训练期间没有看到,例如减少汽车上的拖曳,设计一个能承受不同负载的自行车框架,并建立一个能够操纵物体的机器人手。模型产出的分级采用模拟工具,说明它们在多大程度上实现了任务的职能目标。当给更多的时间 理性,内部模型的平均性能从0.26升至0.52,而Astra则停留在0.21至0.25之间.我们认为这为我们下一代的模型打开了激动人心的前沿能力。",
+      "en": "We evaluated performance on a set of tasks the model had not seen during training, such as reducing drag on a car, designing a bicycle frame that withstands different loads, and building a robotic hand that can manipulate objects. The model outputs were graded with simulation tools on how well they met the task’s functional objectives. When given more time to reason, the internal model’s average performance rose from 0.26 to 0.52 while Astra’s stayed between 0.21 and 0.25. We see this as unlocking exciting frontier capabilities for our next generation of models."
+    },
+    {
+      "kind": "heading",
+      "text": "Looking ahead",
+      "id": "p38",
+      "zh": "展望未来",
+      "en": "Looking ahead"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our work with Mazda offers a glimpse into how AI could transform physical engineering. With Astra carrying out design, meshing, simulation, and optimization, engineers can spend more time creatively exploring new designs, investigating the physics behind them, and introducing new constraints as they discover what works.",
+      "id": "p39",
+      "zh": "我们与马兹达的合作,提供了AI如何改造物理工程的一瞥.随着阿斯特拉进行设计,敲门,模拟和优化,工程师可以花更多的时间 创造性地探索新的设计,调查他们的背后的物理,并引入新的限制 因为他们发现了什么是可行的。",
+      "en": "Our work with Mazda offers a glimpse into how AI could transform physical engineering. With Astra carrying out design, meshing, simulation, and optimization, engineers can spend more time creatively exploring new designs, investigating the physics behind them, and introducing new constraints as they discover what works."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As our models improve, we’re excited to continue working alongside Mazda and other engineering partners to tackle increasingly ambitious problems. These collaborations help us understand where our models fall short on real engineering tasks and turn those challenges into research that improves the next generation of models.",
+      "id": "p40",
+      "zh": "随着我们模式的完善我们兴奋地继续和马兹达及其他工程合作伙伴合作,这些协作有助于我们了解我们的模型在哪些方面没有完成真正的工程任务,并将这些挑战转化为能够改进下一代模型的研究。",
+      "en": "As our models improve, we’re excited to continue working alongside Mazda and other engineering partners to tackle increasingly ambitious problems. These collaborations help us understand where our models fall short on real engineering tasks and turn those challenges into research that improves the next generation of models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“At Mazda, we’re always looking for ways to build better cars for our customers, testing even the smallest changes to a part’s shape to improve performance. Even a single component has countless design possibilities, and when you put all those components together into a car, there are far more combinations than we could ever test. Working with AI agents can open up a much wider range of designs for us to explore and ultimately help us deliver cars with a level of performance we couldn’t have achieved before. As an engineer, I find that prospect thrilling.”",
+      "id": "p41",
+      "zh": "“在马兹达,我们总是为顾客寻找更好的车型,测试某部分形状的最小变化,以提高性能。即使是单一的组件 也有无数的设计可能性,当你把这些部件都装进一辆车里时有远比我们所能测试的组合。协助我们以我们以前无法达到的性能来运送汽车。作为一名工程师,我认为这一前景令人振奋。”",
+      "en": "“At Mazda, we’re always looking for ways to build better cars for our customers, testing even the smallest changes to a part’s shape to improve performance. Even a single component has countless design possibilities, and when you put all those components together into a car, there are far more combinations than we could ever test. Working with AI agents can open up a much wider range of designs for us to explore and ultimately help us deliver cars with a level of performance we couldn’t have achieved before. As an engineer, I find that prospect thrilling.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Tsuyoshi Nishihara, Technical Leader, Mazda",
+      "id": "p42",
+      "zh": "-西原县长,技术主管,玛兹达",
+      "en": "—Tsuyoshi Nishihara, Technical Leader, Mazda"
+    },
+    {
+      "kind": "list",
+      "text": "ChatGPT",
+      "id": "p43",
+      "zh": "聊天游戏",
+      "en": "ChatGPT"
+    },
+    {
+      "kind": "list",
+      "text": "2026",
+      "id": "p44",
+      "zh": "2026 (英语).",
+      "en": "2026"
+    },
+    {
+      "kind": "heading",
+      "text": "Footnotes",
+      "id": "p45",
+      "zh": "脚注",
+      "en": "Footnotes"
+    },
+    {
+      "kind": "paragraph",
+      "text": "This offering is not approved or endorsed by OpenCFD Limited, producer and distributor of the OpenFOAM software via www.openfoam.com, and owner of the OPENFOAM® and OpenCFD® trade marks. OPENFOAM® is a registered trade mark of OpenCFD Limited, producer and distributor of the OpenFOAM software via www.openfoam.com.",
+      "id": "p46",
+      "zh": "这项提议没有得到OpenCFD有限公司的批准或认可,通过www.openfoam.com,制作和分销OpenFOAM软件,并拥有OPENFOAM ⁇ 和OpenCFD ⁇ 的商标.OPENFOAM ⁇ 是OpenCFD有限责任公司的注册商标,通过www.openfoam.com制作和发行OpenFOAM软件。",
+      "en": "This offering is not approved or endorsed by OpenCFD Limited, producer and distributor of the OpenFOAM software via www.openfoam.com, and owner of the OPENFOAM® and OpenCFD® trade marks. OPENFOAM® is a registered trade mark of OpenCFD Limited, producer and distributor of the OpenFOAM software via www.openfoam.com."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mazda materials in this article are used with the consent of Mazda Motor Corporation. Any republication of these materials elsewhere or use for other purposes is strictly prohibited.",
+      "id": "p47",
+      "zh": "本条中的马兹达材料经马兹达汽车公司同意后使用.严禁在别处重新公布这些材料或用于其他目的。",
+      "en": "Mazda materials in this article are used with the consent of Mazda Motor Corporation. Any republication of these materials elsewhere or use for other purposes is strictly prohibited."
+    },
+    {
+      "kind": "heading",
+      "text": "Authors",
+      "id": "p48",
+      "zh": "作者数",
+      "en": "Authors"
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI",
+      "id": "p49",
+      "zh": "开放AI",
+      "en": "OpenAI"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p5",
+      "zh": "我们首先将Mazda的设计和模拟准则纳入了Codex技能。Astra然后利用这些技能自主地探索了不同的相撞方式,在西门子NX中可以形成形状,利用HyperMesh将数字模型分为较小的元件(称为 meshing)来进行模拟,并运行复杂的相撞模拟。",
+      "en": "We first incorporated Mazda’s design and simulation guidelines into Codex skills. Astra then used those skills to autonomously explore different crash can shapes in Siemens NX, prepare them for simulation using HyperMesh to divide the digital models into smaller elements (a process called meshing), and run complex crash simulations."
+    },
+    {
+      "paragraphId": "p10",
+      "zh": "我们的设计者常常问我们,当我们找到改善气流的形状时。通过探索和模拟数十种变体,Astra in Codex 帮助我们了解哪些特征对空气动力学有重要意义,设计者有空间探索的地方.因此Astra和OpenAI合作的价值超越任务自动化和缩短开发周期:它有助于我们把马兹达独特的设计和空气动力性能集中起来,而不把两者都当作一种妥协。",
+      "en": "“‘Does it have to look like that?’ Our designers often ask us when we find a shape that improves airflow. By exploring and simulating dozens of variations, Astra in Codex helps us understand which features matter for aerodynamics and where designers have room to explore."
+    },
+    {
+      "paragraphId": "p17",
+      "zh": "我们用这种方法优化了2017年Mazda CX-5的空气动力学 通过四组四个代理每个都由内部OpenAI型号提供动力 并且都致力于减少车辆拖曳总量每个团队都有自己的设计由一主导剂协调 3名代理商探索汽车的不同区域。",
+      "en": "We applied this approach to optimizing the aerodynamics of a 2017 Mazda CX-5 by assembling four teams of four agents, each powered by an internal OpenAI model and all working toward reducing total vehicle drag. Each team developed its own design, with a lead agent coordinating three agents exploring different regions of the car."
+    },
+    {
+      "paragraphId": "p37",
+      "zh": "我们评价了一套任务的业绩 模式在训练期间没有看到,例如减少汽车上的拖曳,设计一个能承受不同负载的自行车框架,并建立一个能够操纵物体的机器人手。模型产出的分级采用模拟工具,说明它们在多大程度上实现了任务的职能目标。",
+      "en": "We evaluated performance on a set of tasks the model had not seen during training, such as reducing drag on a car, designing a bicycle frame that withstands different loads, and building a robotic hand that can manipulate objects. The model outputs were graded with simulation tools on how well they met the task’s functional objectives."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "06f4e5fb974b3bf4c789223c9d5e1172644eeb8d6913e027ad9dd59f930c3c78"
+}

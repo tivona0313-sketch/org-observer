@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-08814ecb4c0014b7279a",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+  "sourceTitle": "Raising the bar on quality in Gemini Notebook",
+  "status": "ready",
+  "attemptedAt": "2026-12-10T00:55:10.800715+00:00",
+  "fetchedAt": "2026-12-10T00:55:14.845118+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+  "language": "en",
+  "originalTitle": "Raising the bar on quality in Gemini Notebook",
+  "author": "Anuja Agrawal",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Gemini Notebook was designed to provide clear answers you can trust. Over the past few weeks, we’ve rolled out a wave of upgrades across Gemini Notebook chat to make complex research sharper, faster, and easier to control. These updates are led by our latest Gemini 4 reasoning models, which are now available to all Google AI subscribers. Here’s what’s new.",
+      "id": "p1",
+      "zh": "Gemini笔记本的设计旨在提供你能信任的明确答案.过去几周,透过Gemini笔记聊天, 我们掀起了一波升级浪潮,快点并且更容易控制。这些更新是由我们最新的Gemini4推理模型所引导的,现在所有Google AI用户都可以使用。以下是新情况。",
+      "en": "Gemini Notebook was designed to provide clear answers you can trust. Over the past few weeks, we’ve rolled out a wave of upgrades across Gemini Notebook chat to make complex research sharper, faster, and easier to control. These updates are led by our latest Gemini 4 reasoning models, which are now available to all Google AI subscribers. Here’s what’s new."
+    },
+    {
+      "kind": "heading",
+      "text": "Get more accurate answers you can verify",
+      "id": "p2",
+      "zh": "获得更准确的答案,您可以验证",
+      "en": "Get more accurate answers you can verify"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Real research rarely fits in a single prompt. Notebook now handles multi-document synthesis, complex data, and step-by-step reasoning much more reliably.",
+      "id": "p3",
+      "zh": "真正的研究很少适合在一个单一的提示中进行.笔记本现在处理多文件综合,复杂数据,和逐步推理 更可靠得多。",
+      "en": "Real research rarely fits in a single prompt. Notebook now handles multi-document synthesis, complex data, and step-by-step reasoning much more reliably."
+    },
+    {
+      "kind": "list",
+      "text": "Improved reasoning and citations: On NotebookBench, an evaluation framework covering everyday work and study scenarios, Gemini 4 outputs were preferred nearly 9 out of 10 times over Gemini 3 responses. At the same time, total hallucinations dropped by 93%, while improving overall citation accuracy and increasing citation frequency by 21%.",
+      "id": "p4",
+      "zh": "改进推理和引用:在笔记本奔驰,涵盖日常工作和研究设想的评价框架;Gemini4的产出比Gemini3的答复多出近9倍。同时,幻觉总数下降了93%,提高总的引用准确性,并增加21%的引用频率。",
+      "en": "Improved reasoning and citations: On NotebookBench, an evaluation framework covering everyday work and study scenarios, Gemini 4 outputs were preferred nearly 9 out of 10 times over Gemini 3 responses. At the same time, total hallucinations dropped by 93%, while improving overall citation accuracy and increasing citation frequency by 21%."
+    },
+    {
+      "kind": "list",
+      "text": "More capable information retrieval: For complex questions, Notebook has improved how it breaks prompts into targeted queries across Notebooks with large source libraries (up to 600 sources), evaluates outputs and combines responses to create better answers. These updates reduce the rate of responses marked unhelpful by users by 33%.",
+      "id": "p5",
+      "zh": "更能检索信息:对于复杂的问题,Notebook改进了它如何通过Notebook和大型源头库(多达600个来源)来解答有针对性的查询,评估产出和综合反应,以创造更好的答案。这些更新将用户表示无益的回复率降低了33%.",
+      "en": "More capable information retrieval: For complex questions, Notebook has improved how it breaks prompts into targeted queries across Notebooks with large source libraries (up to 600 sources), evaluates outputs and combines responses to create better answers. These updates reduce the rate of responses marked unhelpful by users by 33%."
+    },
+    {
+      "kind": "list",
+      "text": "Improved mathematical accuracy and data retrieval: When working with spreadsheets, budgets, or calculations, Notebook now writes and runs custom code about two times more reliably to compute totals, averages, and trends directly from your sources. Additionally, tables, code blocks, math formulas, and right-to-left languages now render more cleanly in chat.",
+      "id": "p6",
+      "zh": "提高数学精确度和数据检索:当与电子表格合作时,预算,或计算,笔记本现在写和运行 自定义代码 大约两倍可靠计算总数,平均数,和趋势 直接从你的消息来源。此外,表格, 缩略语代码块,数学公式,右到左语言现在在聊天时更加干净。",
+      "en": "Improved mathematical accuracy and data retrieval: When working with spreadsheets, budgets, or calculations, Notebook now writes and runs custom code about two times more reliably to compute totals, averages, and trends directly from your sources. Additionally, tables, code blocks, math formulas, and right-to-left languages now render more cleanly in chat."
+    },
+    {
+      "kind": "list",
+      "text": "Longer sessions that stay on track: Across extended back-and-forth chats, Notebook manages context more effectively. If your connection drops mid-answer, or if you close your browser, laptop, or app, your work finishes automatically in the background, with answers ready when you return.",
+      "id": "p7",
+      "zh": "在轨道上持续较长的会话:纵观前后的谈话,Notebook 更有效地管理上下文.如果你的连接下降 中答,或者如果你关闭了浏览器,笔记本电脑,或应用,您的工作在背景中自动完成,当你回来的时候,答案就已经准备好。",
+      "en": "Longer sessions that stay on track: Across extended back-and-forth chats, Notebook manages context more effectively. If your connection drops mid-answer, or if you close your browser, laptop, or app, your work finishes automatically in the background, with answers ready when you return."
+    },
+    {
+      "kind": "heading",
+      "text": "Spend less time waiting for answers",
+      "id": "p8",
+      "zh": "少花点时间等待答案",
+      "en": "Spend less time waiting for answers"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Deeper reasoning doesn’t have to mean slower replies. With Gemini 4, answers complete 13% faster than with previous versions, and complex queries finish more than 33% faster. Together, these improvements make chat in Notebook feel snappier and more responsive than ever.",
+      "id": "p9",
+      "zh": "更深层次的推理并不一定意味着回答较慢。与Gemini4,答案比以前的版本快13%,和复杂的查询完成速度超过33%。一起来,这些改进使得Notebook上的聊天感觉比以往更加快活和反应更灵敏.",
+      "en": "Deeper reasoning doesn’t have to mean slower replies. With Gemini 4, answers complete 13% faster than with previous versions, and complex queries finish more than 33% faster. Together, these improvements make chat in Notebook feel snappier and more responsive than ever."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the coming weeks, we are also bringing Gemini Decisions API to Gemini Notebook chat. It automatically routes quick follow-up questions to faster paths while saving heavier reasoning for the most complex prompts. In internal testing, this approach starts delivering the initial answer for many queries up to 40% faster.",
+      "id": "p10",
+      "zh": "在未来几周里,我们还把Gemini决定API带到Gemini笔记本聊天室它自动将快速后续问题引导到更快捷的路径,同时为最复杂的提示节省更重的推理.在内部测试中,这种方法开始为许多查询提供最快的40%的初步答案。",
+      "en": "In the coming weeks, we are also bringing Gemini Decisions API to Gemini Notebook chat. It automatically routes quick follow-up questions to faster paths while saving heavier reasoning for the most complex prompts. In internal testing, this approach starts delivering the initial answer for many queries up to 40% faster."
+    },
+    {
+      "kind": "heading",
+      "text": "Control how Notebook searches your sources",
+      "id": "p11",
+      "zh": "控制 Notebook 如何搜索您的来源",
+      "en": "Control how Notebook searches your sources"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Different projects call for different boundaries. Alongside improved multi-step search across large notebooks, you now have more precise control over where Notebook looks for answers:",
+      "id": "p12",
+      "zh": "不同的项目需要不同的界限.除了改进跨大型笔记本的多步骤搜索之外,您现在可以更精确地控制 Notebook 寻找答案的地方 :",
+      "en": "Different projects call for different boundaries. Alongside improved multi-step search across large notebooks, you now have more precise control over where Notebook looks for answers:"
+    },
+    {
+      "kind": "list",
+      "text": "Keep chat focused on your notebook: A new control now lets you fully disable web search in chat, allowing you more control when you prefer answers strictly grounded in the sources you provide. Even when you have Web search enabled, Notebook only searches the web when you explicitly direct it to do so.",
+      "id": "p13",
+      "zh": "继续专注在笔记本上聊天:一个新的控制允许您在聊天时完全禁用网页搜索,允许您在选择严格基于您提供的来源的答案时进行更多的控制。即使你启用了网络搜索,笔记本只在明确引导网页搜索时才进行搜索.",
+      "en": "Keep chat focused on your notebook: A new control now lets you fully disable web search in chat, allowing you more control when you prefer answers strictly grounded in the sources you provide. Even when you have Web search enabled, Notebook only searches the web when you explicitly direct it to do so."
+    },
+    {
+      "kind": "list",
+      "text": "Pair your files with trusted references: When you’re looking for authoritative background information, you can now use Expert Intelligence to reference 300 open textbooks on topics ranging from Algebra to World History.",
+      "id": "p14",
+      "zh": "以可信任的引用对齐您的文件 :当你寻找权威的背景资料时,您现在可以使用“专家智能”来参考300本公开的教科书,内容包括从代数到世界历史等。",
+      "en": "Pair your files with trusted references: When you’re looking for authoritative background information, you can now use Expert Intelligence to reference 300 open textbooks on topics ranging from Algebra to World History."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These Gemini Notebook chat quality and speed upgrades are rolling out to Google AI subscribers now. The web search control is available to everyone and faster routing via Gemini Decisions API arriving in the coming weeks for everyone. Try them on your next project at notebook.google.",
+      "id": "p15",
+      "zh": "这些GeminiNotebook的聊天质量和速度升级正在向Google AI的订阅者推出.网络搜索控制可以向所有人开放,并且通过Gemini决定API更快的路由,在未来几周内到达每个人.在笔记本上的下一个项目上试试看",
+      "en": "These Gemini Notebook chat quality and speed upgrades are rolling out to Google AI subscribers now. The web search control is available to everyone and faster routing via Gemini Decisions API arriving in the coming weeks for everyone. Try them on your next project at notebook.google."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "Gemini笔记本的设计旨在提供你能信任的明确答案.过去几周,透过Gemini笔记聊天, 我们掀起了一波升级浪潮,快点并且更容易控制。这些更新是由我们最新的Gemini4推理模型所引导的,现在所有Google AI用户都可以使用。",
+      "en": "Gemini Notebook was designed to provide clear answers you can trust. Over the past few weeks, we’ve rolled out a wave of upgrades across Gemini Notebook chat to make complex research sharper, faster, and easier to control."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "改进推理和引用:在笔记本奔驰,涵盖日常工作和研究设想的评价框架;Gemini4的产出比Gemini3的答复多出近9倍。同时,幻觉总数下降了93%,提高总的引用准确性,并增加21%的引用频率。",
+      "en": "Improved reasoning and citations: On NotebookBench, an evaluation framework covering everyday work and study scenarios, Gemini 4 outputs were preferred nearly 9 out of 10 times over Gemini 3 responses. At the same time, total hallucinations dropped by 93%, while improving overall citation accuracy and increasing citation frequency by 21%."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "更能检索信息:对于复杂的问题,Notebook改进了它如何通过Notebook和大型源头库(多达600个来源)来解答有针对性的查询,评估产出和综合反应,以创造更好的答案。这些更新将用户表示无益的回复率降低了33%.",
+      "en": "More capable information retrieval: For complex questions, Notebook has improved how it breaks prompts into targeted queries across Notebooks with large source libraries (up to 600 sources), evaluates outputs and combines responses to create better answers. These updates reduce the rate of responses marked unhelpful by users by 33%."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "更深层次的推理并不一定意味着回答较慢。与Gemini4,答案比以前的版本快13%,和复杂的查询完成速度超过33%。",
+      "en": "Deeper reasoning doesn’t have to mean slower replies. With Gemini 4, answers complete 13% faster than with previous versions, and complex queries finish more than 33% faster."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "982884a1d8fa4cbdf4f957d7401581df63d4d6ff015cb0207e625ff709af2581"
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-3a2dd2e3b6935c272696",
+  "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/were-welcoming-new-neighbors-to-londons-platform-37-offices/",
+  "sourceTitle": "We’re welcoming new neighbors to London’s Platform 37 offices.",
+  "status": "ready",
+  "attemptedAt": "2026-12-10T00:55:27.887658+00:00",
+  "fetchedAt": "2026-12-10T00:55:31.152440+00:00",
+  "finalURL": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/were-welcoming-new-neighbors-to-londons-platform-37-offices/",
+  "language": "en",
+  "originalTitle": "We’re welcoming new neighbors to London’s Platform 37 offices.",
+  "author": "Kate Alessi",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "When we first envisioned Platform 37, our ambition went far beyond building a new workplace. We wanted to create a place of possibility — a space where ideas and entrepreneurial energy permeate, fostering grassroots, community-led growth.",
+      "id": "p1",
+      "zh": "当我们第一次设想第37个平台时,我们的雄心远不止于建立一个新的工作场所。我们想要创造一个可能的地方——一个思想和创业能量渗透到其中的空间,培养基层,由社区主导的增长。",
+      "en": "When we first envisioned Platform 37, our ambition went far beyond building a new workplace. We wanted to create a place of possibility — a space where ideas and entrepreneurial energy permeate, fostering grassroots, community-led growth."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our ambition for the street-level space was simple: create meaningful opportunities and champion businesses doing things differently.",
+      "id": "p2",
+      "zh": "我们对街道空间的野心很简单:创造有意义的机会,支持企业做不同的事情。",
+      "en": "Our ambition for the street-level space was simple: create meaningful opportunities and champion businesses doing things differently."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Today, that vision takes shape with the unveiling of the first wave of businesses, which are opening soon along King’s Boulevard. They represent independent stores, makers, and established brands, all offering something unique to the local area.",
+      "id": "p3",
+      "zh": "今天,我们...这一愿景随着第一波企业的揭幕而成形,即将沿着国王大道开通。他们代表独立的商店,制造商,和确定的牌子,都为当地提供独有的东西",
+      "en": "Today, that vision takes shape with the unveiling of the first wave of businesses, which are opening soon along King’s Boulevard. They represent independent stores, makers, and established brands, all offering something unique to the local area."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Located beside the AI Exchange — a new public space dedicated to deepening understanding of AI — and just moments from our 6 Pancras Square office, these new neighbors will bring fresh energy to the Knowledge Quarter, creating a lively, welcoming hub. It’s another exciting step in our long-term investment in the UK, demonstrating our commitment to helping our local community thrive.",
+      "id": "p4",
+      "zh": "位于人工智能交换所(AI Exchange)旁边——一个致力于加深对人工智能的理解的新的公共空间——以及我们6个Pancras广场办公室的一瞬间,这些新邻居会给知识区带来新的能量,创造活泼的,欢迎中心。这是我们在英国长期投资的又一令人振奋的步骤,表明我们致力于帮助我们的地方社区蓬勃发展。",
+      "en": "Located beside the AI Exchange — a new public space dedicated to deepening understanding of AI — and just moments from our 6 Pancras Square office, these new neighbors will bring fresh energy to the Knowledge Quarter, creating a lively, welcoming hub. It’s another exciting step in our long-term investment in the UK, demonstrating our commitment to helping our local community thrive."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "当我们第一次设想第37个平台时,我们的雄心远不止于建立一个新的工作场所。我们想要创造一个可能的地方——一个思想和创业能量渗透到其中的空间,培养基层,由社区主导的增长。",
+      "en": "When we first envisioned Platform 37, our ambition went far beyond building a new workplace. We wanted to create a place of possibility — a space where ideas and entrepreneurial energy permeate, fostering grassroots, community-led growth."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "我们对街道空间的野心很简单:创造有意义的机会,支持企业做不同的事情。",
+      "en": "Our ambition for the street-level space was simple: create meaningful opportunities and champion businesses doing things differently."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "今天,我们...这一愿景随着第一波企业的揭幕而成形,即将沿着国王大道开通。他们代表独立的商店,制造商,和确定的牌子,都为当地提供独有的东西",
+      "en": "Today, that vision takes shape with the unveiling of the first wave of businesses, which are opening soon along King’s Boulevard. They represent independent stores, makers, and established brands, all offering something unique to the local area."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "位于人工智能交换所(AI Exchange)旁边——一个致力于加深对人工智能的理解的新的公共空间——以及我们6个Pancras广场办公室的一瞬间,这些新邻居会给知识区带来新的能量,创造活泼的,欢迎中心。这是我们在英国长期投资的又一令人振奋的步骤,表明我们致力于帮助我们的地方社区蓬勃发展。",
+      "en": "Located beside the AI Exchange — a new public space dedicated to deepening understanding of AI — and just moments from our 6 Pancras Square office, these new neighbors will bring fresh energy to the Knowledge Quarter, creating a lively, welcoming hub. It’s another exciting step in our long-term investment in the UK, demonstrating our commitment to helping our local community thrive."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "69017903c8dd19d4bac5b3bbc1b341852bea3d9707ae4f73426270629a51fc71"
+}

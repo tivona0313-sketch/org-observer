@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T06:46:06.457047+00:00",
+  "updatedAt": "2026-12-10T00:56:44.421451+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,76 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-08814ecb4c0014b7279a": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+      "sourceTitle": "Raising the bar on quality in Gemini Notebook",
+      "contentHash": "982884a1d8fa4cbdf4f957d7401581df63d4d6ff015cb0207e625ff709af2581",
+      "fetchedAt": "2026-12-10T00:55:14.845118+00:00"
+    },
+    "rss-e472e806ce2378d49626": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "sourceTitle": "Try your Google AI Ultra plan in eligible coding agents",
+      "contentHash": "cc79577458e919dbd8508546a8c86391f6d8d87cfd49bc85199534a6628ffcaf",
+      "fetchedAt": "2026-12-10T00:55:14.759573+00:00"
+    },
+    "rss-e8d11c27e3805af3083d": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/",
+      "sourceTitle": "Partnering with scientists and clinicians to advance cancer research",
+      "contentHash": "6833014540933eba5046ef2b0ee8469a58b98a74a55c2b5ac8297d6b43dabc4f",
+      "fetchedAt": "2026-12-10T00:55:14.799252+00:00"
+    },
+    "rss-ab54aee8fed58cfbedbc": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "sourceTitle": "We’re co-designing an AI research assistant for policymakers.",
+      "contentHash": "741c36087fcc2565ac2d4e6b7148c388fb02078d1d726db4d30c9bb70762a924",
+      "fetchedAt": "2026-12-10T00:55:15.223993+00:00"
+    },
+    "rss-12209bdd0e40eb459a22": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+      "sourceTitle": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+      "contentHash": "66d50307d06fc775c2255002c1955e69b75486134c51c3c470d9429283f5677c",
+      "fetchedAt": "2026-12-10T00:55:21.598987+00:00"
+    },
+    "rss-e0742ed766802478c950": {
+      "status": "ready",
+      "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+      "sourceTitle": "7 ways to take the stress out of wedding planning with Gemini",
+      "contentHash": "faf698f1b7677d52019edd3c9ee631049b4bafc15582bdea2c77f3f745e36ac5",
+      "fetchedAt": "2026-12-10T00:55:26.983206+00:00"
+    },
+    "rss-84ad7c5fd317348f41f4": {
+      "status": "ready",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "sourceTitle": "Bringing the Gemini agent to businesses everywhere",
+      "contentHash": "8298df1d5cce043a39187d1ccf0a104525f2a17f0b8ff516c07e5c31075c7c86",
+      "fetchedAt": "2026-12-10T00:55:27.590216+00:00"
+    },
+    "rss-3a2dd2e3b6935c272696": {
+      "status": "ready",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/were-welcoming-new-neighbors-to-londons-platform-37-offices/",
+      "sourceTitle": "We’re welcoming new neighbors to London’s Platform 37 offices.",
+      "contentHash": "69017903c8dd19d4bac5b3bbc1b341852bea3d9707ae4f73426270629a51fc71",
+      "fetchedAt": "2026-12-10T00:55:31.152440+00:00"
+    },
+    "rss-8e6b1c07d0ac437b5810": {
+      "status": "ready",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "sourceTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "contentHash": "06f4e5fb974b3bf4c789223c9d5e1172644eeb8d6913e027ad9dd59f930c3c78",
+      "fetchedAt": "2026-12-10T00:55:32.603369+00:00"
+    },
+    "rss-d07834eb3d561c9210d3": {
+      "status": "ready",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "sourceTitle": "How much water and electricity does AI use?",
+      "contentHash": "641d1be707238d94a8a6a606af6b21ca67da78208b4c9af1d923153b4e8fd21b",
+      "fetchedAt": "2026-12-10T00:55:35.808724+00:00"
     },
     "rss-32a70949230be9549477": {
       "status": "ready",

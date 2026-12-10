@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-12209bdd0e40eb459a22",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+  "sourceTitle": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+  "status": "ready",
+  "attemptedAt": "2026-12-10T00:55:18.588223+00:00",
+  "fetchedAt": "2026-12-10T00:55:21.598987+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+  "language": "en",
+  "originalTitle": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Progress in cancer research depends on making sense of large amounts of disconnected data. Today, Google DeepMind is announcing funding for a three-year independent postdoctoral fellowship, hosted at the Cancer Research UK (CRUK) Scotland Institute, in support of CRUK's data science strategy. The fellow will work alongside bench and clinical scientists to build agentic tools to bring critical research information together. This will help CRUK researchers spot hidden patterns, test new hypotheses, and accelerate earlier detection and more targeted treatments.",
+      "id": "p1",
+      "zh": "癌症研究的进展取决于能否理解大量断开的数据。今天,我们...Google DeepMind宣布资助一个为期三年的独立博士后研究金,设在英国苏格兰癌症研究所,支持CRUK的数据科学战略。该研究员将同长凳和临床科学家一起工作,以建立将关键研究信息汇集在一起的代理工具。这将帮助 CRUK 研究人员发现隐藏模式,测试新的假设,并加快早期检测和更有针对性的治疗。",
+      "en": "Progress in cancer research depends on making sense of large amounts of disconnected data. Today, Google DeepMind is announcing funding for a three-year independent postdoctoral fellowship, hosted at the Cancer Research UK (CRUK) Scotland Institute, in support of CRUK's data science strategy. The fellow will work alongside bench and clinical scientists to build agentic tools to bring critical research information together. This will help CRUK researchers spot hidden patterns, test new hypotheses, and accelerate earlier detection and more targeted treatments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "By turning fragmented genomics, imaging, and laboratory data into AI-ready formats, the fellow will help build lasting AI capacity in the community and develop models that aim to accelerate and support critical cancer research — with the goal of improving diagnoses, treatments, and patient outcomes.",
+      "id": "p2",
+      "zh": "通过改变分散的基因组学,图像,和实验室数据,以AI准备格式,该研究员将帮助在社区建立持久的人工智能能力,并开发模式,以加速和支持重大癌症研究,目的是改进诊断,治疗,和耐心的结果。",
+      "en": "By turning fragmented genomics, imaging, and laboratory data into AI-ready formats, the fellow will help build lasting AI capacity in the community and develop models that aim to accelerate and support critical cancer research — with the goal of improving diagnoses, treatments, and patient outcomes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Find out more about the Fellowship at CRUK Scotland Institute’s news site and follow Cancer Research UK Scotland Institute on LinkedIn for recruitment updates.",
+      "id": "p3",
+      "zh": "并跟随癌症研究所英国苏格兰LinkedIn 进行招聘更新。",
+      "en": "Find out more about the Fellowship at CRUK Scotland Institute’s news site and follow Cancer Research UK Scotland Institute on LinkedIn for recruitment updates."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "癌症研究的进展取决于能否理解大量断开的数据。今天,我们...Google DeepMind宣布资助一个为期三年的独立博士后研究金,设在英国苏格兰癌症研究所,支持CRUK的数据科学战略。",
+      "en": "Progress in cancer research depends on making sense of large amounts of disconnected data. Today, Google DeepMind is announcing funding for a three-year independent postdoctoral fellowship, hosted at the Cancer Research UK (CRUK) Scotland Institute, in support of CRUK's data science strategy."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "通过改变分散的基因组学,图像,和实验室数据,以AI准备格式,该研究员将帮助在社区建立持久的人工智能能力,并开发模式,以加速和支持重大癌症研究,目的是改进诊断,治疗,和耐心的结果。",
+      "en": "By turning fragmented genomics, imaging, and laboratory data into AI-ready formats, the fellow will help build lasting AI capacity in the community and develop models that aim to accelerate and support critical cancer research — with the goal of improving diagnoses, treatments, and patient outcomes."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "并跟随癌症研究所英国苏格兰LinkedIn 进行招聘更新。",
+      "en": "Find out more about the Fellowship at CRUK Scotland Institute’s news site and follow Cancer Research UK Scotland Institute on LinkedIn for recruitment updates."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "66d50307d06fc775c2255002c1955e69b75486134c51c3c470d9429283f5677c"
+}

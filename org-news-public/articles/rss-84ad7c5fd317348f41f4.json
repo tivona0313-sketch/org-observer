@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-84ad7c5fd317348f41f4",
+  "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+  "sourceTitle": "Bringing the Gemini agent to businesses everywhere",
+  "status": "ready",
+  "attemptedAt": "2026-12-10T00:55:24.185816+00:00",
+  "fetchedAt": "2026-12-10T00:55:27.590216+00:00",
+  "finalURL": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+  "language": "en",
+  "originalTitle": "Bringing the Gemini agent to businesses everywhere",
+  "author": "Sundar Pichai",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "We've shipped four Gemini 4 models in rapid succession, giving developers, enterprises, and consumers purpose-built frontier-level intelligence, with Neon hitting the sweet spot of frontier reasoning at high speed and lower cost.",
+      "id": "p1",
+      "zh": "我们接连运送了四个Gemini4型号给开发者,企业,以及消费者专有的前沿情报,尼昂以高速度和更低的成本打击了前沿推理的甜点.",
+      "en": "We've shipped four Gemini 4 models in rapid succession, giving developers, enterprises, and consumers purpose-built frontier-level intelligence, with Neon hitting the sweet spot of frontier reasoning at high speed and lower cost."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In particular, the feedback on Neon has been super strong, crossing 100 trillion tokens 50% faster than our previous models. Led by Neon, Gemini 4 models are driving momentum across our products and platforms: Antigravity daily active users are now up over 60% and growing, AI Mode in Search is running on Neon and more. Yesterday we announced Nano Banana 3, our latest and greatest image generation model. And the week/month/year isn’t over yet.",
+      "id": "p2",
+      "zh": "特别是,尼昂的反馈非常强烈超过100万亿令牌 比我们以前的模型快50%由尼永领导,Gemini4型正在推动我们的产品和平台的发展势头:抗重力日活跃用户已超过60%,并不断增长,搜索中的 AI Mode 运行在 Neon 和更多。昨天我们宣布了纳诺香蕉3号我们最新的和最伟大的图像生成模型。而每周/月/年还没有结束。",
+      "en": "In particular, the feedback on Neon has been super strong, crossing 100 trillion tokens 50% faster than our previous models. Led by Neon, Gemini 4 models are driving momentum across our products and platforms: Antigravity daily active users are now up over 60% and growing, AI Mode in Search is running on Neon and more. Yesterday we announced Nano Banana 3, our latest and greatest image generation model. And the week/month/year isn’t over yet."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In addition to model progress, we’re seeing exciting momentum with agents. Agentic coding has accelerated at a terrific speed: over a four-week period using a Gemini 4 model in Google Antigravity, engineers at Google saw a 35%+ rise in code submissions alongside a 30% drop in rollbacks. That agentic acceleration is happening now with enterprises and consumers: nearly 90% of the Fortune 100 uses Gemini, and across all of our AI services, we have sold more than 100 million seats for knowledge work.",
+      "id": "p3",
+      "zh": "除了模型进展外,我们正看到与代理商的激动人心的势头。代理编码加速了 速度非常快:使用Google反重力的Gemini4型号,Google的工程师们看到, 代码提交量上升了35 %, 而回滚率则下降了30%。现在企业和消费者正在加速:近90%的\"财富100\"使用Gemini,和我们所有人工智能服务,我们已卖出1亿多个座位用于知识工作。",
+      "en": "In addition to model progress, we’re seeing exciting momentum with agents. Agentic coding has accelerated at a terrific speed: over a four-week period using a Gemini 4 model in Google Antigravity, engineers at Google saw a 35%+ rise in code submissions alongside a 30% drop in rollbacks. That agentic acceleration is happening now with enterprises and consumers: nearly 90% of the Fortune 100 uses Gemini, and across all of our AI services, we have sold more than 100 million seats for knowledge work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "What we’re seeing — both across enterprises and the 1 billion people using our Gemini app — is a shift from wanting Gemini to know things to wanting Gemini to do things. In October, we introduced the Gemini agent for business: a single, universal agent for work that has all of your business context and answers your questions, handles your knowledge work, creates your images and media, and writes and runs code, all from a single prompt box. It is connected to your personal workflows, your systems of record, and your enterprise controls.",
+      "id": "p4",
+      "zh": "我们所看到的,无论是企业还是使用Gemini应用的10亿人,都从希望Gemini知道事情到希望Gemini做事情的转变。10月时,我们介绍双子星代理商单曲,具有你所有业务背景并回答你问题的工作的通用代理商,处理你的知识工作,创建您的图像和媒体,写和运行代码,全部从一个提示框。它与你的个人工作流程相连你的记录系统,和你的企业控制。",
+      "en": "What we’re seeing — both across enterprises and the 1 billion people using our Gemini app — is a shift from wanting Gemini to know things to wanting Gemini to do things. In October, we introduced the Gemini agent for business: a single, universal agent for work that has all of your business context and answers your questions, handles your knowledge work, creates your images and media, and writes and runs code, all from a single prompt box. It is connected to your personal workflows, your systems of record, and your enterprise controls."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We started with enterprise because it’s so important to meet the high bar for security, governance, privacy and controls. The early customer feedback has been very strong, and starting today, we're expanding access globally with new capabilities for the work teams do every day. You'll also see us bringing a new personal agent experience to consumers soon.",
+      "id": "p5",
+      "zh": "我们从企业开始,因为 面对高档的保安标准非常重要,治理,隐私与控制。早期的顾客反馈非常强烈,从今天开始,我们正以新的能力 扩大全球的准入范围 使工作团队每天做。你也会看到我们很快给消费者带来新的个人代理体验.",
+      "en": "We started with enterprise because it’s so important to meet the high bar for security, governance, privacy and controls. The early customer feedback has been very strong, and starting today, we're expanding access globally with new capabilities for the work teams do every day. You'll also see us bringing a new personal agent experience to consumers soon."
+    },
+    {
+      "kind": "paragraph",
+      "text": "A few things I would highlight about the new Gemini agent available to businesses today:",
+      "id": "p6",
+      "zh": "我想强调一些关于今日企业 新的双子星代理商的事情:",
+      "en": "A few things I would highlight about the new Gemini agent available to businesses today:"
+    },
+    {
+      "kind": "heading",
+      "text": "Find it where work actually gets done.",
+      "id": "p7",
+      "zh": "找到工作真正完成的地方",
+      "en": "Find it where work actually gets done."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Today, we're bringing the Gemini agent directly into Google Workspace, including Gmail's AI Inbox, where a single click kicks off multi-step work, like drafting replies, pulling data into Sheets, or coordinating schedules with your permission. It also connects directly across Jira, Microsoft 365, Salesforce, ServiceNow, Slack and more.",
+      "id": "p8",
+      "zh": "今天,我们...我们要把双子星智能体直接带入谷歌工作空间包括Gmail的AI信箱,一次点击就能启动多步工作,如起草答复,将数据调入工作表,或者在您允许的情况下协调日程安排。也直接连接到吉拉两地微软365,销售力量,服务现在,更来相克.",
+      "en": "Today, we're bringing the Gemini agent directly into Google Workspace, including Gmail's AI Inbox, where a single click kicks off multi-step work, like drafting replies, pulling data into Sheets, or coordinating schedules with your permission. It also connects directly across Jira, Microsoft 365, Salesforce, ServiceNow, Slack and more."
+    },
+    {
+      "kind": "heading",
+      "text": "It’s grounded in your data, right where it lives.",
+      "id": "p9",
+      "zh": "以你的数据为基础,碞硂",
+      "en": "It’s grounded in your data, right where it lives."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Gemini agent connects directly to your company's data across BigQuery, business apps, and other clouds, without moving files or paying extra transfer fees.",
+      "id": "p10",
+      "zh": "双子星智能体直接连接到你公司的数据 横跨大查询,商业应用软件,和别的云,不移动文件或支付额外转账费。",
+      "en": "The Gemini agent connects directly to your company's data across BigQuery, business apps, and other clouds, without moving files or paying extra transfer fees."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In preview today, teams can query Databricks and Snowflake in plain language. With Knowledge Catalog enabled by default in preview, the agent understands your business context and sees only authorized records—delivering answers nearly 4x more accurate, with up to 33% lower latency and up to 75% less token use.",
+      "id": "p11",
+      "zh": "在今天的预览中,团队可以使用普通语言查询Databricks和Snowflake.在预览中默认启用了知识目录,代理人理解您的商业环境, 只看到授权记录—— 提供更准确的答案 近4x,耐久性低至33%,象征性使用率低至75%。",
+      "en": "In preview today, teams can query Databricks and Snowflake in plain language. With Knowledge Catalog enabled by default in preview, the agent understands your business context and sees only authorized records—delivering answers nearly 4x more accurate, with up to 33% lower latency and up to 75% less token use."
+    },
+    {
+      "kind": "heading",
+      "text": "“Minis” help scale productivity.",
+      "id": "p12",
+      "zh": "“Minis”有助于提高生产力。",
+      "en": "“Minis” help scale productivity."
+    },
+    {
+      "kind": "paragraph",
+      "text": "So many tasks that teams do are repeatable. The Gemini agent introduces specialized coworker agents, called “minis,” in preview today. They can help with tasks like onboarding, weekly pipeline reports, or launch readiness, with no custom code required. Personal minis act as private extensions of your own workflow, while team minis handle continuous coordination work across teammates and systems. You can give them access to the knowledge that is required to get the task done.",
+      "id": "p13",
+      "zh": "如此之多的任务,使团队可以重复.Gemini智能体引进了专业的同工智能体在今天的预览中称为“minis,” 。他们可以帮助完成诸如登机之类的任务,每周管道报告,或准备发射,不需要自定义代码 。个人迷你电脑是您工作流程的私人扩展,而小队迷你队则负责跨队友和系统的持续协调工作.你可以让他们获得完成任务所需的知识。",
+      "en": "So many tasks that teams do are repeatable. The Gemini agent introduces specialized coworker agents, called “minis,” in preview today. They can help with tasks like onboarding, weekly pipeline reports, or launch readiness, with no custom code required. Personal minis act as private extensions of your own workflow, while team minis handle continuous coordination work across teammates and systems. You can give them access to the knowledge that is required to get the task done."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Both personal and team minis have their own identity, and team minis have their own Workspace accounts that allow them to collaborate across teams.",
+      "id": "p14",
+      "zh": "个人迷你和团队迷你都有自己的身份和团队迷你有他们自己的工作空间账户 允许他们合作跨团队。",
+      "en": "Both personal and team minis have their own identity, and team minis have their own Workspace accounts that allow them to collaborate across teams."
+    },
+    {
+      "kind": "heading",
+      "text": "We’re giving customers more choice.",
+      "id": "p15",
+      "zh": "我们给顾客更多的选择。",
+      "en": "We’re giving customers more choice."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We also know no single model fits every job. In addition to our Gemini 4 family of models, your administrator can opt to also include Anthropic Claude Opus 5.5 and Claude Sonnet 5.5 today, with OpenAI models rolling out inside the Gemini agent in preview next week. Once live, Google Cloud will be the only hyperscaler to offer the three leading closed source frontier models within a single, unified enterprise AI platform. In addition, we're launching over 20 open-standard partner integrations and bringing Salesforce Data 360, Slack, and Tableau into Gemini for business.",
+      "id": "p16",
+      "zh": "我们还知道,没有一种模式适合每一项工作。除了我们的Gemini四号模型家族外您的管理员可以选择今天也包括Anthropic Claude Opus 5.5和Claude Sonnet 5.5,OpenAI的模型在双子星代理公司内部推出 下周的预览。一旦活着,Google Cloud将是唯一一个在单一范围内提供三大封闭源代码前沿模型的超标器,统一企业AI平台.临Τ我们正在推出20多个开放标准合作伙伴集成 并带来了销售力量数据360,斯莱克,和Tableau进入Gemini为生意。",
+      "en": "We also know no single model fits every job. In addition to our Gemini 4 family of models, your administrator can opt to also include Anthropic Claude Opus 5.5 and Claude Sonnet 5.5 today, with OpenAI models rolling out inside the Gemini agent in preview next week. Once live, Google Cloud will be the only hyperscaler to offer the three leading closed source frontier models within a single, unified enterprise AI platform. In addition, we're launching over 20 open-standard partner integrations and bringing Salesforce Data 360, Slack, and Tableau into Gemini for business."
+    },
+    {
+      "kind": "heading",
+      "text": "Customers are building with it already.",
+      "id": "p17",
+      "zh": "顾客已经用它建起来。",
+      "en": "Customers are building with it already."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Since bringing Gemini agent to select customers in October, we’re starting to see the possibilities. Teams at Deloitte Consulting LLP and Pyl.Tech are turning days-long go-to-market and proposal workflows across Outlook, HubSpot, and Drive into automated tasks that finish in minutes or overnight.",
+      "id": "p18",
+      "zh": "自从10月带双子星智能体来挑选客户以来我们开始看到各种可能性。Deloitte咨询公司LLP和Pyl.Tech的团队正在跨Outlook的上市和提议工作流程中转出几天。枢纽点,并开入在几分钟内或一夜之间完成的自动化任务。",
+      "en": "Since bringing Gemini agent to select customers in October, we’re starting to see the possibilities. Teams at Deloitte Consulting LLP and Pyl.Tech are turning days-long go-to-market and proposal workflows across Outlook, HubSpot, and Drive into automated tasks that finish in minutes or overnight."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Meanwhile, Logitech is onboarding minis like new teammates with their own inboxes and seats in team chats, and AirAsia Next connected Gemini across BigQuery, its code repositories, and Workspace in days to turn live data into engineering fixes and ready-to-share reports.",
+      "id": "p19",
+      "zh": "同时,Logitech像新队友一样 搭上迷你车 有自己的信箱和团队聊天的座位下一个连接Gemini 跨大查询,它的代码存储器,和工作空间,将现场数据转化为工程修复和即时共享报告。",
+      "en": "Meanwhile, Logitech is onboarding minis like new teammates with their own inboxes and seats in team chats, and AirAsia Next connected Gemini across BigQuery, its code repositories, and Workspace in days to turn live data into engineering fixes and ready-to-share reports."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Read more from Google Cloud CEO Thomas Kurian on the Cloud blog, and get details on the Gemini agent inline in Workspace in the Google Workspace blog.",
+      "id": "p20",
+      "zh": "更多内容来自Google Cloud CEO Thomas Kurian在Cloud博客上,在Google Workspace博客中,",
+      "en": "Read more from Google Cloud CEO Thomas Kurian on the Cloud blog, and get details on the Gemini agent inline in Workspace in the Google Workspace blog."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p3",
+      "zh": "除了模型进展外,我们正看到与代理商的激动人心的势头。代理编码加速了 速度非常快:使用Google反重力的Gemini4型号,Google的工程师们看到, 代码提交量上升了35 %, 而回滚率则下降了30%。",
+      "en": "In addition to model progress, we’re seeing exciting momentum with agents. Agentic coding has accelerated at a terrific speed: over a four-week period using a Gemini 4 model in Google Antigravity, engineers at Google saw a 35%+ rise in code submissions alongside a 30% drop in rollbacks."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "我们所看到的,无论是企业还是使用Gemini应用的10亿人,都从希望Gemini知道事情到希望Gemini做事情的转变。10月时,我们介绍双子星代理商单曲,具有你所有业务背景并回答你问题的工作的通用代理商,处理你的知识工作,创建您的图像和媒体,写和运行代码,全部从一个提示框。",
+      "en": "What we’re seeing — both across enterprises and the 1 billion people using our Gemini app — is a shift from wanting Gemini to know things to wanting Gemini to do things. In October, we introduced the Gemini agent for business: a single, universal agent for work that has all of your business context and answers your questions, handles your knowledge work, creates your images and media, and writes and runs code, all from a single prompt box."
+    },
+    {
+      "paragraphId": "p8",
+      "zh": "今天,我们...我们要把双子星智能体直接带入谷歌工作空间包括Gmail的AI信箱,一次点击就能启动多步工作,如起草答复,将数据调入工作表,或者在您允许的情况下协调日程安排。也直接连接到吉拉两地微软365,销售力量,服务现在,更来相克.",
+      "en": "Today, we're bringing the Gemini agent directly into Google Workspace, including Gmail's AI Inbox, where a single click kicks off multi-step work, like drafting replies, pulling data into Sheets, or coordinating schedules with your permission. It also connects directly across Jira, Microsoft 365, Salesforce, ServiceNow, Slack and more."
+    },
+    {
+      "paragraphId": "p16",
+      "zh": "我们还知道,没有一种模式适合每一项工作。除了我们的Gemini四号模型家族外您的管理员可以选择今天也包括Anthropic Claude Opus 5.5和Claude Sonnet 5.5,OpenAI的模型在双子星代理公司内部推出 下周的预览。",
+      "en": "We also know no single model fits every job. In addition to our Gemini 4 family of models, your administrator can opt to also include Anthropic Claude Opus 5.5 and Claude Sonnet 5.5 today, with OpenAI models rolling out inside the Gemini agent in preview next week."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "8298df1d5cce043a39187d1ccf0a104525f2a17f0b8ff516c07e5c31075c7c86"
+}

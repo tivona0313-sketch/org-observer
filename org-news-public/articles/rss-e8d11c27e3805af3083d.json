@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-e8d11c27e3805af3083d",
+  "url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/",
+  "sourceTitle": "Partnering with scientists and clinicians to advance cancer research",
+  "status": "ready",
+  "attemptedAt": "2026-12-10T00:55:10.802048+00:00",
+  "fetchedAt": "2026-12-10T00:55:14.799252+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/",
+  "language": "en",
+  "originalTitle": "Partnering with scientists and clinicians to advance cancer research",
+  "author": "Michael Howell",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "More than 20 million people receive a cancer diagnosis every year, across hundreds of different conditions. I worked clinically for most of my career in major cancer centers, getting to see truly stunning advances go from being ideas in a lab to everyday practice. And, like nearly everyone, my own family has had its fights with cancer — some successful, and some (like my mother, who died from gastric cancer in 2019), not. What is clear from whatever side of the stethoscope you’re on is that treating cancer is a holistic journey that requires attention to biology, science, and individual needs. Scientific and technological advances have driven substantial changes in how we treat cancer patients today, though the need for continued progress remains.",
+      "id": "p1",
+      "zh": "每年有2 000多万人接受癌症诊断,跨越数百种不同的条件。我在大癌症治疗中心做临床工作真正令人惊叹的进步 从实验室的想法到日常的实践还有,像几乎所有的人,我亲家曾与癌症抗争过 有些成功和一些(象我的母亲),2019年死于胃癌,没有。治疗癌症是一个需要关注生物学的全过程。科学,以及个人需要。科技进步促使我们今天治疗癌症患者的方式发生了实质性变化,尽管仍然需要继续取得进展。",
+      "en": "More than 20 million people receive a cancer diagnosis every year, across hundreds of different conditions. I worked clinically for most of my career in major cancer centers, getting to see truly stunning advances go from being ideas in a lab to everyday practice. And, like nearly everyone, my own family has had its fights with cancer — some successful, and some (like my mother, who died from gastric cancer in 2019), not. What is clear from whatever side of the stethoscope you’re on is that treating cancer is a holistic journey that requires attention to biology, science, and individual needs. Scientific and technological advances have driven substantial changes in how we treat cancer patients today, though the need for continued progress remains."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Over the past decade, Google has worked alongside the global biomedical community to conduct research resulting in dozens of peer-reviewed studies spanning breast, colorectal, lung, prostate, skin, and gastrointestinal cancers as well as studies enabling biology research relevant for understanding and tackling cancer. We’ve also seen more than 13 million downloads across health-related model repositories.",
+      "id": "p2",
+      "zh": "在过去十年里,Google与全球生物医学界合作开展研究,导致数十项乳房同行评审研究,切除术,肺脏,前列腺素,前列腺素皮肤,(c) 肠胃癌,以及有助于进行生物学研究的研究,以了解和防治癌症。超过1300万次下载,",
+      "en": "Over the past decade, Google has worked alongside the global biomedical community to conduct research resulting in dozens of peer-reviewed studies spanning breast, colorectal, lung, prostate, skin, and gastrointestinal cancers as well as studies enabling biology research relevant for understanding and tackling cancer. We’ve also seen more than 13 million downloads across health-related model repositories."
+    },
+    {
+      "kind": "paragraph",
+      "text": "During Cancer Screen Week, we’re expanding our efforts with a new Google DeepMind postdoctoral fellowship with Cancer Research UK, hosted at the Cancer Research UK Scotland Institute, to bring critical research information together, transforming it into clear, actionable insights, helping researchers spot hidden patterns, test new hypotheses, and accelerate earlier detection and more targeted treatments.",
+      "id": "p3",
+      "zh": "在癌症筛查周期间,我们正通过一个新的Google DeepMind博士后奖学金来扩大我们的努力,设在英国苏格兰研究所癌症研究所,将重要的研究信息汇集在一起,把它变成明白的,可操作的洞察力帮助研究者发现隐藏模式,测试新的假设,并加快早期检测和更有针对性的治疗。",
+      "en": "During Cancer Screen Week, we’re expanding our efforts with a new Google DeepMind postdoctoral fellowship with Cancer Research UK, hosted at the Cancer Research UK Scotland Institute, to bring critical research information together, transforming it into clear, actionable insights, helping researchers spot hidden patterns, test new hypotheses, and accelerate earlier detection and more targeted treatments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Across labs, imaging centers, and clinics, these partnerships and AI tools are helping researchers and clinicians tackle three questions that have challenged oncology for decades: How do we get a more complete view of cancer’s hidden mutations? How can we detect warning signs as early as possible? And when a tumor becomes resistant to treatment, what will work next?",
+      "id": "p4",
+      "zh": "穿过实验室成像中心,和诊所;这些伙伴关系和人工智能工具正在帮助研究人员和临床医生解决几十年来对肿瘤学构成挑战的三个问题:我们如何更全面地看待癌症隐藏的突变?我们如何尽早发现警示信号?当肿瘤变得对治疗有抗药性时,接下来会有什么效果?",
+      "en": "Across labs, imaging centers, and clinics, these partnerships and AI tools are helping researchers and clinicians tackle three questions that have challenged oncology for decades: How do we get a more complete view of cancer’s hidden mutations? How can we detect warning signs as early as possible? And when a tumor becomes resistant to treatment, what will work next?"
+    },
+    {
+      "kind": "heading",
+      "text": "How do we get a more complete view of cancer’s hidden mutations?",
+      "id": "p5",
+      "zh": "我们如何更全面地看待癌症隐藏的突变?",
+      "en": "How do we get a more complete view of cancer’s hidden mutations?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Understanding biology starts with reading DNA accurately. Building on Google’s decade-long work in genomics, researchers are tackling some of oncology’s hardest blind spots. As tumors develop, grow, and adapt, they may acquire tumor-specific (somatic) mutations, some of which may hide inside hard-to-read areas of the genome, where standard tools have historically missed them. Models like Google Research’s DeepSomatic identify cancer-related mutations in a tumor’s genetic sequence to help pinpoint what’s driving the cancer. Closing these sequencing blind spots is especially urgent for aggressive, hard-to-treat cancers.",
+      "id": "p6",
+      "zh": "理解生物学从正确读取DNA开始.在Google长达十年的基因组学工作的基础上,研究者们正在处理一些肿瘤学最难的盲点。随着肿瘤的发展增长,并适应,它们可能获得肿瘤特异性(体能)突变,其中一些可能隐藏在基因组难以读取的区域内,标准工具在历史上被错过了。Google Research的 DeepSomatic 等模型在肿瘤的基因序列中识别出与癌症有关的突变,以帮助确定什么是癌症的驱动力.关闭这些序列盲点对攻击性特别迫切,难治疗的癌症。",
+      "en": "Understanding biology starts with reading DNA accurately. Building on Google’s decade-long work in genomics, researchers are tackling some of oncology’s hardest blind spots. As tumors develop, grow, and adapt, they may acquire tumor-specific (somatic) mutations, some of which may hide inside hard-to-read areas of the genome, where standard tools have historically missed them. Models like Google Research’s DeepSomatic identify cancer-related mutations in a tumor’s genetic sequence to help pinpoint what’s driving the cancer. Closing these sequencing blind spots is especially urgent for aggressive, hard-to-treat cancers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Pancreatic cancer is a prime example of a challenging disease, where global mortality (491,000 deaths annually) nearly matches incidence (531,000 cases annually). With the National Institute of Standards and Technology and the Genome in a Bottle Consortium, Google researchers applied DeepSomatic to help build the first near-complete pancreatic cancer genome benchmark (HG008). This open benchmark resolves more than 8,000 previously inaccessible somatic mutations, including complex variations in repetitive regions and sequences missing entirely from standard reference genomes. HG008 demonstrates the ability to reveal a more complete picture of somatic alterations, in turn enabling researchers to investigate novel therapeutic targets and uncover the full spectrum of mutations that drive aggressive cancers.",
+      "id": "p7",
+      "zh": "胰腺癌是挑战性疾病的首要例子,全球死亡率(每年49.1万人)几乎与发病率相匹配(每年53.1万人)。国家标准和技术研究所和基因组 在一个瓶子联合体,Google研究人员应用了DeepSomatic帮助建立第一个近乎完整的胰腺癌基因组基准(HG008).这一开放基准解决了8 000多起以前无法进入的生理突变,包括完全从标准参考基因组中缺失的重复区域和序列的复杂变化。HG008显示出能够揭示出更完整的身体改变情况,进而让研究人员能够 调查新的治疗目标 并发现所有导致发作性癌症的突变",
+      "en": "Pancreatic cancer is a prime example of a challenging disease, where global mortality (491,000 deaths annually) nearly matches incidence (531,000 cases annually). With the National Institute of Standards and Technology and the Genome in a Bottle Consortium, Google researchers applied DeepSomatic to help build the first near-complete pancreatic cancer genome benchmark (HG008). This open benchmark resolves more than 8,000 previously inaccessible somatic mutations, including complex variations in repetitive regions and sequences missing entirely from standard reference genomes. HG008 demonstrates the ability to reveal a more complete picture of somatic alterations, in turn enabling researchers to investigate novel therapeutic targets and uncover the full spectrum of mutations that drive aggressive cancers."
+    },
+    {
+      "kind": "heading",
+      "text": "How can we detect warning signs as early as possible?",
+      "id": "p8",
+      "zh": "我们如何尽早发现警示信号?",
+      "en": "How can we detect warning signs as early as possible?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Uncovering what’s happening inside tumor DNA is only part of the picture — another challenge is spotting those clues early enough to act, before disease progresses. Catching cancer early depends on making established screening programs more effective and sustainable. In a study published this year in Nature Cancer with Imperial College London and the National Health Service (NHS), Google Research teams evaluated our experimental research AI system for mammography. The system identified 25% of interval cancers previously missed by conventional methods with non-inferior specificity, while a second study of 50,000 women found AI-assisted workflows could cut radiologist screening workloads by an estimated 40% by serving as an effective second reader.",
+      "id": "p9",
+      "zh": "揭开肿瘤DNA内部发生的情况只是画面的一部分——另一个挑战是及早发现这些线索以采取行动,在疾病发展之前及早取出癌症取决于能否使既定的筛查方案更有效和更可持续。在今年与伦敦帝国学院和国家卫生局发表的一份研究报告《自然癌症》中,Google研究团队评价了我们的乳房X线照相实验研究AI系统.该系统查明了25%的间隔性癌症,这些癌症以前被传统方法所忽略,具有非地狱特异性,对50 000名妇女进行的第二次研究发现,AI协助的工作流程通过充当有效的第二读者,可以使放射科医生的检查工作量减少约40%。",
+      "en": "Uncovering what’s happening inside tumor DNA is only part of the picture — another challenge is spotting those clues early enough to act, before disease progresses. Catching cancer early depends on making established screening programs more effective and sustainable. In a study published this year in Nature Cancer with Imperial College London and the National Health Service (NHS), Google Research teams evaluated our experimental research AI system for mammography. The system identified 25% of interval cancers previously missed by conventional methods with non-inferior specificity, while a second study of 50,000 women found AI-assisted workflows could cut radiologist screening workloads by an estimated 40% by serving as an effective second reader."
+    },
+    {
+      "kind": "heading",
+      "text": "When a tumor becomes resistant to treatment, what will work next?",
+      "id": "p10",
+      "zh": "当肿瘤对治疗产生抗药性时接下来会有什么效果?",
+      "en": "When a tumor becomes resistant to treatment, what will work next?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Cancers can be evasive as they can recur or become resistant despite today’s best treatments. Understanding the evolution of cancer is critically important in creating more effective treatment and diagnostic strategies. AI tools now are helping scientists and clinicians untangle some of these underlying biological complexities.",
+      "id": "p11",
+      "zh": "癌症是可以避免的,尽管今天的治疗效果最好,但癌症还是可以反复出现或变得具有抗药性。了解癌症的演变对于制定更有效的治疗和诊断战略至关重要。AI工具现在正在帮助科学家和临床医生解开一些这些潜在的生物复杂性.",
+      "en": "Cancers can be evasive as they can recur or become resistant despite today’s best treatments. Understanding the evolution of cancer is critically important in creating more effective treatment and diagnostic strategies. AI tools now are helping scientists and clinicians untangle some of these underlying biological complexities."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Researchers at Denmark’s Biotech Research and Innovation Centre and IRB Barcelona paired their DiffInvex framework with Google DeepMind’s open AlphaMissense catalog to analyze genetic changes across thousands of tumor genomes. DiffInvex estimates a background mutation rate along with regions enriched for mutations, helping researchers identify candidate drivers of drug resistance. The researchers used AlphaMissense to investigate their findings, focusing on genes with pathogenic mutations after chemotherapy.",
+      "id": "p12",
+      "zh": "丹麦生物技术研究与创新中心(Biotech Research and Innovation Centre)和IRB巴塞罗那分公司(IRB Barcelona)的研究人员将DiffInvex框架与Google DeepMind开放的AlphaMissense目录配对,以分析基因变化 跨越上千个肿瘤基因组。DiffInvex估计背景突变速率 以及富于突变的区域,帮助研究人员确定药物抗药性的候选驾驶员。研究人员利用Alpha Missense来调查他们的发现,专注于化疗后有致病性突变的基因.",
+      "en": "Researchers at Denmark’s Biotech Research and Innovation Centre and IRB Barcelona paired their DiffInvex framework with Google DeepMind’s open AlphaMissense catalog to analyze genetic changes across thousands of tumor genomes. DiffInvex estimates a background mutation rate along with regions enriched for mutations, helping researchers identify candidate drivers of drug resistance. The researchers used AlphaMissense to investigate their findings, focusing on genes with pathogenic mutations after chemotherapy."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In another approach to treatment resistance, we worked with academic partners using CellGemma to virtually screen and prioritize candidate drugs predicted to boost a target surface protein on resistant tumor cells. In laboratory testing, pretreating tumor cells with these drugs sensitized them so CAR T cell therapy directed at the target surface protein could more effectively eliminate them.",
+      "id": "p13",
+      "zh": "在另一种治疗阻力的方法中,我们与学术伙伴合作,利用细胞Gemma 几乎筛选和优先 候选药物预测 提升目标表面蛋白 在抗药性肿瘤细胞。在实验室测试中,用这些药物对肿瘤细胞进行预治疗使其敏感,因此针对目标表面蛋白的CAR T细胞疗法可以更有效地去除它们.",
+      "en": "In another approach to treatment resistance, we worked with academic partners using CellGemma to virtually screen and prioritize candidate drugs predicted to boost a target surface protein on resistant tumor cells. In laboratory testing, pretreating tumor cells with these drugs sensitized them so CAR T cell therapy directed at the target surface protein could more effectively eliminate them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "While both studies represent early-stage research, they show how AI can help bench scientists prioritize which wet-lab experiments to run and uncover new treatment pathways to investigate.",
+      "id": "p14",
+      "zh": "虽然这两项研究都是早期研究,他们展示了AI如何帮助板凳科学家们 确定哪些湿实验室实验的优先顺序 以运行和发现新的治疗途径 以进行调查。",
+      "en": "While both studies represent early-stage research, they show how AI can help bench scientists prioritize which wet-lab experiments to run and uncover new treatment pathways to investigate."
+    },
+    {
+      "kind": "heading",
+      "text": "Moving cancer research forward, step by step",
+      "id": "p15",
+      "zh": "推进癌症研究,一步步前进",
+      "en": "Moving cancer research forward, step by step"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Looking across academic and national labs, healthcare startups, and research institutes globally, we can see that tackling cancer’s hardest questions rarely comes down to a single leap. It comes from turning complex biology into clearer signals, catching subtle warning signs sooner, and eventually giving researchers and clinicians better ways to tailor care. As more teams test, adapt, and build on this foundation, those incremental gains can add up to faster discovery to ultimately help improve health outcomes globally.",
+      "id": "p16",
+      "zh": "纵观学术和国家实验室,保健创业者,以及全球各研究机构,我们可以看到,解决癌症最难的问题很少会一跃而下。它来自把复杂的生物学变成更清晰的信号,更快地捕捉到微妙的警告迹象,最终给研究人员和临床医生更好的方法 以适应需要。随着更多的团队测试,适应,并在此基础上再接再厉,这些增量收益可以加速发现,最终有助于改善全球的卫生成果。",
+      "en": "Looking across academic and national labs, healthcare startups, and research institutes globally, we can see that tackling cancer’s hardest questions rarely comes down to a single leap. It comes from turning complex biology into clearer signals, catching subtle warning signs sooner, and eventually giving researchers and clinicians better ways to tailor care. As more teams test, adapt, and build on this foundation, those incremental gains can add up to faster discovery to ultimately help improve health outcomes globally."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To explore this work further, you can see our scientific publications in health and AI over the past decade at health.google/publications. You can also read more about our broader health and science work at ai.google/societal-impact, and access open developer models like MedGemma 2 as part of the Health AI Developer Foundations. Together across the global biomedical ecosystem, Googlers in DeepMind, Research, Cloud, and Health are committed to advancing rigorous, reproducible research and building open tools that help scientists accelerate progress in cancer research.",
+      "id": "p17",
+      "zh": "为了进一步探讨这项工作,过去十年来,您可以看到我们在卫生领域的科学出版物和AI在卫生领域的科学出版物。你也可以读到更多关于 我们更广泛的健康和科学工作 在ai.google/societal-impact,并且作为健康AI开发者基金会的一部分,获取MedGemma 2等开放开发者模型.跨越全球生物医学生态系统,深明的谷歌用户,研究,乌云和卫生致力于大力推进,进行再生研究和开发开放工具,帮助科学家加快癌症研究的进展。",
+      "en": "To explore this work further, you can see our scientific publications in health and AI over the past decade at health.google/publications. You can also read more about our broader health and science work at ai.google/societal-impact, and access open developer models like MedGemma 2 as part of the Health AI Developer Foundations. Together across the global biomedical ecosystem, Googlers in DeepMind, Research, Cloud, and Health are committed to advancing rigorous, reproducible research and building open tools that help scientists accelerate progress in cancer research."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "每年有2 000多万人接受癌症诊断,跨越数百种不同的条件。我在大癌症治疗中心做临床工作真正令人惊叹的进步 从实验室的想法到日常的实践还有,像几乎所有的人,我亲家曾与癌症抗争过 有些成功和一些(象我的母亲),2019年死于胃癌,没有。",
+      "en": "More than 20 million people receive a cancer diagnosis every year, across hundreds of different conditions. I worked clinically for most of my career in major cancer centers, getting to see truly stunning advances go from being ideas in a lab to everyday practice."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "在过去十年里,Google与全球生物医学界合作开展研究,导致数十项乳房同行评审研究,切除术,肺脏,前列腺素,前列腺素皮肤,(c) 肠胃癌,以及有助于进行生物学研究的研究,以了解和防治癌症。超过1300万次下载,",
+      "en": "Over the past decade, Google has worked alongside the global biomedical community to conduct research resulting in dozens of peer-reviewed studies spanning breast, colorectal, lung, prostate, skin, and gastrointestinal cancers as well as studies enabling biology research relevant for understanding and tackling cancer. We’ve also seen more than 13 million downloads across health-related model repositories."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "在癌症筛查周期间,我们正通过一个新的Google DeepMind博士后奖学金来扩大我们的努力,设在英国苏格兰研究所癌症研究所,将重要的研究信息汇集在一起,把它变成明白的,可操作的洞察力帮助研究者发现隐藏模式,测试新的假设,并加快早期检测和更有针对性的治疗。",
+      "en": "During Cancer Screen Week, we’re expanding our efforts with a new Google DeepMind postdoctoral fellowship with Cancer Research UK, hosted at the Cancer Research UK Scotland Institute, to bring critical research information together, transforming it into clear, actionable insights, helping researchers spot hidden patterns, test new hypotheses, and accelerate earlier detection and more targeted treatments."
+    },
+    {
+      "paragraphId": "p17",
+      "zh": "为了进一步探讨这项工作,过去十年来,您可以看到我们在卫生领域的科学出版物和AI在卫生领域的科学出版物。你也可以读到更多关于 我们更广泛的健康和科学工作 在ai.google/societal-impact,并且作为健康AI开发者基金会的一部分,获取MedGemma 2等开放开发者模型.跨越全球生物医学生态系统,深明的谷歌用户,研究,乌云和卫生致力于大力推进,进行再生研究和开发开放工具,帮助科学家加快癌症研究的进展。",
+      "en": "To explore this work further, you can see our scientific publications in health and AI over the past decade at health.google/publications. You can also read more about our broader health and science work at ai.google/societal-impact, and access open developer models like MedGemma 2 as part of the Health AI Developer Foundations."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "6833014540933eba5046ef2b0ee8469a58b98a74a55c2b5ac8297d6b43dabc4f"
+}

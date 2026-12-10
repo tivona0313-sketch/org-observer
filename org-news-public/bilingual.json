@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-08T21:57:05.523487+00:00",
-  "revision": "007bfd64a2548c4d1fa7c01bb1bf30cb2c8a62ede851b2eca6a6feebb5435941",
+  "generatedAt": "2026-12-10T00:55:10.755172+00:00",
+  "revision": "61bb8c316dbf16ea56e0a3b95186e8e639914f793e592e7fabfaf70b0bc9f94e",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -399,6 +399,206 @@
         "takeaway": "Record management's judgments about the future separately from the changes that actually occur, and then continuously track subsequent organizational actions.",
         "question": "Are we providing employees with time, real tasks, and feedback for AI learning, rather than just making demands?",
         "caveat": "The forward-looking judgments in the 2025 open letter are not realized results; they should be continuously reassessed in light of subsequent facts."
+      }
+    },
+    "rss-08814ecb4c0014b7279a": {
+      "original": {
+        "title": "Raising the bar on quality in Gemini Notebook",
+        "summary": "Learn about the upgrades across Gemini Notebook chat to make complex research sharper, faster, and easier to control",
+        "sourceTitle": "Raising the bar on quality in Gemini Notebook",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "提高Gemini笔记本的质量",
+        "summary": "了解GeminiNotebook聊天的升级 使复杂的研究变得更尖锐快点并且更容易控制",
+        "sourceTitle": "提高Gemini笔记本的质量",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Raising the bar on quality in Gemini Notebook",
+        "summary": "Learn about the upgrades across Gemini Notebook chat to make complex research sharper, faster, and easier to control",
+        "sourceTitle": "Raising the bar on quality in Gemini Notebook",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-e472e806ce2378d49626": {
+      "original": {
+        "title": "Try your Google AI Ultra plan in eligible coding agents",
+        "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+        "sourceTitle": "Try your Google AI Ultra plan in eligible coding agents",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "在符合条件的编码代理中尝试您的 Google AI Ultra 计划",
+        "summary": "用你的Google AI Ultra计划 Gemini4在Amp,来自Vercel的fx,赫尔墨斯探员{\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}哦 哼OpenClaw, (英语).打开代码,还有皮.",
+        "sourceTitle": "在符合条件的编码代理中尝试您的 Google AI Ultra 计划",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Try your Google AI Ultra plan in eligible coding agents",
+        "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+        "sourceTitle": "Try your Google AI Ultra plan in eligible coding agents",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-e8d11c27e3805af3083d": {
+      "original": {
+        "title": "Partnering with scientists and clinicians to advance cancer research",
+        "summary": "How researchers and clinicians use Google’s AI tools to study tumor DNA, explore earlier detection, and tackle treatment resistance.",
+        "sourceTitle": "Partnering with scientists and clinicians to advance cancer research",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "与科学家和临床医生结成伙伴关系,以推进癌症研究",
+        "summary": "研究人员和临床医生如何使用谷歌的AI工具来研究肿瘤DNA,探索早期的探测,并应对治疗阻力。",
+        "sourceTitle": "与科学家和临床医生结成伙伴关系,以推进癌症研究",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Partnering with scientists and clinicians to advance cancer research",
+        "summary": "How researchers and clinicians use Google’s AI tools to study tumor DNA, explore earlier detection, and tackle treatment resistance.",
+        "sourceTitle": "Partnering with scientists and clinicians to advance cancer research",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-ab54aee8fed58cfbedbc": {
+      "original": {
+        "title": "We’re co-designing an AI research assistant for policymakers.",
+        "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+        "sourceTitle": "We’re co-designing an AI research assistant for policymakers.",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "我们正共同为决策者指派一个AI研究助理。",
+        "summary": "Google正在共同设计政策指南协助决策者在南非测试政策草案。获取细节。",
+        "sourceTitle": "我们正共同为决策者指派一个AI研究助理。",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "We’re co-designing an AI research assistant for policymakers.",
+        "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+        "sourceTitle": "We’re co-designing an AI research assistant for policymakers.",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-12209bdd0e40eb459a22": {
+      "original": {
+        "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+        "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
+        "sourceTitle": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "Google DeepMind and Cancer Research UK正在推出一个新的数据科学研究金。",
+        "summary": "Google DeepMind and Cancer Research UK推出数据科学研究金,为癌症研究打造代理AI工具.获取细节。",
+        "sourceTitle": "Google DeepMind and Cancer Research UK正在推出一个新的数据科学研究金。",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+        "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
+        "sourceTitle": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-e0742ed766802478c950": {
+      "original": {
+        "title": "7 ways to take the stress out of wedding planning with Gemini",
+        "summary": "Let Gemini take the stress out of wedding planning. Here's how to hand off the busywork, from venue research to the seating chart.",
+        "sourceTitle": "7 ways to take the stress out of wedding planning with Gemini",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "7个办法 消除和Gemini的婚事压力",
+        "summary": "让Gemini从婚礼计划中 消除压力这是如何把忙碌的事交给你从场地研究到座位图。",
+        "sourceTitle": "7个办法 消除和Gemini的婚事压力",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "7 ways to take the stress out of wedding planning with Gemini",
+        "summary": "Let Gemini take the stress out of wedding planning. Here's how to hand off the busywork, from venue research to the seating chart.",
+        "sourceTitle": "7 ways to take the stress out of wedding planning with Gemini",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-84ad7c5fd317348f41f4": {
+      "original": {
+        "title": "Bringing the Gemini agent to businesses everywhere",
+        "summary": "The Gemini agent can answer questions, do knowledge work, and generate code from a single prompt box.",
+        "sourceTitle": "Bringing the Gemini agent to businesses everywhere",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "把双子星智能体带到各地的生意上",
+        "summary": "Gemini智能体可以回答问题做知识工作,并从一个提示框中生成代码。",
+        "sourceTitle": "把双子星智能体带到各地的生意上",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Bringing the Gemini agent to businesses everywhere",
+        "summary": "The Gemini agent can answer questions, do knowledge work, and generate code from a single prompt box.",
+        "sourceTitle": "Bringing the Gemini agent to businesses everywhere",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-3a2dd2e3b6935c272696": {
+      "original": {
+        "title": "We’re welcoming new neighbors to London’s Platform 37 offices.",
+        "summary": "When we first envisioned Platform 37, our ambition went far beyond building a new workplace. We wanted to create a place of possibility — a space where ideas and entrepr…",
+        "sourceTitle": "We’re welcoming new neighbors to London’s Platform 37 offices.",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "我们欢迎新邻居来到伦敦的37号平台办公室。",
+        "summary": "当我们第一次设想第37个平台时,我们的雄心远不止于建立一个新的工作场所。我们想要创造一个可能的地方——一个想法和激发...",
+        "sourceTitle": "我们欢迎新邻居来到伦敦的37号平台办公室。",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "We’re welcoming new neighbors to London’s Platform 37 offices.",
+        "summary": "When we first envisioned Platform 37, our ambition went far beyond building a new workplace. We wanted to create a place of possibility — a space where ideas and entrepr…",
+        "sourceTitle": "We’re welcoming new neighbors to London’s Platform 37 offices.",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-8e6b1c07d0ac437b5810": {
+      "original": {
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+        "sourceTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "马兹达和OpenAI如何与Astra重新思考汽车设计",
+        "summary": "Mazda和OpenAI探索汽车设计的AI代理,使用模拟测试崩溃组件,改进空气动力学,并为今后的研究提供参考。",
+        "sourceTitle": "马兹达和OpenAI如何与Astra重新思考汽车设计",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+        "sourceTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-d07834eb3d561c9210d3": {
+      "original": {
+        "title": "How much water and electricity does AI use?",
+        "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+        "sourceTitle": "How much water and electricity does AI use?",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "人工智能用多少水和电?",
+        "summary": "新的研究估计能量,用于回答 ChatGPT 和 Codex 询问的水和排放。探索发现,方法和限度。",
+        "sourceTitle": "人工智能用多少水和电?",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "How much water and electricity does AI use?",
+        "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+        "sourceTitle": "How much water and electricity does AI use?",
+        "source": "OpenAI News"
       }
     },
     "rss-32a70949230be9549477": {

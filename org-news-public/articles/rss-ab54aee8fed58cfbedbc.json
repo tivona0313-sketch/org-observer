@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-ab54aee8fed58cfbedbc",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "sourceTitle": "We’re co-designing an AI research assistant for policymakers.",
+  "status": "ready",
+  "attemptedAt": "2026-12-10T00:55:10.803438+00:00",
+  "fetchedAt": "2026-12-10T00:55:15.223993+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "language": "en",
+  "originalTitle": "We’re co-designing an AI research assistant for policymakers.",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Google Research is partnering with South Africa’s Presidency and Stellenbosch University’s Policy Innovation Lab to co-design Policy Compass, an early-stage AI research assistant for policymakers.",
+      "id": "p1",
+      "zh": "Google Research正与南非总统国和Stellenbosch大学的政策创新实验室合作,共同设计《政策指南》,为决策者提供早期AI研究助理。",
+      "en": "Google Research is partnering with South Africa’s Presidency and Stellenbosch University’s Policy Innovation Lab to co-design Policy Compass, an early-stage AI research assistant for policymakers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Through a two-year research partnership and living lab launched in Pretoria, our teams are working alongside Presidency officials on real policy cases. Together, we’re exploring how policymakers can test draft policies against real-world public data and assess their potential economic impact before they reach decision-makers.",
+      "id": "p2",
+      "zh": "通过在比勒陀利亚发起的为期两年的研究伙伴关系和活实验室,我们的团队正与总统府官员一起处理真正的政策案件。一起来,我们正在探索决策者如何对照现实世界的公共数据来测试政策草案,并评估其潜在的经济影响,然后才能接触到决策者。",
+      "en": "Through a two-year research partnership and living lab launched in Pretoria, our teams are working alongside Presidency officials on real policy cases. Together, we’re exploring how policymakers can test draft policies against real-world public data and assess their potential economic impact before they reach decision-makers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re also looking at how Google Earth AI geospatial models can pick up what traditional government data might miss, such as activity in the informal economy.",
+      "id": "p3",
+      "zh": "我们还在研究Google Earth AI 地理空间模型如何收集传统政府数据可能错过的,例如,非正规经济活动。",
+      "en": "We’re also looking at how Google Earth AI geospatial models can pick up what traditional government data might miss, such as activity in the informal economy."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Guardrails are built in from day one: public data only, traceable sources for every finding, and every decision stays with people. AI serves as a compass, not the captain.",
+      "id": "p4",
+      "zh": "从第一天起就建起护栏:仅限公共数据,每一个发现的可追踪来源,而每个决定都由人们决定。AI作为指南针,不是船长",
+      "en": "Guardrails are built in from day one: public data only, traceable sources for every finding, and every decision stays with people. AI serves as a compass, not the captain."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Read more about Policy Compass and our broader AI initiatives in South Africa on the Google Africa blog.",
+      "id": "p5",
+      "zh": "在Google Africa博客上,",
+      "en": "Read more about Policy Compass and our broader AI initiatives in South Africa on the Google Africa blog."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "Google Research正与南非总统国和Stellenbosch大学的政策创新实验室合作,共同设计《政策指南》,为决策者提供早期AI研究助理。",
+      "en": "Google Research is partnering with South Africa’s Presidency and Stellenbosch University’s Policy Innovation Lab to co-design Policy Compass, an early-stage AI research assistant for policymakers."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "通过在比勒陀利亚发起的为期两年的研究伙伴关系和活实验室,我们的团队正与总统府官员一起处理真正的政策案件。一起来,我们正在探索决策者如何对照现实世界的公共数据来测试政策草案,并评估其潜在的经济影响,然后才能接触到决策者。",
+      "en": "Through a two-year research partnership and living lab launched in Pretoria, our teams are working alongside Presidency officials on real policy cases. Together, we’re exploring how policymakers can test draft policies against real-world public data and assess their potential economic impact before they reach decision-makers."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "我们还在研究Google Earth AI 地理空间模型如何收集传统政府数据可能错过的,例如,非正规经济活动。",
+      "en": "We’re also looking at how Google Earth AI geospatial models can pick up what traditional government data might miss, such as activity in the informal economy."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "从第一天起就建起护栏:仅限公共数据,每一个发现的可追踪来源,而每个决定都由人们决定。AI作为指南针,不是船长",
+      "en": "Guardrails are built in from day one: public data only, traceable sources for every finding, and every decision stays with people. AI serves as a compass, not the captain."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "741c36087fcc2565ac2d4e6b7148c388fb02078d1d726db4d30c9bb70762a924"
+}

@@ -1,6 +1,168 @@
 {
   "articles": [
     {
+      "id": "rss-cdb1d2b9de8d9be153c4",
+      "title": "Get more done in Chrome with 3 updates to skills",
+      "summary": "Now you can chat with Gemini to build a skill, add your own files, and let Gemini apply the right Skill for you.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "date": "2026-12-10",
+      "categories": [
+        "人才标准",
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Get more done in Chrome with 3 updates to skills",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-3ac70b86c0c6f1084b9f",
+      "title": "Accurate, robust transcription for real-world audio",
+      "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "date": "2026-12-10",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Accurate, robust transcription for real-world audio",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-1da7d8d014844a5c3612",
+      "title": "New updates to SynthID Detector",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "date": "2026-12-10",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "New updates to SynthID Detector",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-1dec50245a9c5b346244",
+      "title": "The American Medical Association brings our AI training to healthcare professionals.",
+      "summary": "The AMA now offers the Google AI for Healthcare Professionals Certificate at no cost to help clinicians earn CME credits. Get the details.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/",
+      "date": "2026-12-10",
+      "categories": [
+        "人才标准",
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "The American Medical Association brings our AI training to healthcare professionals.",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-c003f20a5c0256ef1f9d",
+      "title": "Hand off more to-dos with new connected apps in Gemini.",
+      "summary": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c…",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+      "date": "2026-12-10",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Hand off more to-dos with new connected apps in Gemini.",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-8b61f33c514458c8625b",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "date": "2026-12-10",
+      "categories": [
+        "人才标准"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Our work with the Farm Bureau to support U.S. farmers",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-fffdb7156e689df16de6",
+      "title": "How we’re supporting a quantum-ready workforce in Illinois.",
+      "summary": "Google is investing $3 million to train over 18,000 Illinoisans for quantum and tech jobs at the new Illinois Quantum Park. Find out how.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/quantum-ready-workforce-illinois/",
+      "date": "2026-12-10",
+      "categories": [
+        "人才结构"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "How we’re supporting a quantum-ready workforce in Illinois.",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-33b81cd4895a6a78e3f4",
+      "title": "These organizations are applying AI to climate and nature solutions",
+      "summary": "From cutting fertilizer use to tracking mangroves, 16 Asia-Pacific teams share climate and nature tools at Google DeepMind Demo Day.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+      "date": "2026-12-10",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "These organizations are applying AI to climate and nature solutions",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-cf030aa2cfc262793e89",
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "date": "2026-12-10",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Honoring human rights defenders",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-988ab9cfff9bbe82c160",
+      "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+      "summary": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances. The post Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration appeared first on Meta Newsroom .",
+      "company": "Meta",
+      "source": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
+      "date": "2026-12-10",
+      "categories": [
+        "组织文化"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+      "sourceId": "meta"
+    },
+    {
       "id": "rss-08814ecb4c0014b7279a",
       "title": "Raising the bar on quality in Gemini Notebook",
       "summary": "Learn about the upgrades across Gemini Notebook chat to make complex research sharper, faster, and easier to control",
@@ -4198,35 +4360,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-10T00:55:04.940026+00:00",
-      "lastSuccess": "2026-12-10T00:55:05.024140+00:00",
+      "attemptedAt": "2026-12-10T19:42:29.011298+00:00",
+      "lastSuccess": "2026-12-10T19:42:29.100693+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-10T00:55:04.940856+00:00",
-      "lastSuccess": "2026-12-10T00:55:05.170941+00:00",
-      "count": 14
+      "attemptedAt": "2026-12-10T19:42:29.012038+00:00",
+      "lastSuccess": "2026-12-10T19:42:29.265966+00:00",
+      "count": 13
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-10T00:55:04.941390+00:00",
-      "lastSuccess": "2026-12-10T00:55:05.077787+00:00",
+      "attemptedAt": "2026-12-10T19:42:29.012544+00:00",
+      "lastSuccess": "2026-12-10T19:42:29.143558+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-10T00:55:04.942074+00:00",
-      "lastSuccess": "2026-12-10T00:55:06.132798+00:00",
-      "count": 4
+      "attemptedAt": "2026-12-10T19:42:29.013308+00:00",
+      "lastSuccess": "2026-12-10T19:42:30.212004+00:00",
+      "count": 3
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-10T00:55:06.134306+00:00",
-  "nextRefresh": "2026-12-10T04:17:00+00:00",
+  "lastRefresh": "2026-12-10T19:42:30.213318+00:00",
+  "nextRefresh": "2026-12-10T22:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "61bb8c316dbf16ea56e0a3b95186e8e639914f793e592e7fabfaf70b0bc9f94e"
+  "bilingualRevision": "cc758be4295a9bd9f6366270e0e3abe747346d290a062674431d376761921375"
 }

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-c003f20a5c0256ef1f9d",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+  "sourceTitle": "Hand off more to-dos with new connected apps in Gemini.",
+  "status": "ready",
+  "attemptedAt": "2026-12-10T19:42:39.167669+00:00",
+  "fetchedAt": "2026-12-10T19:42:42.036309+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+  "language": "en",
+  "originalTitle": "Hand off more to-dos with new connected apps in Gemini.",
+  "author": "Mai Lowe",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you can now delegate everyday to-dos all in one place.",
+      "id": "p1",
+      "zh": "我们已推出70多条连接在Gemini的应用程序,更方便交手忙活 做更多的工作而不是在不同的应用程序之间切换,你现在可以把日常的待办事宜都下放到一个地方。",
+      "en": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you can now delegate everyday to-dos all in one place."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Rolling out today, you can connect new tools to Gemini across a variety of categories:",
+      "id": "p2",
+      "zh": "今天一出门可以在多个类别中将新工具连接到Gemini :",
+      "en": "Rolling out today, you can connect new tools to Gemini across a variety of categories:"
+    },
+    {
+      "kind": "list",
+      "text": "Productivity and work: Manage calendars and to-do lists with any.do, and get meeting recaps with ReadAI.",
+      "id": "p3",
+      "zh": "生产力和工作:以任何.do来管理日历和待办事宜列表,和ReadAI见面",
+      "en": "Productivity and work: Manage calendars and to-do lists with any.do, and get meeting recaps with ReadAI."
+    },
+    {
+      "kind": "list",
+      "text": "Business and creativity: Check domain availability with GoDaddy and view storefront insights with Hublocal.",
+      "id": "p4",
+      "zh": "商业和创造力:请检查date=中的日期值 (帮助) GoDaddy 和Hublocal 查看库前的见解.",
+      "en": "Business and creativity: Check domain availability with GoDaddy and view storefront insights with Hublocal."
+    },
+    {
+      "kind": "list",
+      "text": "Home: Search for homes with Realtor.com.",
+      "id": "p5",
+      "zh": "ưμ㼯A以realtor.com搜索家园. 腾讯网.",
+      "en": "Home: Search for homes with Realtor.com."
+    },
+    {
+      "kind": "list",
+      "text": "Health and wellness: Wind down with Calm, and check medication prices and compare local pharmacy options with Cost Plus Drugs. Coming soon to Gemini app (and Search), you’ll be able to get fitness insights by connecting Apple Health and other health apps.",
+      "id": "p6",
+      "zh": "健康与健康:冷静下来并检查药品价格,将当地药房选择与Cost Plus药品进行比较。很快来到Gemini应用(和搜索),将Apple Health和其他健康应用连接起来,",
+      "en": "Health and wellness: Wind down with Calm, and check medication prices and compare local pharmacy options with Cost Plus Drugs. Coming soon to Gemini app (and Search), you’ll be able to get fitness insights by connecting Apple Health and other health apps."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To get started, connect your favorite apps in Gemini settings, or bring them into your chat by typing @ mention or writing the app into your prompt.",
+      "id": "p7",
+      "zh": "为了开始连接您在Gemini环境中最喜欢的应用程序,或输入@ 提及或将应用程序写入您的提示中, 从而将它们带入您的聊天中 。",
+      "en": "To get started, connect your favorite apps in Gemini settings, or bring them into your chat by typing @ mention or writing the app into your prompt."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "我们已推出70多条连接在Gemini的应用程序,更方便交手忙活 做更多的工作而不是在不同的应用程序之间切换,你现在可以把日常的待办事宜都下放到一个地方。",
+      "en": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you can now delegate everyday to-dos all in one place."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "今天一出门可以在多个类别中将新工具连接到Gemini :",
+      "en": "Rolling out today, you can connect new tools to Gemini across a variety of categories:"
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "健康与健康:冷静下来并检查药品价格,将当地药房选择与Cost Plus药品进行比较。很快来到Gemini应用(和搜索),将Apple Health和其他健康应用连接起来,",
+      "en": "Health and wellness: Wind down with Calm, and check medication prices and compare local pharmacy options with Cost Plus Drugs. Coming soon to Gemini app (and Search), you’ll be able to get fitness insights by connecting Apple Health and other health apps."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "为了开始连接您在Gemini环境中最喜欢的应用程序,或输入@ 提及或将应用程序写入您的提示中, 从而将它们带入您的聊天中 。",
+      "en": "To get started, connect your favorite apps in Gemini settings, or bring them into your chat by typing @ mention or writing the app into your prompt."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "8afc7603d345e8af7c268489776c7750add1ddf5473d66137c184b13bd8774a3"
+}

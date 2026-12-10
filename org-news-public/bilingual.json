@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-10T00:55:10.755172+00:00",
-  "revision": "61bb8c316dbf16ea56e0a3b95186e8e639914f793e592e7fabfaf70b0bc9f94e",
+  "generatedAt": "2026-12-10T19:42:34.513826+00:00",
+  "revision": "cc758be4295a9bd9f6366270e0e3abe747346d290a062674431d376761921375",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -399,6 +399,206 @@
         "takeaway": "Record management's judgments about the future separately from the changes that actually occur, and then continuously track subsequent organizational actions.",
         "question": "Are we providing employees with time, real tasks, and feedback for AI learning, rather than just making demands?",
         "caveat": "The forward-looking judgments in the 2025 open letter are not realized results; they should be continuously reassessed in light of subsequent facts."
+      }
+    },
+    "rss-cdb1d2b9de8d9be153c4": {
+      "original": {
+        "title": "Get more done in Chrome with 3 updates to skills",
+        "summary": "Now you can chat with Gemini to build a skill, add your own files, and let Gemini apply the right Skill for you.",
+        "sourceTitle": "Get more done in Chrome with 3 updates to skills",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "在Chrome获得更多技术更新",
+        "summary": "现在你可以和Gemini聊天 来培养技能添加您自己的文件,让Gemini为你应用正确的技能。",
+        "sourceTitle": "在Chrome获得更多技术更新",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Get more done in Chrome with 3 updates to skills",
+        "summary": "Now you can chat with Gemini to build a skill, add your own files, and let Gemini apply the right Skill for you.",
+        "sourceTitle": "Get more done in Chrome with 3 updates to skills",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-3ac70b86c0c6f1084b9f": {
+      "original": {
+        "title": "Accurate, robust transcription for real-world audio",
+        "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+        "sourceTitle": "Accurate, robust transcription for real-world audio",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "准确的,用于真实世界音频的强健记录",
+        "summary": "Gemini1和Live1带来 更准确的语音代理流,8小时的批次记录,和1000年的偏见。",
+        "sourceTitle": "准确的,用于真实世界音频的强健记录",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Accurate, robust transcription for real-world audio",
+        "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+        "sourceTitle": "Accurate, robust transcription for real-world audio",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-1da7d8d014844a5c3612": {
+      "original": {
+        "title": "New updates to SynthID Detector",
+        "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+        "sourceTitle": "New updates to SynthID Detector",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "对合成ID 检测器的新更新",
+        "summary": "Google更新了SynthID检测器,以检查C2PA内容证书并启动验证AI API.见所出新相.",
+        "sourceTitle": "对合成ID 检测器的新更新",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "New updates to SynthID Detector",
+        "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+        "sourceTitle": "New updates to SynthID Detector",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-1dec50245a9c5b346244": {
+      "original": {
+        "title": "The American Medical Association brings our AI training to healthcare professionals.",
+        "summary": "The AMA now offers the Google AI for Healthcare Professionals Certificate at no cost to help clinicians earn CME credits. Get the details.",
+        "sourceTitle": "The American Medical Association brings our AI training to healthcare professionals.",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "美国医学会把我们的人工智能培训带到了保健专业人员身上.",
+        "summary": "AMA现在免费提供Google AI的保健专业人员证书,以帮助临床医生获得CME信贷.获取细节。",
+        "sourceTitle": "美国医学会把我们的人工智能培训带到了保健专业人员身上.",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "The American Medical Association brings our AI training to healthcare professionals.",
+        "summary": "The AMA now offers the Google AI for Healthcare Professionals Certificate at no cost to help clinicians earn CME credits. Get the details.",
+        "sourceTitle": "The American Medical Association brings our AI training to healthcare professionals.",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-c003f20a5c0256ef1f9d": {
+      "original": {
+        "title": "Hand off more to-dos with new connected apps in Gemini.",
+        "summary": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c…",
+        "sourceTitle": "Hand off more to-dos with new connected apps in Gemini.",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "用Gemini新连接的应用程序交出更多待办事宜.",
+        "summary": "我们已推出70多条连接在Gemini的应用程序,更方便交手忙活 做更多的工作而不是在不同的应用程序之间切换,你们...",
+        "sourceTitle": "用Gemini新连接的应用程序交出更多待办事宜.",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Hand off more to-dos with new connected apps in Gemini.",
+        "summary": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c…",
+        "sourceTitle": "Hand off more to-dos with new connected apps in Gemini.",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-8b61f33c514458c8625b": {
+      "original": {
+        "title": "Our work with the Farm Bureau to support U.S. farmers",
+        "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+        "sourceTitle": "Our work with the Farm Bureau to support U.S. farmers",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "我们与农场局合作 支持美国。农民",
+        "summary": "我们正与美国农场局联合会合作,支持农村创业者,提供免费培训,并直接听到农民的声音。",
+        "sourceTitle": "我们与农场局合作 支持美国。农民",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Our work with the Farm Bureau to support U.S. farmers",
+        "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+        "sourceTitle": "Our work with the Farm Bureau to support U.S. farmers",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-fffdb7156e689df16de6": {
+      "original": {
+        "title": "How we’re supporting a quantum-ready workforce in Illinois.",
+        "summary": "Google is investing $3 million to train over 18,000 Illinoisans for quantum and tech jobs at the new Illinois Quantum Park. Find out how.",
+        "sourceTitle": "How we’re supporting a quantum-ready workforce in Illinois.",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "我们如何支持伊利诺伊州一支量子化的劳动力队伍。",
+        "summary": "Google正在投资300万美元,用于在新的伊利诺伊州量子公园培训超过18000名伊利诺伊州人从事量子和技术工作.问如何是道.",
+        "sourceTitle": "我们如何支持伊利诺伊州一支量子化的劳动力队伍。",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "How we’re supporting a quantum-ready workforce in Illinois.",
+        "summary": "Google is investing $3 million to train over 18,000 Illinoisans for quantum and tech jobs at the new Illinois Quantum Park. Find out how.",
+        "sourceTitle": "How we’re supporting a quantum-ready workforce in Illinois.",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-33b81cd4895a6a78e3f4": {
+      "original": {
+        "title": "These organizations are applying AI to climate and nature solutions",
+        "summary": "From cutting fertilizer use to tracking mangroves, 16 Asia-Pacific teams share climate and nature tools at Google DeepMind Demo Day.",
+        "sourceTitle": "These organizations are applying AI to climate and nature solutions",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "这些组织正在将AI应用于气候和自然解决方案.",
+        "summary": "从切割肥料到追踪红树林,16个亚太团队在Google DeepMind Demo Day分享气候和自然工具.",
+        "sourceTitle": "这些组织正在将AI应用于气候和自然解决方案.",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "These organizations are applying AI to climate and nature solutions",
+        "summary": "From cutting fertilizer use to tracking mangroves, 16 Asia-Pacific teams share climate and nature tools at Google DeepMind Demo Day.",
+        "sourceTitle": "These organizations are applying AI to climate and nature solutions",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-cf030aa2cfc262793e89": {
+      "original": {
+        "title": "Honoring human rights defenders",
+        "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+        "sourceTitle": "Honoring human rights defenders",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "尊重人权维护者",
+        "summary": "在人权日,OpenAI为使用AI的人权维护者共享资源.学会如何保护你的账户,管理数据,并报告关注事项。",
+        "sourceTitle": "尊重人权维护者",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Honoring human rights defenders",
+        "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+        "sourceTitle": "Honoring human rights defenders",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-988ab9cfff9bbe82c160": {
+      "original": {
+        "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+        "summary": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances. The post Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration appeared first on Meta Newsroom .",
+        "sourceTitle": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+        "source": "Meta Newsroom"
+      },
+      "zh": {
+        "title": "Instagram 推出实时微剧,庆祝创意协作背后的连接",
+        "summary": "今天Instagram在印度发行了它的第二部微剧系列.该系列旨在突出联系如何经常地促使人们去抓住创造的机会.后Instagram推出实时微剧,在Meta Newsroom上,",
+        "sourceTitle": "Instagram 推出实时微剧,庆祝创意协作背后的连接",
+        "source": "Meta 新闻中心"
+      },
+      "en": {
+        "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+        "summary": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances. The post Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration appeared first on Meta Newsroom .",
+        "sourceTitle": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+        "source": "Meta Newsroom"
       }
     },
     "rss-08814ecb4c0014b7279a": {

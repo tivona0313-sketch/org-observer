@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-1dec50245a9c5b346244",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/",
+  "sourceTitle": "The American Medical Association brings our AI training to healthcare professionals.",
+  "status": "ready",
+  "attemptedAt": "2026-12-10T19:42:34.561702+00:00",
+  "fetchedAt": "2026-12-10T19:42:39.059545+00:00",
+  "finalURL": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/",
+  "language": "en",
+  "originalTitle": "The American Medical Association brings our AI training to healthcare professionals.",
+  "author": "Sohini Stone",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "The American Medical Association (AMA), the nation’s largest physician organization, is now giving its members access to the Google AI for Healthcare Professionals Certificate at no cost. As more clinicians turn to AI to assist with non-clinical administrative work, our structured training helps them use these tools confidently in everyday practice.",
+      "id": "p1",
+      "zh": "美国医学协会(AMA),全国最大的医生组织,现在让其成员免费获得Google AI的医疗保健专业人员证书。随着更多临床医生求助于AI来协助非临床行政工作,我们的有组织培训帮助他们在日常实践中自信地使用这些工具。",
+      "en": "The American Medical Association (AMA), the nation’s largest physician organization, is now giving its members access to the Google AI for Healthcare Professionals Certificate at no cost. As more clinicians turn to AI to assist with non-clinical administrative work, our structured training helps them use these tools confidently in everyday practice."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Launched in October and built by physicians at Google, the self-paced certificate teaches healthcare professionals practices for using AI responsibly, and is designed to be completed in under five hours, to help reclaim time for patient care. Coursework covers techniques for drafting plain-language patient guides from complex medical concepts, summarizing new research, and streamlining non-clinical administrative tasks like shift scheduling and department protocol reviews. Eligible participants may earn up to 5.0 continuing medical education (CME) credits, and NYU Grossman School of Medicine, University of Alabama at Birmingham, and Touro University are offering it to their faculty, residents, and medical students.",
+      "id": "p2",
+      "zh": "10月推出,由Google的医生建造,自我节奏证书教授保健专业人员负责任地使用AI的做法,设计在5小时之内完成,帮助恢复病人的护理时间。课程包括从复杂的医疗概念中起草普通语言患者指南的技术,总结了新的研究,精简非临床行政任务,如轮班安排和部门协议审查。符合资格的参与者可获得最高为5.0的继续医疗教育学分;纽约大学格罗斯曼医学院,阿拉巴马大学伯明翰分校而图罗大学正提供给他们的教职员工,居民,和医科学生。",
+      "en": "Launched in October and built by physicians at Google, the self-paced certificate teaches healthcare professionals practices for using AI responsibly, and is designed to be completed in under five hours, to help reclaim time for patient care. Coursework covers techniques for drafting plain-language patient guides from complex medical concepts, summarizing new research, and streamlining non-clinical administrative tasks like shift scheduling and department protocol reviews. Eligible participants may earn up to 5.0 continuing medical education (CME) credits, and NYU Grossman School of Medicine, University of Alabama at Birmingham, and Touro University are offering it to their faculty, residents, and medical students."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Learn more and register at grow.google/healthcare.",
+      "id": "p3",
+      "zh": "在grow.google/保健上学习更多的知识并注册。",
+      "en": "Learn more and register at grow.google/healthcare."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "美国医学协会(AMA),全国最大的医生组织,现在让其成员免费获得Google AI的医疗保健专业人员证书。随着更多临床医生求助于AI来协助非临床行政工作,我们的有组织培训帮助他们在日常实践中自信地使用这些工具。",
+      "en": "The American Medical Association (AMA), the nation’s largest physician organization, is now giving its members access to the Google AI for Healthcare Professionals Certificate at no cost. As more clinicians turn to AI to assist with non-clinical administrative work, our structured training helps them use these tools confidently in everyday practice."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "10月推出,由Google的医生建造,自我节奏证书教授保健专业人员负责任地使用AI的做法,设计在5小时之内完成,帮助恢复病人的护理时间。课程包括从复杂的医疗概念中起草普通语言患者指南的技术,总结了新的研究,精简非临床行政任务,如轮班安排和部门协议审查。",
+      "en": "Launched in October and built by physicians at Google, the self-paced certificate teaches healthcare professionals practices for using AI responsibly, and is designed to be completed in under five hours, to help reclaim time for patient care. Coursework covers techniques for drafting plain-language patient guides from complex medical concepts, summarizing new research, and streamlining non-clinical administrative tasks like shift scheduling and department protocol reviews."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "66b697e496c8cf27f19da65b00b6b6f10cae8c969284545c7c2d7ddf87ca28b0"
+}

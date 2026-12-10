@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-3ac70b86c0c6f1084b9f",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "sourceTitle": "Accurate, robust transcription for real-world audio",
+  "status": "ready",
+  "attemptedAt": "2026-12-10T19:42:34.561306+00:00",
+  "fetchedAt": "2026-12-10T19:42:38.743691+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "language": "en",
+  "originalTitle": "Accurate, robust transcription for real-world audio",
+  "author": "Parisa Haghani",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Today we're announcing Gemini Transcribe Live 1 and Gemini Transcribe 1, building on our previously released transcription models. These are our first Gemini Audio models to use a new naming system, marking a new era of audio models as our research in this area continues to accelerate. Both models deliver higher accuracy and let you add up to 1,000 custom terms to improve recognition, tailored for two core transcription workflows:",
+      "id": "p1",
+      "zh": "今天我们宣布Gemini电视直播1和Gemini电视直播1利用我们以前发布的抄录模型。这是我们第一个使用新命名系统的Gemini音频模型随着我们在这一领域的研究继续加快,这标志着一个新的音效模型时代。两个模型都提供了更高的精确度, 并让你加起来1000个定制术语来提高识别度,为两个核心转录工作流程量身定制:",
+      "en": "Today we're announcing Gemini Transcribe Live 1 and Gemini Transcribe 1, building on our previously released transcription models. These are our first Gemini Audio models to use a new naming system, marking a new era of audio models as our research in this area continues to accelerate. Both models deliver higher accuracy and let you add up to 1,000 custom terms to improve recognition, tailored for two core transcription workflows:"
+    },
+    {
+      "kind": "list",
+      "text": "Gemini Transcribe Live 1: Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics.",
+      "id": "p2",
+      "zh": "Gemini转写直播1:用于实时流连式语音代理和直播电话(8kHz电话),并更清楚地认识简短的,大声的口头回答和字母数字。",
+      "en": "Gemini Transcribe Live 1: Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics."
+    },
+    {
+      "kind": "list",
+      "text": "Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes.",
+      "id": "p3",
+      "zh": "Gemini转写1:用于在音频上进行长达8小时的批量转录,在15分钟以下的录音中提供文字级别的时间戳并表彰最多8名发言者。",
+      "en": "Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes."
+    },
+    {
+      "kind": "heading",
+      "text": "Higher precision across real-world audio",
+      "id": "p4",
+      "zh": "跨现实世界音频的更精确度",
+      "en": "Higher precision across real-world audio"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Transcription quality shows up in the details: a pharmaceutical drug name spelled correctly, an account number captured in the right order, or a reply understood through background noise. Across external benchmarks, both Gemini Transcribe Live 1 and Gemini Transcribe 1 deliver clear accuracy gains over our previous transcription models, in both streaming and on pre-recorded audio use-cases.",
+      "id": "p5",
+      "zh": "译名质量在细节中出现:药物名称拼写正确,一个按正确顺序记录的帐号,或通过背景噪音来理解的答复。纵观外部基准Gemini转录Live 1和Gemini转录1 都比我们以前的转录模型有明显的准确性提高,在流式和预先录制的音频用例中。",
+      "en": "Transcription quality shows up in the details: a pharmaceutical drug name spelled correctly, an account number captured in the right order, or a reply understood through background noise. Across external benchmarks, both Gemini Transcribe Live 1 and Gemini Transcribe 1 deliver clear accuracy gains over our previous transcription models, in both streaming and on pre-recorded audio use-cases."
+    },
+    {
+      "kind": "paragraph",
+      "text": "On Voice Arena, Gemini Transcribe Live 1 ranks #1 for streaming on both word error rate (WER) and entity accuracy, staying accurate even through background chatter, and #3 for pre-recorded audio. Both models also deliver major accuracy gains on Artificial Analysis over their predecessors, Gemini 3.5 Transcribe Live and Gemini 3.5 Transcribe. On Artificial Analysis, Gemini Transcribe Live 1 reaches a 2.6% streaming WER (#3 overall) and Gemini Transcribe 1 achieves 2.2% on non-streaming WER, down from 2.6%.",
+      "id": "p6",
+      "zh": "在声音竞技场,双子转录Live 1 排行 第 1 位,用于在单词出错率(WER)和实体精度上流出,保持准确,即使通过背景聊天,和3号用于预录音频.这两个模型在人工分析方面也比其前身取得了重大的准确性提高,Gemini 3.5转写活和Gemini 3.5转写活.关于人工分析,双子转录Live 1达到2.6%的流线WER(总体为#3),双子转录1在非流线WER实现2.2%,从2.6%下降到2.6%。",
+      "en": "On Voice Arena, Gemini Transcribe Live 1 ranks #1 for streaming on both word error rate (WER) and entity accuracy, staying accurate even through background chatter, and #3 for pre-recorded audio. Both models also deliver major accuracy gains on Artificial Analysis over their predecessors, Gemini 3.5 Transcribe Live and Gemini 3.5 Transcribe. On Artificial Analysis, Gemini Transcribe Live 1 reaches a 2.6% streaming WER (#3 overall) and Gemini Transcribe 1 achieves 2.2% on non-streaming WER, down from 2.6%."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini Transcribe Live 1 also holds up under everyday background noise. On the Simple Voice Queries (SVQ) streaming benchmark across 12 locales, it leads across competitors and outperforms our previous transcription model, Gemini 3.5 Transcribe Live, across real-world audio conditions, staying close to its clean-speech accuracy.",
+      "id": "p7",
+      "zh": "GeminiTrancis Live 1在日常背景噪声下也维持了下来.在简约语音查询(SVQ)的流线基准上,它会跨越竞争对手 超越我们之前的复制模式Gemini3.5 转写直播,跨越现实世界的音频条件,保持接近它干净的口音精度。",
+      "en": "Gemini Transcribe Live 1 also holds up under everyday background noise. On the Simple Voice Queries (SVQ) streaming benchmark across 12 locales, it leads across competitors and outperforms our previous transcription model, Gemini 3.5 Transcribe Live, across real-world audio conditions, staying close to its clean-speech accuracy."
+    },
+    {
+      "kind": "heading",
+      "text": "Consistent accuracy across languages and accents",
+      "id": "p8",
+      "zh": "语文和口音的一致准确性",
+      "en": "Consistent accuracy across languages and accents"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini Transcribe Live 1 supports 88 languages and Gemini Transcribe 1 supports 93 languages. On Voice Arena, Gemini Transcribe Live 1 achieves top performance in WER and entity accuracy across all seven evaluated accents. On FLEURS, both models deliver consistently low word error rates across 25 major languages, with 19 below 5% WER/CER. They also automatically identify and return the language tags of the spoken audio so that downstream applications can skip manual language selection, automatically route calls, pick regional formatting, and trigger regional compliance workflows.",
+      "id": "p9",
+      "zh": "GeminiTrancis Live 1支持88种语言,GeminiTrancis 1支持93种语言.在声音竞技场,GeminiTrancis Live 1在WER中实现了最高性能,在所有7个被评价的口音中实现了实体精度.关于FLEURS,两种模式在25种主要语言中提供持续低字误差率,含19个低于5%的WER/CER。他们还会自动识别并返回口语音频的语言标记,这样下游应用程序就可以跳过手动语言选择,自动路由呼叫,选择区域格式,并触发区域合规工作流程。",
+      "en": "Gemini Transcribe Live 1 supports 88 languages and Gemini Transcribe 1 supports 93 languages. On Voice Arena, Gemini Transcribe Live 1 achieves top performance in WER and entity accuracy across all seven evaluated accents. On FLEURS, both models deliver consistently low word error rates across 25 major languages, with 19 below 5% WER/CER. They also automatically identify and return the language tags of the spoken audio so that downstream applications can skip manual language selection, automatically route calls, pick regional formatting, and trigger regional compliance workflows."
+    },
+    {
+      "kind": "heading",
+      "text": "Real-time voice agents on noisy phone lines",
+      "id": "p10",
+      "zh": "在吵闹的电话线上提供实时语音服务",
+      "en": "Real-time voice agents on noisy phone lines"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Contact and live support centers are where live speech-to-text gets put to the test: compressed 8kHz phone audio, background chatter, and callers who answer with a quick \"yes\" or few words. Gemini Transcribe Live 1 can keep up with rapid voice-agent turn-taking on noisy phone lines without cutting speakers off early. It also accurately captures alphanumeric account codes as they are spoken out.",
+      "id": "p11",
+      "zh": "联系和现场支援中心是现场语音对文字进行测试的地方:压缩8kHz 电话音频,背景聊天,和那些以快\"是\"或\"少\"字回答的呼唤者.GeminiTrancis Live 1可以跟随快速语音代理转接在响亮的电话线上而不提前切断扬声器.它也准确地捕捉到在说话时的字母数字账户代码.",
+      "en": "Contact and live support centers are where live speech-to-text gets put to the test: compressed 8kHz phone audio, background chatter, and callers who answer with a quick \"yes\" or few words. Gemini Transcribe Live 1 can keep up with rapid voice-agent turn-taking on noisy phone lines without cutting speakers off early. It also accurately captures alphanumeric account codes as they are spoken out."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Watch Gemini Transcribe Live 1 handle noisy 8kHz phone audio, background chatter, and rapid voice-agent turn-taking.",
+      "id": "p12",
+      "zh": "注意Gemini传动器 Live 1 处理有噪音的 8kHz 电话音频,背景聊天,和快速的语音代理转接。",
+      "en": "Watch Gemini Transcribe Live 1 handle noisy 8kHz phone audio, background chatter, and rapid voice-agent turn-taking."
+    },
+    {
+      "kind": "heading",
+      "text": "Up to 8-hour transcription with word-level timestamps",
+      "id": "p13",
+      "zh": "最多8小时的文字记录,加字级时间戳",
+      "en": "Up to 8-hour transcription with word-level timestamps"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Meetings, earnings calls, and podcasts often run for hours. Gemini Transcribe 1 can handle continuous audio up to 8 hours long without losing track of the recording, processing pre-recorded audio ~30% faster than Gemini 3.5 Transcribe. Word-level timestamps let teams build synced captions, subtitle alignment, and compliance review tools out of the box.",
+      "id": "p14",
+      "zh": "会议,收入电话,播客也经常跑上几个小时GeminiTransis 1可以处理持续音频 长达8小时的长度 而不失去录音的轨迹,处理预录音频~30%比Gemini3.5 Trancis快.文字层面的时间戳让团队建立同步字幕,字幕对齐,和合规审查工具退出框。",
+      "en": "Meetings, earnings calls, and podcasts often run for hours. Gemini Transcribe 1 can handle continuous audio up to 8 hours long without losing track of the recording, processing pre-recorded audio ~30% faster than Gemini 3.5 Transcribe. Word-level timestamps let teams build synced captions, subtitle alignment, and compliance review tools out of the box."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Transcribe a 6 hour 37 minute recording in one request, with word-level timestamps and accurate entities. Gemini Transcribe 1 supports recordings up to 8 hours long.",
+      "id": "p15",
+      "zh": "在一次请求中记录了6小时37分钟的录音,带有词级时间戳和准确实体。Gemini转录1支持长达8小时的录音.",
+      "en": "Transcribe a 6 hour 37 minute recording in one request, with word-level timestamps and accurate entities. Gemini Transcribe 1 supports recordings up to 8 hours long."
+    },
+    {
+      "kind": "heading",
+      "text": "Custom vocabulary for contextual biasing for up to 1,000 terms",
+      "id": "p16",
+      "zh": "自定义最多 1 000 个术语的背景偏差词汇",
+      "en": "Custom vocabulary for contextual biasing for up to 1,000 terms"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In domains like finance, legal, and customer support, one misspelled term can change the meaning of a record, whether it's a medication name, a ticker symbol, or a legal citation. With custom vocabulary biasing, teams can pass up to 1,000 domain-specific terms in a single request, so both Gemini Transcribe Live 1 and Gemini Transcribe 1 spell them correctly when they're spoken and leave them out when they're not.",
+      "id": "p17",
+      "zh": "在金融等领域,法律方面,和客户支持,一个拼错的术语可以改变记录的意义,这是否是一个药名,一个滴答符号,或作法相引证.随着习惯词汇偏差,团队可以在单项请求中通过多达1000个域名特定术语,因此,Gemini转写活生生1和Gemini转写活生生1在说话时拼写正确,在不说话时不写出活生生的.",
+      "en": "In domains like finance, legal, and customer support, one misspelled term can change the meaning of a record, whether it's a medication name, a ticker symbol, or a legal citation. With custom vocabulary biasing, teams can pass up to 1,000 domain-specific terms in a single request, so both Gemini Transcribe Live 1 and Gemini Transcribe 1 spell them correctly when they're spoken and leave them out when they're not."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Spell complex pharmaceutical drug names accurately using a custom medical glossary (up to 1,000 terms supported) in Gemini Transcribe 1.",
+      "id": "p18",
+      "zh": "拼写复合药物名称精确使用自定义医学词汇表(支持最多1000个名词) 在GeminiTrancis 1中.",
+      "en": "Spell complex pharmaceutical drug names accurately using a custom medical glossary (up to 1,000 terms supported) in Gemini Transcribe 1."
+    },
+    {
+      "kind": "heading",
+      "text": "Upgraded multi-speaker recognition for up to 8 speakers",
+      "id": "p19",
+      "zh": "升级多语种识别,最多8名发言者",
+      "en": "Upgraded multi-speaker recognition for up to 8 speakers"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Accurately separating different speakers is essential for transcribing videos. For recordings under 15 minutes, Gemini Transcribe 1 can separate up to 8 speakers cleanly in a single request.",
+      "id": "p20",
+      "zh": "准确区分不同的演讲者对录入视频至关重要。15分钟以下的录音GeminiTransis 1可以在一次请求中清洁地分离出多达8个扬声器.",
+      "en": "Accurately separating different speakers is essential for transcribing videos. For recordings under 15 minutes, Gemini Transcribe 1 can separate up to 8 speakers cleanly in a single request."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Cleanly attribute turns across up to 8 speakers with word-level timestamps.",
+      "id": "p21",
+      "zh": "干净的属性会跨出多达8个带有词级时间戳的扬声器.",
+      "en": "Cleanly attribute turns across up to 8 speakers with word-level timestamps."
+    },
+    {
+      "kind": "heading",
+      "text": "Early results from partners, developers, and enterprises",
+      "id": "p22",
+      "zh": "合作伙伴的早期结果,开发者,和企业",
+      "en": "Early results from partners, developers, and enterprises"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Whether you are building a new cascaded voice agent or scaling high-volume contact center and media transcription pipelines, Gemini Transcribe 1 and Gemini Transcribe Live 1 fit directly into existing production stacks on Google AI Studio and Gemini for business. Real-time voice platforms like Pipecat, Agora, LiveKit, and Stream are already integrating Gemini Transcribe Live 1, so teams can drop streaming transcription directly into voice agents, telephony pipelines, and web apps:",
+      "id": "p23",
+      "zh": "无论是你正在建设一个新的级联语音代理,还是扩大大容量的联络中心和媒体转录管道,GeminiTransis 1和GeminiTransis Live 1直接融入了Google AI Studio和Gemini上现有的生产堆.像Pipecat这样的实时语音平台,亚高拉,维基百科,和流 已经融合Gemini 转录Live 1,因此,团队可以把流 抄录直接到语音代理,电话管道,和网络应用程序 :",
+      "en": "Whether you are building a new cascaded voice agent or scaling high-volume contact center and media transcription pipelines, Gemini Transcribe 1 and Gemini Transcribe Live 1 fit directly into existing production stacks on Google AI Studio and Gemini for business. Real-time voice platforms like Pipecat, Agora, LiveKit, and Stream are already integrating Gemini Transcribe Live 1, so teams can drop streaming transcription directly into voice agents, telephony pipelines, and web apps:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Early access teams are already putting Gemini Transcribe 1 and Gemini Transcribe Live 1 to work across multilingual speech therapy, audiobook quality control, contact centers, and real-time voice-agent captions:",
+      "id": "p24",
+      "zh": "早期访问团队已经把GeminiTrancis 1和GeminiTrancis Live 1 用于跨多语种语音治疗工作,音频簿质量控制,联系中心,和实时语音代理字幕:",
+      "en": "Early access teams are already putting Gemini Transcribe 1 and Gemini Transcribe Live 1 to work across multilingual speech therapy, audiobook quality control, contact centers, and real-time voice-agent captions:"
+    },
+    {
+      "kind": "heading",
+      "text": "Start using our latest transcription models",
+      "id": "p25",
+      "zh": "开始使用我们最新的复制模型",
+      "en": "Start using our latest transcription models"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini Transcribe Live 1 and Gemini Transcribe 1 are rolling out starting today:",
+      "id": "p26",
+      "zh": "双子档直播1和双子档1从今天开始推出:",
+      "en": "Gemini Transcribe Live 1 and Gemini Transcribe 1 are rolling out starting today:"
+    },
+    {
+      "kind": "list",
+      "text": "For Developers: Available today via the Gemini API and Google AI Studio.",
+      "id": "p27",
+      "zh": "对于开发者:今天通过GeminiAPI和Google AI Studio提供.",
+      "en": "For Developers: Available today via the Gemini API and Google AI Studio."
+    },
+    {
+      "kind": "list",
+      "text": "For Enterprises: Generally available in Gemini for business via API and the console.",
+      "id": "p28",
+      "zh": "对于企业:Gemini一般通过API和控制台供商务使用.",
+      "en": "For Enterprises: Generally available in Gemini for business via API and the console."
+    },
+    {
+      "kind": "list",
+      "text": "For Consumers: Available today in the Gemini app and on YouTube for automatic captions on all videos, including Shorts, and rolling out on Chrome and Google Antigravity.",
+      "id": "p29",
+      "zh": "对于消费者:今天Gemini应用和YouTube上可以提供所有视频的自动字幕,包括短裤,在克罗姆和谷歌反重力上展开",
+      "en": "For Consumers: Available today in the Gemini app and on YouTube for automatic captions on all videos, including Shorts, and rolling out on Chrome and Google Antigravity."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "今天我们宣布Gemini电视直播1和Gemini电视直播1利用我们以前发布的抄录模型。这是我们第一个使用新命名系统的Gemini音频模型随着我们在这一领域的研究继续加快,这标志着一个新的音效模型时代。",
+      "en": "Today we're announcing Gemini Transcribe Live 1 and Gemini Transcribe 1, building on our previously released transcription models. These are our first Gemini Audio models to use a new naming system, marking a new era of audio models as our research in this area continues to accelerate."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "Gemini转写1:用于在音频上进行长达8小时的批量转录,在15分钟以下的录音中提供文字级别的时间戳并表彰最多8名发言者。",
+      "en": "Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "译名质量在细节中出现:药物名称拼写正确,一个按正确顺序记录的帐号,或通过背景噪音来理解的答复。纵观外部基准Gemini转录Live 1和Gemini转录1 都比我们以前的转录模型有明显的准确性提高,在流式和预先录制的音频用例中。",
+      "en": "Transcription quality shows up in the details: a pharmaceutical drug name spelled correctly, an account number captured in the right order, or a reply understood through background noise. Across external benchmarks, both Gemini Transcribe Live 1 and Gemini Transcribe 1 deliver clear accuracy gains over our previous transcription models, in both streaming and on pre-recorded audio use-cases."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "GeminiTrancis Live 1在日常背景噪声下也维持了下来.在简约语音查询(SVQ)的流线基准上,它会跨越竞争对手 超越我们之前的复制模式Gemini3.5 转写直播,跨越现实世界的音频条件,保持接近它干净的口音精度。",
+      "en": "Gemini Transcribe Live 1 also holds up under everyday background noise. On the Simple Voice Queries (SVQ) streaming benchmark across 12 locales, it leads across competitors and outperforms our previous transcription model, Gemini 3.5 Transcribe Live, across real-world audio conditions, staying close to its clean-speech accuracy."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "dde66a796c389d9c39bc600464898cd7102a600a9959300a3160623f154e7a75"
+}

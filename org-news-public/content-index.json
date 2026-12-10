@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T00:56:44.421451+00:00",
+  "updatedAt": "2026-12-10T19:43:39.110198+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,75 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-cdb1d2b9de8d9be153c4": {
+      "status": "ready",
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "sourceTitle": "Get more done in Chrome with 3 updates to skills",
+      "contentHash": "e276984be425decf3ca0d4601a1ea2ac86031418be48f2a11da1b4b1abbcf177",
+      "fetchedAt": "2026-12-10T19:42:38.493011+00:00"
+    },
+    "rss-3ac70b86c0c6f1084b9f": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "sourceTitle": "Accurate, robust transcription for real-world audio",
+      "contentHash": "dde66a796c389d9c39bc600464898cd7102a600a9959300a3160623f154e7a75",
+      "fetchedAt": "2026-12-10T19:42:38.743691+00:00"
+    },
+    "rss-1da7d8d014844a5c3612": {
+      "status": "unavailable",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "sourceTitle": "New updates to SynthID Detector",
+      "error": "insufficient_body"
+    },
+    "rss-1dec50245a9c5b346244": {
+      "status": "ready",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/",
+      "sourceTitle": "The American Medical Association brings our AI training to healthcare professionals.",
+      "contentHash": "66b697e496c8cf27f19da65b00b6b6f10cae8c969284545c7c2d7ddf87ca28b0",
+      "fetchedAt": "2026-12-10T19:42:39.059545+00:00"
+    },
+    "rss-c003f20a5c0256ef1f9d": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+      "sourceTitle": "Hand off more to-dos with new connected apps in Gemini.",
+      "contentHash": "8afc7603d345e8af7c268489776c7750add1ddf5473d66137c184b13bd8774a3",
+      "fetchedAt": "2026-12-10T19:42:42.036309+00:00"
+    },
+    "rss-8b61f33c514458c8625b": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "sourceTitle": "Our work with the Farm Bureau to support U.S. farmers",
+      "contentHash": "e71cfa4486e315ddc07924ffdef6e555cc5c87ff9e293edd94413701483bd63f",
+      "fetchedAt": "2026-12-10T19:42:45.681533+00:00"
+    },
+    "rss-fffdb7156e689df16de6": {
+      "status": "ready",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/quantum-ready-workforce-illinois/",
+      "sourceTitle": "How we’re supporting a quantum-ready workforce in Illinois.",
+      "contentHash": "faec15ff7108f13f1b520783ef683f05a46c33e179a1cf97f0570183a6e5f804",
+      "fetchedAt": "2026-12-10T19:42:47.022536+00:00"
+    },
+    "rss-33b81cd4895a6a78e3f4": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+      "sourceTitle": "These organizations are applying AI to climate and nature solutions",
+      "contentHash": "6b7742c2e31863a2869c917b1cb95653c9b83c2c666fb89f130ceb4730c57a35",
+      "fetchedAt": "2026-12-10T19:42:49.182016+00:00"
+    },
+    "rss-cf030aa2cfc262793e89": {
+      "status": "ready",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "sourceTitle": "Honoring human rights defenders",
+      "contentHash": "58b0102f09cdcafe3f39942ce180a1510b8e915445a91472627c06ed6c8ebdf2",
+      "fetchedAt": "2026-12-10T19:42:52.807084+00:00"
+    },
+    "rss-988ab9cfff9bbe82c160": {
+      "status": "ready",
+      "url": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
+      "sourceTitle": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+      "contentHash": "ccd5c432f4f00add2cfa27441302c486936c8a02efc4ff6384bfb103897082b0",
+      "fetchedAt": "2026-12-10T19:42:56.366512+00:00"
     },
     "rss-08814ecb4c0014b7279a": {
       "status": "ready",

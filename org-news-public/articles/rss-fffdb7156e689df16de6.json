@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-fffdb7156e689df16de6",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/quantum-ready-workforce-illinois/",
+  "sourceTitle": "How we’re supporting a quantum-ready workforce in Illinois.",
+  "status": "ready",
+  "attemptedAt": "2026-12-10T19:42:43.368463+00:00",
+  "fetchedAt": "2026-12-10T19:42:47.022536+00:00",
+  "finalURL": "https://blog.google/company-news/outreach-and-initiatives/google-org/quantum-ready-workforce-illinois/",
+  "language": "en",
+  "originalTitle": "How we’re supporting a quantum-ready workforce in Illinois.",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Google.org is supporting the Illinois Economic Development Corporation (IEDC) to train a quantum-ready workforce. We have provided $3 million in funding to support internships, paid hands-on training, and career readiness programs to train more than 18,000 Illinoisans for high-wage careers at the new Illinois Quantum & Microelectronics Park — giving local talent skills they can use across AI, digital infrastructure, and the broader tech sector.",
+      "id": "p1",
+      "zh": "Google.org支持伊利诺伊州经济发展公司(IEDC)培养一支量子准备型劳动力.我们提供了300万美元的资金支持实习,有偿的实践培训,在新的伊利诺伊州量子和微电子公园培训18 000多名伊利诺伊州人从事高薪职业的职业准备方案——让他们掌握当地人才技能使用整个AI,数字基础设施,以及更广泛的技术部门。",
+      "en": "Google.org is supporting the Illinois Economic Development Corporation (IEDC) to train a quantum-ready workforce. We have provided $3 million in funding to support internships, paid hands-on training, and career readiness programs to train more than 18,000 Illinoisans for high-wage careers at the new Illinois Quantum & Microelectronics Park — giving local talent skills they can use across AI, digital infrastructure, and the broader tech sector."
+    },
+    {
+      "kind": "paragraph",
+      "text": "By removing financial barriers, this initiative expands access to emerging technologies for historically underrepresented communities across Chicago and Illinois. It reflects strong public-private collaboration, supporting workforce investments led by Governor Pritzker, the Illinois Department of Commerce and Economic Opportunity, and the IEDC.",
+      "id": "p2",
+      "zh": "通过消除财政障碍,这项倡议使整个芝加哥和伊利诺伊州历来代表性不足的社区有更多机会获得新兴技术。它反映了强有力的公私合作,支持普里茨克总督领导的劳动力投资,伊利诺伊州商业和经济机会部,(原始内容存档于2019-09-21). and the IEDC.",
+      "en": "By removing financial barriers, this initiative expands access to emerging technologies for historically underrepresented communities across Chicago and Illinois. It reflects strong public-private collaboration, supporting workforce investments led by Governor Pritzker, the Illinois Department of Commerce and Economic Opportunity, and the IEDC."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This funding builds on Google’s 25-year commitment to Illinois. That includes more than $87 million in contributions since 2005, $37.3 billion in 2025 economic activity, and our work to revitalize Chicago's Thompson Center.",
+      "id": "p3",
+      "zh": "这一资金来源于Google对伊利诺伊州25年的承诺.这包括自2005年以来的8 700多万美元捐款,2025年经济活动373亿美元,以及我们振兴芝加哥汤普森中心的工作",
+      "en": "This funding builds on Google’s 25-year commitment to Illinois. That includes more than $87 million in contributions since 2005, $37.3 billion in 2025 economic activity, and our work to revitalize Chicago's Thompson Center."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "Google.org支持伊利诺伊州经济发展公司(IEDC)培养一支量子准备型劳动力.我们提供了300万美元的资金支持实习,有偿的实践培训,在新的伊利诺伊州量子和微电子公园培训18 000多名伊利诺伊州人从事高薪职业的职业准备方案——让他们掌握当地人才技能使用整个AI,数字基础设施,以及更广泛的技术部门。",
+      "en": "Google.org is supporting the Illinois Economic Development Corporation (IEDC) to train a quantum-ready workforce. We have provided $3 million in funding to support internships, paid hands-on training, and career readiness programs to train more than 18,000 Illinoisans for high-wage careers at the new Illinois Quantum & Microelectronics Park — giving local talent skills they can use across AI, digital infrastructure, and the broader tech sector."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "通过消除财政障碍,这项倡议使整个芝加哥和伊利诺伊州历来代表性不足的社区有更多机会获得新兴技术。它反映了强有力的公私合作,支持普里茨克总督领导的劳动力投资,伊利诺伊州商业和经济机会部,(原始内容存档于2019-09-21). and the IEDC.",
+      "en": "By removing financial barriers, this initiative expands access to emerging technologies for historically underrepresented communities across Chicago and Illinois. It reflects strong public-private collaboration, supporting workforce investments led by Governor Pritzker, the Illinois Department of Commerce and Economic Opportunity, and the IEDC."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "这一资金来源于Google对伊利诺伊州25年的承诺.这包括自2005年以来的8 700多万美元捐款,2025年经济活动373亿美元,以及我们振兴芝加哥汤普森中心的工作",
+      "en": "This funding builds on Google’s 25-year commitment to Illinois. That includes more than $87 million in contributions since 2005, $37.3 billion in 2025 economic activity, and our work to revitalize Chicago's Thompson Center."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "faec15ff7108f13f1b520783ef683f05a46c33e179a1cf97f0570183a6e5f804"
+}

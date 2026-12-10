@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-cdb1d2b9de8d9be153c4",
+  "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+  "sourceTitle": "Get more done in Chrome with 3 updates to skills",
+  "status": "ready",
+  "attemptedAt": "2026-12-10T19:42:34.558261+00:00",
+  "fetchedAt": "2026-12-10T19:42:38.493011+00:00",
+  "finalURL": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+  "language": "en",
+  "originalTitle": "Get more done in Chrome with 3 updates to skills",
+  "author": "Hafsah Ismail",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Since we launched skills in Gemini in Chrome, people have created millions of them to handle repeat tasks on the web, from comparing products to summarizing research. To make skills more powerful, simpler to build, and easier to use, we’re rolling out three updates.",
+      "id": "p1",
+      "zh": "自从我们在克罗姆的Gemini推出技能后人们创造了数百万人 来处理网上重复的任务,从比较产品到总结研究。为了让技能更强大,更简单 建造,并且易于使用,我们推出三个最新消息。",
+      "en": "Since we launched skills in Gemini in Chrome, people have created millions of them to handle repeat tasks on the web, from comparing products to summarizing research. To make skills more powerful, simpler to build, and easier to use, we’re rolling out three updates."
+    },
+    {
+      "kind": "heading",
+      "text": "Upgrade your skills with reference files",
+      "id": "p2",
+      "zh": "使用参考文件更新您的技能",
+      "en": "Upgrade your skills with reference files"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The tasks people repeat the most tend to depend on details that are hard to include in a simple prompt, like a marketing team's style guide, a family's food restrictions, or a person’s writing style.",
+      "id": "p3",
+      "zh": "人们最常重复的任务 往往取决于细节 很难包含在一个简单的即时,像一个营销团队的风格指南,家庭的食物限制,或个人的写作风格。",
+      "en": "The tasks people repeat the most tend to depend on details that are hard to include in a simple prompt, like a marketing team's style guide, a family's food restrictions, or a person’s writing style."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Now you can add reference files to a skill alongside your instructions, so Gemini can draw on that context without a long prompt. Early testers are already using this feature to build skills for:",
+      "id": "p4",
+      "zh": "现在,你可以添加参考文件 在一个技能与您的指令,因此Gemini可以利用这个背景,而不用很长的提示.早期的测试者已经在使用这个功能来培养技能,用于:",
+      "en": "Now you can add reference files to a skill alongside your instructions, so Gemini can draw on that context without a long prompt. Early testers are already using this feature to build skills for:"
+    },
+    {
+      "kind": "list",
+      "text": "Work: Checking drafts and project specs against a team's checklist or style guide.",
+      "id": "p5",
+      "zh": "工作内容 :对照一个团队的核对表或样式指南检查草稿和项目规格.",
+      "en": "Work: Checking drafts and project specs against a team's checklist or style guide."
+    },
+    {
+      "kind": "list",
+      "text": "Research: Turning a set of open tabs into a structured brief using your own template.",
+      "id": "p6",
+      "zh": "研究:使用您自己的模板将一组打开的标签转换成结构化的简介 。",
+      "en": "Research: Turning a set of open tabs into a structured brief using your own template."
+    },
+    {
+      "kind": "list",
+      "text": "Everyday decisions: Comparing products across tabs against your budget.",
+      "id": "p7",
+      "zh": "每天的决定:将不同标签的产品与预算进行比较。",
+      "en": "Everyday decisions: Comparing products across tabs against your budget."
+    },
+    {
+      "kind": "heading",
+      "text": "Chat with Gemini to build a skill",
+      "id": "p8",
+      "zh": "和Gemini聊天,培养技能",
+      "en": "Chat with Gemini to build a skill"
+    },
+    {
+      "kind": "paragraph",
+      "text": "You can now chat directly with Gemini in Chrome to build skills. Just explain what you want the skill to do, and Gemini will handle the rest. It will even ask clarifying questions along the way to make sure everything works the way you intended. You can also customize ready-made skills in Chrome's skills library, or import and download skills in the open SKILL.md format to use across compatible tools.",
+      "id": "p9",
+      "zh": "现在可以直接与Gemini在克罗梅聊天来培养技能.解释一下你想要的技巧而Gemini将处理其余的。它甚至会在路上提出澄清问题,以确保一切按你预期的方式进行。你可以在克罗姆的技能库里定制现成的技能,或以开放的 SKILL.md 格式导入和下载技能,以跨相容工具使用。",
+      "en": "You can now chat directly with Gemini in Chrome to build skills. Just explain what you want the skill to do, and Gemini will handle the rest. It will even ask clarifying questions along the way to make sure everything works the way you intended. You can also customize ready-made skills in Chrome's skills library, or import and download skills in the open SKILL.md format to use across compatible tools."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To keep users safe, before skills are saved they’re scanned by VirusTotal for malicious behavior, like prompt injection, and for links to known malware, malicious domains, or phishing sites.",
+      "id": "p10",
+      "zh": "为了保证用户的安全在技能被保存之前 他们被VirusTotal扫描的恶意行为,像快速注射,和与已知恶意软件的链接,恶意域,或钓鱼网站。",
+      "en": "To keep users safe, before skills are saved they’re scanned by VirusTotal for malicious behavior, like prompt injection, and for links to known malware, malicious domains, or phishing sites."
+    },
+    {
+      "kind": "heading",
+      "text": "Let Gemini apply the right skill when it fits",
+      "id": "p11",
+      "zh": "让Gemini在合适的时候应用合适的技能",
+      "en": "Let Gemini apply the right skill when it fits"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini in Chrome can now automatically apply your saved skills (whether you built them, imported them, or added them from Chrome's library) when they're relevant to the page you're viewing and what you're trying to get done.",
+      "id": "p12",
+      "zh": "在克罗姆的Gemini现在可以自动应用所保存的技能(无论你是否建造了这些技能),进口的,或从克罗姆的图书馆中添加),当它们与你正在浏览的页面和你想完成的工作相关时.",
+      "en": "Gemini in Chrome can now automatically apply your saved skills (whether you built them, imported them, or added them from Chrome's library) when they're relevant to the page you're viewing and what you're trying to get done."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Say you've made a skill to draft content that’s based on your writing samples. The next time you ask Gemini in Chrome to draft an email, it will use that skill to make the draft sound like you without you needing to ask. Or if you've saved a skill with your family's food restrictions, Gemini can automatically flag if a recipe won't work while you’re planning dinners.",
+      "id": "p13",
+      "zh": "说您已经掌握了根据您的写作样本起草内容的技能。下次你让Chrome的Gemini起草邮件时它会使用这种技巧 使草稿听起来像你,而不需要你问。或者如果你用你家庭的食物限制 节省了技能Gemini可以自动悬挂旗子,",
+      "en": "Say you've made a skill to draft content that’s based on your writing samples. The next time you ask Gemini in Chrome to draft an email, it will use that skill to make the draft sound like you without you needing to ask. Or if you've saved a skill with your family's food restrictions, Gemini can automatically flag if a recipe won't work while you’re planning dinners."
+    },
+    {
+      "kind": "paragraph",
+      "text": "You can turn automatic use on or off for each skill, and you can still run any skill yourself by typing a forward slash (/) or clicking the plus sign (+) in Gemini in Chrome. To keep you in control, Gemini in Chrome asks for your confirmation before sensitive actions, like sending an email or adding a calendar event.",
+      "id": "p14",
+      "zh": "你可以自动打开或关闭每个技能,也可以通过输入前切(/)或点击克罗姆Gemini的加号(+)来运行任何技能。为了控制你在Chrome的Gemini请求在敏感行动前得到你的确认例如发送电子邮件或添加日历事件 。",
+      "en": "You can turn automatic use on or off for each skill, and you can still run any skill yourself by typing a forward slash (/) or clicking the plus sign (+) in Gemini in Chrome. To keep you in control, Gemini in Chrome asks for your confirmation before sensitive actions, like sending an email or adding a calendar event."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These updates are rolling out on Chrome desktop in all regions and languages supported by Gemini in Chrome. To get started, open Gemini in Chrome and ask it to help you create a skill, or go to Chrome's three-dot menu and select Extensions and skills > Manage skills.",
+      "id": "p15",
+      "zh": "这些更新在Chrome桌面上推出,在Chrome的Gemini所支持的所有地区和语言.为了开始在克罗姆岛打开Gemini 请求它来帮助你创造技能或去Chrome的 三点菜单,并选择扩展和技能 > 管理技能。",
+      "en": "These updates are rolling out on Chrome desktop in all regions and languages supported by Gemini in Chrome. To get started, open Gemini in Chrome and ask it to help you create a skill, or go to Chrome's three-dot menu and select Extensions and skills > Manage skills."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "自从我们在克罗姆的Gemini推出技能后人们创造了数百万人 来处理网上重复的任务,从比较产品到总结研究。为了让技能更强大,更简单 建造,并且易于使用,我们推出三个最新消息。",
+      "en": "Since we launched skills in Gemini in Chrome, people have created millions of them to handle repeat tasks on the web, from comparing products to summarizing research. To make skills more powerful, simpler to build, and easier to use, we’re rolling out three updates."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "现在可以直接与Gemini在克罗梅聊天来培养技能.解释一下你想要的技巧而Gemini将处理其余的。它甚至会在路上提出澄清问题,以确保一切按你预期的方式进行。",
+      "en": "You can now chat directly with Gemini in Chrome to build skills. Just explain what you want the skill to do, and Gemini will handle the rest."
+    },
+    {
+      "paragraphId": "p12",
+      "zh": "在克罗姆的Gemini现在可以自动应用所保存的技能(无论你是否建造了这些技能),进口的,或从克罗姆的图书馆中添加),当它们与你正在浏览的页面和你想完成的工作相关时.",
+      "en": "Gemini in Chrome can now automatically apply your saved skills (whether you built them, imported them, or added them from Chrome's library) when they're relevant to the page you're viewing and what you're trying to get done."
+    },
+    {
+      "paragraphId": "p15",
+      "zh": "这些更新在Chrome桌面上推出,在Chrome的Gemini所支持的所有地区和语言.为了开始在克罗姆岛打开Gemini 请求它来帮助你创造技能或去Chrome的 三点菜单,并选择扩展和技能 > 管理技能。",
+      "en": "These updates are rolling out on Chrome desktop in all regions and languages supported by Gemini in Chrome. To get started, open Gemini in Chrome and ask it to help you create a skill, or go to Chrome's three-dot menu and select Extensions and skills > Manage skills."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "e276984be425decf3ca0d4601a1ea2ac86031418be48f2a11da1b4b1abbcf177"
+}

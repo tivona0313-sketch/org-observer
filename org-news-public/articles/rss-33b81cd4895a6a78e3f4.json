@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-33b81cd4895a6a78e3f4",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+  "sourceTitle": "These organizations are applying AI to climate and nature solutions",
+  "status": "ready",
+  "attemptedAt": "2026-12-10T19:42:46.666571+00:00",
+  "fetchedAt": "2026-12-10T19:42:49.182016+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+  "language": "en",
+  "originalTitle": "These organizations are applying AI to climate and nature solutions",
+  "author": "Spencer Low",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Over the past 12 weeks, 16 startups, nonprofits, and research teams across Asia-Pacific have put frontier AI to work on urgent climate, agriculture, and conservation challenges. Today at Demo Day in Singapore, which is streaming live online, they’re sharing the results.",
+      "id": "p1",
+      "zh": "在过去12周里,16个初创企业,非营利组织,和整个亚太的研究团队 将前沿AI投入到紧急气候工作之中,农业,以及养护方面的挑战。今天在新加坡的Demo节流淌在网络上,他们分享结果。",
+      "en": "Over the past 12 weeks, 16 startups, nonprofits, and research teams across Asia-Pacific have put frontier AI to work on urgent climate, agriculture, and conservation challenges. Today at Demo Day in Singapore, which is streaming live online, they’re sharing the results."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Through our inaugural Google DeepMind Accelerator: AI for the Planet, these teams paired hands-on mentorship from Google DeepMind researchers with our latest models — including AlphaFold, AlphaEarth Foundations, WeatherNext 3, AnthroKrishi, Perch, and Gemini. Today, all of these organizations already have solutions running live in field testing or production. Here’s a closer look at how six of them are putting these tools to work — and the results they’ve seen so far.",
+      "id": "p2",
+      "zh": "通过我们的首发Google DeepMind加速器:地球的AI,这些团队将来自Google DeepMind研究人员的实践导师与我们的最新模型——包括AlphaFold,阿尔法地球基金会,接下来的3号天气安东尼,珀奇,你觉得呢?还有Gemini今天,我们...所有这些组织已经有现场测试或生产现场运行的解决方案。更仔细地看看其中六个工具是如何发挥作用的,",
+      "en": "Through our inaugural Google DeepMind Accelerator: AI for the Planet, these teams paired hands-on mentorship from Google DeepMind researchers with our latest models — including AlphaFold, AlphaEarth Foundations, WeatherNext 3, AnthroKrishi, Perch, and Gemini. Today, all of these organizations already have solutions running live in field testing or production. Here’s a closer look at how six of them are putting these tools to work — and the results they’ve seen so far."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Living Roots (Thailand, deployed in India and Indonesia): To help smallholder farmers cut back on expensive, imported synthetic fertilizers, Living Roots uses AlphaFold, WeatherNext 3, AnthroKrishi, and Gemini to design biological alternatives. Deployed across more than 1,000 smallholder acres, its products have cut nitrogen use by 30% while boosting rice, corn, and grape yields by 20–30%. Working closely with a Google DeepMind AlphaFold scientist during the accelerator helped them shift from traditional lab biology to AI-assisted discovery to launch a new tree crop in two months instead of eight, four times faster.",
+      "id": "p3",
+      "zh": "活根 (泰国,部署在印度和印度尼西亚:为了帮助小农减低价格,进口合成肥料,活生生的根部使用AlphaFold,接下来的3号天气安东尼,和Gemini设计生物替代品。部署在1 000多亩小土地,其产品在增加水稻的同时,将氮的用量削减了30%,玉米, 玉米, 玉米,葡萄产量为20-30%。在加速器期间与Google DeepMind AlphaFold科学家密切合作,帮助他们从传统的实验室生物学转向AI辅助的发现,以推出一棵新的树作物.两个月内,而不是八个月开快了四倍.",
+      "en": "Living Roots (Thailand, deployed in India and Indonesia): To help smallholder farmers cut back on expensive, imported synthetic fertilizers, Living Roots uses AlphaFold, WeatherNext 3, AnthroKrishi, and Gemini to design biological alternatives. Deployed across more than 1,000 smallholder acres, its products have cut nitrogen use by 30% while boosting rice, corn, and grape yields by 20–30%. Working closely with a Google DeepMind AlphaFold scientist during the accelerator helped them shift from traditional lab biology to AI-assisted discovery to launch a new tree crop in two months instead of eight, four times faster."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Edufarmers (Indonesia, active across Indonesia, Thailand, and Vietnam): Pak Dayat, Edufarmers’ free AI agronomist on WhatsApp, LINE, Zalo, and Android, sends more than 30,000 daily advisory messages and reaches over 90,000 smallholder farms. Farmers can send voice notes or crop photos for instant pest diagnosis and get seven-day weather warnings and recommendations using AnthroKrishi & WeatherNext, such as holding fertilizer ahead of heavy rain. The program has also helped stop post-harvest field burning across 40 West Java villages (18,200 farmers), cutting regional air pollution.",
+      "id": "p4",
+      "zh": "爱德华多农民组织(印度尼西亚、活跃于印度尼西亚各地,泰国和越 国 :朴达雅特,Edufarmers的免费AI农学家在WhatsApp上,线,萨洛,和Android(机器人),每天发送30 000多条咨询信息,惠及90 000多家小农农场。农民可以发送语音笔记或作物相片进行即时病虫害诊断,并使用AnthroKrishi & WeatherNext获得七天天气警报和建议,譬如在暴雨之前,将肥料贮藏起来。该方案还帮助西爪哇40个村庄(18 200名农民)停止收割后田地燃烧,减少区域空气污染。",
+      "en": "Edufarmers (Indonesia, active across Indonesia, Thailand, and Vietnam): Pak Dayat, Edufarmers’ free AI agronomist on WhatsApp, LINE, Zalo, and Android, sends more than 30,000 daily advisory messages and reaches over 90,000 smallholder farms. Farmers can send voice notes or crop photos for instant pest diagnosis and get seven-day weather warnings and recommendations using AnthroKrishi & WeatherNext, such as holding fertilizer ahead of heavy rain. The program has also helped stop post-harvest field burning across 40 West Java villages (18,200 farmers), cutting regional air pollution."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Kumi Analytics (Singapore): Governments and conservationists often wait weeks for satellite land-cover and forest maps. Using AlphaEarth Foundations and Gemini, Kumi Analytics generates national-scale maps in seconds instead of weeks. During the program, the team created a national land-cover map for Bangladesh and was selected to present at COP31 in Türkiye.",
+      "id": "p5",
+      "zh": "库米分析(新加坡):政府和养护者往往等待数周才能绘制出卫星土地覆盖图和森林地图。使用阿尔法地基和Gemini,Kumi Analytics 以秒计而不是以周计生成国家比例图.在节目中,该小组为孟加拉国绘制了国家土地覆盖图,并被选入Türkiye的缔约方会议第三十一届会议。",
+      "en": "Kumi Analytics (Singapore): Governments and conservationists often wait weeks for satellite land-cover and forest maps. Using AlphaEarth Foundations and Gemini, Kumi Analytics generates national-scale maps in seconds instead of weeks. During the program, the team created a national land-cover map for Bangladesh and was selected to present at COP31 in Türkiye."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Climitra Carbon (India): Invasive shrubs are choking India’s grasslands. Climitra pairs AlphaEarth Foundations, Google Earth Engine, and Gemini to verify root-level removal from space. The team can then turn the cleared weeds into certified biochar that replaces fossil coal at major Indian steelmakers. Since June 2026, the team has scaled monthly biochar output by nearly 50 times, locked away more than 1,250 tons of CO2, partnered with the Gujarat Forest Department, and created over 100 rural jobs across three states.",
+      "id": "p6",
+      "zh": "克米特拉·碳(印度):入侵的灌木正在窒息印度的草地。Cimitra对对阿尔法地球基金会,谷歌地球引擎,和Gemini来验证从空间中移除的根层。然后队伍可以把被清除的杂草变成认证的生物炭,取代印度主要钢铁制造厂的化石煤.从2026年6月起团队将每月的生物木炭产量 压缩了近50倍,1,250多吨二氧化碳被锁住与古吉拉特森林部合作,并在三个州创造了100多个农村就业机会。",
+      "en": "Climitra Carbon (India): Invasive shrubs are choking India’s grasslands. Climitra pairs AlphaEarth Foundations, Google Earth Engine, and Gemini to verify root-level removal from space. The team can then turn the cleared weeds into certified biochar that replaces fossil coal at major Indian steelmakers. Since June 2026, the team has scaled monthly biochar output by nearly 50 times, locked away more than 1,250 tons of CO2, partnered with the Gujarat Forest Department, and created over 100 rural jobs across three states."
+    },
+    {
+      "kind": "paragraph",
+      "text": "TelePIX (South Korea): Coastal mangrove forests store massive amounts of carbon and protect shorelines, but are hard to track through cloud cover. TelePIX combines Google Earth Engine, AlphaEarth Foundations, and Gemini to run monthly mangrove monitoring from space and turn satellite data into plain-language alerts. This has helped them achieve over 90% shoreline accuracy across five pilot sites.",
+      "id": "p7",
+      "zh": "TelePIX(韩国):沿海红树林储存大量碳并保护海岸线,但很难追踪到云层TelepIX结合了谷歌地球引擎,阿尔法地球基金会,Gemini将每月从空间进行红树林监测,并将卫星数据变成普通语警报。这有助于它们在5个试点地点实现90%以上的海岸线精确度。",
+      "en": "TelePIX (South Korea): Coastal mangrove forests store massive amounts of carbon and protect shorelines, but are hard to track through cloud cover. TelePIX combines Google Earth Engine, AlphaEarth Foundations, and Gemini to run monthly mangrove monitoring from space and turn satellite data into plain-language alerts. This has helped them achieve over 90% shoreline accuracy across five pilot sites."
+    },
+    {
+      "kind": "paragraph",
+      "text": "800 Trust / Hark (New Zealand): Conservationists traditionally wait weeks to hike out and collect memory cards from forest recorders. Using Google’s Perch bioacoustics model, 800 Trust builds solar-powered sensors that listen to forests in real time to detect endangered native birds and invasive predators. The organization already has 50 units deployed with local councils and a 100-unit backlog with New Zealand’s Department of Conservation. The accelerator also sparked a collaboration with fellow New Zealand participant Listening Lab to co-develop acoustic biodiversity monitoring across Aotearoa.",
+      "id": "p8",
+      "zh": "800 Trust / Hark(新西兰):保护者们通常会等几周 爬出森林 收集森林记录员的记忆卡片使用Google的Perch生物声学模型,800 信托公司建造太阳能传感器,实时倾听森林的声音,以检测濒危的本土鸟类和入侵性掠食者。该组织已经有50个单位与地方理事会一起部署,100个单位与新西兰的保护部一起积压。该加速器还激发了同新西兰其他参与者的合作,以共同开发整个奥特阿罗亚的声学生物多样性监测。",
+      "en": "800 Trust / Hark (New Zealand): Conservationists traditionally wait weeks to hike out and collect memory cards from forest recorders. Using Google’s Perch bioacoustics model, 800 Trust builds solar-powered sensors that listen to forests in real time to detect endangered native birds and invasive predators. The organization already has 50 units deployed with local councils and a 100-unit backlog with New Zealand’s Department of Conservation. The accelerator also sparked a collaboration with fellow New Zealand participant Listening Lab to co-develop acoustic biodiversity monitoring across Aotearoa."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Breakthroughs in the lab are only the starting point — real impact happens when local founders, scientists, and conservationists can build on those tools for their communities. Across the region, these 16 teams are proving what’s possible when local expertise meets the right AI tools and mentorship. Tune in to Demo Day today to see all 16 pitches.",
+      "id": "p9",
+      "zh": "实验室的突破只是起点——当地创始人,实际影响发生.科学家们,保护者可以利用这些工具为社区服务。整个区域,这16个团队正在证明,当当地专家遇到正确的人工智能工具和辅导时,这是有可能做到的。今天去德莫日看16个投出场",
+      "en": "Breakthroughs in the lab are only the starting point — real impact happens when local founders, scientists, and conservationists can build on those tools for their communities. Across the region, these 16 teams are proving what’s possible when local expertise meets the right AI tools and mentorship. Tune in to Demo Day today to see all 16 pitches."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "在过去12周里,16个初创企业,非营利组织,和整个亚太的研究团队 将前沿AI投入到紧急气候工作之中,农业,以及养护方面的挑战。今天在新加坡的Demo节流淌在网络上,他们分享结果。",
+      "en": "Over the past 12 weeks, 16 startups, nonprofits, and research teams across Asia-Pacific have put frontier AI to work on urgent climate, agriculture, and conservation challenges. Today at Demo Day in Singapore, which is streaming live online, they’re sharing the results."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "通过我们的首发Google DeepMind加速器:地球的AI,这些团队将来自Google DeepMind研究人员的实践导师与我们的最新模型——包括AlphaFold,阿尔法地球基金会,接下来的3号天气安东尼,珀奇,你觉得呢?还有Gemini今天,我们...所有这些组织已经有现场测试或生产现场运行的解决方案。更仔细地看看其中六个工具是如何发挥作用的,",
+      "en": "Through our inaugural Google DeepMind Accelerator: AI for the Planet, these teams paired hands-on mentorship from Google DeepMind researchers with our latest models — including AlphaFold, AlphaEarth Foundations, WeatherNext 3, AnthroKrishi, Perch, and Gemini. Today, all of these organizations already have solutions running live in field testing or production."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "活根 (泰国,部署在印度和印度尼西亚:为了帮助小农减低价格,进口合成肥料,活生生的根部使用AlphaFold,接下来的3号天气安东尼,和Gemini设计生物替代品。部署在1 000多亩小土地,其产品在增加水稻的同时,将氮的用量削减了30%,玉米, 玉米, 玉米,葡萄产量为20-30%。",
+      "en": "Living Roots (Thailand, deployed in India and Indonesia): To help smallholder farmers cut back on expensive, imported synthetic fertilizers, Living Roots uses AlphaFold, WeatherNext 3, AnthroKrishi, and Gemini to design biological alternatives. Deployed across more than 1,000 smallholder acres, its products have cut nitrogen use by 30% while boosting rice, corn, and grape yields by 20–30%."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "实验室的突破只是起点——当地创始人,实际影响发生.科学家们,保护者可以利用这些工具为社区服务。整个区域,这16个团队正在证明,当当地专家遇到正确的人工智能工具和辅导时,这是有可能做到的。",
+      "en": "Breakthroughs in the lab are only the starting point — real impact happens when local founders, scientists, and conservationists can build on those tools for their communities. Across the region, these 16 teams are proving what’s possible when local expertise meets the right AI tools and mentorship."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "6b7742c2e31863a2869c917b1cb95653c9b83c2c666fb89f130ceb4730c57a35"
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T19:43:39.110198+00:00",
+  "updatedAt": "2026-12-11T11:35:06.639717+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -133,6 +133,13 @@
       "sourceTitle": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
       "contentHash": "ccd5c432f4f00add2cfa27441302c486936c8a02efc4ff6384bfb103897082b0",
       "fetchedAt": "2026-12-10T19:42:56.366512+00:00"
+    },
+    "rss-4009cd96dd7293702503": {
+      "status": "ready",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "sourceTitle": "Reconstructing molecular structures with AI",
+      "contentHash": "6a2b6a75359659190aa40e82c3cb6aa381a68ab30c9c5819f9d13b7a8e2e3f2c",
+      "fetchedAt": "2026-12-11T11:34:53.397104+00:00"
     },
     "rss-08814ecb4c0014b7279a": {
       "status": "ready",

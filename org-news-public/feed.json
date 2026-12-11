@@ -163,6 +163,22 @@
       "sourceId": "meta"
     },
     {
+      "id": "rss-4009cd96dd7293702503",
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "date": "2026-12-10",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Reconstructing molecular structures with AI",
+      "sourceId": "openai"
+    },
+    {
       "id": "rss-08814ecb4c0014b7279a",
       "title": "Raising the bar on quality in Gemini Notebook",
       "summary": "Learn about the upgrades across Gemini Notebook chat to make complex research sharper, faster, and easier to control",
@@ -4360,35 +4376,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-10T19:42:29.011298+00:00",
-      "lastSuccess": "2026-12-10T19:42:29.100693+00:00",
+      "attemptedAt": "2026-12-11T11:34:47.687847+00:00",
+      "lastSuccess": "2026-12-11T11:34:47.776993+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-10T19:42:29.012038+00:00",
-      "lastSuccess": "2026-12-10T19:42:29.265966+00:00",
-      "count": 13
+      "attemptedAt": "2026-12-11T11:34:47.688447+00:00",
+      "lastSuccess": "2026-12-11T11:34:47.841238+00:00",
+      "count": 11
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-10T19:42:29.012544+00:00",
-      "lastSuccess": "2026-12-10T19:42:29.143558+00:00",
+      "attemptedAt": "2026-12-11T11:34:47.688847+00:00",
+      "lastSuccess": "2026-12-11T11:34:47.889616+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-10T19:42:29.013308+00:00",
-      "lastSuccess": "2026-12-10T19:42:30.212004+00:00",
+      "attemptedAt": "2026-12-11T11:34:47.689304+00:00",
+      "lastSuccess": "2026-12-11T11:34:48.822826+00:00",
       "count": 3
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-10T19:42:30.213318+00:00",
-  "nextRefresh": "2026-12-10T22:17:00+00:00",
+  "lastRefresh": "2026-12-11T11:34:48.823779+00:00",
+  "nextRefresh": "2026-12-11T16:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "cc758be4295a9bd9f6366270e0e3abe747346d290a062674431d376761921375"
+  "bilingualRevision": "64ab6d02d2c4b75ac97b28025929e66068825939acf359012b97565e4e4be1da"
 }

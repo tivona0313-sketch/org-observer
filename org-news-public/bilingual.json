@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-10T19:42:34.513826+00:00",
-  "revision": "cc758be4295a9bd9f6366270e0e3abe747346d290a062674431d376761921375",
+  "generatedAt": "2026-12-11T11:34:50.583552+00:00",
+  "revision": "64ab6d02d2c4b75ac97b28025929e66068825939acf359012b97565e4e4be1da",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -599,6 +599,26 @@
         "summary": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances. The post Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration appeared first on Meta Newsroom .",
         "sourceTitle": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
         "source": "Meta Newsroom"
+      }
+    },
+    "rss-4009cd96dd7293702503": {
+      "original": {
+        "title": "Reconstructing molecular structures with AI",
+        "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+        "sourceTitle": "Reconstructing molecular structures with AI",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "用 AI 重建分子结构",
+        "summary": "OpenAI和Ligo Biosciences建立了CryoAnalysis Bench,在100个Cryo-EM任务上测试AI.GPT-6.2 Astra与一些较简单的分子结构的专家结果相匹配.",
+        "sourceTitle": "用 AI 重建分子结构",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Reconstructing molecular structures with AI",
+        "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+        "sourceTitle": "Reconstructing molecular structures with AI",
+        "source": "OpenAI News"
       }
     },
     "rss-08814ecb4c0014b7279a": {

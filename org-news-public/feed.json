@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "rss-5543a982f0de6d2a70ce",
+      "title": "10 years of showing our work in health and AI",
+      "summary": "Ten years after our paper on detecting diabetic retinopathy, here’s what a decade of peer-reviewed health research has taught us.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+      "date": "2026-12-11",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "10 years of showing our work in health and AI",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-c530ccf1893932c2fbed",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Introducing GPT‑6.3 Astra",
+      "sourceId": "openai"
+    },
+    {
       "id": "rss-cdb1d2b9de8d9be153c4",
       "title": "Get more done in Chrome with 3 updates to skills",
       "summary": "Now you can chat with Gemini to build a skill, add your own files, and let Gemini apply the right Skill for you.",
@@ -1457,7 +1489,7 @@
     },
     {
       "id": "rss-184d931227f2504de1a3",
-      "title": "The Silent Consensus",
+      "title": "The silent consensus",
       "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
       "company": "OpenAI",
       "source": "OpenAI News",
@@ -1468,7 +1500,7 @@
       ],
       "type": "官方订阅",
       "live": true,
-      "sourceTitle": "The Silent Consensus",
+      "sourceTitle": "The silent consensus",
       "sourceId": "openai"
     },
     {
@@ -4376,35 +4408,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-11T11:34:47.687847+00:00",
-      "lastSuccess": "2026-12-11T11:34:47.776993+00:00",
+      "attemptedAt": "2026-12-12T08:13:29.418508+00:00",
+      "lastSuccess": "2026-12-12T08:13:29.558654+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-11T11:34:47.688447+00:00",
-      "lastSuccess": "2026-12-11T11:34:47.841238+00:00",
+      "attemptedAt": "2026-12-12T08:13:29.419168+00:00",
+      "lastSuccess": "2026-12-12T08:13:29.609052+00:00",
       "count": 11
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-11T11:34:47.688847+00:00",
-      "lastSuccess": "2026-12-11T11:34:47.889616+00:00",
+      "attemptedAt": "2026-12-12T08:13:29.419508+00:00",
+      "lastSuccess": "2026-12-12T08:13:29.548943+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-11T11:34:47.689304+00:00",
-      "lastSuccess": "2026-12-11T11:34:48.822826+00:00",
+      "attemptedAt": "2026-12-12T08:13:29.419814+00:00",
+      "lastSuccess": "2026-12-12T08:13:30.552859+00:00",
       "count": 3
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-11T11:34:48.823779+00:00",
-  "nextRefresh": "2026-12-11T16:17:00+00:00",
+  "lastRefresh": "2026-12-12T08:13:30.553884+00:00",
+  "nextRefresh": "2026-12-12T10:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "64ab6d02d2c4b75ac97b28025929e66068825939acf359012b97565e4e4be1da"
+  "bilingualRevision": "176adecfafc0697c3a30bfd3fa11b63089c8e1b876520df94e2139e67ee0f730"
 }

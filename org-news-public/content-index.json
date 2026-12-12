@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:35:06.639717+00:00",
+  "updatedAt": "2026-12-12T08:13:50.753789+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,20 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-5543a982f0de6d2a70ce": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+      "sourceTitle": "10 years of showing our work in health and AI",
+      "contentHash": "3c997c4a0b89411103759503095e146f4f14cce30c7168363a6c5574e8bbb253",
+      "fetchedAt": "2026-12-12T08:13:35.428720+00:00"
+    },
+    "rss-c530ccf1893932c2fbed": {
+      "status": "ready",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "sourceTitle": "Introducing GPT‑6.3 Astra",
+      "contentHash": "d4644e1edec2377a5071cbcbadd6e800b34bfdbafb86eddbbb128fac2f46a50b",
+      "fetchedAt": "2026-12-12T08:13:36.402522+00:00"
     },
     "rss-cdb1d2b9de8d9be153c4": {
       "status": "ready",
@@ -694,9 +708,9 @@
     "rss-184d931227f2504de1a3": {
       "status": "ready",
       "url": "https://openai.com/index/the-silent-consensus",
-      "sourceTitle": "The Silent Consensus",
-      "contentHash": "5ab745f04b6e17968deb733beebdf2c6828e3fc1d6764dff3e0e2b97a9d25d21",
-      "fetchedAt": "2026-12-04T03:37:23.471640+00:00"
+      "sourceTitle": "The silent consensus",
+      "contentHash": "456030d637cbc4123daee336b76dfdc0ff198993022ecb99a3f73be6046370f6",
+      "fetchedAt": "2026-12-12T08:13:35.182527+00:00"
     },
     "rss-99be0c0a7e074380d1a5": {
       "status": "ready",

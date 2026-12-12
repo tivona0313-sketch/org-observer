@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-5543a982f0de6d2a70ce",
+  "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+  "sourceTitle": "10 years of showing our work in health and AI",
+  "status": "ready",
+  "attemptedAt": "2026-12-12T08:13:32.603395+00:00",
+  "fetchedAt": "2026-12-12T08:13:35.428720+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+  "language": "en",
+  "originalTitle": "10 years of showing our work in health and AI",
+  "author": "Dr. Michael Howell",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "When Google published a JAMA paper on using deep learning to detect diabetic retinopathy — a leading cause of preventable blindness — 10 years ago, clinicians paid attention.",
+      "id": "p1",
+      "zh": "当Google在10年前发表一篇关于利用深入学习来发现糖尿病复发性病——可预防的失明的主要原因——的JAMA论文时,临床医生注意了。",
+      "en": "When Google published a JAMA paper on using deep learning to detect diabetic retinopathy — a leading cause of preventable blindness — 10 years ago, clinicians paid attention."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Instead of promising to disrupt healthcare from the outside, the team put its methods, dataset details, and limitations directly in front of medical peer reviewers. And 10 years, more than half a million views, and 10,000 citations later, the choice to collect rigorous evidence and share our methodology and limitations still defines how we think about AI in health.",
+      "id": "p2",
+      "zh": "而不是承诺从外部破坏医疗,团队把方法,数据集细节,以及直接在医疗同侪审查员面前的限制。还有10年超过50万次浏览,和一万个引言,收集严格证据和分享我们的方法和限制的选择,仍然决定了我们在健康方面对AI的看法。",
+      "en": "Instead of promising to disrupt healthcare from the outside, the team put its methods, dataset details, and limitations directly in front of medical peer reviewers. And 10 years, more than half a million views, and 10,000 citations later, the choice to collect rigorous evidence and share our methodology and limitations still defines how we think about AI in health."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Earning trust in medicine requires being just as clear about where AI falls short as where it helps. That’s why, in health, we test things and share our findings. For the past 10 years, teams across Google and external clinical partners have shown our work — carefully, openly, and through peer review and openly accessible preprints (now spanning more than 300 scientific publications).",
+      "id": "p3",
+      "zh": "要赢得对医学的信任,就必须同样清楚AI的不足之处和它的帮助之处。这就是为什么,在卫生方面,我们测试事物,分享我们的发现。在过去的十年里,Google的团队和外部临床伙伴 都展示了我们的工作 仔细地公开地,并且通过同行评审和公开查阅预印本(目前包括300多份科学出版物)。",
+      "en": "Earning trust in medicine requires being just as clear about where AI falls short as where it helps. That’s why, in health, we test things and share our findings. For the past 10 years, teams across Google and external clinical partners have shown our work — carefully, openly, and through peer review and openly accessible preprints (now spanning more than 300 scientific publications)."
+    },
+    {
+      "kind": "heading",
+      "text": "Moving from single-task tools to general-purpose medical AI",
+      "id": "p4",
+      "zh": "从单一任务工具转向通用医疗AI",
+      "en": "Moving from single-task tools to general-purpose medical AI"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Looking back across a decade of published work, you can see a clear shift — from what was described in JAMA as task-specific deep learning (doing one thing very well) to generalist research models capable of handling many tasks without retraining.",
+      "id": "p5",
+      "zh": "回顾十年出版的作品,你可以看到一个明显的转变——从JAMA中描述的针对任务的深度学习(做一件非常好的事情),到能够处理许多任务的通论研究模型.没有再培训。",
+      "en": "Looking back across a decade of published work, you can see a clear shift — from what was described in JAMA as task-specific deep learning (doing one thing very well) to generalist research models capable of handling many tasks without retraining."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Three major research arcs stand out in our work over the decade across journals including JAMA, Science, Nature, and The Lancet:",
+      "id": "p6",
+      "zh": "在这十年中,包括JAMA在内的三家杂志在我们的作品中突出地展现了三大研究轴.科学,大自然,和柳叶刀:",
+      "en": "Three major research arcs stand out in our work over the decade across journals including JAMA, Science, Nature, and The Lancet:"
+    },
+    {
+      "kind": "list",
+      "text": "Clinical perception, screening, and prediction: After our 2016 milestone, the field exploded, both with our teams and across the industry. Our researchers had many key discoveries, partnering with clinicians to evaluate deep learning across 3D retinal scans with Moorfields Eye Hospital, low-dose CT lung cancer screening, dermatology, and breast cancer screening — work that has also been studied in U.K. NHS screening arbitration workflows. Alongside predictive modeling on electronic health records and acute kidney injury, researchers also uncovered biological signals clinicians couldn’t typically see on their own, helping spark the field of “oculomics” by estimating cardiovascular risk factors directly from retinal photographs.",
+      "id": "p7",
+      "zh": "临床感知,筛选,和预测:在我们2016年的里程碑之后球场爆炸,与我们的团队 和整个行业。我们的研究人员有很多关键发现与临床医生合作,评估与Moorfields眼科医院进行的3D视网膜扫描的深入学习情况,低剂量CT肺癌筛查,皮肤科,和乳腺癌筛查——在英国也进行过研究。NHS筛选仲裁工作流程.除了电子健康记录的预测模型和急性肾损伤外,研究者也发现了生物信号 临床医生通常无法自己看到,直接通过视网膜照片估算心血管风险因素,帮助激发“视网膜”领域。",
+      "en": "Clinical perception, screening, and prediction: After our 2016 milestone, the field exploded, both with our teams and across the industry. Our researchers had many key discoveries, partnering with clinicians to evaluate deep learning across 3D retinal scans with Moorfields Eye Hospital, low-dose CT lung cancer screening, dermatology, and breast cancer screening — work that has also been studied in U.K. NHS screening arbitration workflows. Alongside predictive modeling on electronic health records and acute kidney injury, researchers also uncovered biological signals clinicians couldn’t typically see on their own, helping spark the field of “oculomics” by estimating cardiovascular risk factors directly from retinal photographs."
+    },
+    {
+      "kind": "list",
+      "text": "Shortening the time between scientific breakthroughs: In genomics and structural biology, foundational tools like DeepVariant, the draft human pangenome reference, and AlphaMissense have sharpened how scientists interpret genetic variation. Meanwhile, our AlphaFold work — spanning AlphaFold 2 (cited roughly 57,000 times and recognized with the 2024 Nobel Prize in Chemistry), the open AlphaFold Database, and AlphaFold 3 — has sped up how researchers map proteins and biomolecular interactions.",
+      "id": "p8",
+      "zh": "缩短科学突破之间的时间:在基因组学和结构生物学中,诸如DeepVariant之类的基础工具,人类泛基因组参考草案,Alpha Missense 更清晰地诠释了 科学家如何解释基因变异同时,我们的AlphaFold作品——横跨AlphaFold 2(大约57,000次被引用,并获得2024年诺贝尔化学奖的承认),打开AlphaFold数据库,和AlphaFold 3——加速了研究人员对蛋白质和生物分子相互作用的映射.",
+      "en": "Shortening the time between scientific breakthroughs: In genomics and structural biology, foundational tools like DeepVariant, the draft human pangenome reference, and AlphaMissense have sharpened how scientists interpret genetic variation. Meanwhile, our AlphaFold work — spanning AlphaFold 2 (cited roughly 57,000 times and recognized with the 2024 Nobel Prize in Chemistry), the open AlphaFold Database, and AlphaFold 3 — has sped up how researchers map proteins and biomolecular interactions."
+    },
+    {
+      "kind": "list",
+      "text": "Generalist and multimodal clinical AI: More recently, research expanded from single-purpose algorithms to broad clinical reasoning and collaboration, from Med-PaLM and Med-PaLM 2 to studying radiologist-AI collaboration on chest X-ray reports (Flamingo-CXR) and experimental clinical dialogue research with AMIE.",
+      "id": "p9",
+      "zh": "通论和多模式临床AI:更近一点,研究从单目的算法扩大到广泛的临床推理与合作,从Med-PALM和Med-PALM 2到研究放射学家-AI在胸部X射线报告(Flamingo-CXR)方面的合作,以及与AMIE的实验临床对话研究.",
+      "en": "Generalist and multimodal clinical AI: More recently, research expanded from single-purpose algorithms to broad clinical reasoning and collaboration, from Med-PaLM and Med-PaLM 2 to studying radiologist-AI collaboration on chest X-ray reports (Flamingo-CXR) and experimental clinical dialogue research with AMIE."
+    },
+    {
+      "kind": "heading",
+      "text": "Keeping our research transparent through peer review",
+      "id": "p10",
+      "zh": "通过同行审查保持我们的研究的透明度",
+      "en": "Keeping our research transparent through peer review"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In medicine, the essential question is simple: Does it work?",
+      "id": "p11",
+      "zh": "在医学方面,基本问题很简单:有用吗?",
+      "en": "In medicine, the essential question is simple: Does it work?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We don’t view peer-reviewed publication just as an academic exercise. At its core, peer review is a commitment to transparency: letting the broader scientific and clinical community examine our datasets, evaluation methods, and failure modes. It makes our work better.",
+      "id": "p12",
+      "zh": "我们并不认为同行评审的出版物只是学术活动。其核心内容是:同行审查是对透明度的承诺:让更广泛的科学界和临床界审查我们的数据集,评估方法,和失败模式。这使我们的工作变得更好。",
+      "en": "We don’t view peer-reviewed publication just as an academic exercise. At its core, peer review is a commitment to transparency: letting the broader scientific and clinical community examine our datasets, evaluation methods, and failure modes. It makes our work better."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An algorithm scoring well on a retrospective benchmark is very different from improving care for a real patient — a translational gap our own colleagues laid out plainly in BMC Medicine back in 2019. Algorithms don’t exist in a vacuum, and that’s why studying how they interact with clinicians and others matters so much. That could mean measuring how well clinicians and models catch clinically significant chest X-ray errors together, or testing how AI can support radiologists in breast cancer screening workflows. We have also published evidence from foundational research behind our everyday wearable and consumer general-wellness features within the Google Health App: the Personal Health Coach, personal health records, symptom understanding, and visit preparation, and our Health Guardian features 1: blood pressure trends, and insulin resistance trends.",
+      "id": "p13",
+      "zh": "一个算法在追溯基准上的评分与改善对真正病人的护理有很大不同——这是我们自己的同事在BMC中明确阐述的一个翻译空白。2019年回药.算法并不是在真空中存在的,研究他们如何与临床医生及其他人互动,这可能意味着测量临床医生和模型 如何在临床上捕捉到 显著的胸部X光误差或测试AI如何在乳腺癌筛查工作流程中支持放射科医生.在Google Health App中,个人健康教练,个人健康记录;症状理解,和访问准备,和我们的健康卫士的特征 1:血压趋势,还有胰岛素抗药性趋势",
+      "en": "An algorithm scoring well on a retrospective benchmark is very different from improving care for a real patient — a translational gap our own colleagues laid out plainly in BMC Medicine back in 2019. Algorithms don’t exist in a vacuum, and that’s why studying how they interact with clinicians and others matters so much. That could mean measuring how well clinicians and models catch clinically significant chest X-ray errors together, or testing how AI can support radiologists in breast cancer screening workflows. We have also published evidence from foundational research behind our everyday wearable and consumer general-wellness features within the Google Health App: the Personal Health Coach, personal health records, symptom understanding, and visit preparation, and our Health Guardian features 1: blood pressure trends, and insulin resistance trends."
+    },
+    {
+      "kind": "paragraph",
+      "text": "All of us who’ve tried to take better care of our own health deserve tools grounded in real evidence, not guesswork.",
+      "id": "p14",
+      "zh": "我们所有试图更好地照顾自己健康的人,都应该得到以真实证据为基础的工具,不是猜测工作。",
+      "en": "All of us who’ve tried to take better care of our own health deserve tools grounded in real evidence, not guesswork."
+    },
+    {
+      "kind": "heading",
+      "text": "Building safe ways to test what comes next",
+      "id": "p15",
+      "zh": "建立安全的方法来测试接下来会发生什么",
+      "en": "Building safe ways to test what comes next"
+    },
+    {
+      "kind": "paragraph",
+      "text": "If the past decade taught us how much rigor matters, the next decade is going to test that discipline even more.",
+      "id": "p16",
+      "zh": "如果过去10年教我们有多严谨接下来的十年 将会对这个学科进行更多的考验",
+      "en": "If the past decade taught us how much rigor matters, the next decade is going to test that discipline even more."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Capabilities are advancing quickly. Med-PaLM defined the frontier by being the first model to do a convincingly good job on medical-licensing-exam-style questions — a landmark accomplishment. But just 13 months later, that had become routine. And AMIE defined a new research frontier by matching or surpassing primary care physicians on multiple evaluation axes in text-based multi-turn, open-ended disease management conversations with standardized patient actors, like those used in medical trainee education in Objective Structured Clinical Examinations (OSCEs). With agentic systems and new human-AI teams emerging, we only expect the pace of progress to increase.",
+      "id": "p17",
+      "zh": "能力正在迅速发展。Med-PALM通过成为第一个在医疗许可-实践类问题上做令人信服的出色工作的典范——这是具有里程碑意义的成就——来界定了边界.但13个月后,这已成为例行公事。AMIE通过在基于文本的多转轴上的多个评价轴上匹配或超越初级护理医生,定义了一个新的研究前沿,与标准化的病人行为者进行开放式疾病管理对话,与客观结构临床检查(欧安组织)中医学实习教育中使用的一样。随着代理系统和新的人类-AI团队的出现,我们只期望进展速度加快。",
+      "en": "Capabilities are advancing quickly. Med-PaLM defined the frontier by being the first model to do a convincingly good job on medical-licensing-exam-style questions — a landmark accomplishment. But just 13 months later, that had become routine. And AMIE defined a new research frontier by matching or surpassing primary care physicians on multiple evaluation axes in text-based multi-turn, open-ended disease management conversations with standardized patient actors, like those used in medical trainee education in Objective Structured Clinical Examinations (OSCEs). With agentic systems and new human-AI teams emerging, we only expect the pace of progress to increase."
+    },
+    {
+      "kind": "paragraph",
+      "text": "That brings us to the defining research challenge ahead. Building an evidence base is genuinely hard. So is designing safe testing harnesses as capabilities rapidly change. That's made harder by the reality that even after decades of effort, our ability to measure clinician quality is still far from perfect.",
+      "id": "p18",
+      "zh": "这使得我们面临明确的研究挑战。建立证据基础确实很困难。随着能力的迅速变化,设计安全测试装置也是一样。这更困难的是,即使经过几十年的努力,我们衡量临床医生质量的能力还远远不够完善。",
+      "en": "That brings us to the defining research challenge ahead. Building an evidence base is genuinely hard. So is designing safe testing harnesses as capabilities rapidly change. That's made harder by the reality that even after decades of effort, our ability to measure clinician quality is still far from perfect."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Solving this requires a stepwise, honest approach. We have to draw clear lines between static benchmarks, simulated testing harnesses (such as blinded OSCEs with standardized patient actors), and live clinical care — and then move carefully from controlled simulations toward prospective, real-world clinical evaluations. For us, that includes collaborating with clinical partners on a nationwide randomized study evaluating AI in real-world virtual care.",
+      "id": "p19",
+      "zh": "解决这个需要一步一步诚实的态度。我们必须在静态基准之间划清界限,模拟测试工具(例如有标准化病人角色的盲目欧安组织),和活的临床护理——然后仔细地从受控制的模拟转向未来,现实世界临床评价。对我们来说其中包括与临床伙伴合作,开展一项全国性的随机研究,评估现实世界虚拟护理中的AI。",
+      "en": "Solving this requires a stepwise, honest approach. We have to draw clear lines between static benchmarks, simulated testing harnesses (such as blinded OSCEs with standardized patient actors), and live clinical care — and then move carefully from controlled simulations toward prospective, real-world clinical evaluations. For us, that includes collaborating with clinical partners on a nationwide randomized study evaluating AI in real-world virtual care."
+    },
+    {
+      "kind": "heading",
+      "text": "Putting patients and clinicians first",
+      "id": "p20",
+      "zh": "将病人和临床医生放在首位",
+      "en": "Putting patients and clinicians first"
+    },
+    {
+      "kind": "paragraph",
+      "text": "It’s easy to lose sight of why all this methodological rigor matters. Roughly 15.6 million people die every year from conditions that public health and medicine already know how to prevent, treat, or cure — and in the United States, wait times have led 55% of Americans to delay or avoid getting care altogether, and more than 87 million Americans have skipped care for themselves or a family member simply because they couldn't afford it.",
+      "id": "p21",
+      "zh": "人们很容易忽视为什么这些方法僵硬很重要。每年约有1 560万人死于公共卫生和医学已经知道如何预防的疾病,给,请或治愈——在美国,等待时间导致55%的美国人 推迟或避免了完全的护理,超过八千七百万美国人 仅仅因为他们买不起钱就放弃了照顾自己或家人",
+      "en": "It’s easy to lose sight of why all this methodological rigor matters. Roughly 15.6 million people die every year from conditions that public health and medicine already know how to prevent, treat, or cure — and in the United States, wait times have led 55% of Americans to delay or avoid getting care altogether, and more than 87 million Americans have skipped care for themselves or a family member simply because they couldn't afford it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Technology is never the hero of the story. Patients, families, and clinicians are. Our north star is simple: helping billions of people live healthier lives. We’re grateful to have been part of building the field’s body of evidence over the past 10 years, and we’re excited about what comes next.",
+      "id": "p22",
+      "zh": "科技从来不是故事的英雄.病人们,家庭, 家庭,临床医生是。我们的北星很简单:帮助数十亿人过上更健康的生活。我们感谢过去10年来参与实地证据的建设,我们为接下来的事情感到兴奋。",
+      "en": "Technology is never the hero of the story. Patients, families, and clinicians are. Our north star is simple: helping billions of people live healthier lives. We’re grateful to have been part of building the field’s body of evidence over the past 10 years, and we’re excited about what comes next."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For more, explore our full library of published health research.",
+      "id": "p23",
+      "zh": "为了更多探索我国出版的卫生研究全库.",
+      "en": "For more, explore our full library of published health research."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "当Google在10年前发表一篇关于利用深入学习来发现糖尿病复发性病——可预防的失明的主要原因——的JAMA论文时,临床医生注意了。",
+      "en": "When Google published a JAMA paper on using deep learning to detect diabetic retinopathy — a leading cause of preventable blindness — 10 years ago, clinicians paid attention."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "而不是承诺从外部破坏医疗,团队把方法,数据集细节,以及直接在医疗同侪审查员面前的限制。还有10年超过50万次浏览,和一万个引言,收集严格证据和分享我们的方法和限制的选择,仍然决定了我们在健康方面对AI的看法。",
+      "en": "Instead of promising to disrupt healthcare from the outside, the team put its methods, dataset details, and limitations directly in front of medical peer reviewers. And 10 years, more than half a million views, and 10,000 citations later, the choice to collect rigorous evidence and share our methodology and limitations still defines how we think about AI in health."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "要赢得对医学的信任,就必须同样清楚AI的不足之处和它的帮助之处。这就是为什么,在卫生方面,我们测试事物,分享我们的发现。",
+      "en": "Earning trust in medicine requires being just as clear about where AI falls short as where it helps. That’s why, in health, we test things and share our findings."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "临床感知,筛选,和预测:在我们2016年的里程碑之后球场爆炸,与我们的团队 和整个行业。我们的研究人员有很多关键发现与临床医生合作,评估与Moorfields眼科医院进行的3D视网膜扫描的深入学习情况,低剂量CT肺癌筛查,皮肤科,和乳腺癌筛查——在英国也进行过研究。",
+      "en": "Clinical perception, screening, and prediction: After our 2016 milestone, the field exploded, both with our teams and across the industry. Our researchers had many key discoveries, partnering with clinicians to evaluate deep learning across 3D retinal scans with Moorfields Eye Hospital, low-dose CT lung cancer screening, dermatology, and breast cancer screening — work that has also been studied in U.K."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "3c997c4a0b89411103759503095e146f4f14cce30c7168363a6c5574e8bbb253"
+}

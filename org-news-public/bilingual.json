@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-11T11:34:50.583552+00:00",
-  "revision": "64ab6d02d2c4b75ac97b28025929e66068825939acf359012b97565e4e4be1da",
+  "generatedAt": "2026-12-12T08:13:32.564854+00:00",
+  "revision": "176adecfafc0697c3a30bfd3fa11b63089c8e1b876520df94e2139e67ee0f730",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -399,6 +399,46 @@
         "takeaway": "Record management's judgments about the future separately from the changes that actually occur, and then continuously track subsequent organizational actions.",
         "question": "Are we providing employees with time, real tasks, and feedback for AI learning, rather than just making demands?",
         "caveat": "The forward-looking judgments in the 2025 open letter are not realized results; they should be continuously reassessed in light of subsequent facts."
+      }
+    },
+    "rss-5543a982f0de6d2a70ce": {
+      "original": {
+        "title": "10 years of showing our work in health and AI",
+        "summary": "Ten years after our paper on detecting diabetic retinopathy, here’s what a decade of peer-reviewed health research has taught us.",
+        "sourceTitle": "10 years of showing our work in health and AI",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "10年展示我们在卫生领域和大赦国际的工作",
+        "summary": "在我们关于检测糖尿病复发性病的文件发表十年后健康研究的十年间,",
+        "sourceTitle": "10年展示我们在卫生领域和大赦国际的工作",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "10 years of showing our work in health and AI",
+        "summary": "Ten years after our paper on detecting diabetic retinopathy, here’s what a decade of peer-reviewed health research has taught us.",
+        "sourceTitle": "10 years of showing our work in health and AI",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-c530ccf1893932c2fbed": {
+      "original": {
+        "title": "Introducing GPT‑6.3 Astra",
+        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "sourceTitle": "Introducing GPT‑6.3 Astra",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "6.3 阿斯特拉语",
+        "summary": "我们介绍GPT6.3 Astra,我们的新旗舰模式 为你最艰苦的工作。",
+        "sourceTitle": "6.3 阿斯特拉语",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Introducing GPT‑6.3 Astra",
+        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "sourceTitle": "Introducing GPT‑6.3 Astra",
+        "source": "OpenAI News"
       }
     },
     "rss-cdb1d2b9de8d9be153c4": {
@@ -2203,9 +2243,9 @@
     },
     "rss-184d931227f2504de1a3": {
       "original": {
-        "title": "The Silent Consensus",
+        "title": "The silent consensus",
         "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-        "sourceTitle": "The Silent Consensus",
+        "sourceTitle": "The silent consensus",
         "source": "OpenAI News"
       },
       "zh": {
@@ -2215,9 +2255,9 @@
         "source": "OpenAI 新闻"
       },
       "en": {
-        "title": "The Silent Consensus",
+        "title": "The silent consensus",
         "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-        "sourceTitle": "The Silent Consensus",
+        "sourceTitle": "The silent consensus",
         "source": "OpenAI News"
       }
     },

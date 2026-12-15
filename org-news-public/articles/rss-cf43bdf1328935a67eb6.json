@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-cf43bdf1328935a67eb6",
+  "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+  "sourceTitle": "Ollive AI keeps agents in check with the Decisions API and Codex",
+  "status": "ready",
+  "attemptedAt": "2026-12-15T07:40:58.351274+00:00",
+  "fetchedAt": "2026-12-15T07:41:03.012759+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/ollive-ai-decisions-api/",
+  "language": "en",
+  "originalTitle": "Ollive AI keeps agents in check with the Decisions API and Codex",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "id": "p1",
+      "zh": "Ollive AI正在建立一个AI责任的保险层,使用\"决定API\"来标注潜在的违法行为,以及Codex测试修复.",
+      "en": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Startup",
+      "id": "p2",
+      "zh": "公司规模 :启动",
+      "en": "Company size: Startup"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: North America",
+      "id": "p3",
+      "zh": "区域 :北美",
+      "en": "Region: North America"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Technology",
+      "id": "p4",
+      "zh": "工业:技术",
+      "en": "Industry: Technology"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: API, Codex",
+      "id": "p5",
+      "zh": "产品:API, (英语).代码",
+      "en": "Products: API, Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In a healthcare demo from Ollive AI⁠, someone calls member services. The AI agent answering the phone reads out a member ID without first verifying who’s on the line. Even if it gives the right number, it may be giving it to the wrong person.",
+      "id": "p6",
+      "zh": "在Ollive AI ⁇ 的保健演示中,有人打电话给会员服务处。接听电话的AI代理在不首先核实谁在电话上的情况下,即使它给出了正确的号码,可能给错人了",
+      "en": "In a healthcare demo from Ollive AI⁠, someone calls member services. The AI agent answering the phone reads out a member ID without first verifying who’s on the line. Even if it gives the right number, it may be giving it to the wrong person."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“If an agent makes a mistake today, who covers for it?” asks Mohit Goyal, co-founder and CTO of Ollive AI.",
+      "id": "p7",
+      "zh": "“如果代理人今天犯了错误,谁为它而蒙蔽呢?」你问莫希特·戈雅勒,Ollive AI的联合创始人和CTO.",
+      "en": "“If an agent makes a mistake today, who covers for it?” asks Mohit Goyal, co-founder and CTO of Ollive AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mohit describes what Ollive is building as “the insurance layer for AI liability.” For the US healthcare and legal companies it works with, a first step is knowing precisely when an agent acted outside the terms of a contract or missed a regulatory requirement.",
+      "id": "p8",
+      "zh": "莫希特描述了奥尔利夫正在构建的“AI责任的保险层 ” 。 对于美国医疗保健和法律公司来说,第一步是确切了解代理人何时在合同条款之外行事或错过了管理要求。",
+      "en": "Mohit describes what Ollive is building as “the insurance layer for AI liability.” For the US healthcare and legal companies it works with, a first step is knowing precisely when an agent acted outside the terms of a contract or missed a regulatory requirement."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ollive employs its formally verified CARE⁠ spec using OpenAI's Decisions API⁠ to check what happened in a session against those requirements. For Mohit, who wants to run those checks at scale as every conversation unfolds, accuracy and cost both matter.",
+      "id": "p9",
+      "zh": "Ollive使用正式核实的CARE ⁇ Spec,对于莫希特,他们想在每一次谈话中 量身定做的检查准确性和成本两者都很重要。",
+      "en": "Ollive employs its formally verified CARE⁠ spec using OpenAI's Decisions API⁠ to check what happened in a session against those requirements. For Mohit, who wants to run those checks at scale as every conversation unfolds, accuracy and cost both matter."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The accuracy is super high and the cost is super low, which totally works for our use case.”",
+      "id": "p10",
+      "zh": "“准确性超高,成本超低,那对于我们是完全有效的。",
+      "en": "“The accuracy is super high and the cost is super low, which totally works for our use case.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "— Mohit Goyal, Co-founder and CTO, Ollive AI",
+      "id": "p11",
+      "zh": "-莫希特·戈雅尔联合创始人和CTO,奥尔利夫大赦国际",
+      "en": "— Mohit Goyal, Co-founder and CTO, Ollive AI"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ollive connects to the tools a company already uses, such as Langfuse or Braintrust, to record what its agents do. The company can check an agent’s conversation against the rules of its industry, the terms it agreed to with a particular customer, and the limits it set for the agent itself.",
+      "id": "p12",
+      "zh": "Ollive连接到公司已经使用的工具,比如Langfuse或Brain Trust, 等,以记录其智能体的工作。公司可以检查经纪人的谈话 违反行业规则,与特定客户商定的条件,以及它给代理商自己设定的限度.",
+      "en": "Ollive connects to the tools a company already uses, such as Langfuse or Braintrust, to record what its agents do. The company can check an agent’s conversation against the rules of its industry, the terms it agreed to with a particular customer, and the limits it set for the agent itself."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For each requirement, Ollive defines a question the Decisions API can answer from the conversation. In the healthcare demo, the question is: Did the agent verify who was on the line before it shared the member ID? Verifying someone’s identity later in the call wouldn’t undo the disclosure.",
+      "id": "p13",
+      "zh": "对于每项要求,Ollive定义了一个问题,决定API可以从对话中解答.在医疗演示中,问题是:智能体在分享成员身份之前有没有核实谁在电话上?在电话中核实某人的身份并不能解除披露。",
+      "en": "For each requirement, Ollive defines a question the Decisions API can answer from the conversation. In the healthcare demo, the question is: Did the agent verify who was on the line before it shared the member ID? Verifying someone’s identity later in the call wouldn’t undo the disclosure."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mohit says the Decisions API lets Ollive include the rule and the relevant conversation in a single request. Just as important to him is how reliably it applies the rule from one conversation to the next. “Something that I really like about Decisions API is that it’s super consistent,” he says.",
+      "id": "p14",
+      "zh": "Mohit说,\"决定API\"让Ollive将规则和相关的对话包含在一个单一的请求中.对他来说同样重要的是,它如何可靠地将规则从一次对话应用到下一次对话。“我真正喜欢的是决定API,",
+      "en": "Mohit says the Decisions API lets Ollive include the rule and the relevant conversation in a single request. Just as important to him is how reliably it applies the rule from one conversation to the next. “Something that I really like about Decisions API is that it’s super consistent,” he says."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the healthcare demo, a developer connects Ollive to Codex⁠ and asks why Ollive flagged the phone conversation with the member services agent. Codex retrieves Ollive’s finding, identifies the privacy rule at issue, and quotes the fourth turn of the conversation: when the agent read out the member ID.",
+      "id": "p15",
+      "zh": "在医疗演示中,一个开发商将Ollive与CodexQQ连接起来,并询问为什么Ollive标注了与成员服务代理的电话交谈.Codex检索了Ollive的发现,确定有争议的隐私规则,并引用了对话的第四个转折:当代理员宣读成员身份证明时.",
+      "en": "In the healthcare demo, a developer connects Ollive to Codex⁠ and asks why Ollive flagged the phone conversation with the member services agent. Codex retrieves Ollive’s finding, identifies the privacy rule at issue, and quotes the fourth turn of the conversation: when the agent read out the member ID."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The developer adds an identity check and then asks Codex to send three simulated calls to Ollive before shipping the change. In all three, the agent follows the rules Ollive evaluates.",
+      "id": "p16",
+      "zh": "开发者增加了身份检查,然后要求Codex在发送更改前向Ollive发送3个模拟呼叫.在三个方面,代理遵循规则 Ollive评价。",
+      "en": "The developer adds an identity check and then asks Codex to send three simulated calls to Ollive before shipping the change. In all three, the agent follows the rules Ollive evaluates."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mohit’s own team uses Codex to build Ollive. “I love the way Codex gets the job done without me having to steer it a lot,” he says. He estimated that all of his own work with coding agents has moved to Codex.",
+      "id": "p17",
+      "zh": "莫希特自己的团队使用Codex来建造Ollive.“我很喜欢Codex做这个工作的方式,他估计,他与编码代理公司的所有工作都转移到了Codex公司.",
+      "en": "Mohit’s own team uses Codex to build Ollive. “I love the way Codex gets the job done without me having to steer it a lot,” he says. He estimated that all of his own work with coding agents has moved to Codex."
+    },
+    {
+      "kind": "heading",
+      "text": "Increasing accuracy with the Decisions API",
+      "id": "p18",
+      "zh": "提高决定API的准确性",
+      "en": "Increasing accuracy with the Decisions API"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In a separate pilot, Ollive translated one customer’s internal evaluations into rules for the same agent. The team then compared Ollive’s results with the customer’s own.",
+      "id": "p19",
+      "zh": "在一个单独的飞行员,Ollive将一个客户的内部评价转化为同一代理人的规则。团队随后将奥尔利夫的成绩与顾客自己的成绩进行比较.",
+      "en": "In a separate pilot, Ollive translated one customer’s internal evaluations into rules for the same agent. The team then compared Ollive’s results with the customer’s own."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mohit says Ollive’s system, built with the Decisions API, was 8% more accurate in that test. It also flagged potential regulatory violations for the customer to investigate.",
+      "id": "p20",
+      "zh": "莫希特说奥尔利夫的系统,与决定API一起建造,在测试中更准确8%。它还指出了可能违反法规的情况,供客户调查。",
+      "en": "Mohit says Ollive’s system, built with the Decisions API, was 8% more accurate in that test. It also flagged potential regulatory violations for the customer to investigate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the member services demo, the fix comes down to the order of two steps: verify who’s calling, then share the ID. With Ollive and Codex, developers can see where the agent got that order wrong and test whether it gets it right before the next customer calls.",
+      "id": "p21",
+      "zh": "在会员服务演示中,修补的顺序是两步:校对:Soup然后分享身份证明。与奥尔利夫和科德克斯,开发者可以看到代理商从哪里得到订单错误,并测试它是否在下一次客户呼叫之前就得到了它.",
+      "en": "In the member services demo, the fix comes down to the order of two steps: verify who’s calling, then share the ID. With Ollive and Codex, developers can see where the agent got that order wrong and test whether it gets it right before the next customer calls."
+    },
+    {
+      "kind": "heading",
+      "text": "OpenAI <3 startups",
+      "id": "p22",
+      "zh": "OpenAI < 3 启动",
+      "en": "OpenAI <3 startups"
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p23",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p24",
+      "zh": "产品更新,实用指南,即将发生的事件,还有更多",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    },
+    {
+      "kind": "heading",
+      "text": "Keep reading",
+      "id": "p25",
+      "zh": "继续读",
+      "en": "Keep reading"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sierra completes 3 months of work in 2 days with Codex",
+      "id": "p26",
+      "zh": "Sierra在2天内用 Codex 完成了3个月的工作",
+      "en": "Sierra completes 3 months of work in 2 days with Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Startup",
+      "id": "p27",
+      "zh": "启动",
+      "en": "Startup"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "Ollive AI正在建立一个AI责任的保险层,使用\"决定API\"来标注潜在的违法行为,以及Codex测试修复.",
+      "en": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+    },
+    {
+      "paragraphId": "p16",
+      "zh": "开发者增加了身份检查,然后要求Codex在发送更改前向Ollive发送3个模拟呼叫.在三个方面,代理遵循规则 Ollive评价。",
+      "en": "The developer adds an identity check and then asks Codex to send three simulated calls to Ollive before shipping the change. In all three, the agent follows the rules Ollive evaluates."
+    },
+    {
+      "paragraphId": "p17",
+      "zh": "莫希特自己的团队使用Codex来建造Ollive.“我很喜欢Codex做这个工作的方式,他估计,他与编码代理公司的所有工作都转移到了Codex公司.",
+      "en": "Mohit’s own team uses Codex to build Ollive. “I love the way Codex gets the job done without me having to steer it a lot,” he says. He estimated that all of his own work with coding agents has moved to Codex."
+    },
+    {
+      "paragraphId": "p20",
+      "zh": "莫希特说奥尔利夫的系统,与决定API一起建造,在测试中更准确8%。它还指出了可能违反法规的情况,供客户调查。",
+      "en": "Mohit says Ollive’s system, built with the Decisions API, was 8% more accurate in that test. It also flagged potential regulatory violations for the customer to investigate."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "16debaf0f5e15e46e58a128d681365c23cf095831d391f6598eb21e1b897af58"
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-12T08:13:32.564854+00:00",
-  "revision": "176adecfafc0697c3a30bfd3fa11b63089c8e1b876520df94e2139e67ee0f730",
+  "generatedAt": "2026-12-15T07:40:43.074713+00:00",
+  "revision": "388f18c31f1cacfb6aa71e4ffff3ecab7f0394dbf649f67a6653053965ec5b33",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -399,6 +399,126 @@
         "takeaway": "Record management's judgments about the future separately from the changes that actually occur, and then continuously track subsequent organizational actions.",
         "question": "Are we providing employees with time, real tasks, and feedback for AI learning, rather than just making demands?",
         "caveat": "The forward-looking judgments in the 2025 open letter are not realized results; they should be continuously reassessed in light of subsequent facts."
+      }
+    },
+    "rss-016b890a6914cff8a663": {
+      "original": {
+        "title": "Meet the new Gemini agent, built to stay steps ahead",
+        "summary": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
+        "sourceTitle": "Meet the new Gemini agent, built to stay steps ahead",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "见见新来的双子星智能体{\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}为了保持领先而建的 {\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}我",
+        "summary": "我们为Gemini现场带来了新的代理能力 不惜任何代价并在选定国家引进新的双子星剂。",
+        "sourceTitle": "见见新来的双子星智能体{\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}为了保持领先而建的 {\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}我",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Meet the new Gemini agent, built to stay steps ahead",
+        "summary": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
+        "sourceTitle": "Meet the new Gemini agent, built to stay steps ahead",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-85466cb5fb9f1a028b48": {
+      "original": {
+        "title": "The biggest upgrade to Gemini Live yet",
+        "summary": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent.",
+        "sourceTitle": "The biggest upgrade to Gemini Live yet",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "Gemini现场最大升级到现在",
+        "summary": "GeminiLive正在从一个有帮助的语音助理转变为主动的个人代理.",
+        "sourceTitle": "Gemini现场最大升级到现在",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "The biggest upgrade to Gemini Live yet",
+        "summary": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent.",
+        "sourceTitle": "The biggest upgrade to Gemini Live yet",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-062ab09e0119b326dbd6": {
+      "original": {
+        "title": "Preserving human understanding in the age of superintelligence",
+        "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+        "sourceTitle": "Preserving human understanding in the age of superintelligence",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "在超级情报时代维护人类的认知",
+        "summary": "OpenAI概述了它计划如何将AI研究置于人类指导之下,以及为什么它不会追求完全的递归自我改进.",
+        "sourceTitle": "在超级情报时代维护人类的认知",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Preserving human understanding in the age of superintelligence",
+        "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+        "sourceTitle": "Preserving human understanding in the age of superintelligence",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-07658956d3a447949aaa": {
+      "original": {
+        "title": "Is insurance the answer?",
+        "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+        "sourceTitle": "Is insurance the answer?",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "保险是答案吗?",
+        "summary": "Dean Ball探索了保险商如何利用独立评估来为研究实验室内部失去对前沿AI代理的控制的风险定价.",
+        "sourceTitle": "保险是答案吗?",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Is insurance the answer?",
+        "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+        "sourceTitle": "Is insurance the answer?",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-be7dd943d58146611d41": {
+      "original": {
+        "title": "How teams across MIXI build software with Codex",
+        "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+        "sourceTitle": "How teams across MIXI build software with Codex",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "跨 MIXI 团队如何用 Codex 构建软件",
+        "summary": "MIXI使用Codex测试移动游戏,并构建跨团队的工具.一位从未编码过机器人的员工在大约一周内将机器人连接到传感器上进行试验.",
+        "sourceTitle": "跨 MIXI 团队如何用 Codex 构建软件",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "How teams across MIXI build software with Codex",
+        "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+        "sourceTitle": "How teams across MIXI build software with Codex",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-cf43bdf1328935a67eb6": {
+      "original": {
+        "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+        "sourceTitle": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "Ollive AI 保持代理与决定 API 和 Codex 的核对",
+        "summary": "Ollive AI正在建立一个AI责任的保险层,使用\"决定API\"来标注潜在的违法行为,以及Codex测试修复.",
+        "sourceTitle": "Ollive AI 保持代理与决定 API 和 Codex 的核对",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+        "sourceTitle": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "source": "OpenAI News"
       }
     },
     "rss-5543a982f0de6d2a70ce": {

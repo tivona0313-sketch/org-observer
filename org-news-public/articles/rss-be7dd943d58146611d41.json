@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-be7dd943d58146611d41",
+  "url": "https://openai.com/business/customer-stories/mixi-codex",
+  "sourceTitle": "How teams across MIXI build software with Codex",
+  "status": "ready",
+  "attemptedAt": "2026-12-15T07:40:51.326720+00:00",
+  "fetchedAt": "2026-12-15T07:40:53.356394+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/mixi-codex/",
+  "language": "en",
+  "originalTitle": "How teams across MIXI build software with Codex",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "MIXI uses Codex to play-test mobile games. One employee who’d never coded built a software prototype for a robot in a day.",
+      "id": "p1",
+      "zh": "MIXI使用Codex来玩试玩移动游戏.一名从未在一天之内为机器人设计过软件原型的雇员。",
+      "en": "MIXI uses Codex to play-test mobile games. One employee who’d never coded built a software prototype for a robot in a day."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Mid-market",
+      "id": "p2",
+      "zh": "公司规模 :中级市场",
+      "en": "Company size: Mid-market"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: Asia-Pacific & Oceania",
+      "id": "p3",
+      "zh": "区域 :亚太和大洋洲",
+      "en": "Region: Asia-Pacific & Oceania"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Technology",
+      "id": "p4",
+      "zh": "工业:技术",
+      "en": "Industry: Technology"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: Codex",
+      "id": "p5",
+      "zh": "产品:代码",
+      "en": "Products: Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "1 week",
+      "id": "p6",
+      "zh": "1个星期",
+      "en": "1 week"
+    },
+    {
+      "kind": "paragraph",
+      "text": "for a first-time coder to get Romi’s sensor setup ready to test",
+      "id": "p7",
+      "zh": "第一次编解码器让罗米的感应器准备测试",
+      "en": "for a first-time coder to get Romi’s sensor setup ready to test"
+    },
+    {
+      "kind": "paragraph",
+      "text": "MIXI is a leading Japanese technology company that brings people together through entertainment and communication. Friends play its mobile game Monster Strike, and families use its FamilyAlbum app to share photos and videos of their children. MIXI also makes Romi, a conversational AI robot.",
+      "id": "p8",
+      "zh": "MIXI是日本一家主要的技术公司,通过娱乐和通信将人们聚集在一起.朋友玩它的移动游戏\"怪兽之击\",以及家庭使用FamilyAlbum的应用来分享他们孩子的照片和视频。MIXI也让罗米,一个对话的AI机器人。",
+      "en": "MIXI is a leading Japanese technology company that brings people together through entertainment and communication. Friends play its mobile game Monster Strike, and families use its FamilyAlbum app to share photos and videos of their children. MIXI also makes Romi, a conversational AI robot."
+    },
+    {
+      "kind": "paragraph",
+      "text": "MIXI rolled out ChatGPT Enterprise companywide ⁠, and employees quickly began using it to streamline everyday tasks. After evaluating AI-assisted coding, MIXI began using Codex more widely in spring 2026. Game testers now use Codex to play through games on real devices, and employees outside engineering use it to turn their ideas into working software.",
+      "id": "p9",
+      "zh": "MIXI在全公司推出ChatGPT企业,员工们很快开始使用它来精简日常任务.在评估AI辅助编码后,MIXI在2026年春季开始更广泛地使用Codex.游戏测试者现在使用 Codex 在真实设备上玩游戏,和工程外的员工利用它 把他们的想法变成工作软件。",
+      "en": "MIXI rolled out ChatGPT Enterprise companywide ⁠, and employees quickly began using it to streamline everyday tasks. After evaluating AI-assisted coding, MIXI began using Codex more widely in spring 2026. Game testers now use Codex to play through games on real devices, and employees outside engineering use it to turn their ideas into working software."
+    },
+    {
+      "kind": "heading",
+      "text": "From asking questions to building together",
+      "id": "p10",
+      "zh": "从问问题到一起建设",
+      "en": "From asking questions to building together"
+    },
+    {
+      "kind": "paragraph",
+      "text": "MIXI set rules for security and handling confidential information so employees could use AI with confidence. It introduced ChatGPT Enterprise across the company in March 2025. In spring 2026, use of Codex began to spread quickly across teams.",
+      "id": "p11",
+      "zh": "MIXI制定了安全和处理机密信息的规则,以便雇员能够自信地使用AI.它于2025年3月在全公司引入了ChatGPT Entertainment.在2026年春季,使用Codex开始迅速分散到各小组.",
+      "en": "MIXI set rules for security and handling confidential information so employees could use AI with confidence. It introduced ChatGPT Enterprise across the company in March 2025. In spring 2026, use of Codex began to spread quickly across teams."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For Tatsuma Murase, MIXI’s chief AI officer, Codex changed how employees work with AI. “Codex fits into the way we work, much like a colleague,” he says. “It can draw on our conversations and even the things we tried that didn’t work as we build the next version. Now people in the president’s office, legal, intellectual property, and HR are building tools for their own work and sharing them across the company.”",
+      "id": "p12",
+      "zh": "对于村濑太男来说MIXI的AI首席军官,Codex改变了员工与AI的工作方式.“Codex符合我们的工作方式,他非常像同事,“他说。以及我们所尝试的、在构建下一个版本时没有奏效的东西。现在总统办公室里的人法律方面,知识产权,HR正在为自己的工作建造工具,并在整个公司共享。”",
+      "en": "For Tatsuma Murase, MIXI’s chief AI officer, Codex changed how employees work with AI. “Codex fits into the way we work, much like a colleague,” he says. “It can draw on our conversations and even the things we tried that didn’t work as we build the next version. Now people in the president’s office, legal, intellectual property, and HR are building tools for their own work and sharing them across the company.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We used to turn to ChatGPT mainly to ask questions. With Codex, AI is becoming a partner we can build things with.”",
+      "id": "p13",
+      "zh": "“我们曾经转向ChatGPT,主要是提问。带着Codex,AI正在成为我们可以与之共建的合作伙伴。",
+      "en": "“We used to turn to ChatGPT mainly to ask questions. With Codex, AI is becoming a partner we can build things with.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Tatsuma Murase, Director, Senior Corporate Officer, and Chief AI Officer, MIXI",
+      "id": "p14",
+      "zh": "村濑太男局长,高级公司干事,和首席AI官,密苏里州",
+      "en": "—Tatsuma Murase, Director, Senior Corporate Officer, and Chief AI Officer, MIXI"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For employees who already used ChatGPT, trying Codex felt like a natural next step. That familiarity helped teams put it to work quickly.",
+      "id": "p15",
+      "zh": "对于已经使用ChatGPT的员工,尝试Codex 感觉像一个自然的下一步。这种熟悉帮助了团队迅速投入工作.",
+      "en": "For employees who already used ChatGPT, trying Codex felt like a natural next step. That familiarity helped teams put it to work quickly."
+    },
+    {
+      "kind": "heading",
+      "text": "Watching Codex play to see where players get stuck",
+      "id": "p16",
+      "zh": "观看 Codex 播放看玩家卡住的地方",
+      "en": "Watching Codex play to see where players get stuck"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Every new feature in long-running games like Monster Strike and Kotodaman adds to the list of things MIXI’s quality assurance (QA) team needs to test. Manually checking that the games worked as designed left testers little time to suggest ways to improve the experience for players.",
+      "id": "p17",
+      "zh": "长跑游戏中的每一个新功能,如\"怪兽冲锋\"(Monster Strike)和\"科托达曼\"(Kotodaman)都加入了MIXI的质量保证(QA)团队需要测试的东西列表.手动检查游戏是否作为设计好的左侧测试者工作,几乎没有时间建议如何改善玩家的经验.",
+      "en": "Every new feature in long-running games like Monster Strike and Kotodaman adds to the list of things MIXI’s quality assurance (QA) team needs to test. Manually checking that the games worked as designed left testers little time to suggest ways to improve the experience for players."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The QA team used the MCP to connect Codex to physical Android and iOS devices. Codex reads the screen and plays the game. At first, it struggled to pinpoint where to tap. Now that it can carry out the intended actions, the team is exploring how to run tests in parallel across multiple devices and sessions.",
+      "id": "p18",
+      "zh": "QA团队使用MCP将Codex连接到物理Android和iOS设备.Codex阅读屏幕并玩游戏.刚开始它很难确定要从哪里开始。现在它可以采取预期的行动,团队正在探索如何在多个装置和会话中平行进行测试.",
+      "en": "The QA team used the MCP to connect Codex to physical Android and iOS devices. Codex reads the screen and plays the game. At first, it struggled to pinpoint where to tap. Now that it can carry out the intended actions, the team is exploring how to run tests in parallel across multiple devices and sessions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“When the AI gets stuck during a game, it’s often in the same places where people who don’t play many games get stuck,” says Murase. “Along with finding bugs, we’re picking up on things we’d easily miss if we just followed the test steps.”",
+      "id": "p19",
+      "zh": "“当AI在游戏中卡住时,村濑说, 经常是在那些不玩很多游戏的人被困的地方。“除了发现虫子之外,若我们只遵循试验步骤,",
+      "en": "“When the AI gets stuck during a game, it’s often in the same places where people who don’t play many games get stuck,” says Murase. “Along with finding bugs, we’re picking up on things we’d easily miss if we just followed the test steps.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "As Codex takes on more of the routine checks, testers can spend more time figuring out how to make those moments easier for players.",
+      "id": "p20",
+      "zh": "由于Codex承担更多的例行检查工作,测试者可以花更多的时间 来想出如何让玩家更轻松",
+      "en": "As Codex takes on more of the routine checks, testers can spend more time figuring out how to make those moments easier for players."
+    },
+    {
+      "kind": "heading",
+      "text": "Prototyping software for a robot in a day",
+      "id": "p21",
+      "zh": "一天之内机器人的原型软件",
+      "en": "Prototyping software for a robot in a day"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Some older adults have trouble sensing when a room is getting too hot. To help prevent heatstroke, MIXI is working with Koji Hara, an associate professor at Yokohama City University, and Gakken Cocofump on a trial in senior housing. They’re testing whether a spoken reminder from Romi as the room warms up encourages residents to turn on the air conditioning.",
+      "id": "p22",
+      "zh": "有些年长的成年人,当一个房间变得太热时,感觉有问题.为了防止中暑MIXI正在和原小二合作,横滨市立大学副教授,和Gakken Cocofump在高档住宅的审讯。他们正在测试Romi的口头提醒在房间暖和时是否会鼓励居民打开空调。",
+      "en": "Some older adults have trouble sensing when a room is getting too hot. To help prevent heatstroke, MIXI is working with Koji Hara, an associate professor at Yokohama City University, and Gakken Cocofump on a trial in senior housing. They’re testing whether a spoken reminder from Romi as the room warms up encourages residents to turn on the air conditioning."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The MIXI employee who built the system for the trial worked on the business side of the project and had never written code. Using Codex and the RomiCore SDK, they connected Romi to a temperature and humidity sensor. The system records room temperature and tracks whether the air conditioner is in use.",
+      "id": "p23",
+      "zh": "建造审判系统的MIXI雇员在项目的商业方面工作,从未写过代码。使用Codex和RomiCore SDK,他们把罗米连接到温度和湿度传感器上.该系统记录了室温,并跟踪空调机是否在使用.",
+      "en": "The MIXI employee who built the system for the trial worked on the business side of the project and had never written code. Using Codex and the RomiCore SDK, they connected Romi to a temperature and humidity sensor. The system records room temperature and tracks whether the air conditioner is in use."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With guidance from Codex, the employee designed the system, wrote the software, bought parts in Tokyo’s Akihabara district, and assembled an infrared receiver. Developing a system that combines hardware and software can take several months. For the Romi trial, the employee built the software prototype in a single day. The system was ready to test in about a week, including the time it took to source the parts. “I’ve rarely worked with hardware myself,” says Murase. “Seeing someone with no development experience find the parts, put it all together, and run a trial with outside partners really impressed me.”",
+      "id": "p24",
+      "zh": "在Codex的指导下雇员设计了这个系统,写了软件,在东京的秋叶区买了零件,并组装了红外接收器。开发一个将硬件和软件相结合的系统可能需要几个月的时间.对于罗米的审判,雇员在一天之内就建造了软件原型.系统准备在大约一个星期内测试包括找到这些部件的时间。村濑表示:「我本人很少用硬件工作,“看到没有发展经验的人找到这些部分,把它们拼凑起来,与外界伙伴一起进行审判让我印象深刻。",
+      "en": "With guidance from Codex, the employee designed the system, wrote the software, bought parts in Tokyo’s Akihabara district, and assembled an infrared receiver. Developing a system that combines hardware and software can take several months. For the Romi trial, the employee built the software prototype in a single day. The system was ready to test in about a week, including the time it took to source the parts. “I’ve rarely worked with hardware myself,” says Murase. “Seeing someone with no development experience find the parts, put it all together, and run a trial with outside partners really impressed me.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Someone who’s never written a line of code can take an idea they care about and build it themselves. To me, that’s the big change Codex has brought.”",
+      "id": "p25",
+      "zh": "“有些人从未写过一行代码,对我来说这是Codex带来的巨大变化。",
+      "en": "“Someone who’s never written a line of code can take an idea they care about and build it themselves. To me, that’s the big change Codex has brought.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Tatsuma Murase, Director, Senior Corporate Officer, and Chief AI Officer, MIXI",
+      "id": "p26",
+      "zh": "村濑太男局长,高级公司干事,和首席AI官,密苏里州",
+      "en": "—Tatsuma Murase, Director, Senior Corporate Officer, and Chief AI Officer, MIXI"
+    },
+    {
+      "kind": "heading",
+      "text": "How MIXI makes room for experimentation",
+      "id": "p27",
+      "zh": "MIXI如何为实验提供空间",
+      "en": "How MIXI makes room for experimentation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "As more employees build software, MIXI has made security and legal reviews part of the release process. Each month, departments report to MIXI’s AI Promotion Committee on their return on investment and how long it takes to bring an idea to market.",
+      "id": "p28",
+      "zh": "随着更多员工建立软件,MIXI使安全和法律审查成为释放进程的一部分。每个月,各部门向MIXI的AI促进委员会报告投资回报,以及将一个想法推向市场需要多长时间。",
+      "en": "As more employees build software, MIXI has made security and legal reviews part of the release process. Each month, departments report to MIXI’s AI Promotion Committee on their return on investment and how long it takes to bring an idea to market."
+    },
+    {
+      "kind": "paragraph",
+      "text": "MIXI raises usage limits for teams that show results and sets aside a budget to try ideas whose value is still uncertain. AI ambassadors in each department help colleagues share what they learn. In workshops, teams share reusable sets of instructions, called skills, that guide AI through specific tasks.",
+      "id": "p29",
+      "zh": "MIXI提高了显示成果的团队的使用限制,并留出预算来尝试那些价值仍然不确定的想法.大赦国际驻各部门的大使帮助同事分享他们学到的知识。在讲习班上,团队共享可重复使用的一系列指令,叫做技能,指导大赦国际完成具体任务。",
+      "en": "MIXI raises usage limits for teams that show results and sets aside a budget to try ideas whose value is still uncertain. AI ambassadors in each department help colleagues share what they learn. In workshops, teams share reusable sets of instructions, called skills, that guide AI through specific tasks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "MIXI reports the following results across its teams.",
+      "id": "p30",
+      "zh": "MIXI报告其各小组的以下结果。",
+      "en": "MIXI reports the following results across its teams."
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI assists with at least 80% of MIXI’s coding work.*",
+      "id": "p31",
+      "zh": "AI协助至少80%的MIXI编码工作。",
+      "en": "AI assists with at least 80% of MIXI’s coding work.*"
+    },
+    {
+      "kind": "paragraph",
+      "text": "An employee with no programming experience built the software and assembled the hardware for the Romi trial in about a week.",
+      "id": "p32",
+      "zh": "一位没有编程经验的员工在大约一周内为罗米审判建造了软件并组装了硬件.",
+      "en": "An employee with no programming experience built the software and assembled the hardware for the Romi trial in about a week."
+    },
+    {
+      "kind": "paragraph",
+      "text": "*As of October 2026",
+      "id": "p33",
+      "zh": "* 截至2026年10月",
+      "en": "*As of October 2026"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Teams are also changing how they work with colleagues in legal. When a business team brings a new idea to a lawyer, the details it emphasizes can differ from the ones the lawyer needs. An AI assistant helps employees organize those details before they ask for a review, so both teams can spot questions about terms of service or intellectual property earlier.",
+      "id": "p34",
+      "zh": "各小组也在改变与法律界同事合作的方式。当一个商业团队给律师带来新的想法时,它强调的细节可能与律师需要的细节不同。一名人工智能助理帮助雇员在要求审查之前整理这些细节,这样两支球队就可以更早地发现关于服役条件或知识产权的问题.",
+      "en": "Teams are also changing how they work with colleagues in legal. When a business team brings a new idea to a lawyer, the details it emphasizes can differ from the ones the lawyer needs. An AI assistant helps employees organize those details before they ask for a review, so both teams can spot questions about terms of service or intellectual property earlier."
+    },
+    {
+      "kind": "heading",
+      "text": "Small teams try out new services in months",
+      "id": "p35",
+      "zh": "数月内小队试办新服务",
+      "en": "Small teams try out new services in months"
+    },
+    {
+      "kind": "paragraph",
+      "text": "MIXI is developing new services in teams it calls Small Pods. Each brings together four to six people, including engineers and designers. The teams use Codex to generate code and run tests. With that support and the ability to make decisions quickly, each pod can test a new service in a few months. The same process used to take about 18 months. MIXI plans to use the time it saves to try more ideas.",
+      "id": "p36",
+      "zh": "MIXI正在开发新的服务 团队,它称之为小Pods。每个都聚集了四到六个人包括工程师和设计师。团队使用Codex生成代码并运行测试.有了这种支持和迅速作出决定的能力,每个舱可以在几个月后测试一个新的服务.同样的过程过去大约需要18个月.MIXI计划利用它节省的时间尝试更多的想法.",
+      "en": "MIXI is developing new services in teams it calls Small Pods. Each brings together four to six people, including engineers and designers. The teams use Codex to generate code and run tests. With that support and the ability to make decisions quickly, each pod can test a new service in a few months. The same process used to take about 18 months. MIXI plans to use the time it saves to try more ideas."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Murase imagines a game team using AI to learn about a local festival, then working with Codex to create costumes, 3D models, and an in-game event. Teams could quickly adapt both the language of a game and the events players take part in to reflect the culture of each region.",
+      "id": "p37",
+      "zh": "村濑想象一个使用AI的游戏团队 去了解一个当地的节日,然后和Codex合作 创造服装,3D型号,和一场比赛。团队可以迅速调整游戏语言和参与者参加的活动,以反映每个区域的文化。",
+      "en": "Murase imagines a game team using AI to learn about a local festival, then working with Codex to create costumes, 3D models, and an in-game event. Teams could quickly adapt both the language of a game and the events players take part in to reflect the culture of each region."
+    },
+    {
+      "kind": "paragraph",
+      "text": "MIXI plans to keep working with OpenAI to bring ideas like these to people around the world. As more employees gain the tools to build software, Murase says, their judgment about what to make and how to improve it matters even more.",
+      "id": "p38",
+      "zh": "MIXI计划继续与OpenAI合作,将这样的想法带给世界各地的人们.随着更多员工获得制造软件的工具,村濑说:他们的判断如何做 如何改进它 更加重要。",
+      "en": "MIXI plans to keep working with OpenAI to bring ideas like these to people around the world. As more employees gain the tools to build software, Murase says, their judgment about what to make and how to improve it matters even more."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Eventually, I think anyone will be able to create a service,” Murase says. “The hardest part is making it better year after year. We’ve kept Monster Strike going for 13 years because the people who work on it love the game.”",
+      "id": "p39",
+      "zh": "“最后,村濑说,“最困难的部分是年复一年地使情况好转。我们让怪兽罢工持续了13年,",
+      "en": "“Eventually, I think anyone will be able to create a service,” Murase says. “The hardest part is making it better year after year. We’ve kept Monster Strike going for 13 years because the people who work on it love the game.”"
+    },
+    {
+      "kind": "heading",
+      "text": "Join the new era of work",
+      "id": "p40",
+      "zh": "加入新的工作时代",
+      "en": "Join the new era of work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More than 1 million businesses around the world are achieving meaningful results with OpenAI.",
+      "id": "p41",
+      "zh": "世界各地100多万家企业正在OpenAI公司取得有意义的成果。",
+      "en": "More than 1 million businesses around the world are achieving meaningful results with OpenAI."
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p42",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p43",
+      "zh": "产品更新,实用指南,即将发生的事件,还有更多",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    },
+    {
+      "kind": "heading",
+      "text": "Keep reading",
+      "id": "p44",
+      "zh": "继续读",
+      "en": "Keep reading"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sierra completes 3 months of work in 2 days with Codex",
+      "id": "p45",
+      "zh": "Sierra在2天内用 Codex 完成了3个月的工作",
+      "en": "Sierra completes 3 months of work in 2 days with Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Startup",
+      "id": "p46",
+      "zh": "启动",
+      "en": "Startup"
+    },
+    {
+      "kind": "paragraph",
+      "text": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "id": "p47",
+      "zh": "如何离开巢穴的CIO 发现一个过时的幻灯片 与他的点",
+      "en": "How Leave a Nest’s CIO caught an outdated slide with his dot"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p9",
+      "zh": "MIXI在全公司推出ChatGPT企业,员工们很快开始使用它来精简日常任务.在评估AI辅助编码后,MIXI在2026年春季开始更广泛地使用Codex.游戏测试者现在使用 Codex 在真实设备上玩游戏,和工程外的员工利用它 把他们的想法变成工作软件。",
+      "en": "MIXI rolled out ChatGPT Enterprise companywide ⁠, and employees quickly began using it to streamline everyday tasks. After evaluating AI-assisted coding, MIXI began using Codex more widely in spring 2026."
+    },
+    {
+      "paragraphId": "p11",
+      "zh": "MIXI制定了安全和处理机密信息的规则,以便雇员能够自信地使用AI.它于2025年3月在全公司引入了ChatGPT Entertainment.在2026年春季,使用Codex开始迅速分散到各小组.",
+      "en": "MIXI set rules for security and handling confidential information so employees could use AI with confidence. It introduced ChatGPT Enterprise across the company in March 2025."
+    },
+    {
+      "paragraphId": "p12",
+      "zh": "对于村濑太男来说MIXI的AI首席军官,Codex改变了员工与AI的工作方式.“Codex符合我们的工作方式,他非常像同事,“他说。以及我们所尝试的、在构建下一个版本时没有奏效的东西。",
+      "en": "For Tatsuma Murase, MIXI’s chief AI officer, Codex changed how employees work with AI. “Codex fits into the way we work, much like a colleague,” he says. “It can draw on our conversations and even the things we tried that didn’t work as we build the next version. Now people in the president’s office, legal, intellectual property, and HR are building tools for their own work and sharing them across the company.”"
+    },
+    {
+      "paragraphId": "p15",
+      "zh": "对于已经使用ChatGPT的员工,尝试Codex 感觉像一个自然的下一步。这种熟悉帮助了团队迅速投入工作.",
+      "en": "For employees who already used ChatGPT, trying Codex felt like a natural next step. That familiarity helped teams put it to work quickly."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "02f4189bb97b04f86e0c9b1f4704cea3c773221ebed068a616f6ec6ac9158be6"
+}

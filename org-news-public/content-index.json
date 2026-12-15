@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T10:00:51.891949+00:00",
+  "updatedAt": "2026-12-15T07:41:12.276142+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,48 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-016b890a6914cff8a663": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "sourceTitle": "Meet the new Gemini agent, built to stay steps ahead",
+      "contentHash": "c72fc0743098df13e09cc7b383c6cab2f289505d8560bcd7eb6bf184517b60e2",
+      "fetchedAt": "2026-12-15T07:40:46.269555+00:00"
+    },
+    "rss-85466cb5fb9f1a028b48": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "sourceTitle": "The biggest upgrade to Gemini Live yet",
+      "contentHash": "71ff4a6cf196a6cfbde4e979907001b127c3a6e5b71ea3ca17eb48435bdd319c",
+      "fetchedAt": "2026-12-15T07:40:46.264259+00:00"
+    },
+    "rss-062ab09e0119b326dbd6": {
+      "status": "ready",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "sourceTitle": "Preserving human understanding in the age of superintelligence",
+      "contentHash": "9c58de7c8c649c5b8bb3478e0ad6f6d6c2a6d04368e528227e5f781779c4bca2",
+      "fetchedAt": "2026-12-15T07:40:46.294938+00:00"
+    },
+    "rss-07658956d3a447949aaa": {
+      "status": "ready",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "sourceTitle": "Is insurance the answer?",
+      "contentHash": "7de7acb7b4fcac145a55b44d447e19c4da3cc09020f6286b2c9ecff8b4d85015",
+      "fetchedAt": "2026-12-15T07:40:45.489407+00:00"
+    },
+    "rss-be7dd943d58146611d41": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "sourceTitle": "How teams across MIXI build software with Codex",
+      "contentHash": "02f4189bb97b04f86e0c9b1f4704cea3c773221ebed068a616f6ec6ac9158be6",
+      "fetchedAt": "2026-12-15T07:40:53.356394+00:00"
+    },
+    "rss-cf43bdf1328935a67eb6": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "sourceTitle": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "contentHash": "16debaf0f5e15e46e58a128d681365c23cf095831d391f6598eb21e1b897af58",
+      "fetchedAt": "2026-12-15T07:41:03.012759+00:00"
     },
     "rss-5543a982f0de6d2a70ce": {
       "status": "ready",

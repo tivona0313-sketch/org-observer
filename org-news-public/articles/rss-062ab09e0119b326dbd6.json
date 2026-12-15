@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-062ab09e0119b326dbd6",
+  "url": "https://openai.com/index/preserving-human-understanding",
+  "sourceTitle": "Preserving human understanding in the age of superintelligence",
+  "status": "ready",
+  "attemptedAt": "2026-12-15T07:40:43.116741+00:00",
+  "fetchedAt": "2026-12-15T07:40:46.294938+00:00",
+  "finalURL": "https://openai.com/index/preserving-human-understanding/",
+  "language": "en",
+  "originalTitle": "Preserving human understanding in the age of superintelligence",
+  "author": "Kai Chen (Head of Alignment) and OpenAI",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Much has been said about AI ushering in an era of scientific discovery and widespread material prosperity. However, this captures only part of what it means for AI to benefit humanity. As models become more capable, individuals and organizations who entrust them with increasingly consequential decisions will gain a competitive advantage. This delegation could produce better outcomes than any human or group of humans could achieve in the same time horizon. Over time, delegation can become dependence, eroding our capacity for independent judgement needed to remain in control.",
+      "id": "p1",
+      "zh": "关于AI开创一个科学发现和广泛物质繁荣的时代,人们已经谈了很多。不过,这只捕捉了大赦国际造福人类的部分意义。随着模型的能力增强,个人和组织如果委托他们作出日益重大的决定,将获得竞争优势。这个代表团可以产生比任何人类或人类群体在同一时间范围内能够取得更好的结果。随着时间的推移,授权可以成为依赖性,削弱我们独立判断的能力需要保持控制。",
+      "en": "Much has been said about AI ushering in an era of scientific discovery and widespread material prosperity. However, this captures only part of what it means for AI to benefit humanity. As models become more capable, individuals and organizations who entrust them with increasingly consequential decisions will gain a competitive advantage. This delegation could produce better outcomes than any human or group of humans could achieve in the same time horizon. Over time, delegation can become dependence, eroding our capacity for independent judgement needed to remain in control."
+    },
+    {
+      "kind": "paragraph",
+      "text": "A future where humanity is a well-kept dependent of something more efficient and powerful—comfortable, entertained, and rewarded for pursuits that no longer influence the direction of civilization—is not a future we should aspire to. Our continued intellectual and moral development needs to be an explicit goal as we pursue the material benefits AI has to offer. We should be willing to accept slower progress with less efficient systems if that allows us to preserve our capacity to understand and shape the world we inhabit.",
+      "id": "p2",
+      "zh": "人类是更高效、更强大、更舒适的事物的可靠依赖者的未来,娱乐性,并且奖励那些不再影响文明方向的追求——我们不应期望的未来。在我们追求大赦国际必须提供的物质利益时,我们的持续智力和道德发展必须是一个明确的目标。如果我们能够保持我们了解和塑造我们所生活的世界的能力,我们应当愿意接受以效率较低的系统取得较慢的进展。",
+      "en": "A future where humanity is a well-kept dependent of something more efficient and powerful—comfortable, entertained, and rewarded for pursuits that no longer influence the direction of civilization—is not a future we should aspire to. Our continued intellectual and moral development needs to be an explicit goal as we pursue the material benefits AI has to offer. We should be willing to accept slower progress with less efficient systems if that allows us to preserve our capacity to understand and shape the world we inhabit."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These concerns sit alongside potential risks from misuse, economic disruption, and misaligned model behavior. Addressing those risks remains an urgent priority across our research and policy work. This post focuses on what remains at stake even if we manage those risks: the more fundamental challenge of preserving human agency in a world with superintelligence.",
+      "id": "p3",
+      "zh": "这些关切与滥用的潜在风险并列,经济混乱,和错误的模型行为。应对这些风险仍然是我们研究和政策工作的一个紧迫优先事项。即使我们管理这些风险,更根本的挑战 在一个有超级情报的世界中保护人类机构。",
+      "en": "These concerns sit alongside potential risks from misuse, economic disruption, and misaligned model behavior. Addressing those risks remains an urgent priority across our research and policy work. This post focuses on what remains at stake even if we manage those risks: the more fundamental challenge of preserving human agency in a world with superintelligence."
+    },
+    {
+      "kind": "heading",
+      "text": "Human understanding as a goal",
+      "id": "p4",
+      "zh": "B. 人类理解作为一个目标",
+      "en": "Human understanding as a goal"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Throughout history, scientific and moral progress have both depended on making sense of what was previously incomprehensible. If we continue to scale model capabilities without preserving our ability to understand and direct their work, we risk becoming stagnant beneficiaries of a progress we no longer participate in.",
+      "id": "p5",
+      "zh": "纵观历史科学进步和道德进步都取决于对以前无法理解的事物的理解。如果我们继续扩大模型能力而不保留我们了解和指导他们工作的能力,我们有可能成为我们不再参与的进展的停滞不前的受益者。",
+      "en": "Throughout history, scientific and moral progress have both depended on making sense of what was previously incomprehensible. If we continue to scale model capabilities without preserving our ability to understand and direct their work, we risk becoming stagnant beneficiaries of a progress we no longer participate in."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This does not mean that full understanding must always precede application. Clinical trials can provide evidence that a treatment is effective without us knowing the precise mechanism of action. Engineers substantially improved the efficiency of steam engines decades before the foundations of thermodynamics were established.",
+      "id": "p6",
+      "zh": "这并不意味着在适用之前必须始终充分理解。临床试验可以提供证据,证明一项治疗是有效的,而我们不知道确切的行动机制。工程师们在热力学的基础建立几十年前,大大提高了蒸汽机的效率.",
+      "en": "This does not mean that full understanding must always precede application. Clinical trials can provide evidence that a treatment is effective without us knowing the precise mechanism of action. Engineers substantially improved the efficiency of steam engines decades before the foundations of thermodynamics were established."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Depending on how we intend to use a result and the consequences of being wrong, verification can suffice. But even in such cases, we should continue to invest in understanding. Models should explain their outputs and help us develop useful abstractions for reasoning about how and why their solutions work.",
+      "id": "p7",
+      "zh": "取决于我们打算如何使用一个结果和错误的后果,核查就够了。但即使在这样的情况下我们应继续投资于理解。模型应解释其产出,帮助我们提出有用的抽象概念,说明其解决办法如何和为什么奏效。",
+      "en": "Depending on how we intend to use a result and the consequences of being wrong, verification can suffice. But even in such cases, we should continue to invest in understanding. Models should explain their outputs and help us develop useful abstractions for reasoning about how and why their solutions work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI research, in particular, demands a higher standard of understanding to preserve meaningful human oversight. Our theoretical understanding of deep learning remains limited, and developing a more rigorous account of how these systems work is an important research goal.",
+      "id": "p8",
+      "zh": "AI的研究,特别是,要求更高的理解标准,以保持有意义的人类监督。我们对深入学习的理论理解仍然有限,更严格地说明这些系统如何运作是一项重要的研究目标。",
+      "en": "AI research, in particular, demands a higher standard of understanding to preserve meaningful human oversight. Our theoretical understanding of deep learning remains limited, and developing a more rigorous account of how these systems work is an important research goal."
+    },
+    {
+      "kind": "paragraph",
+      "text": "One might argue that preserving our ability to understand and direct progress limits what is possible with AI. We say two things to that:",
+      "id": "p9",
+      "zh": "人们可能认为,保持我们理解和指导进展的能力限制了大赦国际可能开展的工作。我们对此说两句话:",
+      "en": "One might argue that preserving our ability to understand and direct progress limits what is possible with AI. We say two things to that:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Human comprehension is not fixed. Models should be trained to help us develop the concepts and reasoning tools to expand our cognition.",
+      "id": "p10",
+      "zh": "人类的理解不是固定的。应培训模型,帮助我们发展概念和推理工具,以扩大我们的认知。",
+      "en": "Human comprehension is not fixed. Models should be trained to help us develop the concepts and reasoning tools to expand our cognition."
+    },
+    {
+      "kind": "paragraph",
+      "text": "A comprehensible future can still be transformative. Many advances we can only currently dream of today are likely achievable within the limits of AI-augmented human understanding1. A solution can be substantially easier to understand than to discover. We would be surprised if curing cancer, reversing biological aging, achieving universal material abundance, or exploring the far reaches of the galaxy required ideas fundamentally beyond human comprehension.",
+      "id": "p11",
+      "zh": "一个可理解的未来仍然可以带来变革。我们目前只能梦见的许多进展,在人工智能增强的人类理解1 的范围内,是有可能实现的。解决办法比发现容易理解得多。如果治疗癌症,我们会很惊讶。扭转生物衰老,实现普遍物质丰度,或探索银河系的远处 需要人类无法理解的想法",
+      "en": "A comprehensible future can still be transformative. Many advances we can only currently dream of today are likely achievable within the limits of AI-augmented human understanding1. A solution can be substantially easier to understand than to discover. We would be surprised if curing cancer, reversing biological aging, achieving universal material abundance, or exploring the far reaches of the galaxy required ideas fundamentally beyond human comprehension."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Coding Proving mathematical theorems Choosing worthwhile research questions Good writing Cure for cancer New propulsion physics Reversing biological aging Reasoning about large agent population behavior Understanding why neural networks generalize Current model capabilities Current human comprehension Expanding human comprehension Current model capabilities Coding Proving mathematical theorems Choosing worthwhile research questions Good writing Cure for cancer New propulsion physics Reversing biological aging Reasoning about large agent population behavior Understanding why neural networks generalize",
+      "id": "p12",
+      "zh": "编码 证明数学定理 选择有价值的研究 癌症的好写法 新的推进物理学 扭转生物老化理解神经网络为什么将当前模型能力普遍化 理解当前人类理解 扩展人类理解 理解当前模型能力 编码 验证数学定理 选择有价值的研究 癌症的好写法 新的推进物理学 逆转生物老化了解神经网络为何普遍化",
+      "en": "Coding Proving mathematical theorems Choosing worthwhile research questions Good writing Cure for cancer New propulsion physics Reversing biological aging Reasoning about large agent population behavior Understanding why neural networks generalize Current model capabilities Current human comprehension Expanding human comprehension Current model capabilities Coding Proving mathematical theorems Choosing worthwhile research questions Good writing Cure for cancer New propulsion physics Reversing biological aging Reasoning about large agent population behavior Understanding why neural networks generalize"
+    },
+    {
+      "kind": "caption",
+      "text": "AI could help expand human comprehension toward its theoretical limit. The model and examples stay fixed. Current model capabilities include coding and proving mathematical theorems. Current human comprehension also includes choosing worthwhile research questions, good writing and a cure for cancer. Beyond today’s boundary are new propulsion physics, reversing biological aging, reasoning about large agent population behavior and understanding why neural networks generalize. Positions are illustrative.",
+      "id": "p13",
+      "zh": "大赦国际可以帮助扩大人类对其理论极限的理解。模型和例子保持不变。目前模型能力包括编码和证明数学定理.目前人类的理解还包括选择有价值的研究问题,写得很好 癌症的治疗方法今天的边界之外是新的推进物理扭转生物衰老,关于大型毒剂种群行为的推理,以及理解神经网络为何普遍化的原因.立场是说明性的。",
+      "en": "AI could help expand human comprehension toward its theoretical limit. The model and examples stay fixed. Current model capabilities include coding and proving mathematical theorems. Current human comprehension also includes choosing worthwhile research questions, good writing and a cure for cancer. Beyond today’s boundary are new propulsion physics, reversing biological aging, reasoning about large agent population behavior and understanding why neural networks generalize. Positions are illustrative."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We should work to expand human comprehension and limit AI capabilities relative to it.",
+      "id": "p14",
+      "zh": "我们应该努力扩大人类的理解,并限制与之相关的人工智能能力。",
+      "en": "We should work to expand human comprehension and limit AI capabilities relative to it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "A few unresolved questions:",
+      "id": "p15",
+      "zh": "几个未决问题:",
+      "en": "A few unresolved questions:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Whose understanding is needed? No individual needs to understand everything - knowledge is already distributed across specialists and institutions. But understanding the parts may not be enough to evaluate the whole.",
+      "id": "p16",
+      "zh": "需要谁的理解?没有个人需要了解一切 -- -- 知识已经在专家和机构之间传播。但理解这些部分可能不足以评估整个部分。",
+      "en": "Whose understanding is needed? No individual needs to understand everything - knowledge is already distributed across specialists and institutions. But understanding the parts may not be enough to evaluate the whole."
+    },
+    {
+      "kind": "paragraph",
+      "text": "How do we sustain expertise? As more research is automated, how will new researchers gain the experience needed to exercise independent judgment? We need to maintain opportunities for training, mentorship, and substantive research participation, even when delegating the work would be faster or cheaper.",
+      "id": "p17",
+      "zh": "我们如何维持专门知识?随着更多的研究是自动化的,新研究人员将如何获得进行独立判断所需的经验?我们需要保持培训的机会,辅导;和实质性研究参与,即使下放工作会更快或更便宜。",
+      "en": "How do we sustain expertise? As more research is automated, how will new researchers gain the experience needed to exercise independent judgment? We need to maintain opportunities for training, mentorship, and substantive research participation, even when delegating the work would be faster or cheaper."
+    },
+    {
+      "kind": "paragraph",
+      "text": "How does comprehension translate into agency? An elite group retaining understanding does not ensure that others can meaningfully influence decisions that shape their lives. Preserving understanding alone does not resolve questions of maintaining democratic governance in a world where power is concentrated.",
+      "id": "p18",
+      "zh": "理解如何转化为机构?一个保持理解的精英团体不能确保其他人能够有意义地影响决定其生活的决定。仅仅保持理解并不能解决在权力集中的世界中维持民主治理的问题。",
+      "en": "How does comprehension translate into agency? An elite group retaining understanding does not ensure that others can meaningfully influence decisions that shape their lives. Preserving understanding alone does not resolve questions of maintaining democratic governance in a world where power is concentrated."
+    },
+    {
+      "kind": "heading",
+      "text": "Our current approach",
+      "id": "p19",
+      "zh": "我们目前的做法",
+      "en": "Our current approach"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Establishing human understanding as an explicit objective can inform what research we prioritize and what we incentivize internally.",
+      "id": "p20",
+      "zh": "将人类理解作为一个明确的目标,可以使我们在内部确定哪些研究的优先次序和激励哪些研究。",
+      "en": "Establishing human understanding as an explicit objective can inform what research we prioritize and what we incentivize internally."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As we work to establish reliable measures of human understanding and clear criteria for when its limits warrant slowing development, we are sharing our current approach to invite broader discussion of why this objective matters and how best to pursue it.",
+      "id": "p21",
+      "zh": "在我们努力建立可靠的人类理解措施和明确标准,以确定何时其限制需要减缓发展之时,我们赞同我们目前的做法,即邀请各方更广泛地讨论为何这一目标重要以及如何最好地追求这一目标。",
+      "en": "As we work to establish reliable measures of human understanding and clear criteria for when its limits warrant slowing development, we are sharing our current approach to invite broader discussion of why this objective matters and how best to pursue it."
+    },
+    {
+      "kind": "heading",
+      "text": "1. We are investing in research directions that preserve and enhance human understanding",
+      "id": "p22",
+      "zh": "一、导 言我们正在投资 研究方向 维护和增进人类的理解",
+      "en": "1. We are investing in research directions that preserve and enhance human understanding"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We shouldn’t assume that models and their outputs will remain legible to humans by default. We will expand our investment in research that makes human understanding and effective oversight explicit objectives:",
+      "id": "p23",
+      "zh": "我们不应该假设模型及其产出在默认情况下仍然可以被人类辨认出来。我们将扩大对研究的投资,使人类了解和有效监督明确目标:",
+      "en": "We shouldn’t assume that models and their outputs will remain legible to humans by default. We will expand our investment in research that makes human understanding and effective oversight explicit objectives:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Training under weaker supervision. Develop training methods that require models to produce work that less capable AIs or humans can reliably evaluate.",
+      "id": "p24",
+      "zh": "在较弱的监督下进行培训。开发培训方法,需要模型来制作能力较差的AI或人类能够可靠评价的工作.",
+      "en": "Training under weaker supervision. Develop training methods that require models to produce work that less capable AIs or humans can reliably evaluate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Legibility and communication. Train and evaluate models on whether their explanations help humans reason about the underlying work. Internally we are already struggling with models producing verbose, slop writing and artifacts that can make the underlying work harder to evaluate.",
+      "id": "p25",
+      "zh": "合法性和沟通。训练和评价模型,说明其解释是否有助于人类对基本工作进行理性分析。在内部,我们已经在挣扎着 生产动词的模型,书写和文物可以使基础工作更难评估。",
+      "en": "Legibility and communication. Train and evaluate models on whether their explanations help humans reason about the underlying work. Internally we are already struggling with models producing verbose, slop writing and artifacts that can make the underlying work harder to evaluate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Transparent scaling of test-time compute. Pursue capability gains from multi-agent coordination and increased inference compute while keeping each agent’s work and the overall process inspectable.",
+      "id": "p26",
+      "zh": "计算测试时间的透明缩放。通过多代理协调提高能力,增加推理计算,同时使每个代理的工作和整个过程可以检查。",
+      "en": "Transparent scaling of test-time compute. Pursue capability gains from multi-agent coordination and increased inference compute while keeping each agent’s work and the overall process inspectable."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Interpretability and monitoring. Invest in methods for examining model internals and detecting failures that are not apparent from outputs or self-reported reasoning.",
+      "id": "p27",
+      "zh": "解释性和监测。对审查内部模型和发现产出或自报推理中不明显的故障的方法进行投资。",
+      "en": "Interpretability and monitoring. Invest in methods for examining model internals and detecting failures that are not apparent from outputs or self-reported reasoning."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Tools for research oversight. Improve internal tools for inspecting experiments, tracing results to supporting evidence, and reviewing model-proposed code and training configurations.",
+      "id": "p28",
+      "zh": "研究监督工具。改进检查实验的内部工具,追踪结果到佐证证据,并审查示范拟议守则和培训配置。",
+      "en": "Tools for research oversight. Improve internal tools for inspecting experiments, tracing results to supporting evidence, and reviewing model-proposed code and training configurations."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The field needs benchmarks that measure the gap between what AI systems can produce and what humans can understand or reliably verify. These measurements should inform when further development must slow or pause, though how to translate them into concrete limits remains an open question.",
+      "id": "p29",
+      "zh": "实地需要基准,以衡量人工智能系统能够产生什么与人类能够理解或可靠核实什么之间的差距。这些测量结果应说明何时必须使进一步的发展放慢或停顿,虽然如何把它们变成具体的限制仍然是一个有待解决的问题。",
+      "en": "The field needs benchmarks that measure the gap between what AI systems can produce and what humans can understand or reliably verify. These measurements should inform when further development must slow or pause, though how to translate them into concrete limits remains an open question."
+    },
+    {
+      "kind": "heading",
+      "text": "2. We are incentivizing understanding by maintaining human accountability",
+      "id": "p30",
+      "zh": "2. 国家我们正在通过维持人的责任来激励理解",
+      "en": "2. We are incentivizing understanding by maintaining human accountability"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Delegating more reasoning and decision-making to models will become increasingly tempting as they become faster and more capable. We need countervailing incentives for people to thoroughly scrutinize consequential model outputs and exercise independent judgement.",
+      "id": "p31",
+      "zh": "将更多的推理和决策权下放给模型将越来越诱人,因为模型越来越快,能力也越来越强。我们需要采取反补贴奖励措施,使人们彻底审查相应的模型产出,并作出独立判断。",
+      "en": "Delegating more reasoning and decision-making to models will become increasingly tempting as they become faster and more capable. We need countervailing incentives for people to thoroughly scrutinize consequential model outputs and exercise independent judgement."
+    },
+    {
+      "kind": "paragraph",
+      "text": "At OpenAI, we maintain these incentives through human authorship and explicit review of safety cases⁠. Owners must be able to explain why the evidence supports their assessment and what would change their minds. The precise wording may evolve, but at the time of writing, we ask workload owners to make the following attestation:",
+      "id": "p32",
+      "zh": "在OpenAI, (英语).我们通过人类著作权 和明确审查安全案件来维持这些激励机制。业主必须能够解释为什么证据支持他们的评估,以及什么会改变他们的想法。确切的措辞可能会演变,但是,在撰写本报告时,我们请工作量所有人提供以下证明:",
+      "en": "At OpenAI, we maintain these incentives through human authorship and explicit review of safety cases⁠. Owners must be able to explain why the evidence supports their assessment and what would change their minds. The precise wording may evolve, but at the time of writing, we ask workload owners to make the following attestation:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "I understand clearly the kinds of jobs that are covered by this safety case. I understand the protections mandated by this safety case. I believe that jobs running under this safety case as-described in good faith will not cause safety incidents, including sandbox escape. [...]",
+      "id": "p33",
+      "zh": "我清楚地理解这起安全案件所覆盖的工作类型.我理解这个安全案件授权的保护。我相信,在这个安全案件中 善意地描述的工作 不会造成安全事故,包括沙箱逃脱。[...]",
+      "en": "I understand clearly the kinds of jobs that are covered by this safety case. I understand the protections mandated by this safety case. I believe that jobs running under this safety case as-described in good faith will not cause safety incidents, including sandbox escape. [...]"
+    },
+    {
+      "kind": "paragraph",
+      "text": "If an incident occurs, owners are responsible for investigating what went wrong and addressing deficiencies in the case.",
+      "id": "p34",
+      "zh": "如果发生意外业主负责调查出错的原因,并解决案件中的缺陷。",
+      "en": "If an incident occurs, owners are responsible for investigating what went wrong and addressing deficiencies in the case."
+    },
+    {
+      "kind": "heading",
+      "text": "3. We intend to keep recursive self-improvement (RSI) under human direction",
+      "id": "p35",
+      "zh": "3 (简体中文).我们打算把递归自我改进(RSI)置于人的指导下",
+      "en": "3. We intend to keep recursive self-improvement (RSI) under human direction"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Full recursive self-improvement is a closed development loop in which AI systems design, train, and use successive generations of models, without humans assessing the research and deciding which results to adopt or scale.",
+      "id": "p36",
+      "zh": "完全递归自我改进是一个封闭的开发循环,其中AI系统设计,火车,并且使用历代的模型,人类没有评估研究并决定采用或扩大哪些结果。",
+      "en": "Full recursive self-improvement is a closed development loop in which AI systems design, train, and use successive generations of models, without humans assessing the research and deciding which results to adopt or scale."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Automating experiments or synthetic-data generation within human-defined and reviewed limits does not by itself constitute full RSI, though it can still create significant risks and require pacing. Human involvement is necessary but not sufficient for meaningful control: even research we understand can rapidly produce systems that we cannot reliably evaluate, align, or safeguard.",
+      "id": "p37",
+      "zh": "在人类确定和审查的限度内进行自动化实验或合成数据生成本身并不构成完整的RSI,虽然它仍然可以带来重大风险,需要加快速度。人类的参与是必要的,但不足以进行有意义的控制:即使是研究,我们也能迅速产生系统 我们无法可靠地评价,校对,或保障措施。",
+      "en": "Automating experiments or synthetic-data generation within human-defined and reviewed limits does not by itself constitute full RSI, though it can still create significant risks and require pacing. Human involvement is necessary but not sufficient for meaningful control: even research we understand can rapidly produce systems that we cannot reliably evaluate, align, or safeguard."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We are not pursuing full recursive self-improvement2. Even at current levels of automation, maintaining human understanding of AI-assisted research doesn’t happen by default. Our goal is to preserve researchers’ ability to follow the research and make deliberate, informed decisions about advances in capability, even when doing so slows progress.",
+      "id": "p38",
+      "zh": "我们没有追求完全递归自我改进2。即使在目前的自动化水平上,维持人类对人工智能辅助研究的理解并非默认发生。我们的目标是保持研究人员跟踪研究的能力,并作出深思熟虑的决定,关于能力进步的知情决定,即便这样做也会放慢进展速度。",
+      "en": "We are not pursuing full recursive self-improvement2. Even at current levels of automation, maintaining human understanding of AI-assisted research doesn’t happen by default. Our goal is to preserve researchers’ ability to follow the research and make deliberate, informed decisions about advances in capability, even when doing so slows progress."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We want to train models that are capable of conducting large-scale experiments and proposing new approaches to AI development. But before incorporating a method into large-scale training, a human research owner should present the experimental evidence and answer questions from researchers with relevant expertise. Decisions to train or deploy the resulting systems must also be supported by safety cases⁠ critically reviewed by humans. To help assess how effective this oversight is in practice, we are developing quantitative metrics of researchers’ understanding and control of AI-assisted research.",
+      "id": "p39",
+      "zh": "我们希望培训能够进行大规模实验的模型,并提出开发AI的新办法.但在将一种方法纳入大规模培训之前,人类研究的拥有者应提出实验证据,并回答具有相关专门知识的研究人员提出的问题。培训或部署相关系统的决定也必须得到安全案例的支持,由人类进行严格审查。为了帮助评估这种监督在实践中的效力,我们正在制定定量的衡量标准,以衡量研究人员对AI辅助研究的理解和控制。",
+      "en": "We want to train models that are capable of conducting large-scale experiments and proposing new approaches to AI development. But before incorporating a method into large-scale training, a human research owner should present the experimental evidence and answer questions from researchers with relevant expertise. Decisions to train or deploy the resulting systems must also be supported by safety cases⁠ critically reviewed by humans. To help assess how effective this oversight is in practice, we are developing quantitative metrics of researchers’ understanding and control of AI-assisted research."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This is an area where we should move in lockstep as an industry, which is why we need shared standards across developers. We will continue to share measurements of our progress, as outlined in Perplexity and Intelligence⁠, and work towards shared rules on pacing development.",
+      "id": "p40",
+      "zh": "这个领域,我们应该作为一个行业 紧紧地移动,这就是为什么我们需要所有开发者共同的标准。我们将继续分享我们进展的衡量标准,如《困惑与情报》所述,并努力制订关于发展速度的共同规则。",
+      "en": "This is an area where we should move in lockstep as an industry, which is why we need shared standards across developers. We will continue to share measurements of our progress, as outlined in Perplexity and Intelligence⁠, and work towards shared rules on pacing development."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Human understanding is both necessary for meaningful oversight and a goal in its own right. A comprehensible future can still be transformative. The approach outlined here is a starting point, combining research that expands our capacity for understanding with informed human judgment and accountability.",
+      "id": "p41",
+      "zh": "人的理解对有意义的监督是必要的,而目标本身也是必要的。一个可理解的未来仍然可以带来变革。这里概述的方法是一个起点,将扩大我们理解能力的研究与知情的人类判断和问责制结合起来。",
+      "en": "Human understanding is both necessary for meaningful oversight and a goal in its own right. A comprehensible future can still be transformative. The approach outlined here is a starting point, combining research that expands our capacity for understanding with informed human judgment and accountability."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As we have said before⁠: we would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future. This is a commitment every frontier lab should be willing to make.",
+      "id": "p42",
+      "zh": "正如我们以前说过的那样:我们宁愿建立超级情报机构,也不愿以放弃人类对自己未来的控制的方式建立这种情报机构。这是每个前沿实验室都愿意做出的承诺。",
+      "en": "As we have said before⁠: we would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future. This is a commitment every frontier lab should be willing to make."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Here, augmentation refers to tools and interfaces that support our existing cognitive abilities; it does not assume biological enhancement or brain-computer interfaces.↩",
+      "id": "p43",
+      "zh": "在这里,增强是指支持我们现有认知能力的工具和接口;它不假定生物增强或大脑-计算机接口。",
+      "en": "Here, augmentation refers to tools and interfaces that support our existing cognitive abilities; it does not assume biological enhancement or brain-computer interfaces.↩"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Naming one of our research teams “RSI” has created confusion about whether we intend for AI systems to build their successors without human direction or oversight. To clarify our focus, we are renaming that team Research Intelligence.↩",
+      "id": "p44",
+      "zh": "将我们的一个研究小组命名为“RSI”,使我们对AI系统是否打算建立其继承者而不受人的指导或监督产生混乱。为了澄清我们的焦点,我们正在重命名团队 研究情报。",
+      "en": "Naming one of our research teams “RSI” has created confusion about whether we intend for AI systems to build their successors without human direction or oversight. To clarify our focus, we are renaming that team Research Intelligence.↩"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p8",
+      "zh": "AI的研究,特别是,要求更高的理解标准,以保持有意义的人类监督。我们对深入学习的理论理解仍然有限,更严格地说明这些系统如何运作是一项重要的研究目标。",
+      "en": "AI research, in particular, demands a higher standard of understanding to preserve meaningful human oversight. Our theoretical understanding of deep learning remains limited, and developing a more rigorous account of how these systems work is an important research goal."
+    },
+    {
+      "paragraphId": "p11",
+      "zh": "一个可理解的未来仍然可以带来变革。我们目前只能梦见的许多进展,在人工智能增强的人类理解1 的范围内,是有可能实现的。",
+      "en": "A comprehensible future can still be transformative. Many advances we can only currently dream of today are likely achievable within the limits of AI-augmented human understanding1."
+    },
+    {
+      "paragraphId": "p38",
+      "zh": "我们没有追求完全递归自我改进2。即使在目前的自动化水平上,维持人类对人工智能辅助研究的理解并非默认发生。",
+      "en": "We are not pursuing full recursive self-improvement2. Even at current levels of automation, maintaining human understanding of AI-assisted research doesn’t happen by default."
+    },
+    {
+      "paragraphId": "p39",
+      "zh": "我们希望培训能够进行大规模实验的模型,并提出开发AI的新办法.但在将一种方法纳入大规模培训之前,人类研究的拥有者应提出实验证据,并回答具有相关专门知识的研究人员提出的问题。培训或部署相关系统的决定也必须得到安全案例的支持,由人类进行严格审查。",
+      "en": "We want to train models that are capable of conducting large-scale experiments and proposing new approaches to AI development. But before incorporating a method into large-scale training, a human research owner should present the experimental evidence and answer questions from researchers with relevant expertise."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "9c58de7c8c649c5b8bb3478e0ad6f6d6c2a6d04368e528227e5f781779c4bca2"
+}

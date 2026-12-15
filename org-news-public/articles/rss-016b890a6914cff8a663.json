@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-016b890a6914cff8a663",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+  "sourceTitle": "Meet the new Gemini agent, built to stay steps ahead",
+  "status": "ready",
+  "attemptedAt": "2026-12-15T07:40:43.115441+00:00",
+  "fetchedAt": "2026-12-15T07:40:46.269555+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+  "language": "en",
+  "originalTitle": "Meet the new Gemini agent, built to stay steps ahead",
+  "author": "Josh Woodward",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Every day, millions of people turn to Gemini to answer quick questions, work through tough problems, and cross errands off their list. Because real life rarely fits into neat boxes, those moments connect across your day: a school email changes your afternoon calendar, a quick lookup turns into a phone call you need to make, and a rough idea on your commute becomes a plan you want to put in motion.",
+      "id": "p1",
+      "zh": "每天都会数百万人转向Gemini 回答快速的问题,努力解决困难问题,和交叉出任务 从他们的名单上。因为真正的生活很少适合 整洁的盒子,这些瞬间连接着你的一天:学校的电子邮件会改变你的下午日历,一个快速的检查变成一个电话 你需要做,而关于你通勤的粗略想法 成了你想要启动的计划",
+      "en": "Every day, millions of people turn to Gemini to answer quick questions, work through tough problems, and cross errands off their list. Because real life rarely fits into neat boxes, those moments connect across your day: a school email changes your afternoon calendar, a quick lookup turns into a phone call you need to make, and a rough idea on your commute becomes a plan you want to put in motion."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Today, we're taking a major step toward our vision of making Gemini a universal AI assistant. Building on Gemini's ability to complete everyday tasks for free in 190+ countries, we're introducing the new Gemini agent, a personal, proactive, and powerful way to get things done in one continuous conversation, starting in the U.S., Canada, Australia, and South Korea, and bringing new agentic capabilities to Gemini Live globally 1, all at no cost.",
+      "id": "p2",
+      "zh": "今天,我们...我们正在朝着让Gemini成为通用AI助手的愿景迈出重要一步.利用Gemini在190多个国家免费完成日常任务的能力,我们正在介绍新的双子星智能体一个个人,主动,和强大的方法 使事情 在一个持续的对话,从美国开始,加拿大澳大利亚与韩国,并给Gemini生活带来新的代理能力,全部免费。",
+      "en": "Today, we're taking a major step toward our vision of making Gemini a universal AI assistant. Building on Gemini's ability to complete everyday tasks for free in 190+ countries, we're introducing the new Gemini agent, a personal, proactive, and powerful way to get things done in one continuous conversation, starting in the U.S., Canada, Australia, and South Korea, and bringing new agentic capabilities to Gemini Live globally 1, all at no cost."
+    },
+    {
+      "kind": "heading",
+      "text": "Introducing the new Gemini agent",
+      "id": "p3",
+      "zh": "介绍新的双子星代理",
+      "en": "Introducing the new Gemini agent"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Getting help from Gemini should be as easy as talking to a trusted assistant. That’s why we’re introducing a new way to use Gemini, built to keep up with your day from start to finish. Starting today in the U.S., Canada, Australia, and South Korea, the new Gemini agent brings personal, proactive, and powerful help into one continuous conversation across mobile, web, macOS, and Windows, whether you’re typing or talking.",
+      "id": "p4",
+      "zh": "从Gemini寻求帮助应该和与信任的助手交谈一样容易.因此,我们引入了一种新的使用Gemini的方法,从头到尾都是为了跟得上你的一天从今天开始在美国,加拿大澳大利亚与韩国,新的双子星智能体带来了个人,主动,和强大的帮助 一个持续的对话跨移动,网页,马科斯,和视窗,无论您在打字还是说话。",
+      "en": "Getting help from Gemini should be as easy as talking to a trusted assistant. That’s why we’re introducing a new way to use Gemini, built to keep up with your day from start to finish. Starting today in the U.S., Canada, Australia, and South Korea, the new Gemini agent brings personal, proactive, and powerful help into one continuous conversation across mobile, web, macOS, and Windows, whether you’re typing or talking."
+    },
+    {
+      "kind": "list",
+      "text": "One ongoing thread that remembers where you left off: Instead of starting from scratch or switching modes as your day unfolds, quick questions, ongoing plans, and background errands now live together in one continuous conversation in the new \"Agent\" tab. Ask what time a museum opens, hand off getting tickets, and move on while Gemini handles the legwork behind the scenes.",
+      "id": "p5",
+      "zh": "一条不断的线 记得你离开的地方:而不是从头开始 或切换模式 随着你的一天展开,快速提问,现行计划,和背景任务 现在住在一起 在一个连续的对话 在新的\"代理\"标签。问博物馆什么时候开馆?手拿开票,在Gemini处理幕后腿部工作的同时继续前进.",
+      "en": "One ongoing thread that remembers where you left off: Instead of starting from scratch or switching modes as your day unfolds, quick questions, ongoing plans, and background errands now live together in one continuous conversation in the new \"Agent\" tab. Ask what time a museum opens, hand off getting tickets, and move on while Gemini handles the legwork behind the scenes."
+    },
+    {
+      "kind": "list",
+      "text": "Proactive help, only when it counts: Each morning, wake up to a tailored rundown right in your conversation, pulling together top priorities, schedule clashes, and key updates from your inbox and calendar. Throughout the day, Gemini stays quiet unless something is worth the nudge: flagging an unpaid invoice before a late fee hits, catching a double-booking, surfacing an urgent email that needs a reply, or spotting an unfinished to-do like a rental car you still need for an upcoming hotel stay. Want Gemini to focus on different updates? Tell it in plain language, and it adjusts.",
+      "id": "p6",
+      "zh": "主动帮助,只有在计算时:每天早上,我都会...在你的谈话中 醒来就被一个量身定制的倒闭,将最高优先放在一起日程冲突,和从收件箱和日历中更新的密钥。整个白天,Gemini保持安静 除非有东西值得一击:在迟付费用之前先开一张未付发票,买双层订书机浏览一个紧急的电子邮件 需要一个答复,或发现一个未完成的待办事宜 就像租来的汽车 你仍然需要一个即将到来的酒店住宿。想要Gemini专注于不同的更新吗?用简单的语言说和它调整。",
+      "en": "Proactive help, only when it counts: Each morning, wake up to a tailored rundown right in your conversation, pulling together top priorities, schedule clashes, and key updates from your inbox and calendar. Throughout the day, Gemini stays quiet unless something is worth the nudge: flagging an unpaid invoice before a late fee hits, catching a double-booking, surfacing an urgent email that needs a reply, or spotting an unfinished to-do like a rental car you still need for an upcoming hotel stay. Want Gemini to focus on different updates? Tell it in plain language, and it adjusts."
+    },
+    {
+      "kind": "list",
+      "text": "Real-time visual cues at a glance: As Gemini shifts from knowing to doing, our Gemini logo comes to life in real time to show what Gemini is up to as it listens, thinks, works quietly in the background, or pauses for your input. It even morphs into familiar Google icons like Gmail, Calendar, and Shopping as it works across your apps.",
+      "id": "p7",
+      "zh": "实时视觉提示一览:随着Gemini从知情到做,我们的双子星标志 实时出现 显示双子星在听什么认为,在背景中安静地工作,或用于输入的暂停。它甚至演变成像Gmail这样的熟悉的Google图标,日历,和购物,因为它工作 在你的应用程序。",
+      "en": "Real-time visual cues at a glance: As Gemini shifts from knowing to doing, our Gemini logo comes to life in real time to show what Gemini is up to as it listens, thinks, works quietly in the background, or pauses for your input. It even morphs into familiar Google icons like Gmail, Calendar, and Shopping as it works across your apps."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Everything is backed by the privacy and security safeguards you expect from Google. You can check live progress anytime in Activity, jump in to take over the screen yourself, and confirm important actions like sending messages or completing purchases with a quick voice or 1-tap approval. Background web work runs inside dedicated, hardware-isolated virtual machines powered by Google Cloud's Agent Compute Engine, and our updated privacy controls give you clear, independent control over your history and connected apps.",
+      "id": "p8",
+      "zh": "所有事情都由你期待的Google的隐私和安全保障来支撑.你可以随时在活动现场检查进展自己跳进去接管屏幕并证实重要行动,如发送信息或以快速语音或1-tap批准完成采购。背景网络工作运行在专用的,由Google Cloud代理计算引擎提供动力的硬件同位化虚拟机,而我们更新的隐私控制 让你清楚,独立控制您的历史和连接的应用程序 。",
+      "en": "Everything is backed by the privacy and security safeguards you expect from Google. You can check live progress anytime in Activity, jump in to take over the screen yourself, and confirm important actions like sending messages or completing purchases with a quick voice or 1-tap approval. Background web work runs inside dedicated, hardware-isolated virtual machines powered by Google Cloud's Agent Compute Engine, and our updated privacy controls give you clear, independent control over your history and connected apps."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Your individual, focused chats aren't going anywhere. Whenever you want a clean slate to work through a complex problem, draft something meaningful, code, or dive into Notebooks, they're right where you left them. Over time, Chat and Tasks will come together there too, so Gemini automatically knows what to do from your prompt without you having to flip a toggle.",
+      "id": "p9",
+      "zh": "你的个人,专注的聊天是不会去任何地方。每当你想解决一个复杂的问题时起草一些有意义的东西,代码,或潜入记事本,他们就在你留下的地方随着时间的推移,聊天和任务也会一起到那里Gemini自动知道该怎么做 无需翻转一个切换。",
+      "en": "Your individual, focused chats aren't going anywhere. Whenever you want a clean slate to work through a complex problem, draft something meaningful, code, or dive into Notebooks, they're right where you left them. Over time, Chat and Tasks will come together there too, so Gemini automatically knows what to do from your prompt without you having to flip a toggle."
+    },
+    {
+      "kind": "heading",
+      "text": "Built to get real work done",
+      "id": "p10",
+      "zh": "建造以完成真正的工作",
+      "en": "Built to get real work done"
+    },
+    {
+      "kind": "paragraph",
+      "text": "What makes Gemini unique is how effortlessly it works from day one. Because your Gmail, Calendar, Drive, Photos, saved logins, and more already live securely under one Google roof, there is no complicated setup required. With Personal Intelligence, which connects information across the Google apps you choose, Gemini already understands your schedule, preferences, and ongoing plans.",
+      "id": "p11",
+      "zh": "Gemini的独特之处在于它从第一天起就无功而返因为你的Gmail,日历,开车照片, 照片, 照片, 照片,已保存的登录,更安全地生活在谷歌的屋顶下不需要复杂的设置。有个人情报在您选择的 Google 应用程序中连接信息,Gemini已经理解你的日程安排了首选,和进行中的计划。",
+      "en": "What makes Gemini unique is how effortlessly it works from day one. Because your Gmail, Calendar, Drive, Photos, saved logins, and more already live securely under one Google roof, there is no complicated setup required. With Personal Intelligence, which connects information across the Google apps you choose, Gemini already understands your schedule, preferences, and ongoing plans."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Whether you're tackling one task or handing off several at once, Gemini handles the legwork across your apps and the web:",
+      "id": "p12",
+      "zh": "无论你是为了完成一个任务 还是一次交出几个任务Gemini处理你的应用程序和网络上的腿部工作:",
+      "en": "Whether you're tackling one task or handing off several at once, Gemini handles the legwork across your apps and the web:"
+    },
+    {
+      "kind": "list",
+      "text": "Work across your everyday apps: Pull deadlines or household emails onto your Google Calendar, stage draft replies in Gmail, and research products and prices across the web without juggling dozens of open tabs.",
+      "id": "p13",
+      "zh": "工作在你的日常应用程序上:在您的 Google 日历上调出最后期限或家庭邮件,阶段答复草案,载于Gmail,和研究产品 和价格 整个网络 没有杂乱无章的几十个公开标签。",
+      "en": "Work across your everyday apps: Pull deadlines or household emails onto your Google Calendar, stage draft replies in Gmail, and research products and prices across the web without juggling dozens of open tabs."
+    },
+    {
+      "kind": "list",
+      "text": "Sign in on your terms: When an errand hits a login screen, with your permission Gemini can sign in securely through Google Password Manager without exposing your passwords so it can finish the job on its own.",
+      "id": "p14",
+      "zh": "签个字吧当一个任务击中登录屏幕时,用你的许可Gemini可以安全地通过Google密码管理器签名,而不会暴露你的密码,这样它就可以自己完成任务.",
+      "en": "Sign in on your terms: When an errand hits a login screen, with your permission Gemini can sign in securely through Google Password Manager without exposing your passwords so it can finish the job on its own."
+    },
+    {
+      "kind": "list",
+      "text": "Securely purchase when the time is right: Have Gemini monitor for deals on any product and securely check out with Google Pay 2 when a promo hits. On eligible products, checkout will soon be powered by the Universal Commerce Protocol (UCP), making for an even faster and more reliable experience from start to finish. You keep your card rewards and can track your receipts in Wallet.",
+      "id": "p15",
+      "zh": "时间合适时安全购买 :拥有Gemini监控器 任何产品交易 安全地检查Google Pay 2 当一个促销点击。关于合格产品,将很快通过《世界商业议定书》为停机提供动力。从开始到结束,可以取得更快、更可靠的经验。你保留你的卡奖励 并可以追踪你的收据 在钱包。",
+      "en": "Securely purchase when the time is right: Have Gemini monitor for deals on any product and securely check out with Google Pay 2 when a promo hits. On eligible products, checkout will soon be powered by the Universal Commerce Protocol (UCP), making for an even faster and more reliable experience from start to finish. You keep your card rewards and can track your receipts in Wallet."
+    },
+    {
+      "kind": "list",
+      "text": "Skip the hold music: When you need to compare quotes from local repair shops, check store availability, or book a service appointment, Gemini can call businesses under your direction and drop a crisp summary right in chat. 3",
+      "id": "p16",
+      "zh": "跳过控股音乐 :当你需要比较当地修理店的报价时检查存储可用性,或订定服务合同,Gemini可以在你的指导下给企业打电话,然后在聊天时把简洁的总结放出来。3个",
+      "en": "Skip the hold music: When you need to compare quotes from local repair shops, check store availability, or book a service appointment, Gemini can call businesses under your direction and drop a crisp summary right in chat. 3"
+    },
+    {
+      "kind": "list",
+      "text": "Stay on top of your text messages: Rolling out in beta on Android 4 soon, you can also choose to connect Google Messages so that Gemini can pull details from your texts, catch you up on chats, and help draft and send replies. Your full message history continues to be private to you. Turn it on in Settings or when prompted the next time you open Gemini on Android.",
+      "id": "p17",
+      "zh": "保留在您的短信上 :很快在Android 4上推出Beta您也可以选择连接 Google Messages 以便Gemini从您的文本中提取细节,追上你聊天,并且帮助起草和发送答复。你的完整信息 历史仍然对你保密。在设置中或下次在Android上打开Gemini时打开它。",
+      "en": "Stay on top of your text messages: Rolling out in beta on Android 4 soon, you can also choose to connect Google Messages so that Gemini can pull details from your texts, catch you up on chats, and help draft and send replies. Your full message history continues to be private to you. Turn it on in Settings or when prompted the next time you open Gemini on Android."
+    },
+    {
+      "kind": "heading",
+      "text": "New agentic capabilities in Gemini Live",
+      "id": "p18",
+      "zh": "Gemini现场的新代理能力",
+      "en": "New agentic capabilities in Gemini Live"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Voice is quickly becoming one of the easiest, most natural ways to get help, especially during life's busiest moments when your hands are full.",
+      "id": "p19",
+      "zh": "声音正在迅速成为最简单的声音之一最自然的方法来寻求帮助,特别是在你手忙脚乱的 人生最繁忙的时刻",
+      "en": "Voice is quickly becoming one of the easiest, most natural ways to get help, especially during life's busiest moments when your hands are full."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Starting today, we’re launching new agentic capabilities in Gemini Live on Android and iOS, powered by our new Gemini 4 Live model. Gemini Live is now the only place you can talk things through, show what you see, and hand off tasks that keep working after you hang up, free of charge in 70+ languages and dialects.",
+      "id": "p20",
+      "zh": "从今天开始我们在Gemini现场和iOS推出新的代理能力,由我们的新Gemini四号直播模型提供动力.Gemini生活是你唯一能谈事情的地方显示你所看到的,并交出任务 继续工作后,挂断,70+语言和方言免费.",
+      "en": "Starting today, we’re launching new agentic capabilities in Gemini Live on Android and iOS, powered by our new Gemini 4 Live model. Gemini Live is now the only place you can talk things through, show what you see, and hand off tasks that keep working after you hang up, free of charge in 70+ languages and dialects."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Now you can go straight from live video and natural conversation to Gemini taking real action in the background:",
+      "id": "p21",
+      "zh": "现在,你可以直接从现场视频和自然对话到Gemini,在背景中采取真正的行动:",
+      "en": "Now you can go straight from live video and natural conversation to Gemini taking real action in the background:"
+    },
+    {
+      "kind": "list",
+      "text": "Show what you see, then act on it: Point your camera or share your screen to turn what's in front of you into organized action, whether scanning items in a store into a holiday wishlist, scanning a shelf of storage bins to inventory what's inside a Google Sheet, or comparing products online and saving them to a Google Doc.",
+      "id": "p22",
+      "zh": "显示你所看到的,然后按它行事:瞄准你的相机或者分享你的屏幕 将你面前的东西变成有组织的行动是否将商店中的物品扫描成假日愿望列表,扫描一个储存箱的架子 以清点谷歌表里的内容,或在网上比较产品 并将其保存在谷歌的文档。",
+      "en": "Show what you see, then act on it: Point your camera or share your screen to turn what's in front of you into organized action, whether scanning items in a store into a holiday wishlist, scanning a shelf of storage bins to inventory what's inside a Google Sheet, or comparing products online and saving them to a Google Doc."
+    },
+    {
+      "kind": "list",
+      "text": "Keep talking and steer on the fly: Rattle off several errands in one breath, pause to think out loud, or change direction mid-sentence while Gemini works in parallel across Gmail, Calendar, Drive, Docs, Sheets, and the web.",
+      "id": "p23",
+      "zh": "继续说话 向苍蝇方向走在一口气内 跑出几条小路暂停,大声思考,或改变中刑方向 而Gemini平行工作 在Gmail,日历,开车医生,工作单,和网络。",
+      "en": "Keep talking and steer on the fly: Rattle off several errands in one breath, pause to think out loud, or change direction mid-sentence while Gemini works in parallel across Gmail, Calendar, Drive, Docs, Sheets, and the web."
+    },
+    {
+      "kind": "list",
+      "text": "Progress that continues after you hang up: Lock your phone or head into a meeting, and Gemini keeps finishing what you kicked off, notifying you when your Doc, Sheet, draft email, or research is ready to review.",
+      "id": "p24",
+      "zh": "挂断后仍在继续的进展 :把你的电话锁上 或去开会,和Gemini继续完成 你踢出,当医生通知你时,工作单,电子邮件草稿,或研究准备审查。",
+      "en": "Progress that continues after you hang up: Lock your phone or head into a meeting, and Gemini keeps finishing what you kicked off, notifying you when your Doc, Sheet, draft email, or research is ready to review."
+    },
+    {
+      "kind": "heading",
+      "text": "Try it now, free of charge",
+      "id": "p25",
+      "zh": "试试看免费",
+      "en": "Try it now, free of charge"
+    },
+    {
+      "kind": "list",
+      "text": "The new Gemini agent: Rolling out today and ramping up over the coming days at no cost to eligible users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows, expanding to more countries early next year. Open the Gemini app and select the new \"Agent\" tab from the left menu (or tap the prompt on your home screen) to jump in.",
+      "id": "p26",
+      "zh": "新的双子星智能体:今天推出 并在未来几天里升级 对在美国的合格用户免费,加拿大澳大利亚和南朝鲜穿越安卓,iOS, (英语).网页,马科斯,和视窗,明年初扩大到更多的国家。打开Gemini应用程序,从左菜单中选择新的\"代理\"标签(或点击您家用屏幕上的提示)来跳入.",
+      "en": "The new Gemini agent: Rolling out today and ramping up over the coming days at no cost to eligible users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows, expanding to more countries early next year. Open the Gemini app and select the new \"Agent\" tab from the left menu (or tap the prompt on your home screen) to jump in."
+    },
+    {
+      "kind": "list",
+      "text": "Upgraded Gemini Live on mobile: Rolling out globally today at no cost on Android and iOS across 70+ languages where Gemini Live is available. Tap the Live icon in the Gemini app to start talking, sharing your camera or screen, and handing off errands hands-free.",
+      "id": "p27",
+      "zh": "在手机上升级Gemini Live :今天在全球免费推出Android和iOS,使用GeminiLive的70+语言.点击Gemini应用程序中的Live图标开始说话,分享您的相机或屏幕,并交付无手的作业。",
+      "en": "Upgraded Gemini Live on mobile: Rolling out globally today at no cost on Android and iOS across 70+ languages where Gemini Live is available. Tap the Live icon in the Gemini app to start talking, sharing your camera or screen, and handing off errands hands-free."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Give it a try on whatever is piling up on your list this week, and let us know what you think.",
+      "id": "p28",
+      "zh": "试一下你这周的榜单上的任何内容并让我们知道你的想法。",
+      "en": "Give it a try on whatever is piling up on your list this week, and let us know what you think."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p2",
+      "zh": "今天,我们...我们正在朝着让Gemini成为通用AI助手的愿景迈出重要一步.利用Gemini在190多个国家免费完成日常任务的能力,我们正在介绍新的双子星智能体一个个人,主动,和强大的方法 使事情 在一个持续的对话,从美国开始,加拿大澳大利亚与韩国,并给Gemini生活带来新的代理能力,全部免费。",
+      "en": "Today, we're taking a major step toward our vision of making Gemini a universal AI assistant. Building on Gemini's ability to complete everyday tasks for free in 190+ countries, we're introducing the new Gemini agent, a personal, proactive, and powerful way to get things done in one continuous conversation, starting in the U.S., Canada, Australia, and South Korea, and bringing new agentic capabilities to Gemini Live globally 1, all at no cost."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "从Gemini寻求帮助应该和与信任的助手交谈一样容易.因此,我们引入了一种新的使用Gemini的方法,从头到尾都是为了跟得上你的一天从今天开始在美国,加拿大澳大利亚与韩国,新的双子星智能体带来了个人,主动,和强大的帮助 一个持续的对话跨移动,网页,马科斯,和视窗,无论您在打字还是说话。",
+      "en": "Getting help from Gemini should be as easy as talking to a trusted assistant. That’s why we’re introducing a new way to use Gemini, built to keep up with your day from start to finish."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "一条不断的线 记得你离开的地方:而不是从头开始 或切换模式 随着你的一天展开,快速提问,现行计划,和背景任务 现在住在一起 在一个连续的对话 在新的\"代理\"标签。问博物馆什么时候开馆?手拿开票,在Gemini处理幕后腿部工作的同时继续前进.",
+      "en": "One ongoing thread that remembers where you left off: Instead of starting from scratch or switching modes as your day unfolds, quick questions, ongoing plans, and background errands now live together in one continuous conversation in the new \"Agent\" tab. Ask what time a museum opens, hand off getting tickets, and move on while Gemini handles the legwork behind the scenes."
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "主动帮助,只有在计算时:每天早上,我都会...在你的谈话中 醒来就被一个量身定制的倒闭,将最高优先放在一起日程冲突,和从收件箱和日历中更新的密钥。整个白天,Gemini保持安静 除非有东西值得一击:在迟付费用之前先开一张未付发票,买双层订书机浏览一个紧急的电子邮件 需要一个答复,或发现一个未完成的待办事宜 就像租来的汽车 你仍然需要一个即将到来的酒店住宿。",
+      "en": "Proactive help, only when it counts: Each morning, wake up to a tailored rundown right in your conversation, pulling together top priorities, schedule clashes, and key updates from your inbox and calendar. Throughout the day, Gemini stays quiet unless something is worth the nudge: flagging an unpaid invoice before a late fee hits, catching a double-booking, surfacing an urgent email that needs a reply, or spotting an unfinished to-do like a rental car you still need for an upcoming hotel stay."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "c72fc0743098df13e09cc7b383c6cab2f289505d8560bcd7eb6bf184517b60e2"
+}

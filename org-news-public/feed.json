@@ -1,6 +1,103 @@
 {
   "articles": [
     {
+      "id": "rss-016b890a6914cff8a663",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "summary": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "date": "2026-12-14",
+      "categories": [
+        "运营模式",
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Meet the new Gemini agent, built to stay steps ahead",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-85466cb5fb9f1a028b48",
+      "title": "The biggest upgrade to Gemini Live yet",
+      "summary": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "date": "2026-12-14",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "The biggest upgrade to Gemini Live yet",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-062ab09e0119b326dbd6",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "date": "2026-12-14",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Preserving human understanding in the age of superintelligence",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-07658956d3a447949aaa",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "date": "2026-12-14",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Is insurance the answer?",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-be7dd943d58146611d41",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "date": "2026-12-14",
+      "categories": [
+        "人才结构"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "How teams across MIXI build software with Codex",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-cf43bdf1328935a67eb6",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "date": "2026-12-14",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "sourceId": "openai"
+    },
+    {
       "id": "rss-5543a982f0de6d2a70ce",
       "title": "10 years of showing our work in health and AI",
       "summary": "Ten years after our paper on detecting diabetic retinopathy, here’s what a decade of peer-reviewed health research has taught us.",
@@ -4408,35 +4505,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-14T10:00:02.429978+00:00",
-      "lastSuccess": "2026-12-14T10:00:02.521514+00:00",
+      "attemptedAt": "2026-12-15T07:40:39.101069+00:00",
+      "lastSuccess": "2026-12-15T07:40:39.199743+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-14T10:00:02.430894+00:00",
-      "lastSuccess": "2026-12-14T10:00:02.576818+00:00",
-      "count": 11
+      "attemptedAt": "2026-12-15T07:40:39.101709+00:00",
+      "lastSuccess": "2026-12-15T07:40:39.248366+00:00",
+      "count": 10
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-14T10:00:02.431443+00:00",
-      "lastSuccess": "2026-12-14T10:00:02.516450+00:00",
+      "attemptedAt": "2026-12-15T07:40:39.102089+00:00",
+      "lastSuccess": "2026-12-15T07:40:39.246170+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-14T10:00:02.432174+00:00",
-      "lastSuccess": "2026-12-14T10:00:03.590231+00:00",
+      "attemptedAt": "2026-12-15T07:40:39.102492+00:00",
+      "lastSuccess": "2026-12-15T07:40:40.187060+00:00",
       "count": 3
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-14T10:00:03.591627+00:00",
-  "nextRefresh": "2026-12-14T10:17:00+00:00",
+  "lastRefresh": "2026-12-15T07:40:40.188097+00:00",
+  "nextRefresh": "2026-12-15T10:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "176adecfafc0697c3a30bfd3fa11b63089c8e1b876520df94e2139e67ee0f730"
+  "bilingualRevision": "388f18c31f1cacfb6aa71e4ffff3ecab7f0394dbf649f67a6653053965ec5b33"
 }

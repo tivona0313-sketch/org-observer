@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-15T07:40:43.074713+00:00",
-  "revision": "388f18c31f1cacfb6aa71e4ffff3ecab7f0394dbf649f67a6653053965ec5b33",
+  "generatedAt": "2026-12-16T04:45:43.375264+00:00",
+  "revision": "0eb9f4a209518efb496ac84b64ee3fd4728936b67622057c703ed182dca7d258",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -399,6 +399,226 @@
         "takeaway": "Record management's judgments about the future separately from the changes that actually occur, and then continuously track subsequent organizational actions.",
         "question": "Are we providing employees with time, real tasks, and feedback for AI learning, rather than just making demands?",
         "caveat": "The forward-looking judgments in the 2025 open letter are not realized results; they should be continuously reassessed in light of subsequent facts."
+      }
+    },
+    "rss-c876e3b0ceac1fe4b518": {
+      "original": {
+        "title": "Gemini Decision 2: A frontier decision model",
+        "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+        "sourceTitle": "Gemini Decision 2: A frontier decision model",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "Gemini决定2:前沿决定模式",
+        "summary": "Gemini决定2:一个更快的,API升级,长篇大论,多式联运,和路由任务。",
+        "sourceTitle": "Gemini决定2:前沿决定模式",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Gemini Decision 2: A frontier decision model",
+        "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+        "sourceTitle": "Gemini Decision 2: A frontier decision model",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-a1bd67d3452098ef5127": {
+      "original": {
+        "title": "A more helpful creative agent in Google Flow",
+        "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+        "sourceTitle": "A more helpful creative agent in Google Flow",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "Google Flow中更有用的创意代理",
+        "summary": "Google Flow代理进入AI Ultra的实验预览,在一个工作空间帮助将简报转换成完成的多镜头视频。",
+        "sourceTitle": "Google Flow中更有用的创意代理",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "A more helpful creative agent in Google Flow",
+        "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+        "sourceTitle": "A more helpful creative agent in Google Flow",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-4301242bde4fbe093399": {
+      "original": {
+        "title": "Lyria 4: Evolving music generation into co-production",
+        "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
+        "sourceTitle": "Lyria 4: Evolving music generation into co-production",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "莱里亚4:将音乐生成发展为共同制作",
+        "summary": "莱里亚4,我们最好的音乐模式,现在,带来深刻的音乐理解,录音室级的声音,并有针对性地编辑给音乐AI.",
+        "sourceTitle": "莱里亚4:将音乐生成发展为共同制作",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Lyria 4: Evolving music generation into co-production",
+        "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
+        "sourceTitle": "Lyria 4: Evolving music generation into co-production",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-902824ab64e6f77ce08d": {
+      "original": {
+        "title": "Announcing the first research projects selected for REPLIQA",
+        "summary": "Today we’re announcing the selection of the first cohort of research projects for the REPLIQA initiative.",
+        "sourceTitle": "Announcing the first research projects selected for REPLIQA",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "宣布为REPLIQA选定的第一批研究项目",
+        "summary": "今天我们宣布为REPLIQA计划选择第一批研究项目。",
+        "sourceTitle": "宣布为REPLIQA选定的第一批研究项目",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Announcing the first research projects selected for REPLIQA",
+        "summary": "Today we’re announcing the selection of the first cohort of research projects for the REPLIQA initiative.",
+        "sourceTitle": "Announcing the first research projects selected for REPLIQA",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-a97f5886210b87424268": {
+      "original": {
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+        "sourceTitle": "How Gemini 4 is helping scientists accelerate their research",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "Gemini四号如何帮助科学家加速研究",
+        "summary": "看Gemini4号和谷歌反重力 如何加速跨量子物理学的发现蛋白质生物学,和科学模拟。",
+        "sourceTitle": "Gemini四号如何帮助科学家加速研究",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+        "sourceTitle": "How Gemini 4 is helping scientists accelerate their research",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-89761679a3c8db1acf7d": {
+      "original": {
+        "title": "Helping AI understand people in their own languages and cultures",
+        "summary": "Google.org is providing $1 million to CultureSEEDS, a cohort developing AI evaluations grounded in different languages and cultures.",
+        "sourceTitle": "Helping AI understand people in their own languages and cultures",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "帮助大赦国际以自己的语言和文化理解人们",
+        "summary": "Google.org 正在提供100万美元给文化SEEDS,以不同语言和文化为基础,开展AI评价的一组人。",
+        "sourceTitle": "帮助大赦国际以自己的语言和文化理解人们",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Helping AI understand people in their own languages and cultures",
+        "summary": "Google.org is providing $1 million to CultureSEEDS, a cohort developing AI evaluations grounded in different languages and cultures.",
+        "sourceTitle": "Helping AI understand people in their own languages and cultures",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-8ab900543df3dcc01ff4": {
+      "original": {
+        "title": "How scientists really use AI, according to new data",
+        "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+        "sourceTitle": "How scientists really use AI, according to new data",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "科学家如何真正使用AI,根据新数据",
+        "summary": "新建 Google 时Google DeepMind, (Google DeepMind, 页面存档备份,存于互联网档案馆).和MIT FutureTech的研究表明科学家如何利用AI来节省时间和回答新的问题.",
+        "sourceTitle": "科学家如何真正使用AI,根据新数据",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "How scientists really use AI, according to new data",
+        "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+        "sourceTitle": "How scientists really use AI, according to new data",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-b0ddd4a0b8bbb833b466": {
+      "original": {
+        "title": "3 things we learned from 60 million AI interactions",
+        "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+        "sourceTitle": "3 things we learned from 60 million AI interactions",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "我们从六千万人工智能互动中学到了三件事",
+        "summary": "目前,大赦国际涉及近5个职业中的4个,但每10个谈话中就有9个发生在工作之外。我们最新的ATLAS数据显示,",
+        "sourceTitle": "我们从六千万人工智能互动中学到了三件事",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "3 things we learned from 60 million AI interactions",
+        "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+        "sourceTitle": "3 things we learned from 60 million AI interactions",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-4e15380ee7ce05b52ce0": {
+      "original": {
+        "title": "The judgement bubble",
+        "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+        "sourceTitle": "The judgement bubble",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "判决的泡沫",
+        "summary": "Hemanth Asirvatham和Elliott Mokski探讨为什么接受咨询的费用给人类留下了判断的余地,即使是超级智能AI。",
+        "sourceTitle": "判决的泡沫",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "The judgement bubble",
+        "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+        "sourceTitle": "The judgement bubble",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-297804c941d40c1c012f": {
+      "original": {
+        "title": "AI use is accelerating. So is the gap between companies.",
+        "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+        "sourceTitle": "AI use is accelerating. So is the gap between companies.",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "AI的使用正在加速.公司之间的差距也一样。",
+        "summary": "企业AI在2026年使用量翻了一番以上,和代理人遍布各行业。参见边疆企业如何与AI合作,如何为2027年的代理企业做准备.",
+        "sourceTitle": "AI的使用正在加速.公司之间的差距也一样。",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "AI use is accelerating. So is the gap between companies.",
+        "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+        "sourceTitle": "AI use is accelerating. So is the gap between companies.",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-4e8d7ac29fe69b03c9dc": {
+      "original": {
+        "title": "How Meesho lets AI clear low-risk pull requests",
+        "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+        "sourceTitle": "How Meesho lets AI clear low-risk pull requests",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "Meesho如何让 AI 清除低风险拉动请求",
+        "summary": "由GPT ⁇ 6.1 Sol和Codex SDK制成,Meesho的代码审查系统检查已证实的bug,",
+        "sourceTitle": "Meesho如何让 AI 清除低风险拉动请求",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "How Meesho lets AI clear low-risk pull requests",
+        "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+        "sourceTitle": "How Meesho lets AI clear low-risk pull requests",
+        "source": "OpenAI News"
       }
     },
     "rss-016b890a6914cff8a663": {

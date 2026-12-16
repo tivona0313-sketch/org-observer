@@ -1,6 +1,183 @@
 {
   "articles": [
     {
+      "id": "rss-c876e3b0ceac1fe4b518",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "date": "2026-12-15",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Gemini Decision 2: A frontier decision model",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-a1bd67d3452098ef5127",
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "date": "2026-12-15",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "A more helpful creative agent in Google Flow",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-4301242bde4fbe093399",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "date": "2026-12-15",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Lyria 4: Evolving music generation into co-production",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-902824ab64e6f77ce08d",
+      "title": "Announcing the first research projects selected for REPLIQA",
+      "summary": "Today we’re announcing the selection of the first cohort of research projects for the REPLIQA initiative.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+      "date": "2026-12-15",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Announcing the first research projects selected for REPLIQA",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-a97f5886210b87424268",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "date": "2026-12-15",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "How Gemini 4 is helping scientists accelerate their research",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-89761679a3c8db1acf7d",
+      "title": "Helping AI understand people in their own languages and cultures",
+      "summary": "Google.org is providing $1 million to CultureSEEDS, a cohort developing AI evaluations grounded in different languages and cultures.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/",
+      "date": "2026-12-15",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Helping AI understand people in their own languages and cultures",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-8ab900543df3dcc01ff4",
+      "title": "How scientists really use AI, according to new data",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "date": "2026-12-15",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "How scientists really use AI, according to new data",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-b0ddd4a0b8bbb833b466",
+      "title": "3 things we learned from 60 million AI interactions",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "date": "2026-12-15",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "3 things we learned from 60 million AI interactions",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-4e15380ee7ce05b52ce0",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "date": "2026-12-15",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "The judgement bubble",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-297804c941d40c1c012f",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "date": "2026-12-15",
+      "categories": [
+        "运营模式",
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "AI use is accelerating. So is the gap between companies.",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-4e8d7ac29fe69b03c9dc",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "date": "2026-12-15",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "How Meesho lets AI clear low-risk pull requests",
+      "sourceId": "openai"
+    },
+    {
       "id": "rss-016b890a6914cff8a663",
       "title": "Meet the new Gemini agent, built to stay steps ahead",
       "summary": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
@@ -4504,36 +4681,37 @@
   "sources": [
     {
       "id": "microsoft",
-      "status": "ok",
-      "attemptedAt": "2026-12-15T07:40:39.101069+00:00",
-      "lastSuccess": "2026-12-15T07:40:39.199743+00:00",
-      "count": 7
+      "status": "failed",
+      "attemptedAt": "2026-12-16T04:45:21.816848+00:00",
+      "error": "The read operation timed out",
+      "count": 0,
+      "lastSuccess": "2026-12-15T07:40:39.199743+00:00"
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-15T07:40:39.101709+00:00",
-      "lastSuccess": "2026-12-15T07:40:39.248366+00:00",
-      "count": 10
+      "attemptedAt": "2026-12-16T04:45:21.817492+00:00",
+      "lastSuccess": "2026-12-16T04:45:22.106634+00:00",
+      "count": 13
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-15T07:40:39.102089+00:00",
-      "lastSuccess": "2026-12-15T07:40:39.246170+00:00",
+      "attemptedAt": "2026-12-16T04:45:21.817953+00:00",
+      "lastSuccess": "2026-12-16T04:45:22.003521+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-15T07:40:39.102492+00:00",
-      "lastSuccess": "2026-12-15T07:40:40.187060+00:00",
-      "count": 3
+      "attemptedAt": "2026-12-16T04:45:21.818455+00:00",
+      "lastSuccess": "2026-12-16T04:45:22.971248+00:00",
+      "count": 2
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-15T07:40:40.188097+00:00",
-  "nextRefresh": "2026-12-15T10:17:00+00:00",
+  "lastRefresh": "2026-12-16T04:45:39.908104+00:00",
+  "nextRefresh": "2026-12-16T10:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "388f18c31f1cacfb6aa71e4ffff3ecab7f0394dbf649f67a6653053965ec5b33"
+  "bilingualRevision": "0eb9f4a209518efb496ac84b64ee3fd4728936b67622057c703ed182dca7d258"
 }

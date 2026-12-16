@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-a1bd67d3452098ef5127",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "sourceTitle": "A more helpful creative agent in Google Flow",
+  "status": "ready",
+  "attemptedAt": "2026-12-16T04:45:43.419402+00:00",
+  "fetchedAt": "2026-12-16T04:45:46.075223+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "language": "en",
+  "originalTitle": "A more helpful creative agent in Google Flow",
+  "author": "Anika Ahluwalia",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Today, we're introducing a redesigned, more powerful agent in Google Flow in early access for Google AI Ultra subscribers. Flow can now plan, generate, score, and edit multi-shot videos up to 60s, taking creative projects from idea to finished asset in a continuous chat thread.",
+      "id": "p1",
+      "zh": "今天,我们...我们正在推出一个重新设计的,Google Flow中更强大的代理在早期访问Google AI Ultra的订阅者.潮流现在可以计划,生成,分数并编辑多镜头的视频,最多60s,在连续聊天线索中从创意项目到完成资产.",
+      "en": "Today, we're introducing a redesigned, more powerful agent in Google Flow in early access for Google AI Ultra subscribers. Flow can now plan, generate, score, and edit multi-shot videos up to 60s, taking creative projects from idea to finished asset in a continuous chat thread."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With Standard and Deep Thinking modes, Flow works across your project for longer, multi-step productions. Describe what you want in plain language, and your Flow agent can help plan shots, create visuals, add narration, and sync music to every cut — while keeping each creative decision in your hands.",
+      "id": "p2",
+      "zh": "以标准思维和深思模式,流在你的工程中工作的时间更长,多步生产.用普通语言描述你想要什么和你的福尔摩斯智能体 可以帮助计划拍摄,创造视觉,添加描述,将音乐同步到每一个切口——同时将每一个创造性的决定掌握在手中.",
+      "en": "With Standard and Deep Thinking modes, Flow works across your project for longer, multi-step productions. Describe what you want in plain language, and your Flow agent can help plan shots, create visuals, add narration, and sync music to every cut — while keeping each creative decision in your hands."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Say you’re producing a 60-second launch video for a product or campaign. Your agent handles the creative workflow alongside you in a single thread:",
+      "id": "p3",
+      "zh": "说您正在制作60秒的发布视频,您的代理在单个线索中与您一起处理创建工作流程 :",
+      "en": "Say you’re producing a 60-second launch video for a product or campaign. Your agent handles the creative workflow alongside you in a single thread:"
+    },
+    {
+      "kind": "list",
+      "text": "Lay out a multi-shot plan: Map out a full shot list, including reference visuals, clips, storyline, film style, that flow will assemble in a finished edit.",
+      "id": "p4",
+      "zh": "提出一个多镜头计划:画出一个完整的拍摄名单,包括参考视觉,剪辑,故事线,电影风格,该流将聚集在完成的编辑中。",
+      "en": "Lay out a multi-shot plan: Map out a full shot list, including reference visuals, clips, storyline, film style, that flow will assemble in a finished edit."
+    },
+    {
+      "kind": "list",
+      "text": "Ground the context: Upload your reference imagery, and your exact logo directly into chat. The agent can also use web research and Google maps to ensure everything is grounded in real-world context.",
+      "id": "p5",
+      "zh": "说明背景:上传您的参考图像,和你的标识直接进入聊天。代理商还可以使用网络研究和Google地图,确保万事皆以现实世界为背景.",
+      "en": "Ground the context: Upload your reference imagery, and your exact logo directly into chat. The agent can also use web research and Google maps to ensure everything is grounded in real-world context."
+    },
+    {
+      "kind": "list",
+      "text": "Add voiceovers and a soundtrack: Write and generate multi-shot narration, sync cuts to the audio timing, and mix in a continuous background soundtrack with Lyria.",
+      "id": "p6",
+      "zh": "添加语音和音轨 :写和生成多镜头的叙述,同步剪切到音频时间,并和Lyria在连续的背景音轨中混合.",
+      "en": "Add voiceovers and a soundtrack: Write and generate multi-shot narration, sync cuts to the audio timing, and mix in a continuous background soundtrack with Lyria."
+    },
+    {
+      "kind": "list",
+      "text": "Create clean motion graphics: Animate an uploaded logo, place exact brand marks without warping, or build explainers with kinetic text, diagrams, product mockups and charts.",
+      "id": "p7",
+      "zh": "创建干净的运动图形 :激活一个上传的标志,留下精确的品牌标记,没有扭曲,或用动画文本建造解释器,图表,产品模型和图表。",
+      "en": "Create clean motion graphics: Animate an uploaded logo, place exact brand marks without warping, or build explainers with kinetic text, diagrams, product mockups and charts."
+    },
+    {
+      "kind": "list",
+      "text": "Make targeted fixes without starting over: Change title-card text, swap a shot, or adjust voiceover timing in a finished video without redoing the whole piece.",
+      "id": "p8",
+      "zh": "在不从以下内容开始的情况下作出目标明确的修正:更改标题卡文本,换个机会或者在完成的视频中调整语音播放时间,而不重写整部作品.",
+      "en": "Make targeted fixes without starting over: Change title-card text, swap a shot, or adjust voiceover timing in a finished video without redoing the whole piece."
+    },
+    {
+      "kind": "list",
+      "text": "Export brand-ready formats: Add your exact logo and motion graphics to the final frames, then resize the finished cut to 16:9, 9:16 and 1:1 formats.",
+      "id": "p9",
+      "zh": "导出品牌准备格式 :在最后的画框上添加精确的标志和移动图形,然后将完成的剪切大小调整为 16: 9 ,9:16和1:1格式.",
+      "en": "Export brand-ready formats: Add your exact logo and motion graphics to the final frames, then resize the finished cut to 16:9, 9:16 and 1:1 formats."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re starting today with early access 1 for eligible Google AI Ultra subscribers to get feedback on the experience before rolling it out more widely in early 2027. Eligible Ultra subscribers on desktop web are automatically enrolled at flow.google.com, and can switch back to classic Google Flow anytime in Settings. Review our Help Center for availability details.",
+      "id": "p10",
+      "zh": "在2027年初推出更普及的经验之前, 今天我们开始为符合资格的Google AI Ultra用户提供早期访问1,桌面网络上符合资格的Ultra订阅者在flow.google.com,自动注册.并且可以在设置中随时切换到经典的Google Flow.审查我们的帮助中心 提供详情。",
+      "en": "We’re starting today with early access 1 for eligible Google AI Ultra subscribers to get feedback on the experience before rolling it out more widely in early 2027. Eligible Ultra subscribers on desktop web are automatically enrolled at flow.google.com, and can switch back to classic Google Flow anytime in Settings. Review our Help Center for availability details."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "今天,我们...我们正在推出一个重新设计的,Google Flow中更强大的代理在早期访问Google AI Ultra的订阅者.潮流现在可以计划,生成,分数并编辑多镜头的视频,最多60s,在连续聊天线索中从创意项目到完成资产.",
+      "en": "Today, we're introducing a redesigned, more powerful agent in Google Flow in early access for Google AI Ultra subscribers. Flow can now plan, generate, score, and edit multi-shot videos up to 60s, taking creative projects from idea to finished asset in a continuous chat thread."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "以标准思维和深思模式,流在你的工程中工作的时间更长,多步生产.用普通语言描述你想要什么和你的福尔摩斯智能体 可以帮助计划拍摄,创造视觉,添加描述,将音乐同步到每一个切口——同时将每一个创造性的决定掌握在手中.",
+      "en": "With Standard and Deep Thinking modes, Flow works across your project for longer, multi-step productions. Describe what you want in plain language, and your Flow agent can help plan shots, create visuals, add narration, and sync music to every cut — while keeping each creative decision in your hands."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "说您正在制作60秒的发布视频,您的代理在单个线索中与您一起处理创建工作流程 :",
+      "en": "Say you’re producing a 60-second launch video for a product or campaign. Your agent handles the creative workflow alongside you in a single thread:"
+    },
+    {
+      "paragraphId": "p10",
+      "zh": "在2027年初推出更普及的经验之前, 今天我们开始为符合资格的Google AI Ultra用户提供早期访问1,桌面网络上符合资格的Ultra订阅者在flow.google.com,自动注册.并且可以在设置中随时切换到经典的Google Flow.审查我们的帮助中心 提供详情。",
+      "en": "We’re starting today with early access 1 for eligible Google AI Ultra subscribers to get feedback on the experience before rolling it out more widely in early 2027. Eligible Ultra subscribers on desktop web are automatically enrolled at flow.google.com, and can switch back to classic Google Flow anytime in Settings."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "ab288c60183471c4a0dd067e364ed86a7a302f1d3eb51f3c5b8b12be0f275a2d"
+}

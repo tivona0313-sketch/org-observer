@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-c876e3b0ceac1fe4b518",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "sourceTitle": "Gemini Decision 2: A frontier decision model",
+  "status": "ready",
+  "attemptedAt": "2026-12-16T04:45:43.419730+00:00",
+  "fetchedAt": "2026-12-16T04:45:46.533213+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "language": "en",
+  "originalTitle": "Gemini Decision 2: A frontier decision model",
+  "author": "Felix Yu",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Today, we're releasing Gemini Decision 2, our latest decision model. It is frontier on the Artificial Analysis Decision Index, improves native multimodal and long-context accuracy, and runs faster than Gemini Decision 1. You can access it today through the Gemini Decisions API in Google AI Studio and in public preview in Gemini for business, at the same price of $0.10 per 1M input tokens with $0 output tokens.",
+      "id": "p1",
+      "zh": "今天,我们...我们要释放Gemini决定2,我们最新的决定模式。这是人工分析决定指数的前沿,* 提高本地多式联运和长文本的准确性,跑得比Gemini决定1还快今天您可以通过Google AI Studio的Gemini决定API和Gemini的公开预览访问,价格为每1M个输入令牌0.10美元,输出令牌为0美元。",
+      "en": "Today, we're releasing Gemini Decision 2, our latest decision model. It is frontier on the Artificial Analysis Decision Index, improves native multimodal and long-context accuracy, and runs faster than Gemini Decision 1. You can access it today through the Gemini Decisions API in Google AI Studio and in public preview in Gemini for business, at the same price of $0.10 per 1M input tokens with $0 output tokens."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Unlike generative models that write out text word by word, a decision model takes your input (text, images, audio, video, or PDFs) along with fixed questions and directly returns probability scores for each option in one step. You can ask hundreds of yes/no, multiple-choice, or rubric-scoring questions against one shared input in milliseconds. Since we launched the Gemini Decisions API last month, teams across Google and external developers have scored more than 30 billion decisions through the API.",
+      "id": "p2",
+      "zh": "与逐字写字的基因模型不同,决策模式将您输入(文本,图像,音频,视频,或PDF),连同固定的问题,并直接返回每个选项在一步中的概率分数。你可以问上百个是/否,多选择,或以毫秒为单位对一个共享输入进行数字评分的问题。自从我们上个月推出Gemini决定API以来Google和外部开发商的团队通过API获得了超过300亿个决策.",
+      "en": "Unlike generative models that write out text word by word, a decision model takes your input (text, images, audio, video, or PDFs) along with fixed questions and directly returns probability scores for each option in one step. You can ask hundreds of yes/no, multiple-choice, or rubric-scoring questions against one shared input in milliseconds. Since we launched the Gemini Decisions API last month, teams across Google and external developers have scored more than 30 billion decisions through the API."
+    },
+    {
+      "kind": "heading",
+      "text": "Faster and more accurate",
+      "id": "p3",
+      "zh": "更快,更准确",
+      "en": "Faster and more accurate"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini Decision 2 ties for the top spot on the Artificial Analysis Decision Index with a score of 79. It also lowers end-to-end API latency to 120-170 ms. Across our evaluations, it displays the largest gains on multi-step reasoning, 256K long-context evaluation, rubric scoring, multilingual understanding, and native multimodal tasks.",
+      "id": "p4",
+      "zh": "Gemini决定2 联系在人工分析决定指数上最高点,得分79分.它还将端对端API的耐用度降低到120-170 ms.在我们的评价中,它显示了在多步骤推理上最大的收益,256K长文本评价,记分,多语种理解,和本地的多式联运任务。",
+      "en": "Gemini Decision 2 ties for the top spot on the Artificial Analysis Decision Index with a score of 79. It also lowers end-to-end API latency to 120-170 ms. Across our evaluations, it displays the largest gains on multi-step reasoning, 256K long-context evaluation, rubric scoring, multilingual understanding, and native multimodal tasks."
+    },
+    {
+      "kind": "heading",
+      "text": "What improves in practice",
+      "id": "p5",
+      "zh": "B. 实际改进之处",
+      "en": "What improves in practice"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Five areas see the biggest practical jump:",
+      "id": "p6",
+      "zh": "5个领域是最大的实际跳跃:",
+      "en": "Five areas see the biggest practical jump:"
+    },
+    {
+      "kind": "list",
+      "text": "Long-context document and transcript evaluation: Better reasoning lets you run dozens of compliance and rubric checks over contracts, PDFs, and multi-turn agent histories with up to 256K tokens in a single request.",
+      "id": "p7",
+      "zh": "长文本文件和笔录评价:更好的推理让你运行数十个合规 和标语检查合同,PDFs, , , 互联网档案馆的存檔,存档日期2008-09-02.和一次请求中最多256K个令牌的多回合代理历史。",
+      "en": "Long-context document and transcript evaluation: Better reasoning lets you run dozens of compliance and rubric checks over contracts, PDFs, and multi-turn agent histories with up to 256K tokens in a single request."
+    },
+    {
+      "kind": "list",
+      "text": "Image and video judgment: Stronger visual grounding and video understanding allow agents to verify screen state before clicking and score video frames directly.",
+      "id": "p8",
+      "zh": "图片和视频判断:更强的视觉地面和视频理解使代理在点击和直接分数视频帧之前可以验证屏幕状态.",
+      "en": "Image and video judgment: Stronger visual grounding and video understanding allow agents to verify screen state before clicking and score video frames directly."
+    },
+    {
+      "kind": "list",
+      "text": "Complex, knowledge-intensive tasks: Higher scores on benchmarks like AA-Omniscience-Decision and MMLU-Pro enable fast grading of technical content and routing complex queries.",
+      "id": "p9",
+      "zh": "复杂,知识密集型任务:AA-Omniscience-Decision和MMLU-Pro等基准分数较高,使得技术内容和路由复杂查询得以快速分级。",
+      "en": "Complex, knowledge-intensive tasks: Higher scores on benchmarks like AA-Omniscience-Decision and MMLU-Pro enable fast grading of technical content and routing complex queries."
+    },
+    {
+      "kind": "list",
+      "text": "Agentic routing and tool selection: Better tool-use judgment lets agents decide when to call a tool, route a query to a faster Gemini model, or escalate to deeper reasoning.",
+      "id": "p10",
+      "zh": "代理路由和工具选择 :更好的工具使用判断让代理商决定何时调用工具,向更快的Gemini模型查询,或者升级为更深层次的推理。",
+      "en": "Agentic routing and tool selection: Better tool-use judgment lets agents decide when to call a tool, route a query to a faster Gemini model, or escalate to deeper reasoning."
+    },
+    {
+      "kind": "list",
+      "text": "In-context ranking and retrieval: Stronger ranking accuracy enables search and RAG pipelines to rerank candidate documents or products in a single request.",
+      "id": "p11",
+      "zh": "内文排序和检索 :更精确的排名可以使搜索和RAG管道在单一请求中重新排列候选文件或产品。",
+      "en": "In-context ranking and retrieval: Stronger ranking accuracy enables search and RAG pipelines to rerank candidate documents or products in a single request."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Here is how to evaluate a video across yes/no (noul), multiple-choice (choice), and rubric-scoring (score) questions in one API call:",
+      "id": "p12",
+      "zh": "以下是如何评价横跨是/否(noul)的视频,多重选择(选择),和一个API呼叫中标分(分数)的问题:",
+      "en": "Here is how to evaluate a video across yes/no (noul), multiple-choice (choice), and rubric-scoring (score) questions in one API call:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "from google import genai client = genai.Client(http_options={\"api_version\": \"v1beta\"}) result = client.decisions.create( model=\"gemini-decision-2\", input=[ { \"type\": \"video\", \"uri\": \"https://storage.googleapis.com/generativeai-downloads/videos/ForBiggerBlazes.mp4\", \"mime_type\": \"video/mp4\", \"resolution\": \"low\", }, ], questions={ \"has_fire\": { \"type\": \"noul\", \"instructions\": \"Does the video show fire or flames?\", }, \"format\": { \"type\": \"choice\", \"instructions\": \"Classify the video format.\", \"criteria\": { \"advertisement\": \"Product ad or commercial.\", \"tutorial\": \"How-to guide or walkthrough.\", \"news\": \"News report or interview.\", }, }, \"action_intensity\": { \"type\": \"score\", \"instructions\": \"Rate the visual action intensity of the clip.\", \"criteria\": [ \"Calm scene with minimal motion.\", \"Moderate movement or cuts.\", \"Fast-paced action with dramatic effects.\", ], }, }, ) print(\"has_fire:\", round(result.answers[\"has_fire\"].noul, 2)) print(\"format:\", result.answers[\"format\"].choice) intensity = result.answers[\"action_intensity\"] print(f\"intensity={intensity.score:.2f} confidence={intensity.confidence:.2f}\")",
+      "id": "p13",
+      "zh": "从google 导入 genai 客户端 = genai.client(http_options_QX\"api_version\"):\"v1β\"})结果=客户端. decisions.create(模型=\"gemini- decision-2\"),.输入=[{'类型']:\"视频\",\"尔雅\"曰:\"https://storage.googleapis.com/generativeai-downloads/videos/ForBiggerBlazes.mp4\",\" 互联网档案馆的存檔,存档日期2014-03-02.\",.\"MIME_类型\":\"视频/MP4\",.\"分辨率\":\"低\",\"轻\",\"低\",\"低\"{\\fn华文仿宋\\fs16\\1cHD1D1D1}[],问题QQ\"has_fire\":{\"类型\":\"努尔\",\"努尔\"\"资治通鉴\":\"视频显示是火还是火?\",{\\fn华文仿宋\\fs16\\1cHD1D1D1}\"格式\"(Format): (中文(简体) ).{\"类型\":\"选择\",\"资治通鉴\":\"分类视频格式\",,,\"标准\":{\"广告\":\"生产广告或商业。\",\"资治通鉴\":\"如何引导或走过。\"\"新闻\":\"新闻报道或采访\",,{\\fn华文仿宋\\fs16\\1cHD1D1D1}{\\fn华文仿宋\\fs16\\1cHD1D1D1}\"行动_强度\":{\"类型\":\"积分\",\"资治通鉴\":\"延长片段的视觉动作强度\",\"标准\":[\"卡尔姆的场景以最小的动作。\"\"移动或切口\",\"快速行动 戏剧效果。\"[],{\\fn华文仿宋\\fs16\\1cHD1D1D1}{\\fn华文仿宋\\fs16\\1cHD1D1D1}打印( “ has_ fire: ” ),圆(结果. answers [\"has_fire\"].noul,2)) 打印(\"格式:\",.results [\"format\"]. choice) 强度=结果. results [\"Action_intensity\"] prints (f\"intensity\"=intensity.score:2f) 信心=intensity.confinition:2f}).",
+      "en": "from google import genai client = genai.Client(http_options={\"api_version\": \"v1beta\"}) result = client.decisions.create( model=\"gemini-decision-2\", input=[ { \"type\": \"video\", \"uri\": \"https://storage.googleapis.com/generativeai-downloads/videos/ForBiggerBlazes.mp4\", \"mime_type\": \"video/mp4\", \"resolution\": \"low\", }, ], questions={ \"has_fire\": { \"type\": \"noul\", \"instructions\": \"Does the video show fire or flames?\", }, \"format\": { \"type\": \"choice\", \"instructions\": \"Classify the video format.\", \"criteria\": { \"advertisement\": \"Product ad or commercial.\", \"tutorial\": \"How-to guide or walkthrough.\", \"news\": \"News report or interview.\", }, }, \"action_intensity\": { \"type\": \"score\", \"instructions\": \"Rate the visual action intensity of the clip.\", \"criteria\": [ \"Calm scene with minimal motion.\", \"Moderate movement or cuts.\", \"Fast-paced action with dramatic effects.\", ], }, }, ) print(\"has_fire:\", round(result.answers[\"has_fire\"].noul, 2)) print(\"format:\", result.answers[\"format\"].choice) intensity = result.answers[\"action_intensity\"] print(f\"intensity={intensity.score:.2f} confidence={intensity.confidence:.2f}\")"
+    },
+    {
+      "kind": "paragraph",
+      "text": "See Gemini Decision 2 in action:",
+      "id": "p14",
+      "zh": "见行动中的Gemini决定2:",
+      "en": "See Gemini Decision 2 in action:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini Decision 2 scans 100 PDF agreements in under 1 second to flag 97 signed and 3 unsigned contracts drilling into each flagged file and highlighting missing vendor signatures.",
+      "id": "p15",
+      "zh": "Gemini决定2在不到1秒的时间内扫描了100份PDF协议,以标出97份已签合同和3份未签合同,钻入每个标有标记的档案,并突出缺失的供应商签名。",
+      "en": "Gemini Decision 2 scans 100 PDF agreements in under 1 second to flag 97 signed and 3 unsigned contracts drilling into each flagged file and highlighting missing vendor signatures."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Call Router classifies incoming customer support audio across Billing, IT, Shipping, and Sales in a single forward pass with Gemini Decision 2 routing handoffs without a separate speech-to-text step.",
+      "id": "p16",
+      "zh": "呼叫路由器分类 客户支持音频 整个比林,这,航运并用Gemini2号决定的单笔前传进行销售,没有单独的演讲到文字步骤。",
+      "en": "Call Router classifies incoming customer support audio across Billing, IT, Shipping, and Sales in a single forward pass with Gemini Decision 2 routing handoffs without a separate speech-to-text step."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini Decision 2 evaluates 10 parallel yes/no checks looking for red cars in a video scoring 2,330 decisions in 9.7 seconds to count 10/10 passing red cars.",
+      "id": "p17",
+      "zh": "Gemini决定2评价10个平行是/否 检查在9.7秒的视频评分中寻找红车 2,330个决定,以计10/10通过红车.",
+      "en": "Gemini Decision 2 evaluates 10 parallel yes/no checks looking for red cars in a video scoring 2,330 decisions in 9.7 seconds to count 10/10 passing red cars."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini Decision 2 evaluates four multimodal scenarios running yes/no, 4-option choices and rubric checks in parallel to trigger downstream tool calls.",
+      "id": "p18",
+      "zh": "Gemini决定2评价四种为 \" 是/否 \" 的多式联运情况,4选项选择和标题检查同时触发下游工具呼叫.",
+      "en": "Gemini Decision 2 evaluates four multimodal scenarios running yes/no, 4-option choices and rubric checks in parallel to trigger downstream tool calls."
+    },
+    {
+      "kind": "heading",
+      "text": "How teams at Google are building with Gemini Decision 2",
+      "id": "p19",
+      "zh": "Google的团队如何用Gemini决定2来构建",
+      "en": "How teams at Google are building with Gemini Decision 2"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Teams across Google are adopting Gemini Decision 2 to replace custom classifiers and slower generative checks across large-scale production systems:",
+      "id": "p20",
+      "zh": "Google各团队正在采用Gemini决定2,",
+      "en": "Teams across Google are adopting Gemini Decision 2 to replace custom classifiers and slower generative checks across large-scale production systems:"
+    },
+    {
+      "kind": "list",
+      "text": "Content quality for YouTube recommendations: YouTube uses the Decisions API to evaluate content quality signals at scale for its recommendation system. Calibrated probabilities give YouTube faster, more accurate quality signals than generative calls.",
+      "id": "p21",
+      "zh": "YouTube建议的内容质量:YouTube使用\"决定API\"来评价其推荐系统的规模内容质量信号.校准概率让YouTube更快更精确的质量信号 比基因调用。",
+      "en": "Content quality for YouTube recommendations: YouTube uses the Decisions API to evaluate content quality signals at scale for its recommendation system. Calibrated probabilities give YouTube faster, more accurate quality signals than generative calls."
+    },
+    {
+      "kind": "list",
+      "text": "Selecting better offers in Shopping: The Google Shopping retrieval team uses the Decisions API to prefer reliable, competitively priced offers over listings with high shipping fees or higher total prices. It turns a long instruction with more than 10 quality preferences into one decision: Is this offer good for buyers?",
+      "id": "p22",
+      "zh": "在购物中选择更好的报价 :Google购物检索团队利用\"决定API\"更倾向于可靠,有竞争力的定价报价,而不是高运费或总价格较高的上市报价。它将10个以上质量偏好的长期指令变成一个决定:这对买家有好处吗?",
+      "en": "Selecting better offers in Shopping: The Google Shopping retrieval team uses the Decisions API to prefer reliable, competitively priced offers over listings with high shipping fees or higher total prices. It turns a long instruction with more than 10 quality preferences into one decision: Is this offer good for buyers?"
+    },
+    {
+      "kind": "heading",
+      "text": "How early adopters are using Gemini Decision 2",
+      "id": "p23",
+      "zh": "早期领养者如何使用Gemini决定2",
+      "en": "How early adopters are using Gemini Decision 2"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Across our Early Access Program on Google AI Studio via Gemini API and Gemini for business, teams are already using Gemini Decision 2 on production workflows:",
+      "id": "p24",
+      "zh": "通过Google AI Studio的早期访问程序 通过GeminiAPI和Gemini进行商务,团队已经在使用Gemini决定2关于生产工作流程:",
+      "en": "Across our Early Access Program on Google AI Studio via Gemini API and Gemini for business, teams are already using Gemini Decision 2 on production workflows:"
+    },
+    {
+      "kind": "list",
+      "text": "Sorting through long, mixed documents: Teams run parallel policy and triage checks at once across chat threads, emails, smartphone photos, and multi-page PDFs. More reliable confidence scores clear obvious non-matches automatically and cut manual follow-up reviews.",
+      "id": "p25",
+      "zh": "在漫长的历程中混合文件:团队在聊天线上同时进行政策和分辨检查,电子邮件,智能手机照片,和多页的PDF。更可靠的信心会自动给明显的非匹配分数分明,并削减手动后续审查.",
+      "en": "Sorting through long, mixed documents: Teams run parallel policy and triage checks at once across chat threads, emails, smartphone photos, and multi-page PDFs. More reliable confidence scores clear obvious non-matches automatically and cut manual follow-up reviews."
+    },
+    {
+      "kind": "list",
+      "text": "Reviewing audio calls: Operations teams score customer calls directly from audio recordings. They get quality checks, compliance flags, and call routing in one step, without running a separate speech-to-text system first.",
+      "id": "p26",
+      "zh": "正在审查音频通话:业务组直接通过录音给客户打电话打分.他们得到质量检查,遵义旗,并按部就班地喊话,而不首先运行单独的语音对文本系统.",
+      "en": "Reviewing audio calls: Operations teams score customer calls directly from audio recordings. They get quality checks, compliance flags, and call routing in one step, without running a separate speech-to-text system first."
+    },
+    {
+      "kind": "list",
+      "text": "Visual checks and severity grading: Engineering teams inspect images and video to grade issue severity and cut false alarms.",
+      "id": "p27",
+      "zh": "视觉检查和严重程度等级:工程组检查图像和视频,以分级发布严重性,并切断假警报.",
+      "en": "Visual checks and severity grading: Engineering teams inspect images and video to grade issue severity and cut false alarms."
+    },
+    {
+      "kind": "heading",
+      "text": "Start building today",
+      "id": "p28",
+      "zh": "今天开始建楼",
+      "en": "Start building today"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini Decision 2 costs $0.10 per 1M input tokens and $0 for output tokens, with a no-cost tier in Google AI Studio for prototyping. Your shared input is billed once per request regardless of how many questions you evaluate, with no output-token charges or variable thinking-token bills.",
+      "id": "p29",
+      "zh": "Gemini决定2每1M输入符花费0.10美元,输出符花费0.在Google AI Studio中采用无成本级,用于原型化.无论你评价了多少问题,你共享的输入每请求一次收费,没有输出电汇或可变的思维电汇账单。",
+      "en": "Gemini Decision 2 costs $0.10 per 1M input tokens and $0 for output tokens, with a no-cost tier in Google AI Studio for prototyping. Your shared input is billed once per request regardless of how many questions you evaluate, with no output-token charges or variable thinking-token bills."
+    },
+    {
+      "kind": "list",
+      "text": "New to Gemini Decision: Grab an API key in Google AI Studio, test your prompts in the Decisions API Playground, and read the Python, JavaScript, and REST guides in the Decisions API documentation.",
+      "id": "p30",
+      "zh": "新的至Gemini决定 :在 Google AI Studio 中获取一个 API 密钥,测试您在决定 API 游戏场中的提示,并诵读《蟒经》,Java 脚本,和REST在决定API文件中的指南.",
+      "en": "New to Gemini Decision: Grab an API key in Google AI Studio, test your prompts in the Decisions API Playground, and read the Python, JavaScript, and REST guides in the Decisions API documentation."
+    },
+    {
+      "kind": "list",
+      "text": "Existing Gemini Decision users: Update your model code to gemini-decision-2 and follow the migration guide.",
+      "id": "p31",
+      "zh": "现有的双子体决定用户:更新您的模式代码, 以 Gemini- decision-2 并遵循迁移指南。",
+      "en": "Existing Gemini Decision users: Update your model code to gemini-decision-2 and follow the migration guide."
+    },
+    {
+      "kind": "list",
+      "text": "Enterprise teams: Try Gemini Decision 2 in public preview in Gemini for business via the Gemini Decisions API on Google Cloud.",
+      "id": "p32",
+      "zh": "企业团队:通过Google Cloud上的Gemini决定API,在Gemini的公开预览中尝试Gemini决定2进行商务.",
+      "en": "Enterprise teams: Try Gemini Decision 2 in public preview in Gemini for business via the Gemini Decisions API on Google Cloud."
+    },
+    {
+      "kind": "list",
+      "text": "Developers using third-party frameworks: Gemini Decision 2 works with OpenRouter, LangChain, Vercel, LiteLLM, Pydantic AI, Pipecat, LiveKit, and OpenCode, alongside the google-genai SDKs.",
+      "id": "p33",
+      "zh": "使用第三方框架的开发者 :Gemini决定2与OpenRouter合作,兰彩,韦塞尔,LITELM(英语:LiteLLM),活泼的人工智能,管道猫,利维基特 LiveKit,和 OpenCode 代码,与Google -genai SDKs并肩作战.",
+      "en": "Developers using third-party frameworks: Gemini Decision 2 works with OpenRouter, LangChain, Vercel, LiteLLM, Pydantic AI, Pipecat, LiveKit, and OpenCode, alongside the google-genai SDKs."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "今天,我们...我们要释放Gemini决定2,我们最新的决定模式。这是人工分析决定指数的前沿,* 提高本地多式联运和长文本的准确性,跑得比Gemini决定1还快今天您可以通过Google AI Studio的Gemini决定API和Gemini的公开预览访问,价格为每1M个输入令牌0.10美元,输出令牌为0美元。",
+      "en": "Today, we're releasing Gemini Decision 2, our latest decision model. It is frontier on the Artificial Analysis Decision Index, improves native multimodal and long-context accuracy, and runs faster than Gemini Decision 1."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "与逐字写字的基因模型不同,决策模式将您输入(文本,图像,音频,视频,或PDF),连同固定的问题,并直接返回每个选项在一步中的概率分数。你可以问上百个是/否,多选择,或以毫秒为单位对一个共享输入进行数字评分的问题。",
+      "en": "Unlike generative models that write out text word by word, a decision model takes your input (text, images, audio, video, or PDFs) along with fixed questions and directly returns probability scores for each option in one step. You can ask hundreds of yes/no, multiple-choice, or rubric-scoring questions against one shared input in milliseconds."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "Gemini决定2 联系在人工分析决定指数上最高点,得分79分.它还将端对端API的耐用度降低到120-170 ms.在我们的评价中,它显示了在多步骤推理上最大的收益,256K长文本评价,记分,多语种理解,和本地的多式联运任务。",
+      "en": "Gemini Decision 2 ties for the top spot on the Artificial Analysis Decision Index with a score of 79. It also lowers end-to-end API latency to 120-170 ms."
+    },
+    {
+      "paragraphId": "p13",
+      "zh": "从google 导入 genai 客户端 = genai.client(http_options_QX\"api_version\"):\"v1β\"})结果=客户端. decisions.create(模型=\"gemini- decision-2\"),.输入=[{'类型']:\"视频\",\"尔雅\"曰:\"https://storage.googleapis.com/generativeai-downloads/videos/ForBiggerBlazes.mp4\",\" 互联网档案馆的存檔,存档日期2014-03-02.\",.\"MIME_类型\":\"视频/MP4\",.\"分辨率\":\"低\",\"轻\",\"低\",\"低\"{\\fn华文仿宋\\fs16\\1cHD1D1D1}[],问题QQ\"has_fire\":{\"类型\":\"努尔\",\"努尔\"\"资治通鉴\":\"视频显示是火还是火?\",{\\fn华文仿宋\\fs16\\1cHD1D1D1}\"格式\"(Format): (中文(简体) ).{\"类型\":\"选择\",\"资治通鉴\":\"分类视频格式\",,,\"标准\":{\"广告\":\"生产广告或商业。\",\"资治通鉴\":\"如何引导或走过。",
+      "en": "from google import genai client = genai.Client(http_options={\"api_version\": \"v1beta\"}) result = client.decisions.create( model=\"gemini-decision-2\", input=[ { \"type\": \"video\", \"uri\": \"https://storage.googleapis.com/generativeai-downloads/videos/ForBiggerBlazes.mp4\", \"mime_type\": \"video/mp4\", \"resolution\": \"low\", }, ], questions={ \"has_fire\": { \"type\": \"noul\", \"instructions\": \"Does the video show fire or flames?\", }, \"format\": { \"type\": \"choice\", \"instructions\": \"Classify the video format.\", \"criteria\": { \"advertisement\": \"Product ad or commercial.\", \"tutorial\": \"How-to guide or walkthrough.\", \"news\": \"News report or interview.\", }, }, \"action_intensity\": { \"type\": \"score\", \"instructions\": \"Rate the visual action intensity of the clip.\", \"criteria\": [ \"Calm scene with minimal motion.\", \"Moderate movement or cuts.\", \"Fast-paced action with dramatic effects.\", ], }, }, ) print(\"has_fire:\", round(result.answers[\"has_fire\"].noul, 2)) print(\"format:\", result.answers[\"format\"].choice) intensity = result.answers[\"action_intensity\"] print(f\"intensity={intensity.score:.2f} confidence={intensity.confidence:.2f}\")"
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "11a86094c7449f7e6f04e3df5783c459f4918c8b52de96b6c637502ba4a8037a"
+}

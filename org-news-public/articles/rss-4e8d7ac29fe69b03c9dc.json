@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-4e8d7ac29fe69b03c9dc",
+  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "sourceTitle": "How Meesho lets AI clear low-risk pull requests",
+  "status": "ready",
+  "attemptedAt": "2026-12-16T04:46:15.162685+00:00",
+  "fetchedAt": "2026-12-16T04:46:16.888618+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/meesho-code-review-codex/",
+  "language": "en",
+  "originalTitle": "How Meesho lets AI clear low-risk pull requests",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "id": "p1",
+      "zh": "由GPT ⁇ 6.1 Sol和Codex SDK制成,Meesho的代码审查系统检查已证实的bug,",
+      "en": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: Startup",
+      "id": "p2",
+      "zh": "公司规模 :启动",
+      "en": "Company size: Startup"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: Asia-Pacific & Oceania",
+      "id": "p3",
+      "zh": "区域 :亚太和大洋洲",
+      "en": "Region: Asia-Pacific & Oceania"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Retail",
+      "id": "p4",
+      "zh": "工业:零售",
+      "en": "Industry: Retail"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: API, Codex",
+      "id": "p5",
+      "zh": "产品:API, (英语).代码",
+      "en": "Products: API, Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Meesho⁠ is an Indian e-commerce marketplace. Many of its customers live outside major cities and are buying online for the first time. “They are new to this entire experience of buying or selling online,” says Vibin Reddy, principal engineer at Meesho.",
+      "id": "p6",
+      "zh": "Meesho ⁇ 是一个印度电子商务市场。其许多客户居住在大城市之外,并首次在网上购买.Vibin Reddy说,在米绍的首席工程师。",
+      "en": "Meesho⁠ is an Indian e-commerce marketplace. Many of its customers live outside major cities and are buying online for the first time. “They are new to this entire experience of buying or selling online,” says Vibin Reddy, principal engineer at Meesho."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As AI writes more code across the industry, a change can look safe in one service and still affect the services that depend on it. Meesho built mReview with GPT‑6.1 Sol⁠ and the Codex SDK⁠ to catch those problems while developers are still working on a change. Meesho tracks the share of bugs mReview catches on its own and the share of its comments developers resolve.",
+      "id": "p7",
+      "zh": "随着AI在全行业写出更多的代码,在一个服务中,变化可以看起来安全,并且仍然影响依赖它的服务。Meesho用GPT ⁇ 6.1 Sol ⁇ 和Codex SDK ⁇ 建造了mReview,以在开发者仍在努力改变时抓住这些问题.Meesho 跟踪错误 mReview 捕获量的自己份额, 并且它的评论开发者解决了该份额.",
+      "en": "As AI writes more code across the industry, a change can look safe in one service and still affect the services that depend on it. Meesho built mReview with GPT‑6.1 Sol⁠ and the Codex SDK⁠ to catch those problems while developers are still working on a change. Meesho tracks the share of bugs mReview catches on its own and the share of its comments developers resolve."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For Vibin, that second measure is the clearest sign of whether engineers trust mReview.",
+      "id": "p8",
+      "zh": "对于维宾,第二项措施是工程师是否信任mReview的最明显标志.",
+      "en": "For Vibin, that second measure is the clearest sign of whether engineers trust mReview."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We know the developers are trusting the tool only if they’re resolving the comments.”",
+      "id": "p9",
+      "zh": "“我们知道,只有当开发者正在解答评论时,他们才会相信这个工具。 ”",
+      "en": "“We know the developers are trusting the tool only if they’re resolving the comments.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "— Vibin Reddy, Principal Engineer, Meesho",
+      "id": "p10",
+      "zh": "- 维宾雷迪,首席工程师米绍",
+      "en": "— Vibin Reddy, Principal Engineer, Meesho"
+    },
+    {
+      "kind": "heading",
+      "text": "Checking the evidence before flagging a bug",
+      "id": "p11",
+      "zh": "在标记错误前检查证据",
+      "en": "Checking the evidence before flagging a bug"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself. One agent looks for errors in how the code works, another for security issues, and another for changes that could slow down an application. The agents flag possible issues even when they’re unsure. At this stage, missing a bug costs more than a false alarm.",
+      "id": "p12",
+      "zh": "那些最难捕捉到的虫子 经常坐在工程师改变的线外所以MReview的代理 阅读代码围绕一个变化,不只是改变本身。一个智能体在寻找代码操作错误又一个关于安全问题,和另一个可以让应用程序慢化的更改。即使他们不确定,在目前阶段,缺少一个错误比一个假警报要花费更多。",
+      "en": "The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself. One agent looks for errors in how the code works, another for security issues, and another for changes that could slow down an application. The agents flag possible issues even when they’re unsure. At this stage, missing a bug costs more than a false alarm."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Then, a separate agent checks each finding. It traces the change through the code that calls it and the services it interacts with. If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request. Another agent combines duplicate findings and selects the most important issues to post; only blockers and warnings reach the pull request.",
+      "id": "p13",
+      "zh": "礛每个发现都有一个单独的代理检查。它通过调用它的代码和它与之交互的服务来追踪变化.如果它不能指向支持发现的代码,mReview将其排除在对拉力请求的评论之外.另一名代理人将重复的调查结果结合起来,并选定最重要的问题予以公布;只有屏蔽器和警告到达了拉力请求.",
+      "en": "Then, a separate agent checks each finding. It traces the change through the code that calls it and the services it interacts with. If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request. Another agent combines duplicate findings and selects the most important issues to post; only blockers and warnings reach the pull request."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For Vibin, the appeal of GPT‑6.1 Sol is that Meesho can afford to have the model reason through problems that span large amounts of code. “You can throw very hard problems and also lots of data at it, which previously used to be very costly and just wouldn’t scale,” he says.",
+      "id": "p14",
+      "zh": "对于维宾,GPT ⁇ 6.1 Sol的吸引力是,Meesho能够通过跨越大量代码的问题获得模型的理由。“你可以把非常困难的问题和大量的数据投向它,他表示, 以前成本很高,",
+      "en": "For Vibin, the appeal of GPT‑6.1 Sol is that Meesho can afford to have the model reason through problems that span large amounts of code. “You can throw very hard problems and also lots of data at it, which previously used to be very costly and just wouldn’t scale,” he says."
+    },
+    {
+      "kind": "heading",
+      "text": "Catching a blind spot in an automated test",
+      "id": "p15",
+      "zh": "在自动测试中捕捉盲点",
+      "en": "Catching a blind spot in an automated test"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In one example from Vibin, a pull request added product prices to an analytics report, along with a test meant to check that each price stayed lined up with the right item on the page. But the test gave every item the same price.",
+      "id": "p16",
+      "zh": "维宾的一个例子一项拉动请求在分析报告中增加了产品价格,并进行测试,以检查每个价格是否与页面上的正确项目排成一排。但测试给每件物品都带来了同样的价格.",
+      "en": "In one example from Vibin, a pull request added product prices to an analytics report, along with a test meant to check that each price stayed lined up with the right item on the page. But the test gave every item the same price."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As mReview pointed out in a comment it marked as a blocker, swapping two items wouldn’t change the result. The test would pass even if the order was wrong, and it never checked which item each price belonged to. The engineer gave each item its own price, added the missing check and pushed the fix within a few seconds, before the change merged.",
+      "id": "p17",
+      "zh": "正如MReview在评论中指出的,它标记为阻塞器,互换两个项目不会改变结果。即使命令有误 测试也会通过它从未检查每个价格属于哪个项目。工程师给每件东西自己的价格,加上了缺失的支票 并在几秒钟内推了固定,在变化合并之前。",
+      "en": "As mReview pointed out in a comment it marked as a blocker, swapping two items wouldn’t change the result. The test would pass even if the order was wrong, and it never checked which item each price belonged to. The engineer gave each item its own price, added the missing check and pushed the fix within a few seconds, before the change merged."
+    },
+    {
+      "kind": "paragraph",
+      "text": "A test that can’t fail is easy to miss in review because nothing breaks, and catching one matters more as coding agents write more of the tests.",
+      "id": "p18",
+      "zh": "无法失败的测试很容易被忽略,并捕捉一个更重要的事情 当编码剂 写更多的测试。",
+      "en": "A test that can’t fail is easy to miss in review because nothing breaks, and catching one matters more as coding agents write more of the tests."
+    },
+    {
+      "kind": "heading",
+      "text": "Reserving human review for higher-risk changes",
+      "id": "p19",
+      "zh": "保持对高风险变化的人力审查",
+      "en": "Reserving human review for higher-risk changes"
+    },
+    {
+      "kind": "paragraph",
+      "text": "mReview also assesses the risk of each pull request. When it’s uncertain, it assigns a higher risk level so an engineer can take a closer look. mReview approves a pull request automatically only when it's rated low risk and every comment on it has been resolved.",
+      "id": "p20",
+      "zh": "m审查还评估了每次拉动请求的风险。当它不确定时,它分配了更高的风险水平,这样工程师就可以更仔细地看一看。mReview只当被评为低风险且每条评论都解决后,才会自动批准拉力请求.",
+      "en": "mReview also assesses the risk of each pull request. When it’s uncertain, it assigns a higher risk level so an engineer can take a closer look. mReview approves a pull request automatically only when it's rated low risk and every comment on it has been resolved."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Low-risk changes move faster, while reviewers focus their time on changes that could affect other services.",
+      "id": "p21",
+      "zh": "低风险变化移动更快,而审查人员则把时间集中在可能影响其他服务的变化上。",
+      "en": "Low-risk changes move faster, while reviewers focus their time on changes that could affect other services."
+    },
+    {
+      "kind": "heading",
+      "text": "Join the new era of work",
+      "id": "p22",
+      "zh": "加入新的工作时代",
+      "en": "Join the new era of work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More than 1 million businesses around the world are achieving meaningful results with OpenAI.",
+      "id": "p23",
+      "zh": "世界各地100多万家企业正在OpenAI公司取得有意义的成果。",
+      "en": "More than 1 million businesses around the world are achieving meaningful results with OpenAI."
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p24",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p25",
+      "zh": "产品更新,实用指南,即将发生的事件,还有更多",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    },
+    {
+      "kind": "heading",
+      "text": "Keep reading",
+      "id": "p26",
+      "zh": "继续读",
+      "en": "Keep reading"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sierra completes 3 months of work in 2 days with Codex",
+      "id": "p27",
+      "zh": "Sierra在2天内用 Codex 完成了3个月的工作",
+      "en": "Sierra completes 3 months of work in 2 days with Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Startup",
+      "id": "p28",
+      "zh": "启动",
+      "en": "Startup"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "由GPT ⁇ 6.1 Sol和Codex SDK制成,Meesho的代码审查系统检查已证实的bug,",
+      "en": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "随着AI在全行业写出更多的代码,在一个服务中,变化可以看起来安全,并且仍然影响依赖它的服务。Meesho用GPT ⁇ 6.1 Sol ⁇ 和Codex SDK ⁇ 建造了mReview,以在开发者仍在努力改变时抓住这些问题.Meesho 跟踪错误 mReview 捕获量的自己份额, 并且它的评论开发者解决了该份额.",
+      "en": "As AI writes more code across the industry, a change can look safe in one service and still affect the services that depend on it. Meesho built mReview with GPT‑6.1 Sol⁠ and the Codex SDK⁠ to catch those problems while developers are still working on a change."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "“我们知道,只有当开发者正在解答评论时,他们才会相信这个工具。”",
+      "en": "“We know the developers are trusting the tool only if they’re resolving the comments.”"
+    },
+    {
+      "paragraphId": "p14",
+      "zh": "对于维宾,GPT ⁇ 6.1 Sol的吸引力是,Meesho能够通过跨越大量代码的问题获得模型的理由。“你可以把非常困难的问题和大量的数据投向它,他表示, 以前成本很高,",
+      "en": "For Vibin, the appeal of GPT‑6.1 Sol is that Meesho can afford to have the model reason through problems that span large amounts of code. “You can throw very hard problems and also lots of data at it, which previously used to be very costly and just wouldn’t scale,” he says."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "438d71df3e0b1242bdd5b0efa772058657f04da6e70b1cd53cc059a6212970b7"
+}

@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-902824ab64e6f77ce08d",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+  "sourceTitle": "Announcing the first research projects selected for REPLIQA",
+  "status": "ready",
+  "attemptedAt": "2026-12-16T04:45:43.420341+00:00",
+  "fetchedAt": "2026-12-16T04:45:46.645098+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+  "language": "en",
+  "originalTitle": "Announcing the first research projects selected for REPLIQA",
+  "author": "Hartmut Neven",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Quantum computing hardware is rapidly approaching the quality and scale needed for real-world applications, putting new focus on where these technologies can have the greatest impact. That’s why earlier this year, we launched the Research Program at the Intersection of Life Sciences & Quantum AI (REPLIQA), an initiative by Google Quantum AI and Google.org with five leading academic institutions to explore how quantum science and AI can catalyze foundational discoveries in the life sciences.",
+      "id": "p1",
+      "zh": "量子计算硬件迅速接近现实世界应用所需的质量和规模,将新的重点放在这些技术能够产生最大影响的地方。这就是为什么今年早些时候,我们启动了生命科学与量子AI(REPLIQA)交叉研究方案,由Google Quantum AI和Google.org与五大学术机构共同发起,探索量子科学和AI如何催化生命中的基础发现科学。",
+      "en": "Quantum computing hardware is rapidly approaching the quality and scale needed for real-world applications, putting new focus on where these technologies can have the greatest impact. That’s why earlier this year, we launched the Research Program at the Intersection of Life Sciences & Quantum AI (REPLIQA), an initiative by Google Quantum AI and Google.org with five leading academic institutions to explore how quantum science and AI can catalyze foundational discoveries in the life sciences."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Supported by $10 million in unrestricted gift funding from Google.org, REPLIQA was established to tackle fundamental challenges across quantum biology, sensing and simulation. Today, together with the universities, we are announcing the selection of the first cohort of research projects.",
+      "id": "p2",
+      "zh": "由Google.org提供的1 000万美元的无限制赠与资金支持,建立 \" 评估、分析和评估网络 \" 的目的是应对量子生物学的根本挑战,感知与模拟.今天,我们...与大学一起,我们宣布选择第一批研究项目。",
+      "en": "Supported by $10 million in unrestricted gift funding from Google.org, REPLIQA was established to tackle fundamental challenges across quantum biology, sensing and simulation. Today, together with the universities, we are announcing the selection of the first cohort of research projects."
+    },
+    {
+      "kind": "heading",
+      "text": "Exploring foundational frontiers in biology and physics",
+      "id": "p3",
+      "zh": "探索生物学和物理学的基础前沿",
+      "en": "Exploring foundational frontiers in biology and physics"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The selected projects focus on early-stage, interdisciplinary inquiry across the five institutions: Harvard University, the Massachusetts Institute of Technology (MIT), the University of Arizona, the University of California, San Diego, and the University of California, Santa Barbara. These initiatives will build the scientific groundwork needed to better understand biological mechanisms and probe complex systems at the nanoscale:",
+      "id": "p4",
+      "zh": "选定的项目侧重于早期阶段,五个机构的跨学科调查:哈佛大学,麻省理工学院,亚利桑那大学,加州大学,圣地亚哥,和加利福尼亚大学,圣巴巴拉岛这些举措将建立必要的科学基础,以更好地理解纳米尺度的生物机制并探测复杂的系统:",
+      "en": "The selected projects focus on early-stage, interdisciplinary inquiry across the five institutions: Harvard University, the Massachusetts Institute of Technology (MIT), the University of Arizona, the University of California, San Diego, and the University of California, Santa Barbara. These initiatives will build the scientific groundwork needed to better understand biological mechanisms and probe complex systems at the nanoscale:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Towards Quantum Computing Enhanced Biological Imaging and Sensing",
+      "id": "p5",
+      "zh": "实现量子计算增强生物成像和遥感",
+      "en": "Towards Quantum Computing Enhanced Biological Imaging and Sensing"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Principal Investigators:",
+      "id": "p6",
+      "zh": "主要调查员:",
+      "en": "Principal Investigators:"
+    },
+    {
+      "kind": "list",
+      "text": "This project will explore a new paradigm for biological imaging and sensing that harnesses quantum technologies. By directly processing signals from quantum sensors with quantum computers, the team seeks to enable more precise and rapid measurements of biological systems.",
+      "id": "p7",
+      "zh": "该项目将探索利用量子技术的生物成像和感知的新范式。通过直接处理量子传感器用量子计算机发出的信号,该小组力求对生物系统进行更准确、更快速的测量。",
+      "en": "This project will explore a new paradigm for biological imaging and sensing that harnesses quantum technologies. By directly processing signals from quantum sensors with quantum computers, the team seeks to enable more precise and rapid measurements of biological systems."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Nanoscale Nuclear Magnetic Resonance Imaging for Probing Biological Phenomena",
+      "id": "p8",
+      "zh": "用于探测生物现象的纳米规模核磁共振成像",
+      "en": "Nanoscale Nuclear Magnetic Resonance Imaging for Probing Biological Phenomena"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Principal Investigators:",
+      "id": "p9",
+      "zh": "主要调查员:",
+      "en": "Principal Investigators:"
+    },
+    {
+      "kind": "list",
+      "text": "This project will employ novel quantum sensing techniques to study domains in reconstituted lipid bilayers and assess how membrane proteins and ligands affect them. The team will also explore the behavior of proteins on the surface of immune cells that play critical roles in stimulating the development and activation of T cells.",
+      "id": "p10",
+      "zh": "该项目将采用新的量子感知技术,研究重组后的脂类双层体中的域,并评估膜蛋白和粘膜对它们的影响。团队还将探索免疫细胞表面的蛋白质行为,这些蛋白质在刺激T细胞的发育和激活中发挥关键作用.",
+      "en": "This project will employ novel quantum sensing techniques to study domains in reconstituted lipid bilayers and assess how membrane proteins and ligands affect them. The team will also explore the behavior of proteins on the surface of immune cells that play critical roles in stimulating the development and activation of T cells."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Quantum Simulation of Metalloenzyme Mechanisms",
+      "id": "p11",
+      "zh": "冶金酶机制的量子模拟",
+      "en": "Quantum Simulation of Metalloenzyme Mechanisms"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Principal Investigators:",
+      "id": "p12",
+      "zh": "主要调查员:",
+      "en": "Principal Investigators:"
+    },
+    {
+      "kind": "list",
+      "text": "This project aims to use quantum simulations to understand complex metalloenzyme mechanisms at a foundational level. Uncovering how these biological systems function could help lay the groundwork for future efforts to design targeted approaches against drug-resistant bacteria.",
+      "id": "p13",
+      "zh": "这个项目旨在利用量子模拟在基础层面上理解复杂的金属化酶机制.揭开这些生物系统的功能如何有助于为今后设计针对抗药细菌的定向方法的努力奠定基础。",
+      "en": "This project aims to use quantum simulations to understand complex metalloenzyme mechanisms at a foundational level. Uncovering how these biological systems function could help lay the groundwork for future efforts to design targeted approaches against drug-resistant bacteria."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Quantum Effects in Cellular Migration and Tissue Regeneration",
+      "id": "p14",
+      "zh": "细胞迁移和组织再生中的量子效应",
+      "en": "Quantum Effects in Cellular Migration and Tissue Regeneration"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Principal Investigators:",
+      "id": "p15",
+      "zh": "主要调查员:",
+      "en": "Principal Investigators:"
+    },
+    {
+      "kind": "list",
+      "text": "This project will investigate whether quantum effects guide cellular behaviors essential to tissue repair, and whether those effects can be detected and harnessed to improve regenerative outcomes. Answering these foundational questions could pave the way for future quantum-based approaches to tissue regeneration.",
+      "id": "p16",
+      "zh": "该项目将调查量子效应是否指导细胞行为对组织修复至关重要,以及能否发现和利用这些影响来改善再生结果。回答这些基本问题可以为今后对组织再生采取量子方法铺平道路。",
+      "en": "This project will investigate whether quantum effects guide cellular behaviors essential to tissue repair, and whether those effects can be detected and harnessed to improve regenerative outcomes. Answering these foundational questions could pave the way for future quantum-based approaches to tissue regeneration."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Quantum Brain Observatory",
+      "id": "p17",
+      "zh": "量子脑观测站",
+      "en": "Quantum Brain Observatory"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Principal Investigators:",
+      "id": "p18",
+      "zh": "主要调查员:",
+      "en": "Principal Investigators:"
+    },
+    {
+      "kind": "list",
+      "text": "Measuring the entire brain in action is a key goal for neuroscience to better understand thinking, imagination, and conditions such as depression or brain injury. This project will design a new generation of non-invasive, quantum-based magnetic sensors (magnetoencephalography, or MEG) capable of measuring the human brain’s magnetic fields in unprecedented detail, starting with sensor design and bench-level testing on simulated brain signals.",
+      "id": "p19",
+      "zh": "测量整个大脑在行动 是神经科学的关键目标 以更好地理解思维,想象力,以及抑郁症或脑损伤等状况。这个项目将设计新一代的非侵入性,基于量子的磁感应器(磁学、或MEG),能够以前所未有的详细度量人类大脑的磁场,从传感器设计和模拟脑信号的板凳水平测试开始.",
+      "en": "Measuring the entire brain in action is a key goal for neuroscience to better understand thinking, imagination, and conditions such as depression or brain injury. This project will design a new generation of non-invasive, quantum-based magnetic sensors (magnetoencephalography, or MEG) capable of measuring the human brain’s magnetic fields in unprecedented detail, starting with sensor design and bench-level testing on simulated brain signals."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Detection of Quantum Effects in Brain Organoids Using Xenon Isotopes",
+      "id": "p20",
+      "zh": "利用Xenon Isotopes探测大脑有机体的量子效应",
+      "en": "Detection of Quantum Effects in Brain Organoids Using Xenon Isotopes"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Principal Investigators:",
+      "id": "p21",
+      "zh": "主要调查员:",
+      "en": "Principal Investigators:"
+    },
+    {
+      "kind": "list",
+      "text": "This project will look for quantum effects in lab-grown models of brain tissue, called brain organoids, by electrically recording the anesthetic effects of pure xenon isotopes. In separate tests on neural samples, the researchers will study how xenon isotopes with nuclear spin affect magnetic resonance signals and how quickly the spins relax.",
+      "id": "p22",
+      "zh": "这个项目将寻找大脑组织实验模型中的量子效应,叫做脑器官,通过电磁记录纯 ⁇ 同位素的麻醉作用.在神经样本的单独测试中,研究者将研究与核旋转的Xenon同位素如何影响磁共振信号,以及旋转的放松速度.",
+      "en": "This project will look for quantum effects in lab-grown models of brain tissue, called brain organoids, by electrically recording the anesthetic effects of pure xenon isotopes. In separate tests on neural samples, the researchers will study how xenon isotopes with nuclear spin affect magnetic resonance signals and how quickly the spins relax."
+    },
+    {
+      "kind": "paragraph",
+      "text": "REPLIQA-Arizona: Adaptive Information Processing from Molecules to Living Systems",
+      "id": "p23",
+      "zh": "(原始内容存档于2019-09-31). REPLIQA-阿里索纳:从分子到生命系统的适应性信息处理",
+      "en": "REPLIQA-Arizona: Adaptive Information Processing from Molecules to Living Systems"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Principal Investigator:",
+      "id": "p24",
+      "zh": "首席调查员:",
+      "en": "Principal Investigator:"
+    },
+    {
+      "kind": "list",
+      "text": "This project will test whether quantum properties of living matter contribute to how organisms sense, process information and adapt. The project will pair controlled experiments in single-celled Paramecium with studies of human brain organoids. Using quantum sensing, AI and quantum modeling, the team will explore whether these signatures of adaptive information processing could one day help identify life beyond Earth.",
+      "id": "p25",
+      "zh": "该项目将测试生物物质的量子特性是否有助于生物体的感知,进程信息和适应。这个项目将单细胞帕拉米 ⁇ 的受控实验与人类脑有机物的研究结合起来.使用量子感应,AI和量子模型,团队将探索这些适应性信息处理的标志是否能够有一天帮助识别地球以外的生命.",
+      "en": "This project will test whether quantum properties of living matter contribute to how organisms sense, process information and adapt. The project will pair controlled experiments in single-celled Paramecium with studies of human brain organoids. Using quantum sensing, AI and quantum modeling, the team will explore whether these signatures of adaptive information processing could one day help identify life beyond Earth."
+    },
+    {
+      "kind": "heading",
+      "text": "Investing in the next generation of interdisciplinary talent",
+      "id": "p26",
+      "zh": "着力培养下一代跨学科人才.",
+      "en": "Investing in the next generation of interdisciplinary talent"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sustaining progress at the intersection of quantum computing and life sciences requires a new generation of scientists who understand both fields. Bringing together physics, biology, and computer science is essential to unlocking new discoveries and pushing the boundaries of what's possible.",
+      "id": "p27",
+      "zh": "在量子计算和生命科学的交汇点上保持进步需要新一代的科学家对这两个领域都有了解.将物理学融为一体生物学,计算机科学对解开新发现 推开可能的界限至关重要",
+      "en": "Sustaining progress at the intersection of quantum computing and life sciences requires a new generation of scientists who understand both fields. Bringing together physics, biology, and computer science is essential to unlocking new discoveries and pushing the boundaries of what's possible."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To begin building this talent pipeline, Google.org is contributing an additional $1 million in funding to help initiate new quantum life sciences fellowships at the universities. These fellowships will support early-career researchers to tackle complex biological questions using quantum approaches.",
+      "id": "p28",
+      "zh": "为了开始建造这个人才管道,Google.org正在追加100万美元的资金,以帮助在各大学启动新的量子生命科学研究金.这些研究金将支持早期研究者使用量子方法处理复杂的生物问题。",
+      "en": "To begin building this talent pipeline, Google.org is contributing an additional $1 million in funding to help initiate new quantum life sciences fellowships at the universities. These fellowships will support early-career researchers to tackle complex biological questions using quantum approaches."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Supporting foundational exploration across quantum physics and biology is vital to unlocking a deeper understanding of the natural world and laying the groundwork for transformative breakthroughs across the life sciences.",
+      "id": "p29",
+      "zh": "支持跨量子物理和生物学的基础探索,对于加深对自然世界的理解和奠定基础至关重要。跨越生命科学的变革性突破.",
+      "en": "Supporting foundational exploration across quantum physics and biology is vital to unlocking a deeper understanding of the natural world and laying the groundwork for transformative breakthroughs across the life sciences."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "量子计算硬件迅速接近现实世界应用所需的质量和规模,将新的重点放在这些技术能够产生最大影响的地方。这就是为什么今年早些时候,我们启动了生命科学与量子AI(REPLIQA)交叉研究方案,由Google Quantum AI和Google.org与五大学术机构共同发起,探索量子科学和AI如何催化生命中的基础发现科学。",
+      "en": "Quantum computing hardware is rapidly approaching the quality and scale needed for real-world applications, putting new focus on where these technologies can have the greatest impact. That’s why earlier this year, we launched the Research Program at the Intersection of Life Sciences & Quantum AI (REPLIQA), an initiative by Google Quantum AI and Google.org with five leading academic institutions to explore how quantum science and AI can catalyze foundational discoveries in the life sciences."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "由Google.org提供的1 000万美元的无限制赠与资金支持,建立 \" 评估、分析和评估网络 \" 的目的是应对量子生物学的根本挑战,感知与模拟.今天,我们...与大学一起,我们宣布选择第一批研究项目。",
+      "en": "Supported by $10 million in unrestricted gift funding from Google.org, REPLIQA was established to tackle fundamental challenges across quantum biology, sensing and simulation. Today, together with the universities, we are announcing the selection of the first cohort of research projects."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "选定的项目侧重于早期阶段,五个机构的跨学科调查:哈佛大学,麻省理工学院,亚利桑那大学,加州大学,圣地亚哥,和加利福尼亚大学,圣巴巴拉岛这些举措将建立必要的科学基础,以更好地理解纳米尺度的生物机制并探测复杂的系统:",
+      "en": "The selected projects focus on early-stage, interdisciplinary inquiry across the five institutions: Harvard University, the Massachusetts Institute of Technology (MIT), the University of Arizona, the University of California, San Diego, and the University of California, Santa Barbara. These initiatives will build the scientific groundwork needed to better understand biological mechanisms and probe complex systems at the nanoscale:"
+    },
+    {
+      "paragraphId": "p10",
+      "zh": "该项目将采用新的量子感知技术,研究重组后的脂类双层体中的域,并评估膜蛋白和粘膜对它们的影响。团队还将探索免疫细胞表面的蛋白质行为,这些蛋白质在刺激T细胞的发育和激活中发挥关键作用.",
+      "en": "This project will employ novel quantum sensing techniques to study domains in reconstituted lipid bilayers and assess how membrane proteins and ligands affect them. The team will also explore the behavior of proteins on the surface of immune cells that play critical roles in stimulating the development and activation of T cells."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "4b15c8bc5bfe7740f78c725363a3c64cf5f532869ee3be8d8276e1883d7af331"
+}

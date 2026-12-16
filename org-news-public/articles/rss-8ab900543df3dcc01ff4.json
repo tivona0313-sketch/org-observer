@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-8ab900543df3dcc01ff4",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "sourceTitle": "How scientists really use AI, according to new data",
+  "status": "ready",
+  "attemptedAt": "2026-12-16T04:45:58.683779+00:00",
+  "fetchedAt": "2026-12-16T04:46:00.608358+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "language": "en",
+  "originalTitle": "How scientists really use AI, according to new data",
+  "author": "Mihai Codreanu",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Scientific discovery is one of the primary drivers of long-term economic growth. While there continues to be a great deal of excitement — and concern — about how AI will impact science, we’ve had limited data available to better understand how researchers are actually using these tools.",
+      "id": "p1",
+      "zh": "科学发现是长期经济增长的主要驱动力之一.虽然AI仍然对AI将如何影响科学产生极大刺激和关注,我们掌握的数据有限,可以更好地了解研究人员是如何实际使用这些工具的。",
+      "en": "Scientific discovery is one of the primary drivers of long-term economic growth. While there continues to be a great deal of excitement — and concern — about how AI will impact science, we’ve had limited data available to better understand how researchers are actually using these tools."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Today, we’re sharing a new set of findings as part of our AI in Science workstream: AI in Science: Early Insights, an empirical research paper from Google, Google DeepMind, and MIT FutureTech. These new findings build on our earlier insights and represent our ongoing commitment to explore how scientists are using AI. Using privacy-preserving methods, we brought together over 1 million de-identified Gemini (Gemini App, Google AI Mode, and Gemini API) science interactions, 185,000 Google Antigravity agentic scientific workflows, and 22,000 specialized AI tools for science, and we surveyed more than 1,600 active scientists globally.",
+      "id": "p2",
+      "zh": "今天,我们...我们分享一套新发现,科学方面的大赦国际:早期的洞察力谷歌的实证研究论文Google DeepMind, (Google DeepMind, 页面存档备份,存于互联网档案馆).和麻省理工学院的未来技术。这些新发现以我们先前的见解为基础,体现了我们对探索科学家如何使用AI的持续承诺.使用保护隐私的方法,我们聚集了超过100万个 被取消身份的双子星(Gemini App,谷歌AI模式,和Gemini 科学互动,185,000 Google反重力代理科学工作流程,以及22 000种专门的科学人工智能工具,我们调查了全球1600多名科学家",
+      "en": "Today, we’re sharing a new set of findings as part of our AI in Science workstream: AI in Science: Early Insights, an empirical research paper from Google, Google DeepMind, and MIT FutureTech. These new findings build on our earlier insights and represent our ongoing commitment to explore how scientists are using AI. Using privacy-preserving methods, we brought together over 1 million de-identified Gemini (Gemini App, Google AI Mode, and Gemini API) science interactions, 185,000 Google Antigravity agentic scientific workflows, and 22,000 specialized AI tools for science, and we surveyed more than 1,600 active scientists globally."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The takeaway: Scientists use AI widely across fields for a range of tasks. Researchers report substantial time savings and say AI is helping them tackle scientific questions they couldn’t answer before.",
+      "id": "p3",
+      "zh": "外卖:科学家们在各个领域广泛使用AI来完成一系列任务.研究者报告节省了大量时间, 并说AI正在帮助他们解决科学问题,",
+      "en": "The takeaway: Scientists use AI widely across fields for a range of tasks. Researchers report substantial time savings and say AI is helping them tackle scientific questions they couldn’t answer before."
+    },
+    {
+      "kind": "heading",
+      "text": "Answering tougher questions",
+      "id": "p4",
+      "zh": "回答更棘手的问题",
+      "en": "Answering tougher questions"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Nearly 4 in 5 scientists using AI report saving time thanks to it: an average of 8 hours a week for AI users, and say they reinvest most of it into research. And two-thirds say they can now pursue questions they previously considered impractical or impossible. Thanks to AI, scientists report gains in cross-disciplinary insights (74%), more ambitious goals (69%), and expanded research breadth (66%). When AI helps researchers connect ideas across disciplines, it can accelerate the breakthroughs growth depends on.",
+      "id": "p5",
+      "zh": "近五分之四的科学家使用AI报告节省了时间,人工智能用户每周平均8小时;并说他们重新投资 大部分用于研究。三分之二的人说他们现在可以继续探讨他们以前认为不切实际或不可能解决的问题。感谢AI,科学家们报告了在跨学科见解方面的进步(74%),更宏伟的目标(69%),扩大研究范围(66%)。当AI帮助研究人员把跨学科的想法联系起来时,它能加速增长所依赖的突破",
+      "en": "Nearly 4 in 5 scientists using AI report saving time thanks to it: an average of 8 hours a week for AI users, and say they reinvest most of it into research. And two-thirds say they can now pursue questions they previously considered impractical or impossible. Thanks to AI, scientists report gains in cross-disciplinary insights (74%), more ambitious goals (69%), and expanded research breadth (66%). When AI helps researchers connect ideas across disciplines, it can accelerate the breakthroughs growth depends on."
+    },
+    {
+      "kind": "heading",
+      "text": "Pairing general and specialized tools",
+      "id": "p6",
+      "zh": "对等一般和专门工具",
+      "en": "Pairing general and specialized tools"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scientists aren’t relying on one-size-fits-all AI. They’re using chatbots, agents, and specialized tools to do very different jobs. Chatbots and agents help them with hypothesis generation, coding, analysis, and writing, while specialized tools handle domain-specific predictions, like protein structures or weather forecasts.",
+      "id": "p7",
+      "zh": "科学家并不依赖一刀切的AI。他们使用聊天机,探员们,和专门的工具 做非常不同的工作。聊天机器人和代理 帮助他们制造假说,编码,分析,和写作,在专门工具处理特定域的预测时,比如蛋白质结构或天气预报。",
+      "en": "Scientists aren’t relying on one-size-fits-all AI. They’re using chatbots, agents, and specialized tools to do very different jobs. Chatbots and agents help them with hypothesis generation, coding, analysis, and writing, while specialized tools handle domain-specific predictions, like protein structures or weather forecasts."
+    },
+    {
+      "kind": "paragraph",
+      "text": "They’re also starting to use these tools in tandem. Nearly 12% of Google Antigravity’s science workflows mention specialized tools — including AlphaFold 2 and 3 or AlphaGenome in the life sciences — giving us an early glimpse of how people can use general-purpose “orchestrator” agents to operate domain-specific tools.",
+      "id": "p8",
+      "zh": "他们也开始同时使用这些工具。Google Antigravity的近12%的科学工作流程提到了专门的工具——包括生命科学中的AlphaFold 2和3或AlphaGenome——让我们早日看到人们如何使用通用“操作器”代理来操作特定域的工具。",
+      "en": "They’re also starting to use these tools in tandem. Nearly 12% of Google Antigravity’s science workflows mention specialized tools — including AlphaFold 2 and 3 or AlphaGenome in the life sciences — giving us an early glimpse of how people can use general-purpose “orchestrator” agents to operate domain-specific tools."
+    },
+    {
+      "kind": "heading",
+      "text": "Bringing science to more people",
+      "id": "p9",
+      "zh": "将科学带给更多的人",
+      "en": "Bringing science to more people"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our findings show scientists are using Gemini at a higher rate than people in other professions. AI now touches about 94% of scientific subfields and just over half of all scientific tasks (54%) — rising to nearly 4 in 5 (79%) for the tasks most common in published research. Still, adoption varies across fields: More formal and computational fields like computer science and mathematics use AI in up to 8 of 10 research tasks compared to just 3 of 10 for some lab-based fields like pharmacology and toxicology.",
+      "id": "p10",
+      "zh": "我们的发现显示,科学家们使用Gemini的速度比其他专业的人要高.AI现在接触了大约94%的科学子领域和略高于所有科学任务的一半(54%)——对于出版研究中最常见的任务,它上升到近5分之4(79%).不过,收养情况因领域而异:计算机科学和数学等更正规和计算领域在10项研究任务中使用AI最多8项,而一些实验室领域仅使用3项。药学与毒理学.",
+      "en": "Our findings show scientists are using Gemini at a higher rate than people in other professions. AI now touches about 94% of scientific subfields and just over half of all scientific tasks (54%) — rising to nearly 4 in 5 (79%) for the tasks most common in published research. Still, adoption varies across fields: More formal and computational fields like computer science and mathematics use AI in up to 8 of 10 research tasks compared to just 3 of 10 for some lab-based fields like pharmacology and toxicology."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Globally, adoption remains uneven, but AI shows promise for low- and middle-income countries. While scientists there report lower daily use, AI helps AI users there save more time, and scientists feel more optimistic about its future impact.",
+      "id": "p11",
+      "zh": "在全球范围内,收养仍然不平衡,但大赦国际显示,中低收入国家有希望。虽然那里的科学家报告每日使用量较低,AI帮助AI用户在那里节省更多的时间,科学家们对它的未来影响感到更加乐观。",
+      "en": "Globally, adoption remains uneven, but AI shows promise for low- and middle-income countries. While scientists there report lower daily use, AI helps AI users there save more time, and scientists feel more optimistic about its future impact."
+    },
+    {
+      "kind": "heading",
+      "text": "Optimizing for real-world results",
+      "id": "p12",
+      "zh": "优化现实世界的成果",
+      "en": "Optimizing for real-world results"
+    },
+    {
+      "kind": "paragraph",
+      "text": "An AI-generated idea only matters once it’s proven in the real world. As AI speeds up analysis, 36% of scientists say their main bottleneck has shifted downstream to physical experiments, validation, and writing. Other challenges they cited: seeing a growing backlog of untested hypotheses (37%), spending over a quarter of saved time verifying outputs (50%), thinking low-quality papers are rising (49%), and feeling nudged toward safer, benchmarked problems (38%, versus 28% pursuing riskier work).",
+      "id": "p13",
+      "zh": "人工智能产生的想法只有在现实世界中被证明后才重要。随着AI加速分析,36%的科学家说 他们的主要瓶颈 已经转移到下游的物理实验,审定,和写作。他们提到的其他挑战包括:发现积压的未经检验的假设越来越多(37%),四分之一以上的节省时间用于核查产出(50%),认为低质量论文正在上升(49%),并感觉朝安全的方向前进,基准问题(38%;相对于28%从事风险更大的工作).",
+      "en": "An AI-generated idea only matters once it’s proven in the real world. As AI speeds up analysis, 36% of scientists say their main bottleneck has shifted downstream to physical experiments, validation, and writing. Other challenges they cited: seeing a growing backlog of untested hypotheses (37%), spending over a quarter of saved time verifying outputs (50%), thinking low-quality papers are rising (49%), and feeling nudged toward safer, benchmarked problems (38%, versus 28% pursuing riskier work)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Based on our survey, scientists would like to see better benchmarks and auditing tools, hands-on AI evaluation training, and peer-review reform — prioritizing these ahead of open datasets, additional compute, and validation grants.",
+      "id": "p14",
+      "zh": "根据我们的调查,科学家希望看到更好的基准和审计工具,人工智能评估培训,和同行审查改革——在开放数据集之前确定这些优先事项,额外计算,和审定赠款。",
+      "en": "Based on our survey, scientists would like to see better benchmarks and auditing tools, hands-on AI evaluation training, and peer-review reform — prioritizing these ahead of open datasets, additional compute, and validation grants."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Like Google’s AI & Economy ATLAS 2.0, AI in Science is an ongoing research effort. Alongside our academic partners, we’ll keep evaluating and sharing how AI is reshaping science to help inform where new models and tools, training, standards, investments, and policies can make the biggest difference.",
+      "id": "p15",
+      "zh": "例如Google的AI & Economy ATLAS 2.科学中的AI是一项正在进行的研究工作。与我们的学术伙伴,我们将继续评价和分享AI如何重新塑造科学,培训;标准,投资,政策可以发挥最大的作用。",
+      "en": "Like Google’s AI & Economy ATLAS 2.0, AI in Science is an ongoing research effort. Alongside our academic partners, we’ll keep evaluating and sharing how AI is reshaping science to help inform where new models and tools, training, standards, investments, and policies can make the biggest difference."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The content of this post was based on research co-led with Alex Imas, Google DeepMind AGI Economics Director. We are grateful to MIT FutureTech’s Joseph Emmens, Ana Trisovic, and Director Neil Thompson for their partnership and support.",
+      "id": "p16",
+      "zh": "这篇文章的内容是基于与亚历克斯·伊马斯共同领导的研究,Google DeepMind AGI经济总监.感谢麻省理工学院未来技术学院的Joseph Emmens,安娜・特里索维奇,以及尼尔·汤普森导演 他们的合作与支持",
+      "en": "The content of this post was based on research co-led with Alex Imas, Google DeepMind AGI Economics Director. We are grateful to MIT FutureTech’s Joseph Emmens, Ana Trisovic, and Director Neil Thompson for their partnership and support."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p2",
+      "zh": "今天,我们...我们分享一套新发现,科学方面的大赦国际:早期的洞察力谷歌的实证研究论文Google DeepMind, (Google DeepMind, 页面存档备份,存于互联网档案馆).和麻省理工学院的未来技术。这些新发现以我们先前的见解为基础,体现了我们对探索科学家如何使用AI的持续承诺.使用保护隐私的方法,我们聚集了超过100万个 被取消身份的双子星(Gemini App,谷歌AI模式,和Gemini 科学互动,185,000 Google反重力代理科学工作流程,以及22 000种专门的科学人工智能工具,我们调查了全球1600多名科学家",
+      "en": "Today, we’re sharing a new set of findings as part of our AI in Science workstream: AI in Science: Early Insights, an empirical research paper from Google, Google DeepMind, and MIT FutureTech. These new findings build on our earlier insights and represent our ongoing commitment to explore how scientists are using AI."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "近五分之四的科学家使用AI报告节省了时间,人工智能用户每周平均8小时;并说他们重新投资 大部分用于研究。三分之二的人说他们现在可以继续探讨他们以前认为不切实际或不可能解决的问题。",
+      "en": "Nearly 4 in 5 scientists using AI report saving time thanks to it: an average of 8 hours a week for AI users, and say they reinvest most of it into research. And two-thirds say they can now pursue questions they previously considered impractical or impossible."
+    },
+    {
+      "paragraphId": "p14",
+      "zh": "根据我们的调查,科学家希望看到更好的基准和审计工具,人工智能评估培训,和同行审查改革——在开放数据集之前确定这些优先事项,额外计算,和审定赠款。",
+      "en": "Based on our survey, scientists would like to see better benchmarks and auditing tools, hands-on AI evaluation training, and peer-review reform — prioritizing these ahead of open datasets, additional compute, and validation grants."
+    },
+    {
+      "paragraphId": "p15",
+      "zh": "例如Google的AI & Economy ATLAS 2.科学中的AI是一项正在进行的研究工作。与我们的学术伙伴,我们将继续评价和分享AI如何重新塑造科学,培训;标准,投资,政策可以发挥最大的作用。",
+      "en": "Like Google’s AI & Economy ATLAS 2.0, AI in Science is an ongoing research effort. Alongside our academic partners, we’ll keep evaluating and sharing how AI is reshaping science to help inform where new models and tools, training, standards, investments, and policies can make the biggest difference."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "44509f41be3e2e4b826e0afe36f7c69531fd4c00a6005360a48a1283aa69c5e7"
+}

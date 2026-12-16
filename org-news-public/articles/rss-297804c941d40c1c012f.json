@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-297804c941d40c1c012f",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "sourceTitle": "AI use is accelerating. So is the gap between companies.",
+  "status": "ready",
+  "attemptedAt": "2026-12-16T04:46:11.066429+00:00",
+  "fetchedAt": "2026-12-16T04:46:13.563208+00:00",
+  "finalURL": "https://openai.com/index/enterprise-ai-in-2027/",
+  "language": "en",
+  "originalTitle": "AI use is accelerating. So is the gap between companies.",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Frontier firms preview how enterprise AI will evolve in 2027.",
+      "id": "p1",
+      "zh": "边疆企业预览2027年企业AI将如何演进.",
+      "en": "Frontier firms preview how enterprise AI will evolve in 2027."
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI usage grew rapidly across enterprises in 2026, with typical firms1 (those near the median) more than doubling their usage in the past year. Even with this growth, the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November.",
+      "id": "p2",
+      "zh": "2026年全企业AI使用率迅速增长,与典型公司相比,1 (接近中位数的公司)在过去一年中的使用量翻了一番以上。即使有了这种增长,典型企业和边境企业(前10%的企业)之间的差距从5月的4.9×增加到11月的8.1×。",
+      "en": "AI usage grew rapidly across enterprises in 2026, with typical firms1 (those near the median) more than doubling their usage in the past year. Even with this growth, the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Frontier firms offer a glimpse into how AI is reshaping everyday work. For example, regular use of AI agents to navigate websites and operate software was 7x as common at frontier firms as at typical firms. At a typical firm, an engineer may ask AI to explain code or suggest a fix. At a frontier firm, an engineer might coordinate multiple agents to tackle work previously too resource-intensive to pursue.",
+      "id": "p3",
+      "zh": "边疆企业可以一窥AI如何重塑日常工作.举例来说,经常使用人工智能代理浏览网站和操作软件的做法在前沿公司和典型公司一样常见。在一个典型的公司,工程师可以要求AI解释代码或建议固定.在一家边境公司,工程师可以协调多个代理人,以处理以前资源过于密集而无法从事的工作。",
+      "en": "Frontier firms offer a glimpse into how AI is reshaping everyday work. For example, regular use of AI agents to navigate websites and operate software was 7x as common at frontier firms as at typical firms. At a typical firm, an engineer may ask AI to explain code or suggest a fix. At a frontier firm, an engineer might coordinate multiple agents to tackle work previously too resource-intensive to pursue."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Engineers at Asana, a frontier firm that makes work management software, used up to four Codex agents in parallel to replace an outdated testing system that had made the company’s code harder to upgrade. Asana expected the switch to take roughly five years at its previous pace, but with Codex it finished the migration in about two weeks.",
+      "id": "p4",
+      "zh": "阿萨纳的工程师一个制造工作管理软件的前沿公司,并行使用最多4个Codex代理,以取代一个过时的测试系统,这个系统使得公司的代码更难升级.Asana预计这一转变将按其先前的速度大约耗时5年,但随着Codex,它完成了 迁移大约两周。",
+      "en": "Engineers at Asana, a frontier firm that makes work management software, used up to four Codex agents in parallel to replace an outdated testing system that had made the company’s code harder to upgrade. Asana expected the switch to take roughly five years at its previous pace, but with Codex it finished the migration in about two weeks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For the first time, enterprise customers can now Sign in with ChatGPT ⁠ to see how their organization compares with frontier firms across several benchmarks.2",
+      "id": "p5",
+      "zh": "这是第一次,企业客户现在可以与ChatGPT签约,看看他们的组织与前沿公司相比如何跨越若干基准。",
+      "en": "For the first time, enterprise customers can now Sign in with ChatGPT ⁠ to see how their organization compares with frontier firms across several benchmarks.2"
+    },
+    {
+      "kind": "heading",
+      "text": "In 2026, agents became mainstream across all industries and occupations",
+      "id": "p6",
+      "zh": "2026年(民国2026年),任 ⁇ 州刺史,同平章事.代理人成为所有行业和职业的主流",
+      "en": "In 2026, agents became mainstream across all industries and occupations"
+    },
+    {
+      "kind": "paragraph",
+      "text": "By the end of November 2026, the share of tokens from agentic products (including ChatGPT Work, Codex, and Dots) doubled, accounting for 76% of enterprise output tokens, up from 38% in the past six months. A year earlier, that share was just 3%, all from Codex.",
+      "id": "p7",
+      "zh": "至2026年11月底时,代理产品(包括ChatGPT Work,代码和点数)加倍,占企业产出指数的76%,从过去六个月的38%上升。一年前,我们...那个份额只有3%,全部来自Codex.",
+      "en": "By the end of November 2026, the share of tokens from agentic products (including ChatGPT Work, Codex, and Dots) doubled, accounting for 76% of enterprise output tokens, up from 38% in the past six months. A year earlier, that share was just 3%, all from Codex."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Agentic adoption spread beyond the technology sector. In November 2026, agentic products generated more than half of output tokens in every industry we studied, ranging from 62% in finance and insurance to 82% in manufacturing. This broad adoption reflects that agents are a core part of work today.",
+      "id": "p8",
+      "zh": "代理性收养已扩展到技术部门之外。2026年11月,任 ⁇ 县知县.在我们所研究的每一个行业, 代理产品都产生了超过一半的产出符号,金融和保险为62%,制造业为82%。这一广泛的通过反映了代理人是今天工作的核心部分。",
+      "en": "Agentic adoption spread beyond the technology sector. In November 2026, agentic products generated more than half of output tokens in every industry we studied, ranging from 62% in finance and insurance to 82% in manufacturing. This broad adoption reflects that agents are a core part of work today."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Across occupations, the share of output tokens from agentic products varied by 43 percentage points, roughly twice the range across industries. Workers in computing, mathematics and engineering relied heavily on agentic products, while nearly half of output tokens in business, administrative, and legal roles came from ChatGPT. Enterprises should ensure that every business function is equipped to use agents effectively.",
+      "id": "p9",
+      "zh": "跨职业,代理产品产出代号的比例变化了43个百分点,大约是整个行业的两倍。计算工人,数学和工程严重依赖代理产品,近一半的产出代币在商业上,行政、行政、以及法律角色来自ChatGPT.企业应当保证每个业务功能都配备到有效使用代理设备上.",
+      "en": "Across occupations, the share of output tokens from agentic products varied by 43 percentage points, roughly twice the range across industries. Workers in computing, mathematics and engineering relied heavily on agentic products, while nearly half of output tokens in business, administrative, and legal roles came from ChatGPT. Enterprises should ensure that every business function is equipped to use agents effectively."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We use product type as a proxy for how people use AI. “Using agents” includes Codex, ChatGPT Work and Dots. “Asking or chatting” includes ChatGPT. We exclude other products, which accounted for 3.5% of measured output tokens in November 2026.",
+      "id": "p10",
+      "zh": "我们用产品类型来代替人们如何使用AI.“使用代理人”包括Codex,ChatGPT 工作与点.“吸烟或聊天”包括ChatGPT。我们排除其他产品,占2026年11月测量产出指数的3.5%。",
+      "en": "We use product type as a proxy for how people use AI. “Using agents” includes Codex, ChatGPT Work and Dots. “Asking or chatting” includes ChatGPT. We exclude other products, which accounted for 3.5% of measured output tokens in November 2026."
+    },
+    {
+      "kind": "heading",
+      "text": "Frontier firms offer a glimpse into the future of enterprise AI",
+      "id": "p11",
+      "zh": "前沿公司为企业的未来提供了一瞥",
+      "en": "Frontier firms offer a glimpse into the future of enterprise AI"
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI usage grew rapidly at both frontier and typical firms. However, the frontier gap widened by almost two-thirds in the past six months, a trend that holds across industries, geographies, and different firm sizes.",
+      "id": "p12",
+      "zh": "在边境和典型企业中,AI的使用迅速增长。不过,边界差距在过去六个月中几乎扩大了三分之二,一种跨行业的趋势,地理图,和大小不同,",
+      "en": "AI usage grew rapidly at both frontier and typical firms. However, the frontier gap widened by almost two-thirds in the past six months, a trend that holds across industries, geographies, and different firm sizes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "By November 2026, frontier firms generated 8.1× as many output tokens per active user as typical firms, up from 4.9× in May. Compared to typical firms in September 2025, frontier firms today generate 20x as many output tokens per person, compared to just 2.5x at typical firms. Most organizations have room to expand the range and complexity of work they delegate to AI.",
+      "id": "p13",
+      "zh": "到2026年11月时前沿公司每名活跃用户创造的产值为8.1××个,与典型公司相同。从5月的4.9×起增加。与2025年9月的典型企业相比,今天的前沿公司 创造20x20的 产出代号每人,与一般公司的2.5x相比大多数组织都有余地扩大它们委托大赦国际进行的工作的范围和复杂性。",
+      "en": "By November 2026, frontier firms generated 8.1× as many output tokens per active user as typical firms, up from 4.9× in May. Compared to typical firms in September 2025, frontier firms today generate 20x as many output tokens per person, compared to just 2.5x at typical firms. Most organizations have room to expand the range and complexity of work they delegate to AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Frontier firms are also redesigning how work gets done well beyond engineering. At a typical firm, a lawyer might ask AI to summarize a contract. At BNY, the legal team uses an AI agent to check contract terms against the bank’s policies and evolving regulatory requirements. Across more than 3,000 vendor agreements each year, BNY has reduced legal review time by 75%.",
+      "id": "p14",
+      "zh": "边疆公司也在重新设计工程以外的工作如何完成。在一个典型的公司,律师可以要求大赦国际对合同进行总结。在宾夕法尼亚州法律小组使用人工智能代理人对照银行的政策和不断演变的监管要求检查合同条款。每年超过3 000份供应商协议,BNY将法律审查时间缩短了75%.",
+      "en": "Frontier firms are also redesigning how work gets done well beyond engineering. At a typical firm, a lawyer might ask AI to summarize a contract. At BNY, the legal team uses an AI agent to check contract terms against the bank’s policies and evolving regulatory requirements. Across more than 3,000 vendor agreements each year, BNY has reduced legal review time by 75%."
+    },
+    {
+      "kind": "heading",
+      "text": "Output tokens per active user at frontier and typical firms",
+      "id": "p15",
+      "zh": "边境和典型企业的每个活跃用户的产出令牌",
+      "en": "Output tokens per active user at frontier and typical firms"
+    },
+    {
+      "kind": "paragraph",
+      "text": "September 2025 to November 2026 (1× = typical firms in September 2025)",
+      "id": "p16",
+      "zh": "2025年9月至2026年11月(1××=2025年9月的典型企业).",
+      "en": "September 2025 to November 2026 (1× = typical firms in September 2025)"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Frontier firmsTypical firms",
+      "id": "p17",
+      "zh": "边疆公司",
+      "en": "Frontier firmsTypical firms"
+    },
+    {
+      "kind": "paragraph",
+      "text": "September 2025 typical firm across all eligible firms = 1×",
+      "id": "p18",
+      "zh": "2025年9月 所有合格公司的典型公司=1×",
+      "en": "September 2025 typical firm across all eligible firms = 1×"
+    },
+    {
+      "kind": "paragraph",
+      "text": "5×10×15×20×",
+      "id": "p19",
+      "zh": "5×10×15×20× (中文(简体) ).",
+      "en": "5×10×15×20×"
+    },
+    {
+      "kind": "paragraph",
+      "text": "(2.4×)(1×)",
+      "id": "p20",
+      "zh": "(2.4×)(1×) (中文(简体) ).",
+      "en": "(2.4×)(1×)"
+    },
+    {
+      "kind": "paragraph",
+      "text": "4.9× gap in May",
+      "id": "p21",
+      "zh": "4.9× 5月的差距",
+      "en": "4.9× gap in May"
+    },
+    {
+      "kind": "paragraph",
+      "text": "8.1× gap",
+      "id": "p22",
+      "zh": "8.1× 差额",
+      "en": "8.1× gap"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Frontier firms (19.9×)Typical firms (2.5×)",
+      "id": "p23",
+      "zh": "边疆公司(19.9×) 类型公司(2.5×)",
+      "en": "Frontier firms (19.9×)Typical firms (2.5×)"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Nov 2026 8.1× gap Frontier firms 19.9×Typical firms 2.5×",
+      "id": "p24",
+      "zh": "2026年11月8.1×差距 边境公司 19.9×商标公司 2.5×",
+      "en": "Nov 2026 8.1× gap Frontier firms 19.9×Typical firms 2.5×"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sep 2025Jan 2026Jun 2026Nov 2026",
+      "id": "p25",
+      "zh": "Sep 2025 Jan 2026 Jun 2026 Nov 2026 (英语).",
+      "en": "Sep 2025Jan 2026Jun 2026Nov 2026"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Nov 2026 · 8.1× gap · Frontier firms 19.9× · Typical firms 2.5×",
+      "id": "p26",
+      "zh": "2026年11月 · 8.1×差距 · 边境公司 19.9× · 典型公司 2.5×",
+      "en": "Nov 2026 · 8.1× gap · Frontier firms 19.9× · Typical firms 2.5×"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Each month, we rank eligible firms by output tokens per active user (1× = typical firms in September 2025). Frontier firms are the top 10% of enterprises and typical firms are the middle 10% of enterprises. Methodology update: Since the last release, we have revised how we calculate the frontier gap with more reliable data.",
+      "id": "p27",
+      "zh": "每个月,我们在2025年9月按每个活跃用户(1×=典型公司)的产出符号对符合条件的公司进行排名。边疆企业居企业前10%,典型企业居企业中10%.方法更新:自上次发布以来,我们用更可靠的数据来计算边界差距。",
+      "en": "Each month, we rank eligible firms by output tokens per active user (1× = typical firms in September 2025). Frontier firms are the top 10% of enterprises and typical firms are the middle 10% of enterprises. Methodology update: Since the last release, we have revised how we calculate the frontier gap with more reliable data."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sign in with your ChatGPT Enterprise account to compare your organization’s AI use with industry benchmarks.",
+      "id": "p28",
+      "zh": "在您的 ChatGPT 企业账户中签名, 以比较您的组织的AI 使用情况和行业基准 。",
+      "en": "Sign in with your ChatGPT Enterprise account to compare your organization’s AI use with industry benchmarks."
+    },
+    {
+      "kind": "heading",
+      "text": "Frontier firms can go further with AI",
+      "id": "p29",
+      "zh": "边境公司可进一步与大赦国际合作",
+      "en": "Frontier firms can go further with AI"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Even frontier firms are only scratching the surface of what’s possible with AI.",
+      "id": "p30",
+      "zh": "连边疆企业也只为AI可能发生的事情而刮目相看。",
+      "en": "Even frontier firms are only scratching the surface of what’s possible with AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "While OpenAI operates under different constraints than most companies, our experience offers a glimpse of what’s possible in the future when employees push the boundaries of what today's AI can do. One notable difference is how widely employees use existing capabilities that make AI more useful at work.",
+      "id": "p31",
+      "zh": "虽然OpenAI的运作受到与大多数公司不同的限制,未来员工若推开今日AI所能做的界限,一个显著的区别是,雇员如何广泛利用现有能力,使AI在工作上更加有用。",
+      "en": "While OpenAI operates under different constraints than most companies, our experience offers a glimpse of what’s possible in the future when employees push the boundaries of what today's AI can do. One notable difference is how widely employees use existing capabilities that make AI more useful at work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Computer use, a particular strength of our latest models (see our recent Skydive launch⁠), enables agents to navigate software, including legacy systems without dedicated integrations. More than 75% of OpenAI employees regularly used browser or computer tools, compared with 15% at frontier firms and just 2% at typical firms.",
+      "id": "p32",
+      "zh": "计算机的使用,最新型号的特别优点(见我们最近的Skydive发射台),使代理人员能够导航软件,包括没有专门整合的遗留系统。超过75%的OpenAI员工经常使用浏览器或计算机工具,与之相比,边境公司的比例为15%,典型公司的比例仅为2%。",
+      "en": "Computer use, a particular strength of our latest models (see our recent Skydive launch⁠), enables agents to navigate software, including legacy systems without dedicated integrations. More than 75% of OpenAI employees regularly used browser or computer tools, compared with 15% at frontier firms and just 2% at typical firms."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Almost 90% of employees at OpenAI regularly used plugins, which connect agents to company information and tools. At frontier firms, that share was 23%, 4× the rate at typical firms. Almost all OpenAI employees regularly used skills, which give agents reusable instructions for completing tasks, compared with 42% at frontier firms, 3× the rate at typical firms. Most OpenAI employees also regularly use Dots, persistent agents that take on ongoing responsibilities, like a virtual co-worker.",
+      "id": "p33",
+      "zh": "OpenAI公司近90%的员工经常使用插件,将代理商与公司信息和工具连接起来。在边境公司,那个比例是23%,4× 典型企业的费率.几乎所有OpenAI员工都经常使用技能,- 向代理人发出可重复使用的指示,以便完成任务;- 边境公司占42%;3×典型企业的费率.大多数OpenAI员工也经常使用Dots,.承担持续责任的持久代理人,像一个虚拟同事。",
+      "en": "Almost 90% of employees at OpenAI regularly used plugins, which connect agents to company information and tools. At frontier firms, that share was 23%, 4× the rate at typical firms. Almost all OpenAI employees regularly used skills, which give agents reusable instructions for completing tasks, compared with 42% at frontier firms, 3× the rate at typical firms. Most OpenAI employees also regularly use Dots, persistent agents that take on ongoing responsibilities, like a virtual co-worker."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These gaps suggest that even leading firms have considerable room to deepen their adoption of existing capabilities. At OpenAI, these capabilities are already changing how teams work across the business. Finance teams have built forecasting tools, customer support teams have improved how they resolve issues, and product teams have uncovered insights buried in customer feedback. What teams at OpenAI are doing today could become commonplace in 2027 as organizations extend agents across their business.",
+      "id": "p34",
+      "zh": "这些差距表明,即使是主要公司也有很大的余地来深化其采用现有能力。在OpenAI, (英语:这些能力已经改变了团队在整个业务中的工作方式。财务小组已经建立了预测工具,客户支持小组已改进了解决问题的方式,并且产品团队已经发现了 隐藏在客户反馈中的洞察力OpenAI的团队今天正在做的事情在2027年可能变得司空见惯,因为各组织将代理人扩展到整个企业。",
+      "en": "These gaps suggest that even leading firms have considerable room to deepen their adoption of existing capabilities. At OpenAI, these capabilities are already changing how teams work across the business. Finance teams have built forecasting tools, customer support teams have improved how they resolve issues, and product teams have uncovered insights buried in customer feedback. What teams at OpenAI are doing today could become commonplace in 2027 as organizations extend agents across their business."
+    },
+    {
+      "kind": "paragraph",
+      "text": "1× is the average daily number of output tokens per active user at typical firms in November 2026. See Enterprise Signals⁠ for more information.",
+      "id": "p35",
+      "zh": "1×是2026年11月典型企业每个活跃用户的平均日产出令牌数.更多信息请参看企业信号。",
+      "en": "1× is the average daily number of output tokens per active user at typical firms in November 2026. See Enterprise Signals⁠ for more information."
+    },
+    {
+      "kind": "heading",
+      "text": "Preparing for agentic enterprises in 2027",
+      "id": "p36",
+      "zh": "2027年筹备代理企业.",
+      "en": "Preparing for agentic enterprises in 2027"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We believe that 2027 will be the year of agentic enterprises, where organizations redesign how work gets done around people and AI agents working together.",
+      "id": "p37",
+      "zh": "我们相信2027年将是代理企业的一年,这些组织重新设计如何在人和人工智能人员共同工作的情况下开展工作。",
+      "en": "We believe that 2027 will be the year of agentic enterprises, where organizations redesign how work gets done around people and AI agents working together."
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI has progressed rapidly, along a largely predictable path. When ChatGPT launched in 2022 it kicked off the era of AI chatbots. In 2024, OpenAI introduced reasoning models capable of solving complex problems. In 2025, agents came to software engineering, and in 2026, they became mainstream. The agentic enterprise represents the next step in this evolution.",
+      "id": "p38",
+      "zh": "大赦国际进展迅速,沿着一条大致可以预见的道路前进。当ChatGPT于2022年推出时,它踢出了AI聊天机器人时代.2024年时,OpenAI引入了能够解决复杂问题的推理模型.2025年时,代理商来到软件工程,和2026年,他们成为主流。代理企业是这一演变的下一步。",
+      "en": "AI has progressed rapidly, along a largely predictable path. When ChatGPT launched in 2022 it kicked off the era of AI chatbots. In 2024, OpenAI introduced reasoning models capable of solving complex problems. In 2025, agents came to software engineering, and in 2026, they became mainstream. The agentic enterprise represents the next step in this evolution."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In an agentic enterprise, employees set the direction and persistent agents can pursue goals over time, proactively identifying problems and opportunities without explicit prompting.",
+      "id": "p39",
+      "zh": "在一个代理企业,雇员确定方向,坚持不懈的代理人可以随着时间的推移追求目标,在没有明确提示的情况下主动查明问题和机会。",
+      "en": "In an agentic enterprise, employees set the direction and persistent agents can pursue goals over time, proactively identifying problems and opportunities without explicit prompting."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re already seeing this at Amplitude, a digital analytics company. Its AI agent continuously analyzes how customers use its products, identifies opportunities for improvement and proposes solutions. Imagine a product team returning to work each morning to find that agents have investigated customer issues, developed potential solutions and evaluated the results of experiments overnight",
+      "id": "p40",
+      "zh": "我们已经看到这一点 在振幅,一个数字分析公司。它的AI代理不断分析客户如何使用其产品,找出改进的机会并提出解决办法。想象一下一个产品组每天早上回来工作 发现智能体调查了客户问题制定潜在解决方案,并在一夜之间评估实验结果",
+      "en": "We’re already seeing this at Amplitude, a digital analytics company. Its AI agent continuously analyzes how customers use its products, identifies opportunities for improvement and proposes solutions. Imagine a product team returning to work each morning to find that agents have investigated customer issues, developed potential solutions and evaluated the results of experiments overnight"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Amplitude estimates that product improvements that previously took a month can now be delivered in just one or two days. As persistent agents become more capable, businesses can tackle more complex problems and offer products and services that were previously too costly to deliver.",
+      "id": "p41",
+      "zh": "广度估计,以前花了一个月才改进的产品现在可以在一两天内交付。随着持久性的毒剂能力增强,企业可以解决更复杂的问题,提供以前成本太高而无法提供的产品和服务。",
+      "en": "Amplitude estimates that product improvements that previously took a month can now be delivered in just one or two days. As persistent agents become more capable, businesses can tackle more complex problems and offer products and services that were previously too costly to deliver."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Want to get started? Here are five steps enterprise leaders can take today to prepare for the transition to agentic enterprises.",
+      "id": "p42",
+      "zh": "想开始吗?以下是企业领导者今天可以采取的五个步骤,准备向代理企业过渡.",
+      "en": "Want to get started? Here are five steps enterprise leaders can take today to prepare for the transition to agentic enterprises."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Redesign work around agents. Start with a familiar workflow and consider how you would design it today with AI agents in mind. Identify where agents can take on work, where human judgment is most valuable, and which steps may no longer be necessary.",
+      "id": "p43",
+      "zh": "围绕智能体重新设计工作.从一个熟悉的工作流程开始, 考虑你如何设计它 今天的AI代理。确定智能体人员可以从事哪些工作,人类的判断最有价值,以及哪些步骤可能不再需要。",
+      "en": "Redesign work around agents. Start with a familiar workflow and consider how you would design it today with AI agents in mind. Identify where agents can take on work, where human judgment is most valuable, and which steps may no longer be necessary."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Deploy persistent agents. Consider where always-on agents like Dots can take on ongoing responsibilities. Identify a recurring activity, such as monitoring business performance or tracking competitive developments, that an agent could take on. Give it a clear objective and expand its responsibilities as it proves reliable.",
+      "id": "p44",
+      "zh": "部署顽固的智能体考虑一下像Dots这样的智能体 能够承担持续的责任确定一项经常性活动,例如,监测业务业绩或跟踪竞争动态,一个智能体可以承担。赋予它一个明确的目标,扩大它的责任,因为它证明是可靠的。",
+      "en": "Deploy persistent agents. Consider where always-on agents like Dots can take on ongoing responsibilities. Identify a recurring activity, such as monitoring business performance or tracking competitive developments, that an agent could take on. Give it a clear objective and expand its responsibilities as it proves reliable."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Equip agents to do the work. Consider what a new employee would need to perform the same task. Document the process, organize relevant information, and connect agents to the tools they need.",
+      "id": "p45",
+      "zh": "装备智能体来完成这项工作.考虑一下新员工需要什么来完成同样的任务.记录进程,组织相关信息;并且把智能体和他们需要的工具联系起来。",
+      "en": "Equip agents to do the work. Consider what a new employee would need to perform the same task. Document the process, organize relevant information, and connect agents to the tools they need."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Help employees collaborate with agents. Give employees access to the latest capabilities and time to experiment. Share examples of how colleagues are using agents and provide guidance on delegating work and evaluating results.",
+      "id": "p46",
+      "zh": "帮助员工与智能体合作.给予员工最新的能力和时间进行实验.分享同事如何利用代理人的例子,并就下放工作权和评价成果提供指导。",
+      "en": "Help employees collaborate with agents. Give employees access to the latest capabilities and time to experiment. Share examples of how colleagues are using agents and provide guidance on delegating work and evaluating results."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Build in governance and security from the start. Define what agents can do independently, which actions require human approval, and who is accountable for outcomes. Give each agent a distinct identity, limit its access to what it needs, and ensure teams can monitor its activity and intervene when necessary.",
+      "id": "p47",
+      "zh": "从一开始就加强治理和安全。定义智能体可以独立做什么,哪些行动需要人类批准,谁对结果负责。给每个智能体一个鲜明的身份,限制其获得所需服务的机会,并确保各小组能够监测其活动,并在必要时进行干预。",
+      "en": "Build in governance and security from the start. Define what agents can do independently, which actions require human approval, and who is accountable for outcomes. Give each agent a distinct identity, limit its access to what it needs, and ensure teams can monitor its activity and intervene when necessary."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Frontier firms and OpenAI’s own experience offer a glimpse of what is possible with AI agents today. As agents become more capable and more widely used in 2027, we expect to see new ways of working and entirely new products and services made possible by AI.",
+      "id": "p48",
+      "zh": "边疆企业和OpenAI自身的经验,随着物剂在2027年能力增强,使用范围更广,我们期待AI提供新的工作方式和全新的产品和服务。",
+      "en": "Frontier firms and OpenAI’s own experience offer a glimpse of what is possible with AI agents today. As agents become more capable and more widely used in 2027, we expect to see new ways of working and entirely new products and services made possible by AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Typical firms are ChatGPT Enterprise organizations between the 45th and 55th percentiles of monthly output tokens generated per active user.↩",
+      "id": "p49",
+      "zh": "典型的公司是ChatGPT Entertainment组织,在45至55百分位之间,每个活跃用户产生的月产出令牌。",
+      "en": "Typical firms are ChatGPT Enterprise organizations between the 45th and 55th percentiles of monthly output tokens generated per active user.↩"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Available to selected ChatGPT Enterprise users with admin-approved access to Enterprise Signals ↩",
+      "id": "p50",
+      "zh": "可供经行政批准可访问企业信号的选定ChatGPT企业用户使用QQ",
+      "en": "Available to selected ChatGPT Enterprise users with admin-approved access to Enterprise Signals ↩"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p9",
+      "zh": "跨职业,代理产品产出代号的比例变化了43个百分点,大约是整个行业的两倍。计算工人,数学和工程严重依赖代理产品,近一半的产出代币在商业上,行政、行政、以及法律角色来自ChatGPT.企业应当保证每个业务功能都配备到有效使用代理设备上.",
+      "en": "Across occupations, the share of output tokens from agentic products varied by 43 percentage points, roughly twice the range across industries. Workers in computing, mathematics and engineering relied heavily on agentic products, while nearly half of output tokens in business, administrative, and legal roles came from ChatGPT."
+    },
+    {
+      "paragraphId": "p31",
+      "zh": "虽然OpenAI的运作受到与大多数公司不同的限制,未来员工若推开今日AI所能做的界限,一个显著的区别是,雇员如何广泛利用现有能力,使AI在工作上更加有用。",
+      "en": "While OpenAI operates under different constraints than most companies, our experience offers a glimpse of what’s possible in the future when employees push the boundaries of what today's AI can do. One notable difference is how widely employees use existing capabilities that make AI more useful at work."
+    },
+    {
+      "paragraphId": "p32",
+      "zh": "计算机的使用,最新型号的特别优点(见我们最近的Skydive发射台),使代理人员能够导航软件,包括没有专门整合的遗留系统。超过75%的OpenAI员工经常使用浏览器或计算机工具,与之相比,边境公司的比例为15%,典型公司的比例仅为2%。",
+      "en": "Computer use, a particular strength of our latest models (see our recent Skydive launch⁠), enables agents to navigate software, including legacy systems without dedicated integrations. More than 75% of OpenAI employees regularly used browser or computer tools, compared with 15% at frontier firms and just 2% at typical firms."
+    },
+    {
+      "paragraphId": "p33",
+      "zh": "OpenAI公司近90%的员工经常使用插件,将代理商与公司信息和工具连接起来。在边境公司,那个比例是23%,4× 典型企业的费率.几乎所有OpenAI员工都经常使用技能,- 向代理人发出可重复使用的指示,以便完成任务;- 边境公司占42%;3×典型企业的费率.大多数OpenAI员工也经常使用Dots,.承担持续责任的持久代理人,像一个虚拟同事。",
+      "en": "Almost 90% of employees at OpenAI regularly used plugins, which connect agents to company information and tools. At frontier firms, that share was 23%, 4× the rate at typical firms."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "95cb6f11bfa9e413aed1121e331cd0db88791f874a1ad5d0183d17dd1d9e8cda"
+}

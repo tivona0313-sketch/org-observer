@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-4301242bde4fbe093399",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+  "sourceTitle": "Lyria 4: Evolving music generation into co-production",
+  "status": "ready",
+  "attemptedAt": "2026-12-16T04:45:43.418765+00:00",
+  "fetchedAt": "2026-12-16T04:45:46.559440+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+  "language": "en",
+  "originalTitle": "Lyria 4: Evolving music generation into co-production",
+  "author": "The Lyria Team",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Today, we're introducing Lyria 4, our newest music model, built to work like a collaborator in the studio.",
+      "id": "p1",
+      "zh": "今天,我们...我们介绍Lyria 4,我们最新的音乐模式,在工作室里像合作者一样工作",
+      "en": "Today, we're introducing Lyria 4, our newest music model, built to work like a collaborator in the studio."
+    },
+    {
+      "kind": "paragraph",
+      "text": "A song rarely arrives in one take. It takes shape through a back-and-forth creative process: a hummed hook, a drum groove, a rewritten verse, an arrangement you adjust until it locks in. Early AI music models skipped all of that. You typed a prompt, got a clip, and started over if anything was off.",
+      "id": "p2",
+      "zh": "一首歌很少出现它通过一个前后的创造性过程形成:钩子,鼓声响起,一首重写的诗,在它锁定之前你先调整一下早期的AI音乐模型跳过了所有这一切.你打了一个提示,有夹子然后重新开始 如果有什么是关闭的。",
+      "en": "A song rarely arrives in one take. It takes shape through a back-and-forth creative process: a hummed hook, a drum groove, a rewritten verse, an arrangement you adjust until it locks in. Early AI music models skipped all of that. You typed a prompt, got a clip, and started over if anything was off."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Lyria 4 changes that. It plans a song before it generates, builds around your own recordings, and lets you change a single section or instrument while keeping everything that already works.",
+      "id": "p3",
+      "zh": "Lyria 4 改变了这一点。它计划一首歌 在它产生之前,绕着你的录音,并允许您修改一个单节或乐器,同时保留所有已经起作用的东西。",
+      "en": "Lyria 4 changes that. It plans a song before it generates, builds around your own recordings, and lets you change a single section or instrument while keeping everything that already works."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Starting today, it's rolling out in Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for eligible Google AI Ultra subscribers (broader access and feature availability coming). It’s also in private preview in Gemini for business via the API.",
+      "id": "p4",
+      "zh": "从今天开始在Google音乐中推出,GeminiAPI,谷歌AI工作室,以及符合资格的Google AI Ultra用户的双子应用程序(扩展访问和功能可用性即将到来)。也出现在Gemini的私人预览中,",
+      "en": "Starting today, it's rolling out in Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for eligible Google AI Ultra subscribers (broader access and feature availability coming). It’s also in private preview in Gemini for business via the API."
+    },
+    {
+      "kind": "heading",
+      "text": "A song plan before the first note",
+      "id": "p5",
+      "zh": "第一个音符前的歌词计划",
+      "en": "A song plan before the first note"
+    },
+    {
+      "kind": "paragraph",
+      "text": "To edit a song without breaking what already works, a model first needs to understand how music is put together.",
+      "id": "p6",
+      "zh": "要编辑一首歌曲而不打破已经起作用的东西,一个模型首先需要了解 音乐是如何组合在一起的。",
+      "en": "To edit a song without breaking what already works, a model first needs to understand how music is put together."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We developed Lyria 4 with strong music understanding. When it analyzes audio, it breaks the track into timestamped sections and identifies the instruments, transitions, tempo (BPM), styling, and lyrics in each part.",
+      "id": "p7",
+      "zh": "我们开发了Lyria 4,有很强的音乐理解。当它分析音频时,它将轨迹打碎成有时间标记的段落,并识别仪器,过渡,节奏( BPM),造型,和歌词 在每一部分。",
+      "en": "We developed Lyria 4 with strong music understanding. When it analyzes audio, it breaks the track into timestamped sections and identifies the instruments, transitions, tempo (BPM), styling, and lyrics in each part."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Before creating a single note, Lyria 4 uses that understanding to help map out a structured song outline: sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics for tracks from 45 seconds up to five minutes. Because that underlying plan stays structured and timestamped, you can steer the direction conversationally and revise specific sections, instruments, or lyrics after you listen.",
+      "id": "p8",
+      "zh": "在创建单个音符之前,Lyria 4 利用这种理解来帮助绘制一个结构化的歌曲大纲:由内演和积聚到诗歌,和声,桥和外线,与BPM并列,仪器,造型,以及45秒到5分钟的歌词因为这个基础计划 保持结构化和时间戳,您可以引导方向对话 并修改特定的章节,文书,或者你听完之后的歌词",
+      "en": "Before creating a single note, Lyria 4 uses that understanding to help map out a structured song outline: sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics for tracks from 45 seconds up to five minutes. Because that underlying plan stays structured and timestamped, you can steer the direction conversationally and revise specific sections, instruments, or lyrics after you listen."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Before generating audio, Lyria 4 maps out a structured, timestamped song plan — defining BPM, instrumentation, transitions, and lyrics for every section.",
+      "id": "p9",
+      "zh": "在生成音频之前,Lyria 4 绘制出一个结构化的,时间标记的歌曲计划——定义 BPM,仪器,过渡,和每一节的歌词。",
+      "en": "Before generating audio, Lyria 4 maps out a structured, timestamped song plan — defining BPM, instrumentation, transitions, and lyrics for every section."
+    },
+    {
+      "kind": "heading",
+      "text": "Your own recordings as a starting point",
+      "id": "p10",
+      "zh": "以你的录音为起点",
+      "en": "Your own recordings as a starting point"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Songs rarely start as a paragraph of text. They usually start with a sound: a drum pattern you programmed, a guitar riff recorded on your phone, or a melody stuck in your head.",
+      "id": "p11",
+      "zh": "歌曲很少作为文字的段落开始.它们通常从声音开始:你编程的鼓图案,一个吉他 riff记录在你的手机上,或一首旋律卡在你的头上。",
+      "en": "Songs rarely start as a paragraph of text. They usually start with a sound: a drum pattern you programmed, a guitar riff recorded on your phone, or a melody stuck in your head."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With audio references, you can bring those recordings directly into Lyria 4. Upload a single stem — like a drum beat, guitar loop, synth line, or vocal take 1 — and layer new instruments or vocals around it one by one, or generate a full track anchored to that clip. You can also use a hummed melody 2 or 5-to-20-second style clip as an anchor, transform a hummed melody or vocal riff into an instrument, or start from a voice recording to generate an original song in that vocal style 3.",
+      "id": "p12",
+      "zh": "在音频参考,你可以把这些录音直接带进Lyria 4。上传一根树干,就像鼓拍,吉他环,合成线,或声带1, 并分层 新的乐器或声带围绕它,或生成一个完全的轨道 锁定在剪辑。也可以使用优雅的旋律2或5至20秒的风格剪辑作为主播,将旋律或声带 转换成乐器,或从语音录音开始,生成该语音风格3的原创歌曲.",
+      "en": "With audio references, you can bring those recordings directly into Lyria 4. Upload a single stem — like a drum beat, guitar loop, synth line, or vocal take 1 — and layer new instruments or vocals around it one by one, or generate a full track anchored to that clip. You can also use a hummed melody 2 or 5-to-20-second style clip as an anchor, transform a hummed melody or vocal riff into an instrument, or start from a voice recording to generate an original song in that vocal style 3."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Reference to audio: Start with your own recording — like a vocal riff, drum pattern, or loop — and let Lyria 4 build a full arrangement anchored to it.",
+      "id": "p13",
+      "zh": "音频参考 :从你自己的录音开始 就像一个声优,鼓形图案,或循环——让Lyria 4 建立一个完全的安排 定位于它。",
+      "en": "Reference to audio: Start with your own recording — like a vocal riff, drum pattern, or loop — and let Lyria 4 build a full arrangement anchored to it."
+    },
+    {
+      "kind": "heading",
+      "text": "Section editing, stem editing, and genre swap",
+      "id": "p14",
+      "zh": "编辑科,干线编辑,和流派互换",
+      "en": "Section editing, stem editing, and genre swap"
+    },
+    {
+      "kind": "paragraph",
+      "text": "By working closely with musicians, we gained a deeper understanding of what they want when iterating on a song. Lyria 4 makes editing native to the model itself, tying generation to a timestamped outline so you can rework specific moments instead of regenerating from scratch.",
+      "id": "p15",
+      "zh": "通过与音乐家的密切合作,我们更深刻地理解了 当他们在一首歌上徘徊时想要什么。Lyria 4 使编辑本土化 对于模型本身,将生成与时间标记的大纲挂钩,这样你就可以重新工作特定的时刻,而不是从零开始再生成。",
+      "en": "By working closely with musicians, we gained a deeper understanding of what they want when iterating on a song. Lyria 4 makes editing native to the model itself, tying generation to a timestamped outline so you can rework specific moments instead of regenerating from scratch."
+    },
+    {
+      "kind": "paragraph",
+      "text": "When a track is close to what you want, you can rework a specific window — rewriting a section's lyrics or reshaping an instrumental passage — while keeping the rest of the song unchanged. With prompt-controlled stem editing, you can extract, swap, or re-orchestrate instruments around vocals or melodies, or create covers that preserve the vocals 1 while replacing the backing arrangement. You can also flip an entire track into a new genre, moving an Island Pop groove into R&B, or turning an acoustic ballad into an electronic club mix.",
+      "id": "p16",
+      "zh": "当赛道接近你想要的时,您可以重写一个特定的窗口——重写一节的歌词或重塑一个工具段落——同时保持歌曲的其余部分不变.通过快速控制干线编辑,你可以提取,交换,或围绕声乐或旋律重设乐器,或创建封面 保存声带1,同时取代支持安排。你也可以把整个赛道翻成一个新的流派移动一个岛 流行grove到R&B,或将声乐乐团变成电子俱乐部组合.",
+      "en": "When a track is close to what you want, you can rework a specific window — rewriting a section's lyrics or reshaping an instrumental passage — while keeping the rest of the song unchanged. With prompt-controlled stem editing, you can extract, swap, or re-orchestrate instruments around vocals or melodies, or create covers that preserve the vocals 1 while replacing the backing arrangement. You can also flip an entire track into a new genre, moving an Island Pop groove into R&B, or turning an acoustic ballad into an electronic club mix."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Genre flips: Reimagine an entire track in a new style, moving seamlessly from Island Pop to R&B, while keeping the original melody and vocals intact.",
+      "id": "p17",
+      "zh": "流派翻转 :以新风格重新塑造整个轨迹从Pop岛无缝移动到R&B岛,同时又保持原声的旋律和声调不变.",
+      "en": "Genre flips: Reimagine an entire track in a new style, moving seamlessly from Island Pop to R&B, while keeping the original melody and vocals intact."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In-painting: Select a specific window in a track to rework lyrics or reshape an instrumental passage without regenerating the rest of the song.",
+      "id": "p18",
+      "zh": "内绘 :在曲目中选择一个特定的窗口来重写歌词或者重塑一个没有重现其余歌曲的器乐段落.",
+      "en": "In-painting: Select a specific window in a track to rework lyrics or reshape an instrumental passage without regenerating the rest of the song."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Stem swaps: Isolate, replace, or re-orchestrate individual instrument layers around a vocal or melody while keeping the rest of the track locked in.",
+      "id": "p19",
+      "zh": "Stem 互换 :孤立,替换,或将单个乐器层围绕一个声乐或旋律重新排列,同时将其余的音轨锁在其中.",
+      "en": "Stem swaps: Isolate, replace, or re-orchestrate individual instrument layers around a vocal or melody while keeping the rest of the track locked in."
+    },
+    {
+      "kind": "heading",
+      "text": "Expressive lyrics, global vocals, and longer compositions",
+      "id": "p20",
+      "zh": "表达式歌词,全球之声,和更长的构成",
+      "en": "Expressive lyrics, global vocals, and longer compositions"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Lyria 4 focuses on expressive songwriting and vocal delivery. It generates vivid, nuanced lyrics designed to avoid predictable phrasing while helping to stay locked to rhythm and meter.",
+      "id": "p21",
+      "zh": "Lyria 4专注于表达性歌曲的写作和声乐送出.它产生生动的,细微的歌词,旨在避免可预测的措辞,同时帮助保持节奏和计数锁定.",
+      "en": "Lyria 4 focuses on expressive songwriting and vocal delivery. It generates vivid, nuanced lyrics designed to avoid predictable phrasing while helping to stay locked to rhythm and meter."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With lyric translation, you can translate a chorus or full song across languages, including English, Spanish, French, Italian, Portuguese, and Japanese, while keeping the singer's vocal timbre, melody, and rhythmic cadence intact. Tracks render in 48kHz audio with richer musicality and vocals across lengths up to five minutes, so you can extend a 15-second synth motif or hummed hook into a complete arrangement with a natural intro, build-up, bridge, and outro.",
+      "id": "p22",
+      "zh": "与词曲翻译,你可以跨语言翻译一首合唱或整首歌,包括英语,西班牙语,法语意大利语,葡萄牙语,和日语,在保持歌手的声调的同时,旋律,和节奏的节奏 完整无缺。音轨在48kHz音频中渲染出更丰富的音乐色彩 音效长达5分钟这样你就可以把15秒的合成马提夫或钩子 延伸成一个完整的安排 与自然的进化,积聚,桥和外观。",
+      "en": "With lyric translation, you can translate a chorus or full song across languages, including English, Spanish, French, Italian, Portuguese, and Japanese, while keeping the singer's vocal timbre, melody, and rhythmic cadence intact. Tracks render in 48kHz audio with richer musicality and vocals across lengths up to five minutes, so you can extend a 15-second synth motif or hummed hook into a complete arrangement with a natural intro, build-up, bridge, and outro."
+    },
+    {
+      "kind": "heading",
+      "text": "Availability across Google products",
+      "id": "p23",
+      "zh": "谷歌产品的可用性",
+      "en": "Availability across Google products"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We built Lyria 4 to give experienced musicians deeper studio control while keeping the workflow approachable for anyone playing with an idea:",
+      "id": "p24",
+      "zh": "我们建造了Lyria 4,让经验丰富的音乐家 更深入地控制工作室, 同时让工作流程接近 任何人玩一个想法:",
+      "en": "We built Lyria 4 to give experienced musicians deeper studio control while keeping the workflow approachable for anyone playing with an idea:"
+    },
+    {
+      "kind": "list",
+      "text": "Google Flow Music: A collaborative studio environment (available today) where musicians and artists can bring in their own recordings, guide song structure conversationally, edit stems and sections, and export into a DAW workflow.",
+      "id": "p25",
+      "zh": "谷歌流音乐:一个合作工作室环境(今天可以使用) 音乐家和艺术家可以带来他们自己的录音,引导歌曲结构对话,编辑源头和部分,并导出到 DAW 工作流程。",
+      "en": "Google Flow Music: A collaborative studio environment (available today) where musicians and artists can bring in their own recordings, guide song structure conversationally, edit stems and sections, and export into a DAW workflow."
+    },
+    {
+      "kind": "list",
+      "text": "Gemini API, Google AI Studio, and Gemini for business: Access generation and editing capabilities, including instrumental uploads (vocal uploads coming soon), via the Gemini API and the Music Playground in Google AI Studio, alongside private preview in Gemini for business via the API, with broader availability in the coming months.",
+      "id": "p26",
+      "zh": "GeminiAPI,谷歌AI工作室,Gemini商业:获取生成和编辑能力,包括工具上传(vocal上传即将到来),通过GeminiAPI和Google AI Studio的音乐剧场,与Gemini的私人预览一起通过API进行商务,未来几个月内将有更多人可供使用。",
+      "en": "Gemini API, Google AI Studio, and Gemini for business: Access generation and editing capabilities, including instrumental uploads (vocal uploads coming soon), via the Gemini API and the Music Playground in Google AI Studio, alongside private preview in Gemini for business via the API, with broader availability in the coming months."
+    },
+    {
+      "kind": "list",
+      "text": "Gemini app: Rolling out today as an early preview for eligible Google AI Ultra subscribers, with Lyria 4's upgraded musicality and audio uploads (editing capabilities and broader access will be available in the coming months).",
+      "id": "p27",
+      "zh": "Gemini应用程序 :今天推出,作为符合资格的Google AI Ultra用户的早期预览,与Lyria 4的升级音乐和音频上传(编辑能力和更广泛的访问将在未来几个月内提供).",
+      "en": "Gemini app: Rolling out today as an early preview for eligible Google AI Ultra subscribers, with Lyria 4's upgraded musicality and audio uploads (editing capabilities and broader access will be available in the coming months)."
+    },
+    {
+      "kind": "list",
+      "text": "YouTube: Use Lyria 4 in Dream Track to create custom soundtracks across short-form and long-form content, rolling out now in Shorts and soon in Studio.",
+      "id": "p28",
+      "zh": "(原始内容存档于2018-09-21). YouTube:在Dream Track中使用Lyria 4来创建跨越短形式和长形式内容的自定义音轨,现在在Shorts和工作室推出。",
+      "en": "YouTube: Use Lyria 4 in Dream Track to create custom soundtracks across short-form and long-form content, rolling out now in Shorts and soon in Studio."
+    },
+    {
+      "kind": "heading",
+      "text": "A responsible approach to music generation",
+      "id": "p29",
+      "zh": "负责的音乐创作方法",
+      "en": "A responsible approach to music generation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Since launching Magenta a decade ago, and engaging with musicians and artists through YouTube's Music AI Incubator and Music AI Sandbox, we've focused on developing technology that supports their creativity.",
+      "id": "p30",
+      "zh": "自从10年前发动了\"紫金塔\"之后通过YouTube的音乐AI孵化器和音乐AI Sandbox与音乐家和艺术家接触,我们专注于开发支持他们创造力的技术。",
+      "en": "Since launching Magenta a decade ago, and engaging with musicians and artists through YouTube's Music AI Incubator and Music AI Sandbox, we've focused on developing technology that supports their creativity."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Here is what musicians, producers, and music-tech builders are saying after testing Lyria 4:",
+      "id": "p31",
+      "zh": "这就是音乐家们,生产者,音乐科技制造者在测试Lyria4后说:",
+      "en": "Here is what musicians, producers, and music-tech builders are saying after testing Lyria 4:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re building Lyria 4 responsibly from the ground up. Every generated or edited track carries an imperceptible SynthID audio watermark to support transparency, which anyone can check using audio verification in the Gemini app or at our SynthID detection portal, and we continue to support interoperable provenance standards across the ecosystem. Responsibility is foundational, and remains integral in the design and training of Lyria 4, using materials that YouTube and Google has a right to use under our terms of service, partner agreements, and applicable law.",
+      "id": "p32",
+      "zh": "我们从头开始负责地建造Lyria 4。每个生成或编辑的音轨都带有无法识别的合成器音频水印,以支持透明度,任何人都可以在双子星应用软件或我们的合成ID检测门户上 使用音频验证进行检测,我们继续支持整个生态系统的互操作原产地标准。责任是基本的,并且仍然是设计和培训Lyria 4的组成部分。使用YouTube和Google根据我们的服务条款有权使用的材料,伙伴协议,和适用的法律。",
+      "en": "We’re building Lyria 4 responsibly from the ground up. Every generated or edited track carries an imperceptible SynthID audio watermark to support transparency, which anyone can check using audio verification in the Gemini app or at our SynthID detection portal, and we continue to support interoperable provenance standards across the ecosystem. Responsibility is foundational, and remains integral in the design and training of Lyria 4, using materials that YouTube and Google has a right to use under our terms of service, partner agreements, and applicable law."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To protect original expression, if a prompt names an artist, the model takes that as broad inspiration 4. Additionally, we employ filters to check outputs against existing content and users must adhere to the Terms of Service and Gen AI prohibited use policies, which prohibit violating others' intellectual property and privacy rights. We will continue to work closely with musicians, songwriters, and industry partners so our creative tools and policies evolve thoughtfully.",
+      "id": "p33",
+      "zh": "为了保护原始表达式,如果一个提示 命名一个艺术家,模型将它视为广义的启发 4。再说,我们使用过滤器对照现有内容检查产出,用户必须遵守《服务条款》和Gen AI禁止使用政策,禁止侵犯他人的知识产权和隐私权。我们将继续与音乐家密切合作,作曲家们,我们的创造性工具和政策是经过深思熟虑的",
+      "en": "To protect original expression, if a prompt names an artist, the model takes that as broad inspiration 4. Additionally, we employ filters to check outputs against existing content and users must adhere to the Terms of Service and Gen AI prohibited use policies, which prohibit violating others' intellectual property and privacy rights. We will continue to work closely with musicians, songwriters, and industry partners so our creative tools and policies evolve thoughtfully."
+    },
+    {
+      "kind": "paragraph",
+      "text": "While Lyria 4 is our newest music model yet, some limitations remain active areas of research. While section editing, stem edits, genre swaps, covers, and audio references deliver strong results, very short local tweaks inside a dense mix, fine-grained mixing adjustments, complex time-signature shifts, and lyric pronunciation across certain languages are still improving.",
+      "id": "p34",
+      "zh": "虽然Lyria 4是我们最新的音乐模式一些限制因素仍然是积极的研究领域。在编辑部分时,树干编辑,流派互换,覆盖,和有声的参考资料,将产生强有力的结果,在密集的混合体中,非常短的局部缝隙,精细的混合调整,复杂的时间标志变化,在某些语言中,韵母的发音仍在改善。",
+      "en": "While Lyria 4 is our newest music model yet, some limitations remain active areas of research. While section editing, stem edits, genre swaps, covers, and audio references deliver strong results, very short local tweaks inside a dense mix, fine-grained mixing adjustments, complex time-signature shifts, and lyric pronunciation across certain languages are still improving."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re excited to see what musicians, storytellers, and developers create with Lyria 4. Explore the model on deepmind.google, try it in Google Flow Music, start building in Google AI Studio, or explore prompting tips in the Lyria 4 Prompt Guide.",
+      "id": "p35",
+      "zh": "我们很兴奋看到什么音乐家,讲故事的人,和开发者与 Lyria 4.探索深mind.google上的模型,在Google Flow Music中尝试一下,开始在Google AI Studio建设,或探索Lyria 4 快速指南中的提示。",
+      "en": "We’re excited to see what musicians, storytellers, and developers create with Lyria 4. Explore the model on deepmind.google, try it in Google Flow Music, start building in Google AI Studio, or explore prompting tips in the Lyria 4 Prompt Guide."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "今天,我们...我们介绍Lyria 4,我们最新的音乐模式,在工作室里像合作者一样工作",
+      "en": "Today, we're introducing Lyria 4, our newest music model, built to work like a collaborator in the studio."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "我们开发了Lyria 4,有很强的音乐理解。当它分析音频时,它将轨迹打碎成有时间标记的段落,并识别仪器,过渡,节奏( BPM),造型,和歌词 在每一部分。",
+      "en": "We developed Lyria 4 with strong music understanding. When it analyzes audio, it breaks the track into timestamped sections and identifies the instruments, transitions, tempo (BPM), styling, and lyrics in each part."
+    },
+    {
+      "paragraphId": "p15",
+      "zh": "通过与音乐家的密切合作,我们更深刻地理解了 当他们在一首歌上徘徊时想要什么。Lyria 4 使编辑本土化 对于模型本身,将生成与时间标记的大纲挂钩,这样你就可以重新工作特定的时刻,而不是从零开始再生成。",
+      "en": "By working closely with musicians, we gained a deeper understanding of what they want when iterating on a song. Lyria 4 makes editing native to the model itself, tying generation to a timestamped outline so you can rework specific moments instead of regenerating from scratch."
+    },
+    {
+      "paragraphId": "p32",
+      "zh": "我们从头开始负责地建造Lyria 4。每个生成或编辑的音轨都带有无法识别的合成器音频水印,以支持透明度,任何人都可以在双子星应用软件或我们的合成ID检测门户上 使用音频验证进行检测,我们继续支持整个生态系统的互操作原产地标准。",
+      "en": "We’re building Lyria 4 responsibly from the ground up. Every generated or edited track carries an imperceptible SynthID audio watermark to support transparency, which anyone can check using audio verification in the Gemini app or at our SynthID detection portal, and we continue to support interoperable provenance standards across the ecosystem."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "e7eb154cacd8a78094be917818795610d5995cab07818dfc91b3a8703a356a93"
+}

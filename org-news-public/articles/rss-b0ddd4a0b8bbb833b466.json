@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-b0ddd4a0b8bbb833b466",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "sourceTitle": "3 things we learned from 60 million AI interactions",
+  "status": "ready",
+  "attemptedAt": "2026-12-16T04:46:05.527723+00:00",
+  "fetchedAt": "2026-12-16T04:46:08.160900+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "language": "en",
+  "originalTitle": "3 things we learned from 60 million AI interactions",
+  "author": "Zanna Iscenko",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "How is AI actually showing up in the economy — and in people's everyday lives? New data from our report, “Useful, ubiquitous, uneven: Findings from Google’s AI & Economy ATLAS 2.0,” shows that AI is diffusing steadily across the workforce and global economy, and particularly with young adults. People use AI in ways that are tied to their local livelihoods, personal learning interests, and solving everyday roadblocks. Yet, AI’s spread is uneven. Our findings suggest that internet access — not user demand — is the biggest barrier to global AI adoption. People who are online are more likely to use AI, and once they start, they tend to use it across their lives.",
+      "id": "p1",
+      "zh": "AI实际上如何出现在经济中——以及人们的日常生活中?我们报告中的新数据,“有用,无处不在,偏差 :来自Google的AI & Economy ATLAS 2.0的调查结果表明,AI在劳动力和全球经济中稳步传播,特别是年轻成人。人们使用人工智能的方式 与他们的当地生计挂钩,个人学习兴趣,并解决日常的路障。不过,AI的传播不均匀.我们的调查结果表明,互联网接入——而不是用户需求——是全球AI采用的最大障碍.在线上的人 更有可能使用AI,一旦他们开始,他们一生都会用到它",
+      "en": "How is AI actually showing up in the economy — and in people's everyday lives? New data from our report, “Useful, ubiquitous, uneven: Findings from Google’s AI & Economy ATLAS 2.0,” shows that AI is diffusing steadily across the workforce and global economy, and particularly with young adults. People use AI in ways that are tied to their local livelihoods, personal learning interests, and solving everyday roadblocks. Yet, AI’s spread is uneven. Our findings suggest that internet access — not user demand — is the biggest barrier to global AI adoption. People who are online are more likely to use AI, and once they start, they tend to use it across their lives."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Expanding the scale and scope of our initial release in July, ATLAS 2.0 draws on 60 million de-identified interactions across the Gemini app, AI Mode in Search, and the Gemini API. Four times larger than ATLAS 1.0, this dataset spans 151 countries and more than 1,500 sub-national states, provinces, and regions. New lenses cover how AI use varies across jobs worldwide, how different roles share common activities, how adults use AI to keep learning, and how age groups display different patterns.",
+      "id": "p2",
+      "zh": "扩大我们7月首次发布的规模和范围,ATLAS 2.0 利用了6000万个解识别的双子星应用程序的相互作用,搜索中的 AI 模式,还有GeminiAPI比ATLAS 1.0大四倍,这一数据集涉及151个国家和1 500多个次国家,各省,区域。新的透镜覆盖了AI如何使用 世界各地不同的工作,不同的作用如何共享共同的活动,成年人如何利用人工智能继续学习,以及各年龄组如何表现出不同的模式。",
+      "en": "Expanding the scale and scope of our initial release in July, ATLAS 2.0 draws on 60 million de-identified interactions across the Gemini app, AI Mode in Search, and the Gemini API. Four times larger than ATLAS 1.0, this dataset spans 151 countries and more than 1,500 sub-national states, provinces, and regions. New lenses cover how AI use varies across jobs worldwide, how different roles share common activities, how adults use AI to keep learning, and how age groups display different patterns."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Here are three things the data tell us:",
+      "id": "p3",
+      "zh": "以下是数据告诉我们的三件事:",
+      "en": "Here are three things the data tell us:"
+    },
+    {
+      "kind": "heading",
+      "text": "1. Young adults are leading global adoption.",
+      "id": "p4",
+      "zh": "一、导 言年轻的成年人是全球领先的收养对象。",
+      "en": "1. Young adults are leading global adoption."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Around the world, AI usage is becoming more commonplace. ATLAS data shows nearly 100 countries have crossed into “early majority” adoption, meaning at least 16% of their adult population uses conversational AI. All of the countries that belong to the Organization for Economic Co-operation and Development (OECD) far exceed this threshold (median 43%), and many non-OECD countries do too.",
+      "id": "p5",
+      "zh": "环游世界人工智能的使用越来越普遍。ATLAS的数据显示,近100个国家已经进入“早期多数”收养阶段,也就是说,至少16%的成年人口使用对话AI。所有加入经济合作与发展组织(经合组织)的国家都远远超过这一门槛(中位数43%),许多非经合组织国家也这样做。",
+      "en": "Around the world, AI usage is becoming more commonplace. ATLAS data shows nearly 100 countries have crossed into “early majority” adoption, meaning at least 16% of their adult population uses conversational AI. All of the countries that belong to the Organization for Economic Co-operation and Development (OECD) far exceed this threshold (median 43%), and many non-OECD countries do too."
+    },
+    {
+      "kind": "list",
+      "text": "Younger demographic: Globally, young adults (18 to 34 years) adopt AI at twice the rate of adults aged 45 to 64, and up to three times the rate in the lowest-adoption countries. Because the populations in lower-adoption countries are younger on average, if this trend among young adults continues alongside rising internet connectivity, there may be an opportunity to narrow global adoption gaps over time.",
+      "id": "p6",
+      "zh": "年轻人口:在全球范围内,青少年(18至34岁)以45至64岁成年人的两倍的比率收养AI,并且是最低通过率的三倍。由于较不易被收养的国家的人口平均年龄较年轻,如果这一趋势在年轻成人中持续下去,同时互联网连接率不断提高,随着时间的推移,可能有机会缩小全球收养方面的差距。",
+      "en": "Younger demographic: Globally, young adults (18 to 34 years) adopt AI at twice the rate of adults aged 45 to 64, and up to three times the rate in the lowest-adoption countries. Because the populations in lower-adoption countries are younger on average, if this trend among young adults continues alongside rising internet connectivity, there may be an opportunity to narrow global adoption gaps over time."
+    },
+    {
+      "kind": "list",
+      "text": "Disparity of reach, not depth: Across the entire adult population, AI adoption in the top fifth of countries is 26 times that of the bottom fifth — but among active internet users, that gap shrinks to 7 times. Among people who adopt AI, weekly conversation depth differs by just 1.3 times across top- and bottom-fifth countries. People are finding ways to bypass constraints of limited laptop access and more physical work environments: for instance, outside the OECD, mobile users rely 1.2 times more on camera uploads and 1.3 times more on multimodal prompts than users in the OECD.",
+      "id": "p7",
+      "zh": "距离不一,非深度 :整个成年人口,在排名前五的国家中,人工智能的采用是排名前五的国家的26倍,但在活跃的互联网用户中,那个缺口缩小到7倍。在收养AI的人中,每周对话深度在上五国和下五国之间只差1.3倍。人们正在想办法绕过有限的笔记本电脑接入和更多实际工作环境的限制:举例来说,在经合组织之外,移动用户对相机上传的依赖是经合组织用户的1.2倍,对多式联运提示的依赖是1.3倍。",
+      "en": "Disparity of reach, not depth: Across the entire adult population, AI adoption in the top fifth of countries is 26 times that of the bottom fifth — but among active internet users, that gap shrinks to 7 times. Among people who adopt AI, weekly conversation depth differs by just 1.3 times across top- and bottom-fifth countries. People are finding ways to bypass constraints of limited laptop access and more physical work environments: for instance, outside the OECD, mobile users rely 1.2 times more on camera uploads and 1.3 times more on multimodal prompts than users in the OECD."
+    },
+    {
+      "kind": "heading",
+      "text": "2. AI is touching most jobs through a common set of tasks.",
+      "id": "p8",
+      "zh": "2. 国家AI通过一套共同的任务触及大多数工作.",
+      "en": "2. AI is touching most jobs through a common set of tasks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "AI is now used in occupations representing more than 90% of global employment and is spreading beyond the early adopters who continue to use it intensely in their roles. Since April, the jobs — like software developers — with the highest AI use per worker, which make up 10% of the workforce worldwide, accounted for a smaller slice of all work-related AI conversations (63%, down from 69%), as workers in other occupations caught up.",
+      "id": "p9",
+      "zh": "AI现在用于占全球就业90%以上的职业,并且正在超越早期的收养者,他们继续大量使用AI来发挥其作用。从四月份起,工作——如软件开发者——每个工人的AI使用率最高,占全世界劳动力的10%,占所有与工作有关的人工智能对话的一小部分(63%),低于69%,和其他职业的工人一样。",
+      "en": "AI is now used in occupations representing more than 90% of global employment and is spreading beyond the early adopters who continue to use it intensely in their roles. Since April, the jobs — like software developers — with the highest AI use per worker, which make up 10% of the workforce worldwide, accounted for a smaller slice of all work-related AI conversations (63%, down from 69%), as workers in other occupations caught up."
+    },
+    {
+      "kind": "list",
+      "text": "A small number of shared tasks: Just 12% of over 2,000 activities that workers perform economy wide account for nearly three-quarters of all work-related AI use. These tasks — such as writing documents, creating visual materials or analyzing data — show up in 4 of 5 occupations. Yet, the vast majority of roles are composed of tasks beyond this small subset, illustrating that human skills remain pivotal.",
+      "id": "p10",
+      "zh": "少数共同任务:在2 000多个从事广泛经济活动的工人中,只有12%占所有与工作有关的人工智能使用量的近四分之三。这些任务——如编写文件,创建视觉材料或分析数据——出现在5个职业中的4个.不过,绝大多数角色都由这个小子集之外的任务组成,说明人的技能仍然至关重要。",
+      "en": "A small number of shared tasks: Just 12% of over 2,000 activities that workers perform economy wide account for nearly three-quarters of all work-related AI use. These tasks — such as writing documents, creating visual materials or analyzing data — show up in 4 of 5 occupations. Yet, the vast majority of roles are composed of tasks beyond this small subset, illustrating that human skills remain pivotal."
+    },
+    {
+      "kind": "list",
+      "text": "Supporting physical work: Physical and manual occupations — including skilled trades such as electricians and mechanics — generate almost 10% of global work-related AI use. In those roles, AI acts as a diagnostic aide, technical checker, or planning and reporting assistant.",
+      "id": "p11",
+      "zh": "支持体力工作:体力和体力职业——包括电工和机械工等熟练行业——几乎占全球与工作有关的人工智能使用量的10%。在这些角色中,AI作为诊断助手,技术检查器,或规划和报告助理。",
+      "en": "Supporting physical work: Physical and manual occupations — including skilled trades such as electricians and mechanics — generate almost 10% of global work-related AI use. In those roles, AI acts as a diagnostic aide, technical checker, or planning and reporting assistant."
+    },
+    {
+      "kind": "heading",
+      "text": "3. People are adapting AI to improve local livelihoods and everyday life.",
+      "id": "p12",
+      "zh": "3 (简体中文).人们正在改造AI以改善当地生计和日常生活.",
+      "en": "3. People are adapting AI to improve local livelihoods and everyday life."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Work-usage reflects local industries while non-work usage — which represents nine in ten AI conversations — shows people finding practical ways to save time and pursue their interests:",
+      "id": "p13",
+      "zh": "工作-使用反映了当地工业,而非工作用法——在10次人工智能对话中代表了9次——则表明人们寻找实际方法节省时间和追求自己的发展。利益关系:",
+      "en": "Work-usage reflects local industries while non-work usage — which represents nine in ten AI conversations — shows people finding practical ways to save time and pursue their interests:"
+    },
+    {
+      "kind": "list",
+      "text": "Local economic activities: Rural European regions use AI nearly 30% more than cities for farming, construction, repair, and manufacturing topics. AI conversations reflect local economic activities around the world, such as maritime and fishery along the coast, petroleum and geological engineering in mining and oil & gas regions, and hospitality in tourism hubs.",
+      "id": "p14",
+      "zh": "地方经济活动:欧洲农村地区使用人工智能的农业比城市多近30%,建筑业,修理,和制造业主题。AI的对话反映了世界各地的地方经济活动,例如沿海的海洋和渔业,采矿和石油及天然气地区的石油和地质工程,和旅游中心的招待。",
+      "en": "Local economic activities: Rural European regions use AI nearly 30% more than cities for farming, construction, repair, and manufacturing topics. AI conversations reflect local economic activities around the world, such as maritime and fishery along the coast, petroleum and geological engineering in mining and oil & gas regions, and hospitality in tourism hubs."
+    },
+    {
+      "kind": "list",
+      "text": "Saving household time and easing bureaucratic friction: Between April and September, productive household tasks like home maintenance, DIY vehicle repairs, and cooking grew from 19% to 24% of non-work conversations globally. In the U.S., the share of AI conversations about government and civic topics rose to over 25 times the share of daily time spent by Americans on these activities (as reported in US Bureau of Labor Statistics 2025 time-use survey), from 20 times in April. About 60% of medical, legal, financial, and civic conversations happen outside weekday business hours, helping people explore questions on their own schedule.",
+      "id": "p15",
+      "zh": "节省家庭时间和缓解官僚主义摩擦:从4月到9月家务劳动,如家务劳动;DIY车辆修理,而烹饪在全球非工作对话中从19%增加到24%。在美国,AI关于政府和公民主题的谈话比例上升到美国人用于这些活动的日常时间的25倍以上(如美国统计局所报道的)。《2025年劳工统计时间使用调查》,从4月的20次。大约60%的医疗,法律方面,财政,和公民谈话 发生在周日工作时间之外,帮助人们在自己的日程上探索问题.",
+      "en": "Saving household time and easing bureaucratic friction: Between April and September, productive household tasks like home maintenance, DIY vehicle repairs, and cooking grew from 19% to 24% of non-work conversations globally. In the U.S., the share of AI conversations about government and civic topics rose to over 25 times the share of daily time spent by Americans on these activities (as reported in US Bureau of Labor Statistics 2025 time-use survey), from 20 times in April. About 60% of medical, legal, financial, and civic conversations happen outside weekday business hours, helping people explore questions on their own schedule."
+    },
+    {
+      "kind": "list",
+      "text": "Interest-based learning: Learning makes up almost 17% of global adult AI interactions, outpacing work. Among U.S. adults, 70% of learning conversations are driven by personal interest, led by foreign languages (17%), English as a second language and history while formal course work centers on quantitative and STEM subjects.",
+      "id": "p16",
+      "zh": "基于兴趣的学习:学习几乎占全球成人人工智能互动的17%,超过工作进度 。在美国中.成年人,70%的学习对话 由个人兴趣驱动,由外语领导(17%),英语作为第二语言和历史,而正规课程则以定量和STEM学科为中心。",
+      "en": "Interest-based learning: Learning makes up almost 17% of global adult AI interactions, outpacing work. Among U.S. adults, 70% of learning conversations are driven by personal interest, led by foreign languages (17%), English as a second language and history while formal course work centers on quantitative and STEM subjects."
+    },
+    {
+      "kind": "heading",
+      "text": "What’s ahead?",
+      "id": "p17",
+      "zh": "未来将如何?",
+      "en": "What’s ahead?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Two key enabling factors could make a difference for broad global diffusion, making AI’s economic potential available to more people. First, we need expanded internet access and digital inclusion to build on the positive usage trends for young people worldwide. Second, as AI’s capabilities broaden, we expect it will become more useful and thus applied more broadly, particularly in economies with a higher share of manual jobs.",
+      "id": "p18",
+      "zh": "两个关键的有利因素可以对全球的广泛传播产生影响,使更多的人能够利用大赦国际的经济潜力。首先,我们...我们需要扩大互联网的接入和数字化的融入,以扩大全世界青年人的积极使用趋势。第二,我们...随着大赦国际能力的扩大,我们期望它将变得更加有用,从而更广泛地应用,特别是在手工工作比例较高的经济体。",
+      "en": "Two key enabling factors could make a difference for broad global diffusion, making AI’s economic potential available to more people. First, we need expanded internet access and digital inclusion to build on the positive usage trends for young people worldwide. Second, as AI’s capabilities broaden, we expect it will become more useful and thus applied more broadly, particularly in economies with a higher share of manual jobs."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Many open questions about AI and the economy remain. ATLAS is an ongoing research project, and we plan to continue publishing findings and expanding its scope and capabilities, including support for deep dive looks like our AI in Science paper. Our aim is to contribute to a more accurate and comprehensive understanding of how AI is reshaping economies around the world.",
+      "id": "p19",
+      "zh": "许多关于大赦国际和经济的公开问题依然存在。ATLAS是一个正在进行的研究项目,我们计划继续公布调查结果,扩大其范围和能力,包括支持深潜 看起来像我们的AI 在科学论文。我们的目标是促进更准确和全面地了解大赦国际如何重新塑造世界各国的经济。",
+      "en": "Many open questions about AI and the economy remain. ATLAS is an ongoing research project, and we plan to continue publishing findings and expanding its scope and capabilities, including support for deep dive looks like our AI in Science paper. Our aim is to contribute to a more accurate and comprehensive understanding of how AI is reshaping economies around the world."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "AI实际上如何出现在经济中——以及人们的日常生活中?我们报告中的新数据,“有用,无处不在,偏差 :来自Google的AI & Economy ATLAS 2.0的调查结果表明,AI在劳动力和全球经济中稳步传播,特别是年轻成人。人们使用人工智能的方式 与他们的当地生计挂钩,个人学习兴趣,并解决日常的路障。",
+      "en": "How is AI actually showing up in the economy — and in people's everyday lives? New data from our report, “Useful, ubiquitous, uneven: Findings from Google’s AI & Economy ATLAS 2.0,” shows that AI is diffusing steadily across the workforce and global economy, and particularly with young adults."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "扩大我们7月首次发布的规模和范围,ATLAS 2.0 利用了6000万个解识别的双子星应用程序的相互作用,搜索中的 AI 模式,还有GeminiAPI比ATLAS 1.0大四倍,这一数据集涉及151个国家和1 500多个次国家,各省,区域。新的透镜覆盖了AI如何使用 世界各地不同的工作,不同的作用如何共享共同的活动,成年人如何利用人工智能继续学习,以及各年龄组如何表现出不同的模式。",
+      "en": "Expanding the scale and scope of our initial release in July, ATLAS 2.0 draws on 60 million de-identified interactions across the Gemini app, AI Mode in Search, and the Gemini API. Four times larger than ATLAS 1.0, this dataset spans 151 countries and more than 1,500 sub-national states, provinces, and regions."
+    },
+    {
+      "paragraphId": "p9",
+      "zh": "AI现在用于占全球就业90%以上的职业,并且正在超越早期的收养者,他们继续大量使用AI来发挥其作用。从四月份起,工作——如软件开发者——每个工人的AI使用率最高,占全世界劳动力的10%,占所有与工作有关的人工智能对话的一小部分(63%),低于69%,和其他职业的工人一样。",
+      "en": "AI is now used in occupations representing more than 90% of global employment and is spreading beyond the early adopters who continue to use it intensely in their roles. Since April, the jobs — like software developers — with the highest AI use per worker, which make up 10% of the workforce worldwide, accounted for a smaller slice of all work-related AI conversations (63%, down from 69%), as workers in other occupations caught up."
+    },
+    {
+      "paragraphId": "p16",
+      "zh": "基于兴趣的学习:学习几乎占全球成人人工智能互动的17%,超过工作进度 。在美国中.成年人,70%的学习对话 由个人兴趣驱动,由外语领导(17%),英语作为第二语言和历史,而正规课程则以定量和STEM学科为中心。",
+      "en": "Interest-based learning: Learning makes up almost 17% of global adult AI interactions, outpacing work. Among U.S. adults, 70% of learning conversations are driven by personal interest, led by foreign languages (17%), English as a second language and history while formal course work centers on quantitative and STEM subjects."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "2d8745d7913154215f169b884bbbb48d9d323ec4e58b9183d9ca3ecc4da626a7"
+}

@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-89761679a3c8db1acf7d",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/",
+  "sourceTitle": "Helping AI understand people in their own languages and cultures",
+  "status": "ready",
+  "attemptedAt": "2026-12-16T04:45:54.937492+00:00",
+  "fetchedAt": "2026-12-16T04:45:57.072364+00:00",
+  "finalURL": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/",
+  "language": "en",
+  "originalTitle": "Helping AI understand people in their own languages and cultures",
+  "author": "Helen King",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Today, Google.org is announcing $1 million in funding for CultureSEEDS (Scalable Evergreen Multilingual AI Evaluations from Diverse Societies), a cohort of 10 research institutions working to make AI evaluations culturally inclusive. Through mid-2027, the teams will build evaluations in languages from Hindi, Indonesian, and Japanese to Hausa, Swahili, Brazilian Portuguese, and Nahuatl.",
+      "id": "p1",
+      "zh": "今天,我们...Google.org宣布为文化SEEDS(来自不同社会的可扩展的常绿多种语言AI评价)提供100万美元的资金,由10个研究机构组成,致力于使人工智能评价具有文化包容性。通过2027年中,团队将用印地语进行评价,印度尼西亚人,和日本人到豪萨,斯瓦希里语,巴西葡萄牙语还有纳瓦特尔",
+      "en": "Today, Google.org is announcing $1 million in funding for CultureSEEDS (Scalable Evergreen Multilingual AI Evaluations from Diverse Societies), a cohort of 10 research institutions working to make AI evaluations culturally inclusive. Through mid-2027, the teams will build evaluations in languages from Hindi, Indonesian, and Japanese to Hausa, Swahili, Brazilian Portuguese, and Nahuatl."
+    },
+    {
+      "kind": "heading",
+      "text": "Understanding why translation alone isn't enough",
+      "id": "p2",
+      "zh": "理解单凭翻译是不够的",
+      "en": "Understanding why translation alone isn't enough"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Most frontier AI benchmarks — which evaluate the performance of different AI models — cover just a handful of the world's more than 7,000 languages, leaving billions of speakers underrepresented. And many rely on translating English questions, missing the cultural nuances and local context that shape how people communicate. Not to mention, static benchmarks quickly become outdated and risk leaking into training data, letting models memorize test examples rather than demonstrate genuine understanding.",
+      "id": "p3",
+      "zh": "大多数前沿AI基准——它们评价不同AI模型的性能——只涵盖世界上7000多种语言中的一小部分,使数十亿发言者的代表人数不足。很多人都依赖英文问题翻译缺少决定人们交流方式的文化细微差别和地方背景。更别提了静态基准很快过时,有可能泄露到培训数据中,让模型记住测试实例,而不是显示真正的理解。",
+      "en": "Most frontier AI benchmarks — which evaluate the performance of different AI models — cover just a handful of the world's more than 7,000 languages, leaving billions of speakers underrepresented. And many rely on translating English questions, missing the cultural nuances and local context that shape how people communicate. Not to mention, static benchmarks quickly become outdated and risk leaking into training data, letting models memorize test examples rather than demonstrate genuine understanding."
+    },
+    {
+      "kind": "paragraph",
+      "text": "CultureSEEDS takes a different approach, built on \"culture seeds,\" a method developed by researchers at Google DeepMind and Google's Responsibility, Trust, and Safety team.",
+      "id": "p4",
+      "zh": "CultureSESEDS采取不同的做法,由Google DeepMind和Google's Responsibility的研究人员开发的方法,獺安全小组。",
+      "en": "CultureSEEDS takes a different approach, built on \"culture seeds,\" a method developed by researchers at Google DeepMind and Google's Responsibility, Trust, and Safety team."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Leading local experts document cultural nuances and sensitivities that often get lost in translation — from hand gestures that are acceptable in one country but offensive in another, to region-specific values and social expectations. AI then transforms these expert-curated examples into thoughtful model evaluations, and native-language researchers validate the results to ensure they’re culturally grounded and accurate.",
+      "id": "p5",
+      "zh": "领先的当地专家记录了在翻译中经常丢失的文化细微差别和敏感性——从一国可接受的手势来看,这种手势在一国是令人不快的。又一个,(c) 对特定区域的价值观和社会期望。AI然后将这些经过专家验证的例子转化为深思熟虑的模型评价,以及当地语言研究者验证结果,",
+      "en": "Leading local experts document cultural nuances and sensitivities that often get lost in translation — from hand gestures that are acceptable in one country but offensive in another, to region-specific values and social expectations. AI then transforms these expert-curated examples into thoughtful model evaluations, and native-language researchers validate the results to ensure they’re culturally grounded and accurate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "An AI response can pass conventional safety checks but still fail to meet local cultural expectations. And this gap is becoming increasingly important as AI expands into voice, vision, robotics, and autonomous agents. An AI agent communicating with a client in Japan, for example, should use the right honorifics and level of formality. A hospital vision system needs to recognize oxygen tanks, whose color-coding conventions vary from country to country.",
+      "id": "p6",
+      "zh": "AI的反应可以通过常规的安全检查,但仍然不能满足当地的文化期望.随着人工智能在声音中扩展,这种差距变得越来越重要,视觉,机器人 机器人 机器人和自主的代理人。AI智能体与日本的客户联络举例来说,应利用适当的荣誉和形式水平。医院的视力系统需要识别氧气罐其颜色编码惯例因国而异.",
+      "en": "An AI response can pass conventional safety checks but still fail to meet local cultural expectations. And this gap is becoming increasingly important as AI expands into voice, vision, robotics, and autonomous agents. An AI agent communicating with a client in Japan, for example, should use the right honorifics and level of formality. A hospital vision system needs to recognize oxygen tanks, whose color-coding conventions vary from country to country."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Because the CultureSEEDS cohort's datasets and tools will be openly available, AI researchers and developers around the world can build and evaluate AI systems that reflect local contexts and needs, from healthcare guidance to legal information.",
+      "id": "p7",
+      "zh": "由于CultureSEEDS组的数据集和工具将公开提供,世界各地的AI研究人员和开发人员可以建立和评价反映当地情况和需要的AI系统,从保健指导到法律信息。",
+      "en": "Because the CultureSEEDS cohort's datasets and tools will be openly available, AI researchers and developers around the world can build and evaluate AI systems that reflect local contexts and needs, from healthcare guidance to legal information."
+    },
+    {
+      "kind": "paragraph",
+      "text": "By mid-2027, the research teams aim to share:",
+      "id": "p8",
+      "zh": "到2027年中期,研究小组的目标是分享:",
+      "en": "By mid-2027, the research teams aim to share:"
+    },
+    {
+      "kind": "list",
+      "text": "An open knowledge base of at least 500 expert-validated culture seeds",
+      "id": "p9",
+      "zh": "至少500种经专家鉴定的文化种子的开放知识库",
+      "en": "An open knowledge base of at least 500 expert-validated culture seeds"
+    },
+    {
+      "kind": "list",
+      "text": "Open-source tools that generate new evaluations from those seeds",
+      "id": "p10",
+      "zh": "利用这些种子产生新评价的开源工具",
+      "en": "Open-source tools that generate new evaluations from those seeds"
+    },
+    {
+      "kind": "list",
+      "text": "Early findings on where AI agents and robots make cultural mistakes",
+      "id": "p11",
+      "zh": "关于AI代理和机器人在文化上犯错的早期发现",
+      "en": "Early findings on where AI agents and robots make cultural mistakes"
+    },
+    {
+      "kind": "list",
+      "text": "Playbooks and workshops so researchers in other regions can build on the work",
+      "id": "p12",
+      "zh": "游戏本和讲习班,使其他区域的研究人员能够以工作为基础",
+      "en": "Playbooks and workshops so researchers in other regions can build on the work"
+    },
+    {
+      "kind": "heading",
+      "text": "Introducing the CultureSEEDS cohort",
+      "id": "p13",
+      "zh": "介绍文化、教育、教育、体育和体育团体",
+      "en": "Introducing the CultureSEEDS cohort"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The cohort brings together regional AI safety experts and native-language researchers, with technical support from Google researchers.",
+      "id": "p14",
+      "zh": "这个小组汇集了区域大赦国际的安全专家和母语研究人员,在Google研究人员的技术支持下。",
+      "en": "The cohort brings together regional AI safety experts and native-language researchers, with technical support from Google researchers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "African languages",
+      "id": "p15",
+      "zh": "非洲语言",
+      "en": "African languages"
+    },
+    {
+      "kind": "list",
+      "text": "Bayero University Kano (Nigeria) and Imperial College London (UK) are contributing expertise in AI safety for African languages, including Hausa.",
+      "id": "p16",
+      "zh": "巴耶罗大学卡诺(尼日利亚)和伦敦帝国学院(联合王国)正在提供非洲语言的AI安全方面的专门知识,包括豪萨",
+      "en": "Bayero University Kano (Nigeria) and Imperial College London (UK) are contributing expertise in AI safety for African languages, including Hausa."
+    },
+    {
+      "kind": "list",
+      "text": "Sustainable AI for Agriculture and Intelligent Livelihoods (SAAIL) Lab at IIT Madras Zanzibar (Tanzania) is grounding evaluations in East African contexts, from Swahili and Amharic to agriculture and physical safety.",
+      "id": "p17",
+      "zh": "可持续农业和智能生计AIL(SAAIL)实验室,位于桑给巴尔(坦桑尼亚)的IIT Madras Saganda(坦桑尼亚),正在东非背景下进行基础评价,从斯瓦希里语和阿姆哈拉语到农业和人身安全。",
+      "en": "Sustainable AI for Agriculture and Intelligent Livelihoods (SAAIL) Lab at IIT Madras Zanzibar (Tanzania) is grounding evaluations in East African contexts, from Swahili and Amharic to agriculture and physical safety."
+    },
+    {
+      "kind": "list",
+      "text": "Mila – Quebec Artificial Intelligence Institute and McGill University (Canada) are leading work on African languages like Yorùbá and Zulu.",
+      "id": "p18",
+      "zh": "Mila – 魁北克人工智能研究所和麦吉尔大学(加拿大)正在领导Yorúbá和Zulu等非洲语言的工作.",
+      "en": "Mila – Quebec Artificial Intelligence Institute and McGill University (Canada) are leading work on African languages like Yorùbá and Zulu."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Asia-Pacific languages",
+      "id": "p19",
+      "zh": "亚太语言",
+      "en": "Asia-Pacific languages"
+    },
+    {
+      "kind": "list",
+      "text": "Centre for Responsible AI (CeRAI) at IIT Madras (India) is leading the evaluation efforts for Indian contexts, primarily focusing on Hindi, Tamil, and English.",
+      "id": "p20",
+      "zh": "负责的大赦国际中心(印度)正在领导对印度情况的评价工作,主要关注印地语,泰米尔语和英语。",
+      "en": "Centre for Responsible AI (CeRAI) at IIT Madras (India) is leading the evaluation efforts for Indian contexts, primarily focusing on Hindi, Tamil, and English."
+    },
+    {
+      "kind": "list",
+      "text": "Center for AI Evaluation at IISc, Bangalore (India) is expanding evaluation across Kannada, Telugu, and Gujarati.",
+      "id": "p21",
+      "zh": "IISc的AI评价中心,班加罗尔(印度)正在扩大整个坎纳达的评价范围,泰卢固语,和古吉拉特语。",
+      "en": "Center for AI Evaluation at IISc, Bangalore (India) is expanding evaluation across Kannada, Telugu, and Gujarati."
+    },
+    {
+      "kind": "list",
+      "text": "Monash University, Indonesia is developing evaluations in Indonesian and regional languages like Javanese and Sundanese.",
+      "id": "p22",
+      "zh": "莫纳什大学,印度尼西亚正在以印度尼西亚语和爪哇内塞语和日丹内塞语等区域语言开展评价。",
+      "en": "Monash University, Indonesia is developing evaluations in Indonesian and regional languages like Javanese and Sundanese."
+    },
+    {
+      "kind": "list",
+      "text": "National Institute of Informatics (Japan) is building localized Japanese cultural and linguistic evaluation data.",
+      "id": "p23",
+      "zh": "国家信息学研究所(日本)正在建立本地化的日本文化和语言评价数据。",
+      "en": "National Institute of Informatics (Japan) is building localized Japanese cultural and linguistic evaluation data."
+    },
+    {
+      "kind": "list",
+      "text": "National University of Singapore is contributing expertise in trustworthy AI and Southeast Asian languages and culture.",
+      "id": "p24",
+      "zh": "新加坡国立大学正在提供值得信赖的AI和东南亚语言和文化方面的专门知识。",
+      "en": "National University of Singapore is contributing expertise in trustworthy AI and Southeast Asian languages and culture."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Latin American languages",
+      "id": "p25",
+      "zh": "拉丁美洲语言",
+      "en": "Latin American languages"
+    },
+    {
+      "kind": "list",
+      "text": "Center for Artificial Intelligence (C4AI) and the USP–Google Chair in Responsible AI at the University of São Paulo (Brazil) are contributing expertise in AI governance and Brazilian Portuguese.",
+      "id": "p26",
+      "zh": "人工智能中心(C4AI)和圣保罗(巴西)大学负责人工智能的USP-Google教席正在提供人工智能治理方面的专门知识。巴西葡萄牙语.",
+      "en": "Center for Artificial Intelligence (C4AI) and the USP–Google Chair in Responsible AI at the University of São Paulo (Brazil) are contributing expertise in AI governance and Brazilian Portuguese."
+    },
+    {
+      "kind": "list",
+      "text": "National Center for Artificial Intelligence (CENIA) (Chile), which leads the open regional model LatamGPT, is bringing in Latin American cultural knowledge.",
+      "id": "p27",
+      "zh": "国家人工情报中心(智利)它引领开放的区域模式LatamGPT,正在引进拉丁美洲文化知识。",
+      "en": "National Center for Artificial Intelligence (CENIA) (Chile), which leads the open regional model LatamGPT, is bringing in Latin American cultural knowledge."
+    },
+    {
+      "kind": "list",
+      "text": "Universidad Iberoamericana Ciudad de México (Mexico) is focusing on Spanish and Indigenous languages like Nahuatl and Quechua.",
+      "id": "p28",
+      "zh": "墨西哥伊比利亚美洲城大学(墨西哥)正在集中关注西班牙语和土著语言,如Nahuatl和Quechua。",
+      "en": "Universidad Iberoamericana Ciudad de México (Mexico) is focusing on Spanish and Indigenous languages like Nahuatl and Quechua."
+    },
+    {
+      "kind": "heading",
+      "text": "Building for the future",
+      "id": "p29",
+      "zh": "为未来建设",
+      "en": "Building for the future"
+    },
+    {
+      "kind": "paragraph",
+      "text": "This work can inform industry best practices and emerging international standards for AI benchmarking, complementing recent multilingual, multimodal AI safety pilots in Asia-Pacific. It builds on Google's broader work to make AI useful in more languages, from building language tools to language inclusion research.",
+      "id": "p30",
+      "zh": "这项工作可以为业界最佳做法和新出现的国际标准提供信息,以制定大赦国际的基准,补充最近多语种语言,亚太多式AI安全试点.它建立在Google更广泛的工作之上,使AI在更多语言中有用,从建设语言工具到语言融合研究.",
+      "en": "This work can inform industry best practices and emerging international standards for AI benchmarking, complementing recent multilingual, multimodal AI safety pilots in Asia-Pacific. It builds on Google's broader work to make AI useful in more languages, from building language tools to language inclusion research."
+    },
+    {
+      "kind": "paragraph",
+      "text": "By putting researchers from these regions at the center and making their work open to all, we hope CultureSEEDS helps developers build AI that understands and respects the communities it serves. We look forward to sharing what the teams learn.",
+      "id": "p31",
+      "zh": "通过让来自这些地区的研究人员处于中心位置,并使他们的工作向所有人开放,我们希望CultureSEEDS帮助开发者建立理解和尊重它所服务的社区的AI.我们期待着分享各小组学到的知识。",
+      "en": "By putting researchers from these regions at the center and making their work open to all, we hope CultureSEEDS helps developers build AI that understands and respects the communities it serves. We look forward to sharing what the teams learn."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "今天,我们...Google.org宣布为文化SEEDS(来自不同社会的可扩展的常绿多种语言AI评价)提供100万美元的资金,由10个研究机构组成,致力于使人工智能评价具有文化包容性。通过2027年中,团队将用印地语进行评价,印度尼西亚人,和日本人到豪萨,斯瓦希里语,巴西葡萄牙语还有纳瓦特尔",
+      "en": "Today, Google.org is announcing $1 million in funding for CultureSEEDS (Scalable Evergreen Multilingual AI Evaluations from Diverse Societies), a cohort of 10 research institutions working to make AI evaluations culturally inclusive. Through mid-2027, the teams will build evaluations in languages from Hindi, Indonesian, and Japanese to Hausa, Swahili, Brazilian Portuguese, and Nahuatl."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "大多数前沿AI基准——它们评价不同AI模型的性能——只涵盖世界上7000多种语言中的一小部分,使数十亿发言者的代表人数不足。很多人都依赖英文问题翻译缺少决定人们交流方式的文化细微差别和地方背景。",
+      "en": "Most frontier AI benchmarks — which evaluate the performance of different AI models — cover just a handful of the world's more than 7,000 languages, leaving billions of speakers underrepresented. And many rely on translating English questions, missing the cultural nuances and local context that shape how people communicate."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "CultureSESEDS采取不同的做法,由Google DeepMind和Google's Responsibility的研究人员开发的方法,獺安全小组。",
+      "en": "CultureSEEDS takes a different approach, built on \"culture seeds,\" a method developed by researchers at Google DeepMind and Google's Responsibility, Trust, and Safety team."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "由于CultureSEEDS组的数据集和工具将公开提供,世界各地的AI研究人员和开发人员可以建立和评价反映当地情况和需要的AI系统,从保健指导到法律信息。",
+      "en": "Because the CultureSEEDS cohort's datasets and tools will be openly available, AI researchers and developers around the world can build and evaluate AI systems that reflect local contexts and needs, from healthcare guidance to legal information."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "d38ba8a5312d4a224828f01ab80aa8a2fbc0a465257984e8169a393449f5f91e"
+}

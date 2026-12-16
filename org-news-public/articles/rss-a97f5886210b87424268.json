@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-a97f5886210b87424268",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "sourceTitle": "How Gemini 4 is helping scientists accelerate their research",
+  "status": "ready",
+  "attemptedAt": "2026-12-16T04:45:49.497290+00:00",
+  "fetchedAt": "2026-12-16T04:45:51.397633+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "language": "en",
+  "originalTitle": "How Gemini 4 is helping scientists accelerate their research",
+  "author": "Google DeepMind Science team",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Scientific progress has long depended on tools researchers have at hand. Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world’s most important scientific challenges and benefit humanity.",
+      "id": "p1",
+      "zh": "科学进步长期取决于研究人员掌握的工具。我们的目标很简单:通过Google反重力中的Gemini模型增强科学家的能力,我们的AI代理平台,应对世界最重要的科学挑战,造福人类。",
+      "en": "Scientific progress has long depended on tools researchers have at hand. Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world’s most important scientific challenges and benefit humanity."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The first researchers to leverage agentic workflows came from computational fields, where coding agents write analysis scripts and run simulations. Today, researchers across domains like biology, chemistry, and materials science are also partnering with agents to accelerate discoveries.",
+      "id": "p2",
+      "zh": "最早利用代理工作流程的研究人员来自计算领域,其中编码代理编写分析脚本并运行模拟.今天,我们...研究人员跨越生物学等领域,化学,材料科学也与代理人合作,以加速发现。",
+      "en": "The first researchers to leverage agentic workflows came from computational fields, where coding agents write analysis scripts and run simulations. Today, researchers across domains like biology, chemistry, and materials science are also partnering with agents to accelerate discoveries."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re sharing new case studies of scientists using Gemini models in Antigravity spanning quantum computing, open-source simulation software, and protein structure prediction, engineering, and design, plus how researchers around the world — including more than 10,000 in our free-of-charge access pilot — are putting these tools to use.",
+      "id": "p3",
+      "zh": "我们分享了使用Gemini模型的科学家 在反重力跨量子计算方面的新的案例研究,开源模拟软件,和蛋白质结构预测,工程学,和设计,此外,世界各地的研究人员——包括我国免费准入试点的1万多名研究人员——如何将这些工具投入使用。",
+      "en": "We’re sharing new case studies of scientists using Gemini models in Antigravity spanning quantum computing, open-source simulation software, and protein structure prediction, engineering, and design, plus how researchers around the world — including more than 10,000 in our free-of-charge access pilot — are putting these tools to use."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scientific trust depends on verifiable evidence, and agentic AI does not change that. We’ve worked alongside domain experts and open-source maintainers, and grounded results in formal proofs, merged upstream code, benchmarks, and crucially, validation at the wet-lab bench.",
+      "id": "p4",
+      "zh": "科学信任取决于可核查的证据,和代理AI并没有改变这一点。我们一直与域专家 和开源维护者合作,并以正式的证明盟誓,合并的上游代码,基准,关键是,在湿板凳上验证。",
+      "en": "Scientific trust depends on verifiable evidence, and agentic AI does not change that. We’ve worked alongside domain experts and open-source maintainers, and grounded results in formal proofs, merged upstream code, benchmarks, and crucially, validation at the wet-lab bench."
+    },
+    {
+      "kind": "heading",
+      "text": "Answering a decades-old question in quantum physics",
+      "id": "p5",
+      "zh": "解答量子物理中一个几十年来的问题",
+      "en": "Answering a decades-old question in quantum physics"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Conventional hard drives protect data passively: Trillions of neighboring atoms lock together magnetically so files stay intact for years without power. Quantum bits (qubits) are far more fragile, which is why today's quantum computers are designed around active error correction.",
+      "id": "p6",
+      "zh": "常规硬盘被动保护数据:相邻的数以千计的原子 磁性地锁在一起 所以文件保持完整 多年没有动力。量子位点(qubits)更脆弱得多,这就是为什么今天的量子计算机是围绕着主动错误校正设计的.",
+      "en": "Conventional hard drives protect data passively: Trillions of neighboring atoms lock together magnetically so files stay intact for years without power. Quantum bits (qubits) are far more fragile, which is why today's quantum computers are designed around active error correction."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Since the 1990s, physicists have proved that passive quantum memory is mathematically possible in four dimensions, but not in the three-dimensional space in which we live. Earlier this year, researchers designed a 3D model that resists thermal noise — the random jostling of heat — below a critical temperature. But to be physically real, a passive memory must also survive small imperfections. Working with Gemini in Antigravity, Stanford physicist and visiting Google DeepMind researcher Professor Patrick Hayden established that an explicit family of 3D local quantum models that withstand both, and formally verified the proof in Lean 4. This result, shared as a preprint ahead of peer review, showed for the first time that passive 3D quantum memory is mathematically possible.",
+      "id": "p7",
+      "zh": "自1990年代以来,物理学家已经证明了被动量子记忆在数学上在四个维度上是可能的,但不是在我们生活的三维空间里今年早些时候,研究人员在临界温度下设计了能抵抗热噪声的3D模型——热的随机振动.但是,在身体上真实,被动的记忆也必须经受住小的不完善。和Gemini合作抗重力斯坦福物理学家和访问的Google DeepMind研究员Patrick Hayden教授确定,一个由3D本地量子模型组成的显性家族能够承受两者,并正式核实了在Lean 4中的证据.这个结果,以同行审议前的预印本形式共享,首次显示被动的3D量子内存在数学上是可能的.",
+      "en": "Since the 1990s, physicists have proved that passive quantum memory is mathematically possible in four dimensions, but not in the three-dimensional space in which we live. Earlier this year, researchers designed a 3D model that resists thermal noise — the random jostling of heat — below a critical temperature. But to be physically real, a passive memory must also survive small imperfections. Working with Gemini in Antigravity, Stanford physicist and visiting Google DeepMind researcher Professor Patrick Hayden established that an explicit family of 3D local quantum models that withstand both, and formally verified the proof in Lean 4. This result, shared as a preprint ahead of peer review, showed for the first time that passive 3D quantum memory is mathematically possible."
+    },
+    {
+      "kind": "heading",
+      "text": "Improving AlphaFold predictions for protein structure",
+      "id": "p8",
+      "zh": "改进对蛋白质结构的AlphaFold预测",
+      "en": "Improving AlphaFold predictions for protein structure"
+    },
+    {
+      "kind": "paragraph",
+      "text": "AlphaFold transformed 3D protein structure prediction, yet many cases remain difficult to predict accurately. The hardest cases are often rare or fast-evolving proteins with few known evolutionary relatives, or large assemblies built from many proteins joined together.",
+      "id": "p9",
+      "zh": "AlphaFold转换了3D蛋白质结构预测,然而,许多案件仍然难以准确预测。最难的病例往往是罕见的或快速进化的蛋白质,很少有已知的进化亲缘关系,或由许多蛋白质组成的大型组件结合在一起。",
+      "en": "AlphaFold transformed 3D protein structure prediction, yet many cases remain difficult to predict accurately. The hardest cases are often rare or fast-evolving proteins with few known evolutionary relatives, or large assemblies built from many proteins joined together."
+    },
+    {
+      "kind": "paragraph",
+      "text": "CASP17 is the 2026 edition of the protein structure prediction competition. Before results and ground-truth structures were released at the end of November, we ran an autonomous swarm of Gemini agents on challenging CASP17 targets. AlphaFold models require evolutionarily related sequences as an input, and Gemini took a custom approach to generate these for each target. For example, it mined unannotated datasets for distant evolutionary relatives, filtered out unrelated sequences, and used evolutionary reasoning to pair co-evolving sequences from neighboring genes in the same genome.",
+      "id": "p10",
+      "zh": "CASP17是蛋白质结构预测竞赛的2026年版.在11月底公布结果和地面真相结构之前,我们在挑战CASP17目标方面 管理了一群双子星智能体AlphaFold模型需要进化相关序列作为输入,Gemini采取了一种自定义的方法为每个目标生成这些.举例来说,它为遥远的进化亲属挖掘未加说明的数据集,过滤出无关的序列,并使用进化推理将来自同一基因组中邻近基因的共演序列对齐.",
+      "en": "CASP17 is the 2026 edition of the protein structure prediction competition. Before results and ground-truth structures were released at the end of November, we ran an autonomous swarm of Gemini agents on challenging CASP17 targets. AlphaFold models require evolutionarily related sequences as an input, and Gemini took a custom approach to generate these for each target. For example, it mined unannotated datasets for distant evolutionary relatives, filtered out unrelated sequences, and used evolutionary reasoning to pair co-evolving sequences from neighboring genes in the same genome."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Across 15 CASP17 targets with newly released experimental structures, Gemini lifted average 3D accuracy (TM-score) when using AlphaFold 3 from 0.66 to 0.84, doubling the number of targets with near-experimental predictions (TM-score ≥ 0.90) from 5 to 10. Separately, on a 17-subunit ring that baseline AlphaFold 3 left distorted and open, Gemini orchestrated AlphaFold 3 to fold a high-confidence 4-subunit segment and used its geometry to assemble a closed, clash-free ring that has much higher prediction confidence.",
+      "id": "p11",
+      "zh": "超过15个CASP17目标 和新释放的实验结构,Gemini使用AlphaFold 3时,将平均3D精度(TM-score)从0.66升至0.84,近实验性预测(TM-score 0.90)的目标数目从5个翻一番到10个。单独来说,在17个小单位的环上 基线AlphaFold 3 被扭曲和打开,Gemini设计了AlphaFold 3,以折叠一个高自信的4子元件段,并用它的几何来组装一个闭合的,无冲突的戒指 具有更高的预测信心。",
+      "en": "Across 15 CASP17 targets with newly released experimental structures, Gemini lifted average 3D accuracy (TM-score) when using AlphaFold 3 from 0.66 to 0.84, doubling the number of targets with near-experimental predictions (TM-score ≥ 0.90) from 5 to 10. Separately, on a 17-subunit ring that baseline AlphaFold 3 left distorted and open, Gemini orchestrated AlphaFold 3 to fold a high-confidence 4-subunit segment and used its geometry to assemble a closed, clash-free ring that has much higher prediction confidence."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This agentic workflow is suitable for specific, challenging cases, and we are sharing more details so that researchers can reproduce and expand on it.",
+      "id": "p12",
+      "zh": "这个代理工作流程适合特定的,具有挑战性的案件,我们正在分享更多细节,以便研究人员能够复制和扩展。",
+      "en": "This agentic workflow is suitable for specific, challenging cases, and we are sharing more details so that researchers can reproduce and expand on it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Read the full report.",
+      "id": "p13",
+      "zh": "读读报告全文.",
+      "en": "Read the full report."
+    },
+    {
+      "kind": "paragraph",
+      "text": "H2423 — Epidemic C. difficile R20291 Surface Coat",
+      "id": "p14",
+      "zh": "H2423 — 流行性C.difficile R 20291 表面大衣",
+      "en": "H2423 — Epidemic C. difficile R20291 Surface Coat"
+    },
+    {
+      "kind": "heading",
+      "text": "Engineering enzymes — from industrial reactions to Rubisco",
+      "id": "p15",
+      "zh": "工程酶——从工业反应到Rubisco.",
+      "en": "Engineering enzymes — from industrial reactions to Rubisco"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Enzymes are proteins that act as molecular catalysts, enabling the chemical processes essential for life. They are also widely used in industrial settings, for example in the manufacture of medicines and food production. Designing or improving enzymes remains one of biology's toughest tests. The most abundant enzyme on Earth is Rubisco, the enzyme in plants that turns carbon dioxide in the air into nearly all biomass on Earth. Because Rubisco evolved in an ancient atmosphere with almost no oxygen, it struggles in today's oxygen-rich air, working slowly and confusing oxygen and carbon dioxide, which limits the amount of food that crops can produce.",
+      "id": "p16",
+      "zh": "酶是作为分子催化剂的蛋白质,使对生命至关重要的化学过程成为可能。它们在工业环境中也广泛使用,例如,在药品制造和粮食生产方面。设计或改进酶仍然是生物学最严格的测试之一.地球上最丰富的酶是Rubisco,将空气中的二氧化碳转化为地球上几乎所有生物量的植物中的酶。因为鲁比斯科在古老的大气中演化 几乎没有氧气,它在今天的氧气丰富的空气中挣扎,慢慢工作 和混淆 氧气和二氧化碳,限制作物能生产的粮食量。",
+      "en": "Enzymes are proteins that act as molecular catalysts, enabling the chemical processes essential for life. They are also widely used in industrial settings, for example in the manufacture of medicines and food production. Designing or improving enzymes remains one of biology's toughest tests. The most abundant enzyme on Earth is Rubisco, the enzyme in plants that turns carbon dioxide in the air into nearly all biomass on Earth. Because Rubisco evolved in an ancient atmosphere with almost no oxygen, it struggles in today's oxygen-rich air, working slowly and confusing oxygen and carbon dioxide, which limits the amount of food that crops can produce."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We worked with Gemini models in Antigravity to design and experimentally test more than 800 enzymes across three increasingly complex reactions. We tried a diverse range of approaches: asking Gemini to suggest localized edits for existing enzymes using biochemical reasoning, having it use protein sequence-based tools for larger-scale changes, or providing generative protein design models to make entirely new proteins.",
+      "id": "p17",
+      "zh": "我们和Gemini模型在抗重力学中合作, 设计并实验测试800多个酶, 跨越三个越来越复杂的反应。我们尝试了各种各样的方法:要求Gemini通过生化推理,建议对现有酶进行局部编辑,使用基于蛋白质序列的工具进行更大规模的变化,或者提供基因蛋白设计模型 来制造全新的蛋白质",
+      "en": "We worked with Gemini models in Antigravity to design and experimentally test more than 800 enzymes across three increasingly complex reactions. We tried a diverse range of approaches: asking Gemini to suggest localized edits for existing enzymes using biochemical reasoning, having it use protein sequence-based tools for larger-scale changes, or providing generative protein design models to make entirely new proteins."
+    },
+    {
+      "kind": "list",
+      "text": "Testing on a standard esterase reaction: Starting with an existing enzyme, Gemini generated 30 designs with targeted edits; all stayed active, and the best increased in speed by 1.6x. Taking bigger leaps, Gemini generated working enzymes more than 90 mutations away from any natural relative, both on its own and paired with protein language models (pLMs). Finally, given previous data, Gemini learned better filtering metrics to produce the fastest known fully de novo (built-from-scratch) serine esterase.",
+      "id": "p18",
+      "zh": "标准酯酶反应的测试 :从现有的酶开始Gemini产生了30项设计,并进行了有针对性的编辑;都保持活跃,和最佳速度增加1.6x。大跃进,双子体产生的活化酶 超过90个变异 远离任何天然的亲缘关系,既能独立自主,又能与蛋白质语言模型(pLM)对齐.终于,根据先前的数据,Gemini学习了更好的过滤度量衡,以产生已知最快的全新(从scratch建成的)血清酯酶.",
+      "en": "Testing on a standard esterase reaction: Starting with an existing enzyme, Gemini generated 30 designs with targeted edits; all stayed active, and the best increased in speed by 1.6x. Taking bigger leaps, Gemini generated working enzymes more than 90 mutations away from any natural relative, both on its own and paired with protein language models (pLMs). Finally, given previous data, Gemini learned better filtering metrics to produce the fastest known fully de novo (built-from-scratch) serine esterase."
+    },
+    {
+      "kind": "list",
+      "text": "Breaking down the toxic plastic additive DEHP: Across engineered variants of DEHP degrading enzymes with multiple mutations, Gemini kept 92% active (increasing soluble protein yield by up to 2.6x). When provided with confusing data, Gemini identified refinements to wet-lab protocols and cut measurement noise six-fold.",
+      "id": "p19",
+      "zh": "破解有毒塑料添加剂DEHP:由多个突变的DEHP降解酶组成的全工程变体,Gemini保持92%的活性(可溶性蛋白质产量增加至2.6x).当提供令人困惑的数据时,Gemini确定了湿板协议的完善,并剪切了6倍的测量噪声.",
+      "en": "Breaking down the toxic plastic additive DEHP: Across engineered variants of DEHP degrading enzymes with multiple mutations, Gemini kept 92% active (increasing soluble protein yield by up to 2.6x). When provided with confusing data, Gemini identified refinements to wet-lab protocols and cut measurement noise six-fold."
+    },
+    {
+      "kind": "list",
+      "text": "First steps on bacterial Rubisco: We designed modified versions of the Rubisco from the bacterium R. rubrum — these are less efficient than those found in plants, but are simpler to work with in the lab. Overall, roughly a third of ~300 designs converted carbon dioxide faster than the natural enzyme (up to 1.37x faster), while initial measurements suggest specificity is maintained. These are early steps on a bacterial Rubisco rather than the much more complex plant versions — a crop-yield breakthrough will require significant further research across multiple fields.",
+      "id": "p20",
+      "zh": "关于细菌的最初步骤 Rubisco:我们从细菌R设计了Rubisco的修改版本.Rubrum——这些比在植物中发现的低效率,但是在实验室工作比较简单总体而言,在~300的设计中,大约三分之一的二氧化碳转化速度比天然酶快(最高可达1.37x更快),初步测量表明有特殊性。这些是鲁比斯科细菌的早期步骤,而不是更复杂的植物版本——作物产量的突破需要跨越多个阶段进行重大的进一步研究。字段。",
+      "en": "First steps on bacterial Rubisco: We designed modified versions of the Rubisco from the bacterium R. rubrum — these are less efficient than those found in plants, but are simpler to work with in the lab. Overall, roughly a third of ~300 designs converted carbon dioxide faster than the natural enzyme (up to 1.37x faster), while initial measurements suggest specificity is maintained. These are early steps on a bacterial Rubisco rather than the much more complex plant versions — a crop-yield breakthrough will require significant further research across multiple fields."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Read the full report.",
+      "id": "p21",
+      "zh": "读读报告全文.",
+      "en": "Read the full report."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Navigating enzyme sequence–structure space with Gemini. A, Three enzyme design approaches: climbing nearby peaks via local edits (green), leaping across sequence space with a protein language model (orange), generating de novo folds (blue). B, Partnering with Gemini across all three approaches. C, We worked on three target enzymes of increasing size and complexity: a model esterase (25 kDa), a toxic-pollutant-degrading DEHP esterase (34 kDa), and bacterial Rubisco (103 kDa). Colored dots indicate approaches used for each target.",
+      "id": "p22",
+      "zh": "导航酶序列 - 结构空间与Gemini.A级,三种酶设计方法:通过本地编辑(绿色)攀登附近的山峰,以蛋白质语言模型(橙色)跨越序列空间,生成新折叠(蓝色)。B级,与Gemini合作 在所有三种方法。丙, ⁇我们研究了三种规模和复杂性日益增大的目标酶:一种模具酯酶(25千达),一种有毒污染物降解的DEHP酯酶(34千达),和细菌Rubisco(103千达).彩色点表示每个目标所用的方法。",
+      "en": "Navigating enzyme sequence–structure space with Gemini. A, Three enzyme design approaches: climbing nearby peaks via local edits (green), leaping across sequence space with a protein language model (orange), generating de novo folds (blue). B, Partnering with Gemini across all three approaches. C, We worked on three target enzymes of increasing size and complexity: a model esterase (25 kDa), a toxic-pollutant-degrading DEHP esterase (34 kDa), and bacterial Rubisco (103 kDa). Colored dots indicate approaches used for each target."
+    },
+    {
+      "kind": "heading",
+      "text": "Speeding up open-source scientific simulations",
+      "id": "p23",
+      "zh": "加快开源科学模拟.",
+      "en": "Speeding up open-source scientific simulations"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Working alongside maintainers, we used Gemini models in Antigravity to speed up 9 of the 10 most-cited open-source simulation engines. This software is the quiet, shared foundation of modern computational science, used for everything from testing new drugs and materials to modeling weather, climate, and water systems. Cited in over 37,000 papers a year, simulators like these use an estimated tens of billions of supercomputer CPU core-hours annually. Yet most of them are maintained over decades by small teams of scientists on top of their own research, leaving little time to tune them for speed.",
+      "id": "p24",
+      "zh": "与维护者一起工作,我们用Gemini模型在Antigravity 加速了10个最引力的开源模拟引擎中的9个.这个软件是安静的现代计算科学的共同基础,从测试新药和新材料到模拟天气气候,和水系统。一年有37000多份论文提到这样的模拟器每年估计使用数百亿个超级计算机CPU核心时数.然而,其中大多数是由小型科学家团队在他们自己的研究之外维持了几十年,留给他们一点时间来调谐它们的速度。",
+      "en": "Working alongside maintainers, we used Gemini models in Antigravity to speed up 9 of the 10 most-cited open-source simulation engines. This software is the quiet, shared foundation of modern computational science, used for everything from testing new drugs and materials to modeling weather, climate, and water systems. Cited in over 37,000 papers a year, simulators like these use an estimated tens of billions of supercomputer CPU core-hours annually. Yet most of them are maintained over decades by small teams of scientists on top of their own research, leaving little time to tune them for speed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To make our contributions easy for those teams to adopt, we packaged every speedup as a compact patch built to pass full regression suites and merge upstream. So far, 63 pull requests have been merged across eight package families (CP2K, xTB / tblite, APBS / PDB2PQR, AutoDock Vina, LAMMPS, GROMACS, SWAT+, and CESM®), with more (including patches for WRF®) in review. Across representative workflows, runs take up to 54% less time on average, and individual cases take up to 96% less time. If all this work is merged and adopted, we estimate it would add the equivalent of a mid-sized national supercomputer running full-time — billions of CPU core-hours of extra research capacity every year.",
+      "id": "p25",
+      "zh": "为了方便这些小组采用我们的贡献,我们把每个速度都包装成一个紧凑的补丁 用来通过完整的回归套件 并合并上游。到目前为止,已在8个家庭合并了63项拉力请求(CP2K,xTB / 闪烁,APBS / PDB2PQR, 缩写为 PDB2PQR,自动Dock Vina, 自动Dock Vina,莱姆斯,GROMACS, (美国英语).特种部队+,和CESM ⁇ ),更多的(包括WRF的补丁)正在审查中。在整个有代表性的工作流程中,运行时间平均减少54%,个别案件需要的时间最多可减少96%。如果所有这些工作被合并和通过,我们估计这将会增加相当于全时运行的中型国家超级计算机——每年数十亿个CPU核心小时的额外研究能力.",
+      "en": "To make our contributions easy for those teams to adopt, we packaged every speedup as a compact patch built to pass full regression suites and merge upstream. So far, 63 pull requests have been merged across eight package families (CP2K, xTB / tblite, APBS / PDB2PQR, AutoDock Vina, LAMMPS, GROMACS, SWAT+, and CESM®), with more (including patches for WRF®) in review. Across representative workflows, runs take up to 54% less time on average, and individual cases take up to 96% less time. If all this work is merged and adopted, we estimate it would add the equivalent of a mid-sized national supercomputer running full-time — billions of CPU core-hours of extra research capacity every year."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Faster tools do not just save compute; they expand what questions a lab can ask. With standard xTB workflows taking 44% less time on average, turning a two-week conformer search into roughly a week, labs can search larger chemical libraries, step up to higher-accuracy methods, or generate bigger datasets for training ML models.",
+      "id": "p26",
+      "zh": "更快的工具不只是保存计算;他们扩展了实验室可以问的问题。由于标准xTB工作流程平均需要44%的时间,将为期两周的搜索结果变成大约一周的搜索结果,实验室可以搜索更大的化学库,采用更精确的方法,或生成更大的数据集用于培训 ML 模型。",
+      "en": "Faster tools do not just save compute; they expand what questions a lab can ask. With standard xTB workflows taking 44% less time on average, turning a two-week conformer search into roughly a week, labs can search larger chemical libraries, step up to higher-accuracy methods, or generate bigger datasets for training ML models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We've also provided scientific open-source maintainers with access to Gemini in Antigravity so they can tackle larger engineering projects directly — from parallelizing global watershed simulations in SWAT+ to doubling the speed of energy-grid calculations in RASPA3.",
+      "id": "p27",
+      "zh": "我们还为科学开源维护者提供了进入反重力Gemini的机会,以便他们能够直接解决更大的工程项目——从全球平行化.SWAT+中的流域模拟将RASPA3中的能量电网计算速度翻一番.",
+      "en": "We've also provided scientific open-source maintainers with access to Gemini in Antigravity so they can tackle larger engineering projects directly — from parallelizing global watershed simulations in SWAT+ to doubling the speed of energy-grid calculations in RASPA3."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Read the full report.",
+      "id": "p28",
+      "zh": "读读报告全文.",
+      "en": "Read the full report."
+    },
+    {
+      "kind": "heading",
+      "text": "How scientists are using Gemini in Antigravity today",
+      "id": "p29",
+      "zh": "今天科学家如何在反重力中使用Gemini",
+      "en": "How scientists are using Gemini in Antigravity today"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In October, alongside the launch of Gemini 4, we opened a pilot offering complimentary access to the latest Gemini models at the highest usage tier in Antigravity. Demand has reached around 50,000 applications, and we have now onboarded over 10,000 academic and nonprofit researchers across more than 100 countries and regions and more than 1,800 institutions, from early-career scientists to principal investigators across theory, computation, clinical studies, and the wet lab.",
+      "id": "p30",
+      "zh": "10月时,在Gemini4号发射的同时我们开设了一个实验 提供补充性访问 最新的Gemini模型 在Antigravity的最高使用级。需求已达到约50 000份申请,现在,我们已接纳了100多个国家和地区的10 000多名学术和非营利研究人员以及1 800多个机构,从早年的科学家到主要调查人员 跨理论,计算,临床研究,还有湿实验室",
+      "en": "In October, alongside the launch of Gemini 4, we opened a pilot offering complimentary access to the latest Gemini models at the highest usage tier in Antigravity. Demand has reached around 50,000 applications, and we have now onboarded over 10,000 academic and nonprofit researchers across more than 100 countries and regions and more than 1,800 institutions, from early-career scientists to principal investigators across theory, computation, clinical studies, and the wet lab."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Researchers are already putting Gemini in Antigravity to work:",
+      "id": "p31",
+      "zh": "研究人员已经把Gemini放在反重力工作上:",
+      "en": "Researchers are already putting Gemini in Antigravity to work:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re exploring ways to expand availability. To join the waitlist for free-of-charge access, apply here.",
+      "id": "p32",
+      "zh": "我们正在探索扩大可用性的途径。要加入免费进入的等待名单,此处应用。",
+      "en": "We’re exploring ways to expand availability. To join the waitlist for free-of-charge access, apply here."
+    },
+    {
+      "kind": "heading",
+      "text": "Looking ahead: science in the agentic age",
+      "id": "p33",
+      "zh": "展望未来:科学在代理时代",
+      "en": "Looking ahead: science in the agentic age"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We are energized by what researchers are already doing with Gemini models and Antigravity. These results, and the growing number of scientists bringing AI agents into their labs, signal a new era of discovery.",
+      "id": "p34",
+      "zh": "研究人员已经在Gemini模型和反重力方面做了一些工作,我们对此充满了活力。这些结果,以及越来越多的科学家将AI剂带入实验室,标志着一个新的发现时代。",
+      "en": "We are energized by what researchers are already doing with Gemini models and Antigravity. These results, and the growing number of scientists bringing AI agents into their labs, signal a new era of discovery."
+    },
+    {
+      "kind": "paragraph",
+      "text": "How we build these tools matters as much as what they can do, so we have three priorities. First, empowering scientists. Our mission is to equip researchers with better instruments, removing routine friction and raising the ceiling on how much science each researcher can do, so they can pursue more — and more ambitious — questions. Second, designing for trust. Tools built for science must hold up to scientific skepticism — showing their work, producing reviewable code and verifiable proofs, and grounding claims in evidence. Third, building responsibly with the community. No single institution can or should own the next era of scientific progress. Bringing Gemini models in Antigravity to more researchers goes hand in hand with strong safeguards, clear provenance, and responsible data stewardship.",
+      "id": "p35",
+      "zh": "我们如何建造这些工具 和它们所能做的一样重要因此,我们有三个优先事项。首先,我们...增强科学家的能力。我们的任务是为研究人员配备更好的仪器消除日常的摩擦 提高每个研究者能做多少科学的上限因此,他们可以提出更多、更雄心勃勃的问题。第二,我们...设计为信任。为科学建立的工具必须坚持科学怀疑主义——展示他们的工作,编制可审查的代码和可核查的证明,并且将索赔作为证据。第三点,与社区一起负责任地建设。没有一个机构能够或应当拥有下一个科学进步时代。将Gemini模型带给更多研究者 与强力的保障并驾齐驱明确的来源,(c) 负责的数据管理。",
+      "en": "How we build these tools matters as much as what they can do, so we have three priorities. First, empowering scientists. Our mission is to equip researchers with better instruments, removing routine friction and raising the ceiling on how much science each researcher can do, so they can pursue more — and more ambitious — questions. Second, designing for trust. Tools built for science must hold up to scientific skepticism — showing their work, producing reviewable code and verifiable proofs, and grounding claims in evidence. Third, building responsibly with the community. No single institution can or should own the next era of scientific progress. Bringing Gemini models in Antigravity to more researchers goes hand in hand with strong safeguards, clear provenance, and responsible data stewardship."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This is an exciting moment for science, but also a time of transition that raises key questions about how research is done, verified, and shared. Many of us building these models and tools are scientists ourselves, and we know getting this right takes humility, rigor, and close collaboration. We are committed to navigating this shift thoughtfully with the global research community, toward discoveries that deepen our understanding of the world and improve people's lives.",
+      "id": "p36",
+      "zh": "这是一个令人兴奋的 科学的时刻,同时也是一个转型时期,它提出了如何进行研究的关键问题,已核实,和共享。我们中许多人建造这些模型和工具,都是科学家自己,而我们知道要正确 需要谦卑,刚性,和密切合作。我们致力于与全球研究界深思熟虑地实现这一转变,{\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}我们更深入地了解世界 {\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}改善人民生活",
+      "en": "This is an exciting moment for science, but also a time of transition that raises key questions about how research is done, verified, and shared. Many of us building these models and tools are scientists ourselves, and we know getting this right takes humility, rigor, and close collaboration. We are committed to navigating this shift thoughtfully with the global research community, toward discoveries that deepen our understanding of the world and improve people's lives."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Explore scientific workflows in Google Antigravity.",
+      "id": "p37",
+      "zh": "探索Google反重力的科学工作流程.",
+      "en": "Explore scientific workflows in Google Antigravity."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p3",
+      "zh": "我们分享了使用Gemini模型的科学家 在反重力跨量子计算方面的新的案例研究,开源模拟软件,和蛋白质结构预测,工程学,和设计,此外,世界各地的研究人员——包括我国免费准入试点的1万多名研究人员——如何将这些工具投入使用。",
+      "en": "We’re sharing new case studies of scientists using Gemini models in Antigravity spanning quantum computing, open-source simulation software, and protein structure prediction, engineering, and design, plus how researchers around the world — including more than 10,000 in our free-of-charge access pilot — are putting these tools to use."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "自1990年代以来,物理学家已经证明了被动量子记忆在数学上在四个维度上是可能的,但不是在我们生活的三维空间里今年早些时候,研究人员在临界温度下设计了能抵抗热噪声的3D模型——热的随机振动.但是,在身体上真实,被动的记忆也必须经受住小的不完善。和Gemini合作抗重力斯坦福物理学家和访问的Google DeepMind研究员Patrick Hayden教授确定,一个由3D本地量子模型组成的显性家族能够承受两者,并正式核实了在Lean 4中的证据.这个结果,以同行审议前的预印本形式共享,首次显示被动的3D量子内存在数学上是可能的.",
+      "en": "Since the 1990s, physicists have proved that passive quantum memory is mathematically possible in four dimensions, but not in the three-dimensional space in which we live. Earlier this year, researchers designed a 3D model that resists thermal noise — the random jostling of heat — below a critical temperature."
+    },
+    {
+      "paragraphId": "p24",
+      "zh": "与维护者一起工作,我们用Gemini模型在Antigravity 加速了10个最引力的开源模拟引擎中的9个.这个软件是安静的现代计算科学的共同基础,从测试新药和新材料到模拟天气气候,和水系统。一年有37000多份论文提到这样的模拟器每年估计使用数百亿个超级计算机CPU核心时数.然而,其中大多数是由小型科学家团队在他们自己的研究之外维持了几十年,留给他们一点时间来调谐它们的速度。",
+      "en": "Working alongside maintainers, we used Gemini models in Antigravity to speed up 9 of the 10 most-cited open-source simulation engines. This software is the quiet, shared foundation of modern computational science, used for everything from testing new drugs and materials to modeling weather, climate, and water systems."
+    },
+    {
+      "paragraphId": "p30",
+      "zh": "10月时,在Gemini4号发射的同时我们开设了一个实验 提供补充性访问 最新的Gemini模型 在Antigravity的最高使用级。需求已达到约50 000份申请,现在,我们已接纳了100多个国家和地区的10 000多名学术和非营利研究人员以及1 800多个机构,从早年的科学家到主要调查人员 跨理论,计算,临床研究,还有湿实验室",
+      "en": "In October, alongside the launch of Gemini 4, we opened a pilot offering complimentary access to the latest Gemini models at the highest usage tier in Antigravity. Demand has reached around 50,000 applications, and we have now onboarded over 10,000 academic and nonprofit researchers across more than 100 countries and regions and more than 1,800 institutions, from early-career scientists to principal investigators across theory, computation, clinical studies, and the wet lab."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "93147b1ccae244fa589b1cb71dc6ceb8c1bfbdd2e8b594dca71c88e39a19937d"
+}

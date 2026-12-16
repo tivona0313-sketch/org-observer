@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T07:41:12.276142+00:00",
+  "updatedAt": "2026-12-16T04:46:38.569666+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,83 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-c876e3b0ceac1fe4b518": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "sourceTitle": "Gemini Decision 2: A frontier decision model",
+      "contentHash": "11a86094c7449f7e6f04e3df5783c459f4918c8b52de96b6c637502ba4a8037a",
+      "fetchedAt": "2026-12-16T04:45:46.533213+00:00"
+    },
+    "rss-a1bd67d3452098ef5127": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "sourceTitle": "A more helpful creative agent in Google Flow",
+      "contentHash": "ab288c60183471c4a0dd067e364ed86a7a302f1d3eb51f3c5b8b12be0f275a2d",
+      "fetchedAt": "2026-12-16T04:45:46.075223+00:00"
+    },
+    "rss-4301242bde4fbe093399": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "sourceTitle": "Lyria 4: Evolving music generation into co-production",
+      "contentHash": "e7eb154cacd8a78094be917818795610d5995cab07818dfc91b3a8703a356a93",
+      "fetchedAt": "2026-12-16T04:45:46.559440+00:00"
+    },
+    "rss-902824ab64e6f77ce08d": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+      "sourceTitle": "Announcing the first research projects selected for REPLIQA",
+      "contentHash": "4b15c8bc5bfe7740f78c725363a3c64cf5f532869ee3be8d8276e1883d7af331",
+      "fetchedAt": "2026-12-16T04:45:46.645098+00:00"
+    },
+    "rss-a97f5886210b87424268": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "sourceTitle": "How Gemini 4 is helping scientists accelerate their research",
+      "contentHash": "93147b1ccae244fa589b1cb71dc6ceb8c1bfbdd2e8b594dca71c88e39a19937d",
+      "fetchedAt": "2026-12-16T04:45:51.397633+00:00"
+    },
+    "rss-89761679a3c8db1acf7d": {
+      "status": "ready",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/",
+      "sourceTitle": "Helping AI understand people in their own languages and cultures",
+      "contentHash": "d38ba8a5312d4a224828f01ab80aa8a2fbc0a465257984e8169a393449f5f91e",
+      "fetchedAt": "2026-12-16T04:45:57.072364+00:00"
+    },
+    "rss-8ab900543df3dcc01ff4": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "sourceTitle": "How scientists really use AI, according to new data",
+      "contentHash": "44509f41be3e2e4b826e0afe36f7c69531fd4c00a6005360a48a1283aa69c5e7",
+      "fetchedAt": "2026-12-16T04:46:00.608358+00:00"
+    },
+    "rss-b0ddd4a0b8bbb833b466": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "sourceTitle": "3 things we learned from 60 million AI interactions",
+      "contentHash": "2d8745d7913154215f169b884bbbb48d9d323ec4e58b9183d9ca3ecc4da626a7",
+      "fetchedAt": "2026-12-16T04:46:08.160900+00:00"
+    },
+    "rss-4e15380ee7ce05b52ce0": {
+      "status": "ready",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "sourceTitle": "The judgement bubble",
+      "contentHash": "bdb64ac5bac1ad7017494b938e589e56c3a099a870f59bef478364bb9563230f",
+      "fetchedAt": "2026-12-16T04:46:08.728341+00:00"
+    },
+    "rss-297804c941d40c1c012f": {
+      "status": "ready",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "sourceTitle": "AI use is accelerating. So is the gap between companies.",
+      "contentHash": "95cb6f11bfa9e413aed1121e331cd0db88791f874a1ad5d0183d17dd1d9e8cda",
+      "fetchedAt": "2026-12-16T04:46:13.563208+00:00"
+    },
+    "rss-4e8d7ac29fe69b03c9dc": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "sourceTitle": "How Meesho lets AI clear low-risk pull requests",
+      "contentHash": "438d71df3e0b1242bdd5b0efa772058657f04da6e70b1cd53cc059a6212970b7",
+      "fetchedAt": "2026-12-16T04:46:16.888618+00:00"
     },
     "rss-016b890a6914cff8a663": {
       "status": "ready",

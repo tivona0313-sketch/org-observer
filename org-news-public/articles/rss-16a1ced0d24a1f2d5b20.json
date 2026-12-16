@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-16a1ced0d24a1f2d5b20",
+  "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+  "sourceTitle": "Generate more AI videos in Google Vids through January 31",
+  "status": "ready",
+  "attemptedAt": "2026-12-16T19:56:21.665855+00:00",
+  "fetchedAt": "2026-12-16T19:56:24.549123+00:00",
+  "finalURL": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+  "language": "en",
+  "originalTitle": "Generate more AI videos in Google Vids through January 31",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Through January 31, 2027, anyone with a personal Google or Google Workspace account can generate up to 25 AI videos in Google Vids at no cost. 1",
+      "id": "p1",
+      "zh": "到1月31日为止2027, (英语).任何拥有个人Google或Google Workspace账户的人都可以免费在Google Vids中生成最多25个AI视频.页:1",
+      "en": "Through January 31, 2027, anyone with a personal Google or Google Workspace account can generate up to 25 AI videos in Google Vids at no cost. 1"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Up from four video generations per month, this seasonal offer gives you more room to bring your ideas to life with our Omni 2.1 Flash and Lyria 3.5 models:",
+      "id": "p2",
+      "zh": "从每月4个视频世代开始,这个季节性的提议 给了你更多的空间 让你的想法 生命与我们的Omni 2.1闪电和Lyria 3.5模型:",
+      "en": "Up from four video generations per month, this seasonal offer gives you more room to bring your ideas to life with our Omni 2.1 Flash and Lyria 3.5 models:"
+    },
+    {
+      "kind": "list",
+      "text": "Get ahead on 2027 content. Create your promotional materials and videos now so your social calendar is ready to go in the new year.",
+      "id": "p3",
+      "zh": "腾讯2027内容提前.现在制作你的宣传材料和视频 这样你的社交日历就可以在新年开始了",
+      "en": "Get ahead on 2027 content. Create your promotional materials and videos now so your social calendar is ready to go in the new year."
+    },
+    {
+      "kind": "list",
+      "text": "Replay your year with a highlight reel. Upload your favorite moments from 2026 and stitch them together into a shareable recap video.",
+      "id": "p4",
+      "zh": "重播你的一年 用亮点折叠。上传2026年你最喜欢的瞬间 把它们缝合成一个可以分享的视频",
+      "en": "Replay your year with a highlight reel. Upload your favorite moments from 2026 and stitch them together into a shareable recap video."
+    },
+    {
+      "kind": "list",
+      "text": "Explore different styles. Mix and match templates, personal avatars, captions, and music to test fresh ways to tell your story.",
+      "id": "p5",
+      "zh": "探索不同风格.混合和匹配模板,个人的浮雕,标题,和音乐测试 新的方法来讲述你的故事。",
+      "en": "Explore different styles. Mix and match templates, personal avatars, captions, and music to test fresh ways to tell your story."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Head to vids.new and start creating before January 31.",
+      "id": "p6",
+      "zh": "头到vids. new 并在1月31日之前开始创建.",
+      "en": "Head to vids.new and start creating before January 31."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "到1月31日为止2027, (英语).任何拥有个人Google或Google Workspace账户的人都可以免费在Google Vids中生成最多25个AI视频.页:1",
+      "en": "Through January 31, 2027, anyone with a personal Google or Google Workspace account can generate up to 25 AI videos in Google Vids at no cost. 1"
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "从每月4个视频世代开始,这个季节性的提议 给了你更多的空间 让你的想法 生命与我们的Omni 2.1闪电和Lyria 3.5模型:",
+      "en": "Up from four video generations per month, this seasonal offer gives you more room to bring your ideas to life with our Omni 2.1 Flash and Lyria 3.5 models:"
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "腾讯2027内容提前.现在制作你的宣传材料和视频 这样你的社交日历就可以在新年开始了",
+      "en": "Get ahead on 2027 content. Create your promotional materials and videos now so your social calendar is ready to go in the new year."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "重播你的一年 用亮点折叠。上传2026年你最喜欢的瞬间 把它们缝合成一个可以分享的视频",
+      "en": "Replay your year with a highlight reel. Upload your favorite moments from 2026 and stitch them together into a shareable recap video."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "479563d60a5cdb22bea77218f0de582b09e1206e2e62c002092ae5f7eadae0ed"
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T04:46:38.569666+00:00",
+  "updatedAt": "2026-12-16T19:56:40.974176+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,48 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-16a1ced0d24a1f2d5b20": {
+      "status": "ready",
+      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "sourceTitle": "Generate more AI videos in Google Vids through January 31",
+      "contentHash": "479563d60a5cdb22bea77218f0de582b09e1206e2e62c002092ae5f7eadae0ed",
+      "fetchedAt": "2026-12-16T19:56:24.549123+00:00"
+    },
+    "rss-fed14bfe299e1d191b50": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+      "sourceTitle": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "contentHash": "d3f574f0e6611dc9add65ef0a9d610caf9872c77227753c5a751aa32602acc5f",
+      "fetchedAt": "2026-12-16T19:56:24.617983+00:00"
+    },
+    "rss-efc6550d339ef04ff4cf": {
+      "status": "ready",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+      "sourceTitle": "Providing schools and parents controls for AI products",
+      "contentHash": "819754558f3caa9503f19c4d82f877992ddc09178041d1d275e99171e5e68a28",
+      "fetchedAt": "2026-12-16T19:56:24.411340+00:00"
+    },
+    "rss-624afa75f327c5f9ad8d": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "sourceTitle": "Advancing frontier cyber defense with Gemini Titanium",
+      "contentHash": "b323f4b6627f01579e22dcad5da81160b8a4f042af88aecf355ab3d344fb148c",
+      "fetchedAt": "2026-12-16T19:56:24.541730+00:00"
+    },
+    "rss-b9e09e746230010f2793": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "sourceTitle": "How Deutsche Telekom turns conversation into connection",
+      "contentHash": "f063ae6c272acac7d3e858334a951b6c7b4ab314016e4de2f64c5bcdf3f9d313",
+      "fetchedAt": "2026-12-16T19:56:27.099053+00:00"
+    },
+    "rss-f8eb429dc83e84e8c8a8": {
+      "status": "ready",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "sourceTitle": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "contentHash": "d60ff2d2bf4303e28d7d69337f434735d5a364535ce6b99a5df4f7a41799b588",
+      "fetchedAt": "2026-12-16T19:56:30.697252+00:00"
     },
     "rss-c876e3b0ceac1fe4b518": {
       "status": "ready",

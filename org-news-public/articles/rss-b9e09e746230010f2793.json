@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-b9e09e746230010f2793",
+  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "sourceTitle": "How Deutsche Telekom turns conversation into connection",
+  "status": "ready",
+  "attemptedAt": "2026-12-16T19:56:25.235263+00:00",
+  "fetchedAt": "2026-12-16T19:56:27.099053+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
+  "language": "en",
+  "originalTitle": "How Deutsche Telekom turns conversation into connection",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more.",
+      "id": "p1",
+      "zh": "Deutsche Telekom 使用 OpenAI 模型和 Codex 来构建 Magenta AI 助手,,帮助人们通过现场翻译和更多的翻译来理解。",
+      "en": "Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more."
+    },
+    {
+      "kind": "heading",
+      "text": "Connected but not understood",
+      "id": "p2",
+      "zh": "已连接但无法理解",
+      "en": "Connected but not understood"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For decades, Deutsche Telekom ⁠ has helped people connect. As one of the world's leading integrated telecommunications companies, it has built the networks and services that allow millions of people to communicate across cities, countries and continents. But connection alone does not always mean people can understand one another.",
+      "id": "p3",
+      "zh": "几十年来,德国电信公司帮助人们建立联系。作为世界领先的综合电信公司之一,它建立了网络和服务,使数百万人能够跨城市交流,国家和大陆。但是,单靠联系并不总是意味着人们能够相互理解。",
+      "en": "For decades, Deutsche Telekom ⁠ has helped people connect. As one of the world's leading integrated telecommunications companies, it has built the networks and services that allow millions of people to communicate across cities, countries and continents. But connection alone does not always mean people can understand one another."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We've had communication where people could hear each other, but they couldn't understand each other. That’s where the new product comes in: real-time translation”",
+      "id": "p4",
+      "zh": "\"我们有交流 在那里人们可以听到对方,但他们无法理解对方。新产品就在这里出现:实时翻译”",
+      "en": "“We've had communication where people could hear each other, but they couldn't understand each other. That’s where the new product comes in: real-time translation”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Mladen Mitic | Chief Product & Digital Officer, Deutsche Telekom",
+      "id": "p5",
+      "zh": "-Mladen Mitic 首席产品和数字官员,德国电信公司",
+      "en": "—Mladen Mitic | Chief Product & Digital Officer, Deutsche Telekom"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The problem becomes most apparent when the conversation matters. People often reach for the phone when something is complex, personal or urgent. Yet those are precisely the moments when a language barrier can be hardest to navigate.",
+      "id": "p6",
+      "zh": "这个问题在谈话重要的时候变得最为明显.当事情复杂的时候 人们经常去接电话个人或紧急的。然而,这正是语言障碍最难克服的时刻。",
+      "en": "The problem becomes most apparent when the conversation matters. People often reach for the phone when something is complex, personal or urgent. Yet those are precisely the moments when a language barrier can be hardest to navigate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Imagine you urgently need to call your doctor, but don’t feel comfortable talking to them in their language,” says Julia Blankenheim, a Product Director in Deutsche Telekom’s Consumer AI team. “How can we solve this directly in the phone call, and let customers use their natural choice of communication?”",
+      "id": "p7",
+      "zh": "“想象一下,你迫切需要打电话给你的医生,Julia Blankenheim说,a 德国电信公司消费者AI小组的产品主任。“我们如何能在电话中直接解决这个问题,并让顾客使用他们天生的通信选择?”",
+      "en": "“Imagine you urgently need to call your doctor, but don’t feel comfortable talking to them in their language,” says Julia Blankenheim, a Product Director in Deutsche Telekom’s Consumer AI team. “How can we solve this directly in the phone call, and let customers use their natural choice of communication?”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The answer the team is working on is live translation directly integrated into a mobile phone call. This works via the integration of the AI directly into the network. So no additional app or special phone is needed. Powered by OpenAI models through the API and developed in part with Codex, it is designed for example, to translate speech in real time. The service went live in December 2026.",
+      "id": "p8",
+      "zh": "团队正在研究的答案是现场翻译直接整合到手机呼叫中.这通过AI直接融入网络而起作用.因此不需要额外的应用或特殊电话.由OpenAI模型通过API提供动力,并部分与Codex开发,.例如,它的设计,以实时翻译发言。服务于2026年12月上线.",
+      "en": "The answer the team is working on is live translation directly integrated into a mobile phone call. This works via the integration of the AI directly into the network. So no additional app or special phone is needed. Powered by OpenAI models through the API and developed in part with Codex, it is designed for example, to translate speech in real time. The service went live in December 2026."
+    },
+    {
+      "kind": "heading",
+      "text": "Putting intelligence into the network",
+      "id": "p9",
+      "zh": "将情报输入网络",
+      "en": "Putting intelligence into the network"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Kartik Sheth, Chief AI Officer for Deutsche Telekom in Europe, was already familiar with specialist translation apps and devices. But a new idea began to take shape after he heard an OpenAI voice demo.",
+      "id": "p10",
+      "zh": "卡提克・谢斯德意志电信公司在欧洲的首席情报官已经熟悉专家的翻译应用程序和设备。但在他听到OpenAI语音演示后,一个新的想法开始形成.",
+      "en": "Kartik Sheth, Chief AI Officer for Deutsche Telekom in Europe, was already familiar with specialist translation apps and devices. But a new idea began to take shape after he heard an OpenAI voice demo."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The ability to put it in the network, without installing an app or even having a smartphone, opened up our thinking about what we could do with voice for customers.”",
+      "id": "p11",
+      "zh": "“将其投入网络的能力,没有安装应用程序,甚至没有智能手机,我们开始思考如何为顾客说话。”",
+      "en": "“The ability to put it in the network, without installing an app or even having a smartphone, opened up our thinking about what we could do with voice for customers.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Kartik Sheth, Chief AI Officer, Deutsche Telekom",
+      "id": "p12",
+      "zh": "- 卡尔蒂克·谢斯首席情报官,德国电信公司",
+      "en": "—Kartik Sheth, Chief AI Officer, Deutsche Telekom"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For Deutsche Telekom, OpenAI brought more than the underlying model. The pace at which the technology was advancing — and the opportunity for the two teams to develop the experience together — meant the product could evolve alongside the models rather than wait for the technology to mature.",
+      "id": "p13",
+      "zh": "对于德意志电信公司,OpenAI带来了比基础模型更多的.技术的发展速度——以及两个小组共同发展经验的机会——意味着产品可以与模型一起发展。而不是等待技术成熟。",
+      "en": "For Deutsche Telekom, OpenAI brought more than the underlying model. The pace at which the technology was advancing — and the opportunity for the two teams to develop the experience together — meant the product could evolve alongside the models rather than wait for the technology to mature."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Developing a telecommunications product has traditionally involved long planning and implementation cycles. Teams would select mature technology, establish requirements, secure funding and build against a relatively fixed specification. “It easily took a year or more to build a product,” says Mitic.",
+      "id": "p14",
+      "zh": "开发电信产品历来涉及长期的规划和实施周期。团队将选择成熟的技术,确定所需经费,(c) 获得资金,并根据相对固定的规格进行建设。Mitic说,“制造产品要花一年或一年多的时间是很容易的。”",
+      "en": "Developing a telecommunications product has traditionally involved long planning and implementation cycles. Teams would select mature technology, establish requirements, secure funding and build against a relatively fixed specification. “It easily took a year or more to build a product,” says Mitic."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This time, things were different. While Deutsche Telekom worked on bringing the experience into its network, OpenAI continued improving the underlying model in parallel. The teams worked closely together, sharing engineering expertise, testing jointly and refining parameters to move the work forward quickly.",
+      "id": "p15",
+      "zh": "这一次事情是不一样的。德意志电信公司努力将这一经验引入其网络,OpenAI继续平行改进基本模式。各小组密切合作,共享工程专业知识,联合测试和完善参数,以迅速推进工作。",
+      "en": "This time, things were different. While Deutsche Telekom worked on bringing the experience into its network, OpenAI continued improving the underlying model in parallel. The teams worked closely together, sharing engineering expertise, testing jointly and refining parameters to move the work forward quickly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The evolution has been phenomenal: falling latency, improving translation quality, full-duplex conversations, the ability to talk and listen at the same time,” says Sheth. “That journey has been magical.”",
+      "id": "p16",
+      "zh": "“演变是惊人的:临终时,提高翻译质量,完全重复的对话,Sheth说,“同时说话和倾听的能力。”“那段旅程是神奇的。”",
+      "en": "“The evolution has been phenomenal: falling latency, improving translation quality, full-duplex conversations, the ability to talk and listen at the same time,” says Sheth. “That journey has been magical.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The human potential became tangible for Sheth during a stay in Prague. He encountered a traveller from Saudi Arabia who spoke neither English nor Czech. The traveller hadn’t received the key to his Airbnb because he couldn’t understand the instructions for uploading his documents. Using the translation prototype, Sheth helped him connect with the Czech-speaking host and complete the conversation.",
+      "id": "p17",
+      "zh": "在布拉格停留期间,谢斯的人类潜能变得有形.他遇到一名来自沙特阿拉伯的旅行者,他既不说英语,也不说捷克语。因为无法理解上传文件的指令,使用翻译原型,谢斯帮助他与讲捷克语的主持人建立联系,并完成对话.",
+      "en": "The human potential became tangible for Sheth during a stay in Prague. He encountered a traveller from Saudi Arabia who spoke neither English nor Czech. The traveller hadn’t received the key to his Airbnb because he couldn’t understand the instructions for uploading his documents. Using the translation prototype, Sheth helped him connect with the Czech-speaking host and complete the conversation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“That’s the kind of thing it unlocks,” says Sheth. It was a small interaction, but it showed how embedded translation could remove a very real barrier from everyday life.",
+      "id": "p18",
+      "zh": "Sheth说, “这是它解锁的东西。”这是一个小互动,但是它显示了嵌入式翻译如何能消除日常生活中非常真实的障碍.",
+      "en": "“That’s the kind of thing it unlocks,” says Sheth. It was a small interaction, but it showed how embedded translation could remove a very real barrier from everyday life."
+    },
+    {
+      "kind": "heading",
+      "text": "Making AI feel like a natural conversation",
+      "id": "p19",
+      "zh": "让AI觉得自己是天生的对话",
+      "en": "Making AI feel like a natural conversation"
+    },
+    {
+      "kind": "paragraph",
+      "text": "A successful prototype isn’t the same as a dependable telecommunications product. Speech is messy: people have different accents, hesitate, interrupt one another, abandon sentences and use expressions that don’t translate literally.",
+      "id": "p20",
+      "zh": "成功原型与可靠的电信产品不同。讲话很乱:人们有不同的口音,犹豫不决互相打断,放弃句子并使用不字面翻译的表达式。",
+      "en": "A successful prototype isn’t the same as a dependable telecommunications product. Speech is messy: people have different accents, hesitate, interrupt one another, abandon sentences and use expressions that don’t translate literally."
+    },
+    {
+      "kind": "paragraph",
+      "text": "All this needs to be solved. “The AI has to understand what’s going on underneath, and do it very fast,” says Jakub Hermanek, Product Manager for the Magenta AI Assistant. “Keeping it natural and seamless is the hardest part.”",
+      "id": "p21",
+      "zh": "这一切都需要解决。“大赦国际必须了解下面的情况,并迅速行动,\"雅库布·赫马内克说,Magenta AI助理的产品经理.“保持自然和无缝是最困难的部分。”",
+      "en": "All this needs to be solved. “The AI has to understand what’s going on underneath, and do it very fast,” says Jakub Hermanek, Product Manager for the Magenta AI Assistant. “Keeping it natural and seamless is the hardest part.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For example, he says, time behaves differently in a phone call. A delay of several seconds is acceptable when you message someone. In a conversation, it feels like silence. Repeated across a call, those pauses interrupt its rhythm and leave people wondering whether something has gone wrong. Julia Blankenheim puts her finger on the challenge to solve for:",
+      "id": "p22",
+      "zh": "举例来说,他说,时间在电话中表现不同。当你给某人留言时,延迟几秒钟是可以接受的。在谈话中,感觉就像沉默。重复了一个电话,这些暂停打断了它的节奏 让人们怀疑是不是出了问题Julia Blankenheim将手指放在要解决的挑战上:",
+      "en": "For example, he says, time behaves differently in a phone call. A delay of several seconds is acceptable when you message someone. In a conversation, it feels like silence. Repeated across a call, those pauses interrupt its rhythm and leave people wondering whether something has gone wrong. Julia Blankenheim puts her finger on the challenge to solve for:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Real-time translation becomes a good product when it feels like a natural conversation. You want to participate in a human conversation, not feel that you’re interacting with an AI translation service.”",
+      "id": "p23",
+      "zh": "“当感觉像自然对话时,实时翻译就成为一个好产品。你想参与人类的谈话而不是觉得你正在与人工智能翻译服务互动。",
+      "en": "“Real-time translation becomes a good product when it feels like a natural conversation. You want to participate in a human conversation, not feel that you’re interacting with an AI translation service.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Julia Blankenheim, Product Director, Deutsche Telekom",
+      "id": "p24",
+      "zh": "-朱莉娅·布兰肯海姆产品主任,德国电信公司",
+      "en": "—Julia Blankenheim, Product Director, Deutsche Telekom"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Starting the translation sooner can reduce that delay, but it also gives the model less context. Deutsche Telekom’s product team therefore has to balance two competing goals: speed and accuracy. “You want high-quality translation, but you also want speed,” explains Product Manager Khaoula Ben Chabaane. “You don’t want something fast enough that it outputs nonsense and loses customers’ trust.”",
+      "id": "p25",
+      "zh": "尽快开始翻译 就能减少这种延误但也使得模型的上下文较少.因此,德国电信公司的产品团队必须平衡两个相互竞争的目标:速度和准确性。\" 你想要高质量的翻译,”解释产品经理Khaoula Ben Chabaane。“你并不想要足够快的东西来输出胡言乱语和失去顾客的信任。",
+      "en": "Starting the translation sooner can reduce that delay, but it also gives the model less context. Deutsche Telekom’s product team therefore has to balance two competing goals: speed and accuracy. “You want high-quality translation, but you also want speed,” explains Product Manager Khaoula Ben Chabaane. “You don’t want something fast enough that it outputs nonsense and loses customers’ trust.”"
+    },
+    {
+      "kind": "heading",
+      "text": "Faster testing with Codex",
+      "id": "p26",
+      "zh": "用 Codex 更快的测试",
+      "en": "Faster testing with Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Testing the complete experience inside a telecommunications network takes time. To learn faster, Ben Chabaane uses Codex to build smaller working prototypes that reproduce the essential elements of a call.",
+      "id": "p27",
+      "zh": "测试电信网络内的完整经验需要时间。要学得更快本·查巴内(Ben Chabaane)使用Codex来建造更小的工作原型,复制一个呼叫的基本要素.",
+      "en": "Testing the complete experience inside a telecommunications network takes time. To learn faster, Ben Chabaane uses Codex to build smaller working prototypes that reproduce the essential elements of a call."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Using Codex, some prototypes that previously took a day or longer to create can now be built and tested in hours. This allows the team to explore ideas, identify problems and involve customers earlier — before committing changes to the wider product.",
+      "id": "p28",
+      "zh": "使用代码x,一些之前花了一天或更长时间才创建的原型机现在可以在数小时内建造和测试.这使得团队可以探索各种想法,(b) 查明问题,让客户更早地参与进来,然后对更广泛的产品进行修改。",
+      "en": "Using Codex, some prototypes that previously took a day or longer to create can now be built and tested in hours. This allows the team to explore ideas, identify problems and involve customers earlier — before committing changes to the wider product."
+    },
+    {
+      "kind": "paragraph",
+      "text": "She begins by describing the desired output to Codex in detail: a call running from one laptop to another, the OpenAI model and version she wants to use, how the connection should work and the experience she wants the tester to have.",
+      "id": "p29",
+      "zh": "她首先详细描述了 Codex 想要的输出:一个从一个笔记本电脑到另一个电脑的电话,她想使用的OpenAI模型和版本,联系应该如何运作 以及她想要测试者的经验",
+      "en": "She begins by describing the desired output to Codex in detail: a call running from one laptop to another, the OpenAI model and version she wants to use, how the connection should work and the experience she wants the tester to have."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Codex generates a working version. Ben Chabaane treats it as the beginning of a product-development loop. She might ask for a simple interface that displays the transcription in real time, or expose the system prompt so colleagues can see how the model has been instructed and experiment with it themselves.",
+      "id": "p30",
+      "zh": "Codex生成一个工作版本.本·查巴内(Ben Chabaane)视之为产品开发循环的开始.她可能会要求一个简单的界面 实时显示抄本,或曝光系统,使同事能够看到该模型是如何被指示并用它本身进行实验的.",
+      "en": "Codex generates a working version. Ben Chabaane treats it as the beginning of a product-development loop. She might ask for a simple interface that displays the transcription in real time, or expose the system prompt so colleagues can see how the model has been instructed and experiment with it themselves."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We stress-test the model,” she says. “When does it fail, why does it break, and what edge cases might ruin the journey? We need to be aware of those so we can put the right guardrails in place.”",
+      "id": "p31",
+      "zh": "她说,“我们考验这个模型。”\" 何时失败,为什么它会破裂,什么样的情节会毁了旅程?我们需要意识到这些,以便我们能够设置适当的护栏。”",
+      "en": "“We stress-test the model,” she says. “When does it fail, why does it break, and what edge cases might ruin the journey? We need to be aware of those so we can put the right guardrails in place.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In one test, she asked the model to book a restaurant. Rather than translating the request for the other caller, it attempted to complete the task itself. That behaviour might be useful for an AI agent, but it was wrong for a product whose defined role was translation.",
+      "id": "p32",
+      "zh": "在一个测试中,她请模特儿订餐厅而不是翻译另一位来电者的请求,它试图自己完成这项任务。这种行为对人工智能智能体可能有用,但是,对于一个其明确作用是翻译的产品来说,这是错误的。",
+      "en": "In one test, she asked the model to book a restaurant. Rather than translating the request for the other caller, it attempted to complete the task itself. That behaviour might be useful for an AI agent, but it was wrong for a product whose defined role was translation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Deutsche Telekom shared the finding with OpenAI and worked with the team on ways to keep the model within the intended experience. It is an example of how the partnership extends beyond access to models: product feedback helps the teams identify unexpected behaviours, improve safeguards and refine how the technology operates in real-world situations.",
+      "id": "p33",
+      "zh": "Deutsche Telekom与OpenAI分享了这一发现,并与团队合作研究如何将模型保持在预定经验范围内.它是一个实例,说明伙伴关系如何超越了对模式的利用:产品反馈有助于各小组查明出乎意料的行为,改进保障措施,完善技术在现实环境中的运作方式。",
+      "en": "Deutsche Telekom shared the finding with OpenAI and worked with the team on ways to keep the model within the intended experience. It is an example of how the partnership extends beyond access to models: product feedback helps the teams identify unexpected behaviours, improve safeguards and refine how the technology operates in real-world situations."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Faster prototyping has another benefit — it means they can get something into customers’ hands earlier. “We’ll always have blind spots,” Ben Chabaane admits. “That’s why it’s fundamental to include customers and testers early, let them use it in daily life as they would normally make calls, and see what feedback they bring back. That helps us understand failure modes and edge cases we might have missed.”",
+      "id": "p34",
+      "zh": "更快的原型化有另一个好处——这意味着他们可以更早地将一些东西带进客户手中.Ben Chabaane承认, “我们将永远有盲点”。“这就是为什么尽早将顾客和测试者包括进来至关重要,让他们在日常生活中使用它,因为他们通常会打电话,看看他们有什么反馈。这帮助我们理解失败模式和我们可能错过的边缘案例。”",
+      "en": "Faster prototyping has another benefit — it means they can get something into customers’ hands earlier. “We’ll always have blind spots,” Ben Chabaane admits. “That’s why it’s fundamental to include customers and testers early, let them use it in daily life as they would normally make calls, and see what feedback they bring back. That helps us understand failure modes and edge cases we might have missed.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Building with Codex, says Ben Chabaane has “broken a barrier in my brain.”",
+      "id": "p35",
+      "zh": "建筑与Codex,Ben Chabaane说“我的大脑有一道屏障”。",
+      "en": "Building with Codex, says Ben Chabaane has “broken a barrier in my brain.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“We can deploy products and prototypes, put them in front of customers, see their reactions and get a feedback loop in days or weeks.”",
+      "id": "p36",
+      "zh": "“我们可以部署产品和原型,让他们面对顾客,并在几天或几周内获得反馈回路。”",
+      "en": "“We can deploy products and prototypes, put them in front of customers, see their reactions and get a feedback loop in days or weeks.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Mladen Mitic, Chief Product & Digital Officer, Deutsche Telekom",
+      "id": "p37",
+      "zh": "- 姆拉登・米提克,首席产品和数字干事,德国电信公司",
+      "en": "—Mladen Mitic, Chief Product & Digital Officer, Deutsche Telekom"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The ultimate test isn’t whether people are impressed by the AI. It’s whether they stop thinking about it. “I want our future customers, when they try the product, to forget AI is in the call,” says Ben Chabaane. “I want them to have a normal conversation,knowing in the back of their minds that they have the additional benefit of speaking any language they’d like.”",
+      "id": "p38",
+      "zh": "最终的考验不是人们是否对人工智能印象深刻。他们是否停止思考?“我要我们未来的顾客,当他们尝试产品时,Ben Chabaane说,我希望他们能有正常的谈话,",
+      "en": "The ultimate test isn’t whether people are impressed by the AI. It’s whether they stop thinking about it. “I want our future customers, when they try the product, to forget AI is in the call,” says Ben Chabaane. “I want them to have a normal conversation,knowing in the back of their minds that they have the additional benefit of speaking any language they’d like.”"
+    },
+    {
+      "kind": "heading",
+      "text": "Results at a glance",
+      "id": "p39",
+      "zh": "A. 概观结果",
+      "en": "Results at a glance"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Approximately 12 months from the first OpenAI demonstration to a working network-integrated translation experience.",
+      "id": "p40",
+      "zh": "从第一次OpenAI演示到工作网络综合翻译经验大约12个月。",
+      "en": "Approximately 12 months from the first OpenAI demonstration to a working network-integrated translation experience."
+    },
+    {
+      "kind": "paragraph",
+      "text": "A day or more → hours to build and test some translation prototypes using Codex.",
+      "id": "p41",
+      "zh": "一天或一天以上 – 小时使用 Codex 来构建和测试一些翻译原型.",
+      "en": "A day or more → hours to build and test some translation prototypes using Codex."
+    },
+    {
+      "kind": "paragraph",
+      "text": "50,000 employees using ChatGPT Enterprise, up from 18,000 within weeks.",
+      "id": "p42",
+      "zh": "使用ChatGPT Entertainment的5万名雇员,数周内从18000人上升。",
+      "en": "50,000 employees using ChatGPT Enterprise, up from 18,000 within weeks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Real-time translation integrated into a working telecommunications-network experience, without requiring customers to install a separate application.",
+      "id": "p43",
+      "zh": "实时翻译融入工作电信-网络经验,而不要求客户安装单独的应用程序。",
+      "en": "Real-time translation integrated into a working telecommunications-network experience, without requiring customers to install a separate application."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Earlier customer testing and faster feedback loops, allowing the team to identify failure modes and edge cases sooner.",
+      "id": "p44",
+      "zh": "更早的客户测试 和更快的反馈循环,允许小组更快地识别失败模式和边缘案例。",
+      "en": "Earlier customer testing and faster feedback loops, allowing the team to identify failure modes and edge cases sooner."
+    },
+    {
+      "kind": "heading",
+      "text": "Leadership lessons",
+      "id": "p45",
+      "zh": "领导才能课程",
+      "en": "Leadership lessons"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Start with the human problem, not the technology. AI capabilities will continue to evolve, but a clear customer need provides a consistent direction for product development.",
+      "id": "p46",
+      "zh": "从人类问题开始而不是技术。AI能力将继续发展,但明确的客户需求为产品开发提供了一致的方向。",
+      "en": "Start with the human problem, not the technology. AI capabilities will continue to evolve, but a clear customer need provides a consistent direction for product development."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Bring intelligence into familiar experiences. Embedding AI into everyday interactions can make advanced capabilities accessible without requiring customers to learn entirely new behaviours.",
+      "id": "p47",
+      "zh": "将智能带入熟悉的经验中.将AI嵌入日常互动中,可以使高级能力无障碍,而不需要客户学习全新的行为.",
+      "en": "Bring intelligence into familiar experiences. Embedding AI into everyday interactions can make advanced capabilities accessible without requiring customers to learn entirely new behaviours."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Use AI to accelerate learning, not just development. Tools like Codex help teams prototype faster, test assumptions and gather feedback earlier in the product lifecycle.",
+      "id": "p48",
+      "zh": "利用人工智能加速学习,不仅仅是发展。像Codex这样的工具 帮助团队的原型更快,测试假设,并收集产品生命周期早些时候的反馈。",
+      "en": "Use AI to accelerate learning, not just development. Tools like Codex help teams prototype faster, test assumptions and gather feedback earlier in the product lifecycle."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Engineer for the complete experience. Model performance alone isn't enough. Reliability, latency, context and natural interaction determine whether AI becomes a dependable product.",
+      "id": "p49",
+      "zh": "完全经验的工程师.单靠模范表演是不够的.可靠性,暂时的,上下文和自然相互作用决定AI是否成为可信赖的产物.",
+      "en": "Engineer for the complete experience. Model performance alone isn't enough. Reliability, latency, context and natural interaction determine whether AI becomes a dependable product."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Build trust through testing and collaboration. Real-world evaluation, clear safeguards and close collaboration between model providers and product teams are essential to bringing AI into trusted services.",
+      "id": "p50",
+      "zh": "通过测试与合作建立信任。现实世界评价,模式提供者和产品团队之间的明确保障和密切合作,对于将大赦国际纳入可信赖的服务至关重要。",
+      "en": "Build trust through testing and collaboration. Real-world evaluation, clear safeguards and close collaboration between model providers and product teams are essential to bringing AI into trusted services."
+    },
+    {
+      "kind": "heading",
+      "text": "What’s next",
+      "id": "p51",
+      "zh": "接下来是什么?",
+      "en": "What’s next"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Deutsche Telekom has shown that it can bring AI natively into its network and make it part of a shared conversation. The next opportunity is to use that foundation for more personalised services.",
+      "id": "p52",
+      "zh": "Deutsche Telekom已经表明,它可以将AI本土带入其网络,使其成为共享对话的一部分.下一个机会是利用这一基础提供更个性化的服务。",
+      "en": "Deutsche Telekom has shown that it can bring AI natively into its network and make it part of a shared conversation. The next opportunity is to use that foundation for more personalised services."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mitic sees that intelligence extending across the different ways customers interact with Deutsche Telekom. A conversation might begin in one channel and continue through a call, an app, a television or another device. “We believe we can develop as a personal assistant,” he says. “Knowing the context and being trusted, we can offer services for things customers won’t need to take care of themselves. They can spend time on what matters, and we’ll take care of the rest.”",
+      "id": "p53",
+      "zh": "讽刺地看到,智能的延伸 跨越不同的方式 客户与德意志电信公司的互动。谈话可能从一个频道开始,然后通过电话继续,一个应用,电视或其他装置。他说,“我们认为我们可以发展成为个人助理。”“了解情况并受到信任,我们为顾客不需要照顾自己的东西提供服务。他们可以花时间去处理什么重要的事情,其余的则由我们来照顾。",
+      "en": "Mitic sees that intelligence extending across the different ways customers interact with Deutsche Telekom. A conversation might begin in one channel and continue through a call, an app, a television or another device. “We believe we can develop as a personal assistant,” he says. “Knowing the context and being trusted, we can offer services for things customers won’t need to take care of themselves. They can spend time on what matters, and we’ll take care of the rest.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "That customer-facing ambition is matched by a broader transformation inside Deutsche Telekom. ChatGPT Enterprise use grew from 18,000 to 50,000 employees within weeks, reflecting the grassroots enthusiasm for AI that Sheth is seeing across the company. “There’s so much grassroots movement and positivity. It’s up to us to channel that, build skills and human capital, and provide the right tools so we don’t become bottlenecks.” says Sheth.",
+      "id": "p54",
+      "zh": "德意志电信公司内部的更大变革 正好与客户的野心相匹配ChatGPT企业的使用在几周内从18 000人增加到50 000人,反映了Sheth在全公司看到的对AI的草根热情.\" 如此多的基层运动和积极性。由我们来引导,培养技能和人力资本,提供合适的工具, 以免我们成为瓶颈。",
+      "en": "That customer-facing ambition is matched by a broader transformation inside Deutsche Telekom. ChatGPT Enterprise use grew from 18,000 to 50,000 employees within weeks, reflecting the grassroots enthusiasm for AI that Sheth is seeing across the company. “There’s so much grassroots movement and positivity. It’s up to us to channel that, build skills and human capital, and provide the right tools so we don’t become bottlenecks.” says Sheth."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Julia Blankenheim, Product Director, brings it back to the place they started — the customer. “Trust is important in telecommunications, and always has been, because customers trust us with their most private conversations,” she says. “We’re proud that Deutsche Telekom is a trusted brand. I believe that if there’s a company people trust to take them safely into the age of AI, it’s Deutsche Telekom.”",
+      "id": "p55",
+      "zh": "朱莉娅·布兰肯海姆产品主任,把它带回他们开始的地方——顾客.“信任在电信方面很重要,并一直以来,因为顾客信任我们,“我们感到骄傲的是,德意志电信公司是一个值得信赖的品牌。我相信如果有公司的人相信 他们安全地进入AI时代,是德国电信公司(Deutsche Telekom),",
+      "en": "Julia Blankenheim, Product Director, brings it back to the place they started — the customer. “Trust is important in telecommunications, and always has been, because customers trust us with their most private conversations,” she says. “We’re proud that Deutsche Telekom is a trusted brand. I believe that if there’s a company people trust to take them safely into the age of AI, it’s Deutsche Telekom.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For Deutsche Telekom, the future of connectivity is not just about bringing people together. It is about helping them be understood.",
+      "id": "p56",
+      "zh": "对于德意志电信公司,互联互通的未来不仅仅是把人们聚集在一起。这是在帮助他们被理解。",
+      "en": "For Deutsche Telekom, the future of connectivity is not just about bringing people together. It is about helping them be understood."
+    },
+    {
+      "kind": "heading",
+      "text": "Join the new era of work",
+      "id": "p57",
+      "zh": "加入新的工作时代",
+      "en": "Join the new era of work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More than 1 million businesses around the world are achieving meaningful results with OpenAI.",
+      "id": "p58",
+      "zh": "世界各地100多万家企业正在OpenAI公司取得有意义的成果。",
+      "en": "More than 1 million businesses around the world are achieving meaningful results with OpenAI."
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p59",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p60",
+      "zh": "产品更新,实用指南,即将发生的事件,还有更多",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    },
+    {
+      "kind": "heading",
+      "text": "Keep reading",
+      "id": "p61",
+      "zh": "继续读",
+      "en": "Keep reading"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI",
+      "id": "p62",
+      "zh": "Ringg的人工智能代理与OpenAI解决了高达65%的客户通话",
+      "en": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "Deutsche Telekom 使用 OpenAI 模型和 Codex 来构建 Magenta AI 助手,,帮助人们通过现场翻译和更多的翻译来理解。",
+      "en": "Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "几十年来,德国电信公司帮助人们建立联系。作为世界领先的综合电信公司之一,它建立了网络和服务,使数百万人能够跨城市交流,国家和大陆。",
+      "en": "For decades, Deutsche Telekom ⁠ has helped people connect. As one of the world's leading integrated telecommunications companies, it has built the networks and services that allow millions of people to communicate across cities, countries and continents."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "“想象一下,你迫切需要打电话给你的医生,Julia Blankenheim说,a 德国电信公司消费者AI小组的产品主任。“我们如何能在电话中直接解决这个问题,并让顾客使用他们天生的通信选择?”",
+      "en": "“Imagine you urgently need to call your doctor, but don’t feel comfortable talking to them in their language,” says Julia Blankenheim, a Product Director in Deutsche Telekom’s Consumer AI team. “How can we solve this directly in the phone call, and let customers use their natural choice of communication?”"
+    },
+    {
+      "paragraphId": "p54",
+      "zh": "德意志电信公司内部的更大变革 正好与客户的野心相匹配ChatGPT企业的使用在几周内从18 000人增加到50 000人,反映了Sheth在全公司看到的对AI的草根热情.\" 如此多的基层运动和积极性。由我们来引导,培养技能和人力资本,提供合适的工具, 以免我们成为瓶颈。",
+      "en": "That customer-facing ambition is matched by a broader transformation inside Deutsche Telekom. ChatGPT Enterprise use grew from 18,000 to 50,000 employees within weeks, reflecting the grassroots enthusiasm for AI that Sheth is seeing across the company. “There’s so much grassroots movement and positivity."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "f063ae6c272acac7d3e858334a951b6c7b4ab314016e4de2f64c5bcdf3f9d313"
+}

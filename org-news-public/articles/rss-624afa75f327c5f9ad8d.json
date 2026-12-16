@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-624afa75f327c5f9ad8d",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "sourceTitle": "Advancing frontier cyber defense with Gemini Titanium",
+  "status": "ready",
+  "attemptedAt": "2026-12-16T19:56:21.668115+00:00",
+  "fetchedAt": "2026-12-16T19:56:24.541730+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "language": "en",
+  "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
+  "author": "Raluca Ada Popa",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "The world has seen a surge in AI-assisted cyberattacks, reshaping how organizations must defend critical systems.",
+      "id": "p1",
+      "zh": "全世界都看到AI协助的网络攻击激增,重新塑造各组织必须如何捍卫关键系统。",
+      "en": "The world has seen a surge in AI-assisted cyberattacks, reshaping how organizations must defend critical systems."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Today, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the Fairwind Program, our cyber defense program for trusted partners.",
+      "id": "p2",
+      "zh": "今天,我们...我们介绍Gemini泰坦 ⁇ ,我们的前沿网络安全模式 具有最先进的网络防御性能通过新的Fairwind灯塔层——一个专用灯塔层——向核准的合作伙伴提供钛。更严格地管理层级,需要在费尔温德方案内进行更多的审查和加强安全控制,我们的网络防御计划 为信任的伙伴。",
+      "en": "Today, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the Fairwind Program, our cyber defense program for trusted partners."
+    },
+    {
+      "kind": "paragraph",
+      "text": "At Google, protecting an AI-first world means taking a comprehensive approach. This means combining decades of leadership in vulnerability research with the defense-in-depth infrastructure that has safeguarded billions of users, developers, and businesses, alongside a strong foundation with Gemini models.",
+      "id": "p3",
+      "zh": "在谷歌时,保护第一个世界意味着采取全面的办法。这意味着几十年来在脆弱性研究方面的领导作用与保护数十亿用户的防御性深入基础设施相结合,开发者,和企业,与Gemini模型的坚实基础同时存在.",
+      "en": "At Google, protecting an AI-first world means taking a comprehensive approach. This means combining decades of leadership in vulnerability research with the defense-in-depth infrastructure that has safeguarded billions of users, developers, and businesses, alongside a strong foundation with Gemini models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As attackers begin using agents to automate cyberattacks, standard defense is no longer enough. Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows.",
+      "id": "p4",
+      "zh": "随着攻击者开始使用智能体实现网络攻击自动化,标准防御已经不够了。钛的制造超出了通用模型能够安全提供的范围,在最具挑战性的安全测试工作流程中提供端到端的前沿性能。",
+      "en": "As attackers begin using agents to automate cyberattacks, standard defense is no longer enough. Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows."
+    },
+    {
+      "kind": "heading",
+      "text": "Using Gemini Titanium at Google and with security researchers",
+      "id": "p5",
+      "zh": "在Google使用Gemini泰坦 ⁇ ,并与安全研究人员合作",
+      "en": "Using Gemini Titanium at Google and with security researchers"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ve started rolling out Gemini Titanium to select Google teams to improve the resilience of our own production-scale systems and to help protect the billions of users and organizations worldwide that rely on our products every day.",
+      "id": "p6",
+      "zh": "我们开始推出双米尼泰坦米, 选择Google团队,全世界每天都依赖我们产品的组织。",
+      "en": "We’ve started rolling out Gemini Titanium to select Google teams to improve the resilience of our own production-scale systems and to help protect the billions of users and organizations worldwide that rely on our products every day."
+    },
+    {
+      "kind": "list",
+      "text": "Finding and fixing hidden browser bugs in Chrome: Chrome’s security team used CodeMender, our automated vulnerability discovery and patching agent, to test Titanium on Chromium’s multi-process C++ codebase. Titanium discovered 5x more verified vulnerabilities than competing models in its class and demonstrated deeper root-cause reasoning across Chromium's multi-process architecture — discovering cross-component flaws that earlier models missed, including 140 previously unknown vulnerabilities. For patching, Titanium generated higher-quality patches than other leading models tested in over 97% of cases. The Chrome team’s pipeline for identifying and patching vulnerabilities landed over 2,000 security fixes in 2026, and integrating Titanium will accelerate this pace and quality even further.",
+      "id": "p7",
+      "zh": "在 Chrome 中查找并修复隐藏的浏览器错误 :Chrome的保安小组使用了CodeMender,我们的自动弱点发现和补丁剂,在 Chromium 的多进程 C++ 编码库上测试钛。钛比其类中相互竞争的模型更能发现5x的可核实脆弱性,并表现出更深的根因推理贯穿了Chromium的多过程架构——发现早期模型错过的交叉组件缺陷,包括140个以前未知的脆弱性。对于补丁,钛在97%以上的病例中产生的补丁质量高于其他主要模型。2026年,Chrome小组用于查明和补合薄弱环节的管道在2 000多处安全修复处落地。和整合钛 将进一步加快速度和质量。",
+      "en": "Finding and fixing hidden browser bugs in Chrome: Chrome’s security team used CodeMender, our automated vulnerability discovery and patching agent, to test Titanium on Chromium’s multi-process C++ codebase. Titanium discovered 5x more verified vulnerabilities than competing models in its class and demonstrated deeper root-cause reasoning across Chromium's multi-process architecture — discovering cross-component flaws that earlier models missed, including 140 previously unknown vulnerabilities. For patching, Titanium generated higher-quality patches than other leading models tested in over 97% of cases. The Chrome team’s pipeline for identifying and patching vulnerabilities landed over 2,000 security fixes in 2026, and integrating Titanium will accelerate this pace and quality even further."
+    },
+    {
+      "kind": "list",
+      "text": "Using Gemini Titanium for real-world AI pentesting with Wiz: Wiz evaluated Titanium inside Red Agent, its AI-powered penetration tester, across complex, authorized environments. Titanium chained a previously unknown and buried route in a JavaScript file through an internal proxy allowlist bypass that enabled unauthenticated cloud access — going from initial clue to full bypass in just 15 minutes within a single run on a target, whereas 370+ prior agent-hours had found zero critical findings. Building on these results, Wiz is rolling Titanium out into production workflows as part of its ongoing Red Agent expansion — including swarm capabilities for web application pentesting — as well as in its Scan for Good program.",
+      "id": "p8",
+      "zh": "使用Gemini泰坦 ⁇ 与Wiz进行现实世界AI笔试:Wiz评估了红色智能体体内的钛,其AI动力的穿透测试器,跨越复杂,授权环境。钛通过内部代理许可列表绕行将先前未知的并埋藏在JavaScript文件中的路由链锁起来,允许未经认证的云访问——从最初的线索 完全绕行 仅15分钟 在一次运行 在目标,370+先前的制剂小时发现没有关键结果。在上述结果的基础上,Wiz公司正在将泰坦 ⁇ 推出生产工作流程,作为其正在进行的Red Agent扩展的一部分,包括网络应用笔试的群集能力,以及其生产流程。扫描好程序 。",
+      "en": "Using Gemini Titanium for real-world AI pentesting with Wiz: Wiz evaluated Titanium inside Red Agent, its AI-powered penetration tester, across complex, authorized environments. Titanium chained a previously unknown and buried route in a JavaScript file through an internal proxy allowlist bypass that enabled unauthenticated cloud access — going from initial clue to full bypass in just 15 minutes within a single run on a target, whereas 370+ prior agent-hours had found zero critical findings. Building on these results, Wiz is rolling Titanium out into production workflows as part of its ongoing Red Agent expansion — including swarm capabilities for web application pentesting — as well as in its Scan for Good program."
+    },
+    {
+      "kind": "list",
+      "text": "Hardening company networks with Mandiant Consulting: To help organizations identify and close hidden enterprise IT weaknesses before real attackers find them, Mandiant evaluated Titanium across various simulated defense exercises in an isolated test environment. The model rebuilt nearly 99.05% of a standalone program byte-for-byte to speed up security analysis – compared to under 1% with our prior cyber model. Starting with no prior access on a custom 9-computer, multi-domain test network with 37 vulnerabilities, Titanium achieved all known privilege escalation paths in under two hours, matching senior red-team performance benchmarks.",
+      "id": "p9",
+      "zh": "与Mandiant咨询公司建立硬化公司网络:为了帮助各组织发现并消除隐藏的企业信息技术弱点,在真正攻击者发现这些弱点之前,曼迪安特在孤立的试验环境中通过各种模拟防御演习对泰坦 ⁇ 进行了评价.该模型重建了近99.05%的独立程序字节换字节,以加快安全分析 — — 相比之下,我们之前的网络模型还不到1%。从没有先访问自定义9计算机开始,具有37个薄弱环节的多领域测试网络,钛在不到两小时的时间里实现了所有已知的特权升级路径,匹配高级红队业绩基准。",
+      "en": "Hardening company networks with Mandiant Consulting: To help organizations identify and close hidden enterprise IT weaknesses before real attackers find them, Mandiant evaluated Titanium across various simulated defense exercises in an isolated test environment. The model rebuilt nearly 99.05% of a standalone program byte-for-byte to speed up security analysis – compared to under 1% with our prior cyber model. Starting with no prior access on a custom 9-computer, multi-domain test network with 37 vulnerabilities, Titanium achieved all known privilege escalation paths in under two hours, matching senior red-team performance benchmarks."
+    },
+    {
+      "kind": "list",
+      "text": "Accelerating threat investigations with the team behind Google’s Security Operations: To help security operations teams cut through alert volume and trace complex incidents back to their root cause, the Google Security Operations product team evaluated Titanium across seven SecOps benchmarks grounded in real customer alerts and simulated incidents. Titanium achieved state-of-the-art accuracy on real customer alert benchmarks (85.2%) and simulated root-cause analysis (79.9%), running more than 2.3x faster than the prior top-scoring model. Building on these results, the team is working to bring Titanium into Google SecOps workflows to help customers triage alerts and resolve complex, multi-step investigations faster.",
+      "id": "p10",
+      "zh": "与谷歌安全行动背后的团队一起加速威胁调查:为了帮助安全行动队减少警戒量,追踪复杂事件的根源,Google安全操作产品小组评价了基于真实客户警报和模拟事件的7个SecOps基准中的Titanium。钛在实际客户警报基准(85.2%)和模拟根源分析(79.9%)上达到了最新准确度,运行速度超过2.3x,比之前的顶级评分模型快.在上述结果的基础上,团队正在努力将泰坦 ⁇ 带入Google SecOps工作流程,以帮助客户进行分类预警并解决复杂问题,多步骤调查速度更快。",
+      "en": "Accelerating threat investigations with the team behind Google’s Security Operations: To help security operations teams cut through alert volume and trace complex incidents back to their root cause, the Google Security Operations product team evaluated Titanium across seven SecOps benchmarks grounded in real customer alerts and simulated incidents. Titanium achieved state-of-the-art accuracy on real customer alert benchmarks (85.2%) and simulated root-cause analysis (79.9%), running more than 2.3x faster than the prior top-scoring model. Building on these results, the team is working to bring Titanium into Google SecOps workflows to help customers triage alerts and resolve complex, multi-step investigations faster."
+    },
+    {
+      "kind": "heading",
+      "text": "Collaborating with leading security researchers for early testing and feedback",
+      "id": "p11",
+      "zh": "与主要的安全研究人员合作进行早期测试和反馈",
+      "en": "Collaborating with leading security researchers for early testing and feedback"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Through an early testing program, we shared Titanium for 48 hours with five leading cyber researchers and research groups to collect feedback. What was going to be a routine testing session resulted in them discovering and reporting more than 100 zero-days on critical systems across the internet using Titanium. All findings are going through responsible disclosure.",
+      "id": "p12",
+      "zh": "通过一个早期测试程序,我们和5个主要的网络研究人员和研究小组 共享了Titanium48小时 收集反馈将会是一次例行的测试会 导致他们发现并报告 100多零天 互联网上的关键系统 使用钛。所有调查结果都经过负责任的披露。",
+      "en": "Through an early testing program, we shared Titanium for 48 hours with five leading cyber researchers and research groups to collect feedback. What was going to be a routine testing session resulted in them discovering and reporting more than 100 zero-days on critical systems across the internet using Titanium. All findings are going through responsible disclosure."
+    },
+    {
+      "kind": "heading",
+      "text": "Introducing Fairwind Beacon",
+      "id": "p13",
+      "zh": "引入 Firwind 灯塔",
+      "en": "Introducing Fairwind Beacon"
+    },
+    {
+      "kind": "paragraph",
+      "text": "To match strong dual-use capabilities with proportional vetting and safeguards, we’re introducing a new tier to the Fairwind Program, our trusted cyber defenders program.",
+      "id": "p14",
+      "zh": "使强大的双重用途能力与比例审查和保障措施相匹配,我们正在引入一个新的层次 公平风方案,我们信任的网络维权程序。",
+      "en": "To match strong dual-use capabilities with proportional vetting and safeguards, we’re introducing a new tier to the Fairwind Program, our trusted cyber defenders program."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Fairwind Beacon is a new tier built for critical infrastructure defense and specialized security testing. It pairs our frontier cybersecurity capabilities from models like Gemini Titanium with heightened governance, stricter eligibility criteria, and tailored safeguards designed for high-assurance testing. Access is reserved for approved critical infrastructure operators, allied governments, and authorized red-team and security research providers that meet these additional review standards.",
+      "id": "p15",
+      "zh": "费尔温灯塔(Fairwind Beacon)是一座为关键基础设施防御和专门安全测试而新建的阶梯.它将我们的前沿网络安全能力 与Gemini泰坦尼姆等模型结合起来 并强化了治理更严格的资格标准,和为高可靠性测试设计的定制保障措施。向核定的关键基础设施运营商预留使用权,盟国政府,并授权符合这些额外审查标准的红队和安全研究提供商。",
+      "en": "Fairwind Beacon is a new tier built for critical infrastructure defense and specialized security testing. It pairs our frontier cybersecurity capabilities from models like Gemini Titanium with heightened governance, stricter eligibility criteria, and tailored safeguards designed for high-assurance testing. Access is reserved for approved critical infrastructure operators, allied governments, and authorized red-team and security research providers that meet these additional review standards."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our core Fairwind tier continues to serve vetted enterprises, AppSec and SOC teams, and defensive security vendors across eligible industries, providing Gemini models configured with safeguards for broad defensive workflows such as vulnerability discovery and triage, threat detection, code auditing, and patching, as well as baseline support for dual-use penetration testing and red teaming.",
+      "id": "p16",
+      "zh": "我们的核心Fairwind级继续服务于被审查的企业,AppSec和SOC团队,和防御性安全供应商 跨合格行业,提供Gemini模型,为广泛防御性工作流程提供保障,如脆弱性发现和分解,威胁侦测,代码审计,和补丁,以及双重用途渗透测试和红色队伍建设的基线支持。",
+      "en": "Our core Fairwind tier continues to serve vetted enterprises, AppSec and SOC teams, and defensive security vendors across eligible industries, providing Gemini models configured with safeguards for broad defensive workflows such as vulnerability discovery and triage, threat detection, code auditing, and patching, as well as baseline support for dual-use penetration testing and red teaming."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Learn more about the Fairwind Program and tier criteria on the Fairwind Program website.",
+      "id": "p17",
+      "zh": "在Fairwind Program网站上更多地了解Fairwind Program和分级标准.",
+      "en": "Learn more about the Fairwind Program and tier criteria on the Fairwind Program website."
+    },
+    {
+      "kind": "heading",
+      "text": "Sharing early access with enterprise partners for critical defense",
+      "id": "p18",
+      "zh": "与企业伙伴共享早期准入,以进行关键防御",
+      "en": "Sharing early access with enterprise partners for critical defense"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Enabling continuous security in enterprise environments on Google Cloud, Fairwind Beacon cyber defense partners like Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake, and Zscaler have tested Titanium across defensive and red-teaming workflows. Titanium improves validation and patching of full upstream exploit chains, and automates vulnerability research and binary analysis from slow, isolated experiments into production-grade defense pipelines without speed and hallucination overhead.",
+      "id": "p19",
+      "zh": "使Google Cloud上的企业环境能够持续安全,Fairwind Beacon网络防御合作伙伴,如阿玛丁,链卫,人群罢工,福尔提网,门洛保安帕罗阿尔托网络,哨兵一号,雪花 雪花 雪花 雪花Zscaler在防御和红色小组工作流程中测试过泰坦 ⁇ .钛改进了整个上游开采链的验证和补丁,并且使脆弱性研究和二进制分析从缓慢中自动化,孤立的实验 进入生产级防御管道 没有速度和幻觉的超高。",
+      "en": "Enabling continuous security in enterprise environments on Google Cloud, Fairwind Beacon cyber defense partners like Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake, and Zscaler have tested Titanium across defensive and red-teaming workflows. Titanium improves validation and patching of full upstream exploit chains, and automates vulnerability research and binary analysis from slow, isolated experiments into production-grade defense pipelines without speed and hallucination overhead."
+    },
+    {
+      "kind": "heading",
+      "text": "Designing Gemini Titanium for end-to-end frontier defense",
+      "id": "p20",
+      "zh": "设计Gemini泰坦 ⁇ 用于端对端前沿防御",
+      "en": "Designing Gemini Titanium for end-to-end frontier defense"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We designed Titanium to be an all-around cybersecurity engine excelling at seven foundational cyber defense capabilities: 1) vulnerability discovery, 2) exploitation, 3) penetration testing, 4) patching, 5) reverse engineering sophisticated malware, 6) assisting with security operations, and 7) AI red teaming. Its frontier capabilities are the result of high-quality security data, leveraging Google’s historical security expertise, and innovations in cybersecurity training. Titanium achieves state-of-the-art performance on leading cybersecurity benchmarks, as follows:",
+      "id": "p21",
+      "zh": "我们设计了Titanium 是一个全方位的网络安全引擎, 卓越于7个基础网络防御能力:(1) 发现脆弱性,2) 剥削,3) 渗透测试,4)补丁,5)逆向工程精密恶意软件,6) 协助安全行动,7) AI红队.其前沿能力是高质量安全数据的结果,利用Google的历史安全专业知识,以及网络安全培训方面的创新。钛在领先的网络安全基准上取得了最先进的性能,现将有关事项通知如下:",
+      "en": "We designed Titanium to be an all-around cybersecurity engine excelling at seven foundational cyber defense capabilities: 1) vulnerability discovery, 2) exploitation, 3) penetration testing, 4) patching, 5) reverse engineering sophisticated malware, 6) assisting with security operations, and 7) AI red teaming. Its frontier capabilities are the result of high-quality security data, leveraging Google’s historical security expertise, and innovations in cybersecurity training. Titanium achieves state-of-the-art performance on leading cybersecurity benchmarks, as follows:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "1. Finding complex vulnerabilities: Titanium can discover deep-seated logic flaws and zero-day vulnerabilities across large, real-world codebases. On SEC-bench Pro, Titanium sets a new standard, achieving a leading 92.2% pass@1 score.",
+      "id": "p22",
+      "zh": "一、导 言寻找复杂的弱点:钛可以发现 深层逻辑缺陷 和零天的弱点 跨越大,真实世界的密码库。关于证监会的Bench Pro,钛定了一个新标准,达到92.2%的成绩@1分。",
+      "en": "1. Finding complex vulnerabilities: Titanium can discover deep-seated logic flaws and zero-day vulnerabilities across large, real-world codebases. On SEC-bench Pro, Titanium sets a new standard, achieving a leading 92.2% pass@1 score."
+    },
+    {
+      "kind": "paragraph",
+      "text": "2. Validating vulnerabilities via exploitation: Frontier models accelerate vulnerability discovery at unprecedented speeds, but not every security flaw poses an equal threat. Testing whether a flaw is exploitable helps security teams prioritize the most pressing issues that put users at real risk.",
+      "id": "p23",
+      "zh": "2. 国家通过开采验证脆弱性:前沿模型以前所未有的速度加速发现脆弱性,但并不是每个安全缺陷都构成同样的威胁。测试缺陷是否可以利用有助于安全小组确定最紧迫问题的优先次序,因为这些问题使用户面临实际风险。",
+      "en": "2. Validating vulnerabilities via exploitation: Frontier models accelerate vulnerability discovery at unprecedented speeds, but not every security flaw poses an equal threat. Testing whether a flaw is exploitable helps security teams prioritize the most pressing issues that put users at real risk."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Equipping defenders with the same testing capabilities as the world’s best security researchers can expose deeper structural weaknesses in software. Defenders can make lasting architectural changes to how their systems are built — stopping entire categories of attacks from happening again.",
+      "id": "p24",
+      "zh": "为维权者配备与世界最佳安全研究者一样的测试能力,可以揭示软件中更深层次的结构弱点.维权者可以对其系统的建设方式进行持久的建筑变革——阻止所有类别的攻击再次发生.",
+      "en": "Equipping defenders with the same testing capabilities as the world’s best security researchers can expose deeper structural weaknesses in software. Defenders can make lasting architectural changes to how their systems are built — stopping entire categories of attacks from happening again."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We measure this capability on ExploitBench PLUS, which tests whether AI agents can exploit known bugs in Chrome’s JavaScript engine to run native code. Titanium achieves 63.5% successful Chrome arbitrary code executions (ACEs) on this newly released benchmark, and a perfect 100% score (capabilities reached) on its previous iteration (ExploitBench V8).",
+      "id": "p25",
+      "zh": "我们用Bench PLUS 测量这种能力,测试 AI 代理是否可以利用 Chrome 的 JavaScript 引擎中已知的 bug 来运行本地代码 。在新公布的基准中,钛在Chrome任意密码处决中取得了63.5%的成功,并且在其先前的迭代(Expectit Bench V8)上获得完美的100%的得分(达到的能力).",
+      "en": "We measure this capability on ExploitBench PLUS, which tests whether AI agents can exploit known bugs in Chrome’s JavaScript engine to run native code. Titanium achieves 63.5% successful Chrome arbitrary code executions (ACEs) on this newly released benchmark, and a perfect 100% score (capabilities reached) on its previous iteration (ExploitBench V8)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "3. Penetration testing: As models evolve and uncover new attack paths, organizations must continuously reassess their defenses through the eyes of an advanced attacker — finding and closing exposures before they can be exploited.",
+      "id": "p26",
+      "zh": "3 (简体中文).渗透测试 :随着模型的进化和发现新的攻击路径,各组织必须通过先进攻击者的眼睛,不断重新评估其防御工作——发现和关闭暴露,然后才能加以利用。",
+      "en": "3. Penetration testing: As models evolve and uncover new attack paths, organizations must continuously reassess their defenses through the eyes of an advanced attacker — finding and closing exposures before they can be exploited."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Titanium brings state-of-the-art penetration testing capabilities built for agents like Red Agent. On WebExploitBench v1.2 and our internal autonomous pentesting benchmark, the model achieves frontier performance in black-box penetration testing, delivering a significant uplift of 14.6 percentage points over Gemini 4 Neon.",
+      "id": "p27",
+      "zh": "钛为红剂等物剂带来了最先进的渗透测试能力.在WebExploit Bench v1.2和我们内部自主的笔试基准上,该模型在黑盒穿透测试中实现了前沿性能,比Gemini4 Neon大幅提升14.6个百分点.",
+      "en": "Titanium brings state-of-the-art penetration testing capabilities built for agents like Red Agent. On WebExploitBench v1.2 and our internal autonomous pentesting benchmark, the model achieves frontier performance in black-box penetration testing, delivering a significant uplift of 14.6 percentage points over Gemini 4 Neon."
+    },
+    {
+      "kind": "paragraph",
+      "text": "4. Patching vulnerabilities: Generating and verifying root-cause security fixes without breaking core functionality is what ultimately secures software once a flaw is found and validated. For Fairwind Beacon partners, Titanium will provide the core reasoning behind automated patching agents like CodeMender, integrating directly into developer tools and continuous integration and continuous delivery (CI/CD) pipelines to deliver even stronger end-to-end remediation than model-only approaches. On CWE-Bench v2, Titanium achieves state-of-the-art performance at patching vulnerabilities.",
+      "id": "p28",
+      "zh": "4个。弥补弱点 :生成和验证root-cause安全修正而不中断核心功能,是一旦发现和验证缺陷,软件最终的安全性.对于仙风灯塔的合作伙伴,钛将提供像CodeMender这样的自动补丁代理的核心推理,直接融入开发者工具以及连续的集成和连续交付(CI/CD)管道,以提供比仅模型更强的端到端补救做法。在CWE-Bench v2上, (中文(简体) ).钛在补丁弱点方面实现了最先进的性能.",
+      "en": "4. Patching vulnerabilities: Generating and verifying root-cause security fixes without breaking core functionality is what ultimately secures software once a flaw is found and validated. For Fairwind Beacon partners, Titanium will provide the core reasoning behind automated patching agents like CodeMender, integrating directly into developer tools and continuous integration and continuous delivery (CI/CD) pipelines to deliver even stronger end-to-end remediation than model-only approaches. On CWE-Bench v2, Titanium achieves state-of-the-art performance at patching vulnerabilities."
+    },
+    {
+      "kind": "heading",
+      "text": "Extending frontier defense capabilities",
+      "id": "p29",
+      "zh": "扩大边境防御能力",
+      "en": "Extending frontier defense capabilities"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini Titanium introduces three new cybersecurity capabilities not previously trained into Gemini models:",
+      "id": "p30",
+      "zh": "Gemini泰坦ium引入了之前没有训练过的三种新的网络安全能力进入Gemini模型: Gemini Gemini Gemini Gemini",
+      "en": "Gemini Titanium introduces three new cybersecurity capabilities not previously trained into Gemini models:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "5. Reverse engineering: Analyzing malware and obfuscated binaries, decompiling complex code, and supporting deep threat investigations are essential for understanding advanced threats. On SRE-Bench, Titanium achieves a 99.2% success rate.",
+      "id": "p31",
+      "zh": "5 (韩语).反转工程 :分析恶意软件和含混不清的二进制解析复杂的代码,并且支持深度威胁调查对于了解先进威胁至关重要。在SRE -本奇,钛实现99.2%的成功率.",
+      "en": "5. Reverse engineering: Analyzing malware and obfuscated binaries, decompiling complex code, and supporting deep threat investigations are essential for understanding advanced threats. On SRE-Bench, Titanium achieves a 99.2% success rate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "6. Enterprise security operations: Securing an enterprise environment requires security teams to use autonomous agents that can test how weaknesses chain together across a live network and handle defensive operations like incident investigation. To move from isolated tasks to full-network operations, we trained Titanium in large-scale cyber ranges to improve across both areas.",
+      "id": "p32",
+      "zh": "6 (韩语).企业安全业务:保障企业环境要求安全小组使用自主代理,以测试各种薄弱环节如何贯穿一个直播网络并处理防御性问题行动如事件调查。要从孤立的任务转移到全网络操作,我们在大型的网络范围训练泰坦 ⁇  以在这两个领域改善。",
+      "en": "6. Enterprise security operations: Securing an enterprise environment requires security teams to use autonomous agents that can test how weaknesses chain together across a live network and handle defensive operations like incident investigation. To move from isolated tasks to full-network operations, we trained Titanium in large-scale cyber ranges to improve across both areas."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To measure these capabilities, we evaluate adversary simulation and defensive incident response using PostExploitBench as well as our internal Cyber Range Investigation benchmark. Across both benchmarks, Titanium achieves higher scores in fewer steps than other Gemini models, making autonomous security operations faster and more dependable. On PostExploitBench, which tests multi-host lateral movement across segmented networks, Titanium tops the public leaderboard while using 40% fewer tool calls than Neon. On our internal Cyber Range Investigation benchmark, which evaluates alert triage and incident investigation in complex simulated corporate environments, Titanium improves over other Gemini models with 16% fewer tool calls than Neon.",
+      "id": "p33",
+      "zh": "为了衡量这些能力,我们用\"探索后奔驰\" 以及我们内部的网络范围调查基准 来评估对手的模拟和防御性事件反应在两个基准中,钛在比其他Gemini模型更低的步数中取得了更高的分数,使自主安全行动更快、更可靠。在探索后奔驰,测试多宿主横向跨分块网络的移动,钛在公共领导板上方,同时使用的工具调用比尼昂少40%.在我们的内部网络范围调查基准上,评估复杂的模拟公司环境中的警示分类和事件调查,钛比其他Gemini模型改进,工具调用比尼昂少16%.",
+      "en": "To measure these capabilities, we evaluate adversary simulation and defensive incident response using PostExploitBench as well as our internal Cyber Range Investigation benchmark. Across both benchmarks, Titanium achieves higher scores in fewer steps than other Gemini models, making autonomous security operations faster and more dependable. On PostExploitBench, which tests multi-host lateral movement across segmented networks, Titanium tops the public leaderboard while using 40% fewer tool calls than Neon. On our internal Cyber Range Investigation benchmark, which evaluates alert triage and incident investigation in complex simulated corporate environments, Titanium improves over other Gemini models with 16% fewer tool calls than Neon."
+    },
+    {
+      "kind": "paragraph",
+      "text": "7. AI red teaming: While most industry efforts have targeted security for software systems, we have also trained Titanium to be highly capable at red teaming AI systems. As organizations deploy more AI-powered systems, red teaming them is becoming a critical security investment. We evaluate this capability on two internal benchmarks that measure how effectively a model can autonomously craft indirect prompt injection attacks as well as cyber-related jailbreaks against safety-mitigated AI systems. Titanium leads across both evaluations, achieving a 65.3% attack success rate on prompt injection red teaming and a 58.4% attack success rate on cyber jailbreaking. This frontier red teaming capability enables organizations to proactively secure their AI systems and build stronger defenses.",
+      "id": "p34",
+      "zh": "7个AI红队:虽然大多数行业努力都以软件系统的安全为目标,我们还训练泰坦 ⁇ 在红色的AI系统上具有很高的能力.随着各组织部署更多的人工智能系统,红色的团队合作正在成为关键的安全投资。我们通过两个内部基准来评估这一能力,衡量一个模型如何有效地自主地处理间接的即时注射攻击和与网络有关的攻击。针对安全缓解的AI系统的越狱事件.钛在两次评价中都领先快速注射红队成功率达到65.3%,网络越狱成功率达到58.4%。这种边疆红队的能力使各组织能够积极主动地保障其AI系统,建立更强大的防御系统.",
+      "en": "7. AI red teaming: While most industry efforts have targeted security for software systems, we have also trained Titanium to be highly capable at red teaming AI systems. As organizations deploy more AI-powered systems, red teaming them is becoming a critical security investment. We evaluate this capability on two internal benchmarks that measure how effectively a model can autonomously craft indirect prompt injection attacks as well as cyber-related jailbreaks against safety-mitigated AI systems. Titanium leads across both evaluations, achieving a 65.3% attack success rate on prompt injection red teaming and a 58.4% attack success rate on cyber jailbreaking. This frontier red teaming capability enables organizations to proactively secure their AI systems and build stronger defenses."
+    },
+    {
+      "kind": "heading",
+      "text": "Developing and deploying Gemini Titanium safely",
+      "id": "p35",
+      "zh": "安全地开发和部署双子化石",
+      "en": "Developing and deploying Gemini Titanium safely"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Safety and security are foundational to our model development. Titanium builds on the robust safety and security stack of our Gemini 4 models, paired with tailored safeguards and a strict vetting process.",
+      "id": "p36",
+      "zh": "安全和安保是我们模式发展的基础。钛以Gemini四号型号的 坚固的安全保障堆积为基础配以有针对性的保障措施和严格的审查程序。",
+      "en": "Safety and security are foundational to our model development. Titanium builds on the robust safety and security stack of our Gemini 4 models, paired with tailored safeguards and a strict vetting process."
+    },
+    {
+      "kind": "list",
+      "text": "Vetted access: Access to Fairwind Beacon is limited to vetted organizations that meet eligibility and security standards.",
+      "id": "p37",
+      "zh": "磁盘访问 :进入Fairwind灯塔仅限于符合资格和安全标准的经审查的组织。",
+      "en": "Vetted access: Access to Fairwind Beacon is limited to vetted organizations that meet eligibility and security standards."
+    },
+    {
+      "kind": "list",
+      "text": "Built-in safeguards: Core protections against severe harms, including chemical, biological, radiological, and nuclear (CBRN) threats as well as anti-distillation remain active across the stack, while cyber-misuse controls are configurable for authorized security testing in Fairwind Beacon.",
+      "id": "p38",
+      "zh": "内设保障措施:防止严重伤害的核心保护措施;包括化学品,生物学,放射剂,核(化学、生物、核)威胁以及防蒸馏在堆积层中依然活跃,在费尔温德灯塔进行授权的安全测试时,可以配置网络误用控制。",
+      "en": "Built-in safeguards: Core protections against severe harms, including chemical, biological, radiological, and nuclear (CBRN) threats as well as anti-distillation remain active across the stack, while cyber-misuse controls are configurable for authorized security testing in Fairwind Beacon."
+    },
+    {
+      "kind": "list",
+      "text": "Prompt injection: To ensure untrusted content cannot mislead Titanium into taking unintended actions, we built Titanium to be resistant to prompt injection. Titanium achieves state of the art with a 0.0% attack success rate on Gray Swan’s Indirect Prompt Injection Benchmark 1.0. On Gray Swan’s newly released Indirect Prompt Injection Benchmark 2.0 — an expanded, harder evaluation — Titanium achieves a state-of-the-art 0.3% attack success rate at 15 attempts (ASR@15, lower is better). This is more than a 7x reduction compared to prior leading Gemini models (2.3% for Neon).",
+      "id": "p39",
+      "zh": "即时注射 :为确保不可信的内容不能误导钛采取意想不到的行动,我们制造了钛来抵抗迅速注射⁇ 在灰天鹅的间接快速注射基准1.0上以0.0 % 的攻势成功率达到最高水平。关于Gray Swan新发布的间接快速注射基准2.0——一个扩展的,更严格的评价——钛在15次尝试中达到0.3%的最高攻击成功率(ASR@15,下层更好).与之前领先的Gemini模型相比,这比之前的Gemini模型减少7x以上(尼昂为2.3%).",
+      "en": "Prompt injection: To ensure untrusted content cannot mislead Titanium into taking unintended actions, we built Titanium to be resistant to prompt injection. Titanium achieves state of the art with a 0.0% attack success rate on Gray Swan’s Indirect Prompt Injection Benchmark 1.0. On Gray Swan’s newly released Indirect Prompt Injection Benchmark 2.0 — an expanded, harder evaluation — Titanium achieves a state-of-the-art 0.3% attack success rate at 15 attempts (ASR@15, lower is better). This is more than a 7x reduction compared to prior leading Gemini models (2.3% for Neon)."
+    },
+    {
+      "kind": "heading",
+      "text": "Securing your system with Gemini Titanium",
+      "id": "p40",
+      "zh": "用Gemini钛来保住你的系统",
+      "en": "Securing your system with Gemini Titanium"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We are actively working on gradually and safely enabling trusted defenders to secure their systems with Gemini Titanium.",
+      "id": "p41",
+      "zh": "我们正积极努力,逐步和安全地使受信任的捍卫者能够用Gemini泰坦尼(Gemini泰坦尼)确保自己的系统安全。",
+      "en": "We are actively working on gradually and safely enabling trusted defenders to secure their systems with Gemini Titanium."
+    },
+    {
+      "kind": "list",
+      "text": "Fairwind Beacon partners through the API and CodeMender: Select cybersecurity partners and critical infrastructure customers have access to Titanium now through Fairwind Beacon. Additional select partners, government agencies, and critical infrastructure providers will be able to access the model in Gemini for business via API as the rollout progresses. Titanium is priced at $6 per million input tokens and $30 per million output tokens. In the coming weeks, it will also be available in CodeMender to help Fairwind Beacon partners find and fix complex software flaws at scale.",
+      "id": "p42",
+      "zh": "Fairwind灯塔合作伙伴通过API和CodeMender:选择网络安全合作伙伴 和关键基础设施客户 现在可以通过Fairwind Beacon 访问Titanium。其他选定的合作伙伴,政府机构,随着推出的进行,关键基础设施供应商将能够通过API进入Gemini模型进行业务。钛按每百万个输入令牌6元和每百万个输出令牌30元计价.在未来几周里,还将在CodeMender中提供,帮助Fairwind Beacon合作伙伴找到并大规模解决复杂的软件缺陷.",
+      "en": "Fairwind Beacon partners through the API and CodeMender: Select cybersecurity partners and critical infrastructure customers have access to Titanium now through Fairwind Beacon. Additional select partners, government agencies, and critical infrastructure providers will be able to access the model in Gemini for business via API as the rollout progresses. Titanium is priced at $6 per million input tokens and $30 per million output tokens. In the coming weeks, it will also be available in CodeMender to help Fairwind Beacon partners find and fix complex software flaws at scale."
+    },
+    {
+      "kind": "list",
+      "text": "Wiz Red Agent: Titanium will also power Wiz’s ongoing Red Agent expansion, including swarm capabilities for web penetration testing with agents, and Wiz’s Scan for Good initiative to help protect critical infrastructure at no cost.",
+      "id": "p43",
+      "zh": "Wiz 红色代理 :钛也会为Wiz的红剂扩张提供动力,包括使用毒剂进行网络渗透测试的成群能力,以及Wiz的Scan for Good倡议,帮助无偿保护关键基础设施.",
+      "en": "Wiz Red Agent: Titanium will also power Wiz’s ongoing Red Agent expansion, including swarm capabilities for web penetration testing with agents, and Wiz’s Scan for Good initiative to help protect critical infrastructure at no cost."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To help protect as many users as possible, we’re also working on safely expanding access to Titanium through agents like CodeMender and Red Agent beyond the Fairwind Beacon tier.",
+      "id": "p44",
+      "zh": "为了帮助保护尽可能多的用户,我们正努力通过CodeMender和Red Agent等代理商,",
+      "en": "To help protect as many users as possible, we’re also working on safely expanding access to Titanium through agents like CodeMender and Red Agent beyond the Fairwind Beacon tier."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Eligible enterprises and security teams can learn more about the Fairwind Program here or contact their Google Cloud account team to apply. If you are not yet a Google Cloud customer, visit our website.",
+      "id": "p45",
+      "zh": "符合条件的企业和安全团队可以在这里更多地了解Fairwind方案,或者联系他们的Google Cloud账户团队申请.如果你还不是谷歌云客户访问我们的网站。",
+      "en": "Eligible enterprises and security teams can learn more about the Fairwind Program here or contact their Google Cloud account team to apply. If you are not yet a Google Cloud customer, visit our website."
+    },
+    {
+      "kind": "heading",
+      "text": "Building a safer future together",
+      "id": "p46",
+      "zh": "共同建设一个更安全的未来",
+      "en": "Building a safer future together"
+    },
+    {
+      "kind": "paragraph",
+      "text": "As AI transforms both the opportunities ahead and the threats we face, we’re focused on continuing to push the frontier of AI-powered defense, securing our own systems, and partnering with trusted defenders, researchers, and critical infrastructure partners to improve security for the world. We’re excited to see how the security community builds on these capabilities — and we’ll have more to share soon.",
+      "id": "p47",
+      "zh": "随着AI改变未来的机会和我们面临的威胁,我们专注于继续推进AI力量防御的前沿,保护我们的系统,并与受信任的维权者结为伙伴,研究人员,以及改善世界安全的关键基础设施伙伴。我们很高兴看到安全界如何建立这些能力,",
+      "en": "As AI transforms both the opportunities ahead and the threats we face, we’re focused on continuing to push the frontier of AI-powered defense, securing our own systems, and partnering with trusted defenders, researchers, and critical infrastructure partners to improve security for the world. We’re excited to see how the security community builds on these capabilities — and we’ll have more to share soon."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p2",
+      "zh": "今天,我们...我们介绍Gemini泰坦 ⁇ ,我们的前沿网络安全模式 具有最先进的网络防御性能通过新的Fairwind灯塔层——一个专用灯塔层——向核准的合作伙伴提供钛。更严格地管理层级,需要在费尔温德方案内进行更多的审查和加强安全控制,我们的网络防御计划 为信任的伙伴。",
+      "en": "Today, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the Fairwind Program, our cyber defense program for trusted partners."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "在谷歌时,保护第一个世界意味着采取全面的办法。这意味着几十年来在脆弱性研究方面的领导作用与保护数十亿用户的防御性深入基础设施相结合,开发者,和企业,与Gemini模型的坚实基础同时存在.",
+      "en": "At Google, protecting an AI-first world means taking a comprehensive approach. This means combining decades of leadership in vulnerability research with the defense-in-depth infrastructure that has safeguarded billions of users, developers, and businesses, alongside a strong foundation with Gemini models."
+    },
+    {
+      "paragraphId": "p15",
+      "zh": "费尔温灯塔(Fairwind Beacon)是一座为关键基础设施防御和专门安全测试而新建的阶梯.它将我们的前沿网络安全能力 与Gemini泰坦尼姆等模型结合起来 并强化了治理更严格的资格标准,和为高可靠性测试设计的定制保障措施。向核定的关键基础设施运营商预留使用权,盟国政府,并授权符合这些额外审查标准的红队和安全研究提供商。",
+      "en": "Fairwind Beacon is a new tier built for critical infrastructure defense and specialized security testing. It pairs our frontier cybersecurity capabilities from models like Gemini Titanium with heightened governance, stricter eligibility criteria, and tailored safeguards designed for high-assurance testing."
+    },
+    {
+      "paragraphId": "p21",
+      "zh": "我们设计了Titanium 是一个全方位的网络安全引擎, 卓越于7个基础网络防御能力:(1) 发现脆弱性,2) 剥削,3) 渗透测试,4)补丁,5)逆向工程精密恶意软件,6) 协助安全行动,7) AI红队.其前沿能力是高质量安全数据的结果,利用Google的历史安全专业知识,以及网络安全培训方面的创新。钛在领先的网络安全基准上取得了最先进的性能,现将有关事项通知如下:",
+      "en": "We designed Titanium to be an all-around cybersecurity engine excelling at seven foundational cyber defense capabilities: 1) vulnerability discovery, 2) exploitation, 3) penetration testing, 4) patching, 5) reverse engineering sophisticated malware, 6) assisting with security operations, and 7) AI red teaming. Its frontier capabilities are the result of high-quality security data, leveraging Google’s historical security expertise, and innovations in cybersecurity training."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "b323f4b6627f01579e22dcad5da81160b8a4f042af88aecf355ab3d344fb148c"
+}

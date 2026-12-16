@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-fed14bfe299e1d191b50",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+  "sourceTitle": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+  "status": "ready",
+  "attemptedAt": "2026-12-16T19:56:21.667250+00:00",
+  "fetchedAt": "2026-12-16T19:56:24.617983+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+  "language": "en",
+  "originalTitle": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+  "author": "Kelly Lau-Kee",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Today, we’re introducing Immersive Audio Overviews in beta for one of Gemini Notebook’s most popular features. Our classic Deep Dive and Brief formats will continue to be available.",
+      "id": "p1",
+      "zh": "今天,我们...我们正用β语言来介绍相模音效概览,我们的经典 \" 深潜 \" 和 \" 简略 \" 格式将继续提供。",
+      "en": "Today, we’re introducing Immersive Audio Overviews in beta for one of Gemini Notebook’s most popular features. Our classic Deep Dive and Brief formats will continue to be available."
+    },
+    {
+      "kind": "paragraph",
+      "text": "People have created more than 250 million Audio Overviews to learn and understand their most personal and complex topics. With this new immersive format, you can customize your own experience with music, sound effects, and multiple speakers, languages, and accents.",
+      "id": "p2",
+      "zh": "人们创造了超过2.5亿的音频概览来学习和理解他们最个人和最复杂的话题.有了这种新的浸润模式,你可以自定义自己在音乐方面的经验,声音效果,和多位发言者,语言,还有口音",
+      "en": "People have created more than 250 million Audio Overviews to learn and understand their most personal and complex topics. With this new immersive format, you can customize your own experience with music, sound effects, and multiple speakers, languages, and accents."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Notebook will suggest formats based on your sources to help get you started, or you can make your own and tailor it to how you learn best. Turn your vocabulary notes into a language lesson, a dense report into a crisp explainer, or your class notes into a rich documentary.",
+      "id": "p3",
+      "zh": "笔记本会根据你的来源建议格式 帮助你启动,或者你可以自己做 并调整它 如何学习最好。把你的词汇表变成语言课内容繁杂的、坦率的、或你的班级笔记 成为丰富的纪录片。",
+      "en": "Notebook will suggest formats based on your sources to help get you started, or you can make your own and tailor it to how you learn best. Turn your vocabulary notes into a language lesson, a dense report into a crisp explainer, or your class notes into a rich documentary."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This Audio Overview format is rolling out in the coming weeks on web and mobile to eligible consumer, Workspace, and Education accounts (for users 18 and older).",
+      "id": "p4",
+      "zh": "这种音频概览格式正在未来几周在网上推出,并可以移动到符合资格的消费者。工作空间,(18岁以上用户的)教育帐户。",
+      "en": "This Audio Overview format is rolling out in the coming weeks on web and mobile to eligible consumer, Workspace, and Education accounts (for users 18 and older)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Try it out and share your feedback with us on X or Discord.",
+      "id": "p5",
+      "zh": "试试看 和我们分享你关于X或Discord的反馈",
+      "en": "Try it out and share your feedback with us on X or Discord."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "今天,我们...我们正用β语言来介绍相模音效概览,我们的经典 \" 深潜 \" 和 \" 简略 \" 格式将继续提供。",
+      "en": "Today, we’re introducing Immersive Audio Overviews in beta for one of Gemini Notebook’s most popular features. Our classic Deep Dive and Brief formats will continue to be available."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "人们创造了超过2.5亿的音频概览来学习和理解他们最个人和最复杂的话题.有了这种新的浸润模式,你可以自定义自己在音乐方面的经验,声音效果,和多位发言者,语言,还有口音",
+      "en": "People have created more than 250 million Audio Overviews to learn and understand their most personal and complex topics. With this new immersive format, you can customize your own experience with music, sound effects, and multiple speakers, languages, and accents."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "笔记本会根据你的来源建议格式 帮助你启动,或者你可以自己做 并调整它 如何学习最好。把你的词汇表变成语言课内容繁杂的、坦率的、或你的班级笔记 成为丰富的纪录片。",
+      "en": "Notebook will suggest formats based on your sources to help get you started, or you can make your own and tailor it to how you learn best. Turn your vocabulary notes into a language lesson, a dense report into a crisp explainer, or your class notes into a rich documentary."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "这种音频概览格式正在未来几周在网上推出,并可以移动到符合资格的消费者。工作空间,(18岁以上用户的)教育帐户。",
+      "en": "This Audio Overview format is rolling out in the coming weeks on web and mobile to eligible consumer, Workspace, and Education accounts (for users 18 and older)."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "d3f574f0e6611dc9add65ef0a9d610caf9872c77227753c5a751aa32602acc5f"
+}

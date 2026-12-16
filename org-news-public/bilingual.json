@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-16T04:45:43.375264+00:00",
-  "revision": "0eb9f4a209518efb496ac84b64ee3fd4728936b67622057c703ed182dca7d258",
+  "generatedAt": "2026-12-16T19:56:21.633749+00:00",
+  "revision": "f9e5b3340dce7534e785218f7c35c26539e13e9e34d73a9a27827ea0857a055e",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -399,6 +399,126 @@
         "takeaway": "Record management's judgments about the future separately from the changes that actually occur, and then continuously track subsequent organizational actions.",
         "question": "Are we providing employees with time, real tasks, and feedback for AI learning, rather than just making demands?",
         "caveat": "The forward-looking judgments in the 2025 open letter are not realized results; they should be continuously reassessed in light of subsequent facts."
+      }
+    },
+    "rss-16a1ced0d24a1f2d5b20": {
+      "original": {
+        "title": "Generate more AI videos in Google Vids through January 31",
+        "summary": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
+        "sourceTitle": "Generate more AI videos in Google Vids through January 31",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "在 Google Vids 中生成更多 AI 视频, 直至 1月 31 日",
+        "summary": "使用Omni和Lyria模型在Google Vids制作最多25个免费的AI视频,直到1月31日.看什么是新 并开始创造。",
+        "sourceTitle": "在 Google Vids 中生成更多 AI 视频, 直至 1月 31 日",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Generate more AI videos in Google Vids through January 31",
+        "summary": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
+        "sourceTitle": "Generate more AI videos in Google Vids through January 31",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-fed14bfe299e1d191b50": {
+      "original": {
+        "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+        "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+        "sourceTitle": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "在Gemini笔记本中让学习更多接触immersive音频概览.",
+        "summary": "Google在GeminiNotebook中引入了immersive音频概览.用音乐自定义您的音频,声音效果,声音。今日试出.",
+        "sourceTitle": "在Gemini笔记本中让学习更多接触immersive音频概览.",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+        "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+        "sourceTitle": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-efc6550d339ef04ff4cf": {
+      "original": {
+        "title": "Providing schools and parents controls for AI products",
+        "summary": "We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.",
+        "sourceTitle": "Providing schools and parents controls for AI products",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "对人工智能产品提供学校和父母控制",
+        "summary": "我们从教育者那里听得很清楚,父母亲,学校和家庭希望对学生的人工智能产品进行更多的控制。",
+        "sourceTitle": "对人工智能产品提供学校和父母控制",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Providing schools and parents controls for AI products",
+        "summary": "We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.",
+        "sourceTitle": "Providing schools and parents controls for AI products",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-624afa75f327c5f9ad8d": {
+      "original": {
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+        "sourceTitle": "Advancing frontier cyber defense with Gemini Titanium",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "用Gemini泰坦尼推进前沿网络防御",
+        "summary": "双米尼泰坦尼姆是我国前沿网络安全模式,具有网络防御的先进性能.",
+        "sourceTitle": "用Gemini泰坦尼推进前沿网络防御",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+        "sourceTitle": "Advancing frontier cyber defense with Gemini Titanium",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-b9e09e746230010f2793": {
+      "original": {
+        "title": "How Deutsche Telekom turns conversation into connection",
+        "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+        "sourceTitle": "How Deutsche Telekom turns conversation into connection",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "德意志电信公司如何将对话转化为连接",
+        "summary": "发现Deutsche Telekom如何使用OpenAI模型和Codex构建实时AI翻译为电话,打破语言障碍,加速创新。",
+        "sourceTitle": "德意志电信公司如何将对话转化为连接",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "How Deutsche Telekom turns conversation into connection",
+        "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+        "sourceTitle": "How Deutsche Telekom turns conversation into connection",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-f8eb429dc83e84e8c8a8": {
+      "original": {
+        "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+        "summary": "Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
+        "sourceTitle": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+        "source": "Meta Newsroom"
+      },
+      "zh": {
+        "title": "Muse Is Now Professional in India: 印度现在可以使用:世界第一个人AI代理为每个人建造",
+        "summary": "缪斯Meta的个人AI代理现在在印度可用.文章「Muse Is Now Professional in India」:在Meta Newsroom上首次出现。",
+        "sourceTitle": "Muse Is Now Professional in India: 印度现在可以使用:世界第一个人AI代理为每个人建造",
+        "source": "Meta 新闻中心"
+      },
+      "en": {
+        "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+        "summary": "Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
+        "sourceTitle": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+        "source": "Meta Newsroom"
       }
     },
     "rss-c876e3b0ceac1fe4b518": {

@@ -1,6 +1,102 @@
 {
   "articles": [
     {
+      "id": "rss-16a1ced0d24a1f2d5b20",
+      "title": "Generate more AI videos in Google Vids through January 31",
+      "summary": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "date": "2026-12-16",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Generate more AI videos in Google Vids through January 31",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-fed14bfe299e1d191b50",
+      "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+      "date": "2026-12-16",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-efc6550d339ef04ff4cf",
+      "title": "Providing schools and parents controls for AI products",
+      "summary": "We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+      "date": "2026-12-16",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Providing schools and parents controls for AI products",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-624afa75f327c5f9ad8d",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "date": "2026-12-16",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Advancing frontier cyber defense with Gemini Titanium",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-b9e09e746230010f2793",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "date": "2026-12-16",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "How Deutsche Telekom turns conversation into connection",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-f8eb429dc83e84e8c8a8",
+      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "summary": "Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
+      "company": "Meta",
+      "source": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "date": "2026-12-16",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "sourceId": "meta"
+    },
+    {
       "id": "rss-c876e3b0ceac1fe4b518",
       "title": "Gemini Decision 2: A frontier decision model",
       "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
@@ -4681,37 +4777,36 @@
   "sources": [
     {
       "id": "microsoft",
-      "status": "failed",
-      "attemptedAt": "2026-12-16T04:45:21.816848+00:00",
-      "error": "The read operation timed out",
-      "count": 0,
-      "lastSuccess": "2026-12-15T07:40:39.199743+00:00"
+      "status": "ok",
+      "attemptedAt": "2026-12-16T19:56:17.801659+00:00",
+      "lastSuccess": "2026-12-16T19:56:17.880083+00:00",
+      "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-16T04:45:21.817492+00:00",
-      "lastSuccess": "2026-12-16T04:45:22.106634+00:00",
-      "count": 13
+      "attemptedAt": "2026-12-16T19:56:17.802187+00:00",
+      "lastSuccess": "2026-12-16T19:56:17.931364+00:00",
+      "count": 15
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-16T04:45:21.817953+00:00",
-      "lastSuccess": "2026-12-16T04:45:22.003521+00:00",
+      "attemptedAt": "2026-12-16T19:56:17.802548+00:00",
+      "lastSuccess": "2026-12-16T19:56:17.929500+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-16T04:45:21.818455+00:00",
-      "lastSuccess": "2026-12-16T04:45:22.971248+00:00",
+      "attemptedAt": "2026-12-16T19:56:17.802979+00:00",
+      "lastSuccess": "2026-12-16T19:56:18.895046+00:00",
       "count": 2
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-16T04:45:39.908104+00:00",
-  "nextRefresh": "2026-12-16T10:17:00+00:00",
+  "lastRefresh": "2026-12-16T19:56:18.896015+00:00",
+  "nextRefresh": "2026-12-16T22:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "0eb9f4a209518efb496ac84b64ee3fd4728936b67622057c703ed182dca7d258"
+  "bilingualRevision": "f9e5b3340dce7534e785218f7c35c26539e13e9e34d73a9a27827ea0857a055e"
 }

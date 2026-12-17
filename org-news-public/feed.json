@@ -18,6 +18,86 @@
       "sourceId": "openai"
     },
     {
+      "id": "rss-c9b9055a5b4c9d154877",
+      "title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "summary": "In a new episode of our “Ask a Scientist” video series, Google Research software engineer Shai Ferster explains how our Green Light initiative helps cities time their tr…",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+      "date": "2026-12-17",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Here’s how we help cities time traffic lights to cut emissions.",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-d17bd20c43cb31883adb",
+      "title": "Inside our project to curb stop-and-go traffic",
+      "summary": "Google’s Green Light research project helps more than 100 cities reduce stop-and-go traffic and the emissions that come with it.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+      "date": "2026-12-17",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Inside our project to curb stop-and-go traffic",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-fca3793196762dbcd9dc",
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "summary": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "date": "2026-12-17",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "A new fund to help scientists validate AI-generated ideas",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-78f8c504bb7bc87e0a27",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "date": "2026-12-17",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-87588e29dd0215bb9508",
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/global-post-election-report",
+      "date": "2026-12-17",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Global post-election report",
+      "sourceId": "openai"
+    },
+    {
       "id": "rss-16a1ced0d24a1f2d5b20",
       "title": "Generate more AI videos in Google Vids through January 31",
       "summary": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
@@ -4843,35 +4923,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-17T10:58:04.787591+00:00",
-      "lastSuccess": "2026-12-17T10:58:04.912524+00:00",
+      "attemptedAt": "2026-12-17T20:34:29.825811+00:00",
+      "lastSuccess": "2026-12-17T20:34:30.049520+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-17T10:58:04.788359+00:00",
-      "lastSuccess": "2026-12-17T10:58:04.990455+00:00",
-      "count": 17
+      "attemptedAt": "2026-12-17T20:34:29.826616+00:00",
+      "lastSuccess": "2026-12-17T20:34:30.137132+00:00",
+      "count": 14
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-17T10:58:04.788861+00:00",
-      "lastSuccess": "2026-12-17T10:58:04.987794+00:00",
+      "attemptedAt": "2026-12-17T20:34:29.827134+00:00",
+      "lastSuccess": "2026-12-17T20:34:30.046419+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-17T10:58:04.789356+00:00",
-      "lastSuccess": "2026-12-17T10:58:05.929007+00:00",
+      "attemptedAt": "2026-12-17T20:34:29.827796+00:00",
+      "lastSuccess": "2026-12-17T20:34:31.009852+00:00",
       "count": 2
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-17T10:58:05.930249+00:00",
-  "nextRefresh": "2026-12-17T16:17:00+00:00",
+  "lastRefresh": "2026-12-17T20:34:31.011254+00:00",
+  "nextRefresh": "2026-12-17T22:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "054aefba967a66228d5159eaeffbfe7610da2fe5901d424a11a75d963bc9b686"
+  "bilingualRevision": "6c441fa25122e6ee83ffafe94cc52a3688822a777b13182d6c070be5658b7c04"
 }

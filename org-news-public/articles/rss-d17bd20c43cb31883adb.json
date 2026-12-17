@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-d17bd20c43cb31883adb",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+  "sourceTitle": "Inside our project to curb stop-and-go traffic",
+  "status": "ready",
+  "attemptedAt": "2026-12-17T20:34:33.969490+00:00",
+  "fetchedAt": "2026-12-17T20:34:37.576007+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+  "language": "en",
+  "originalTitle": "Inside our project to curb stop-and-go traffic",
+  "author": "Hannah Hunt",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Since launching in 2021, our Green Light research project has curbed air pollution across more than 100 cities worldwide by helping to reduce traffic congestion and the carbon emissions that come with it.",
+      "id": "p1",
+      "zh": "自2021年发射以来,我们的绿灯研究项目通过帮助减少交通堵塞和随之而来的碳排放,遏制了全世界100多个城市的空气污染。",
+      "en": "Since launching in 2021, our Green Light research project has curbed air pollution across more than 100 cities worldwide by helping to reduce traffic congestion and the carbon emissions that come with it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In our latest installment of the Ask a Scientist series, we sat down with software engineer Shai Ferster to talk about Green Light and how we’re helping cities build more efficient traffic systems without the need for new infrastructure.",
+      "id": "p2",
+      "zh": "在我们最新一期的\"问科学家\"系列作品中我们和软件工程师Shai Ferster坐下来讨论绿灯以及我们如何帮助城市建立更有效的交通系统,而不需要新的基础设施。",
+      "en": "In our latest installment of the Ask a Scientist series, we sat down with software engineer Shai Ferster to talk about Green Light and how we’re helping cities build more efficient traffic systems without the need for new infrastructure."
+    },
+    {
+      "kind": "paragraph",
+      "text": "News from Google (NFG): What do you do at Google?",
+      "id": "p3",
+      "zh": "谷歌新闻(NFG):你在Google做什么的? (Google: 谷歌网站) (Google网站) (Google网站)",
+      "en": "News from Google (NFG): What do you do at Google?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Shai Ferster (SF): I’m a software engineer in Google Research, where I work on data tools enabled by AI that make it easier to get around cities. A lot of my work centers on understanding traffic dynamics: how vehicles move through cities, where bottlenecks form, and how we can use data to make urban transportation smarter and more efficient.",
+      "id": "p4",
+      "zh": "沙伊·费斯特(SF):我是Google研究的软件工程师,在那里,我的工作 数据工具 由人工智能启用 使得它更容易 绕过城市。我的许多工作中心 了解交通动态:车辆如何穿过城市,其中瓶颈形成,以及我们如何利用数据 提高城市交通的智能和效率",
+      "en": "Shai Ferster (SF): I’m a software engineer in Google Research, where I work on data tools enabled by AI that make it easier to get around cities. A lot of my work centers on understanding traffic dynamics: how vehicles move through cities, where bottlenecks form, and how we can use data to make urban transportation smarter and more efficient."
+    },
+    {
+      "kind": "paragraph",
+      "text": "NFG: Why does Google care about traffic?",
+      "id": "p5",
+      "zh": "NFG: 诺贝尔奖获得者:谷歌为何关心交通?.",
+      "en": "NFG: Why does Google care about traffic?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "SF: Pollution is significantly higher at city intersections than on open roads due in large part to stop-and-go traffic.",
+      "id": "p6",
+      "zh": "(原始内容存档于2017-09-21). SF:城市路口的污染明显高于开放道路,这在很大程度上是由于交通中断造成的。",
+      "en": "SF: Pollution is significantly higher at city intersections than on open roads due in large part to stop-and-go traffic."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Every time a car brakes for a red light, idles, and then speeds up again, it burns extra fuel and produces more emissions. That means the timing of traffic lights directly affects a city's carbon footprint. Improving that traffic light timing is an important way for cities to cut emissions, but most cities don't have the resources or tools to do it.",
+      "id": "p7",
+      "zh": "每次车刹车换红灯时闲人,然后又加速了,它燃烧额外的燃料 并产生更多的排放。这意味着交通信号灯的时间会直接影响城市的碳足迹.改进交通灯的时间安排是城市减少排放的重要途径,但大多数城市没有资源或工具来完成这项工作.",
+      "en": "Every time a car brakes for a red light, idles, and then speeds up again, it burns extra fuel and produces more emissions. That means the timing of traffic lights directly affects a city's carbon footprint. Improving that traffic light timing is an important way for cities to cut emissions, but most cities don't have the resources or tools to do it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The challenge for cities has always been improving traffic flow while maintaining safety, and doing it without expensive infrastructure upgrades or disruptive construction. After all, the only thing worse than bad traffic is adding more traffic in the name of fixing it. That's where we knew AI could help.",
+      "id": "p8",
+      "zh": "城市面临的挑战始终是改善交通流量,同时维护安全,不进行昂贵的基础设施升级或破坏性建筑。毕竟.唯一比坏交通更糟糕的 是增加交通量 以修复它的名义。这就是我们知道AI可以帮助的地方.",
+      "en": "The challenge for cities has always been improving traffic flow while maintaining safety, and doing it without expensive infrastructure upgrades or disruptive construction. After all, the only thing worse than bad traffic is adding more traffic in the name of fixing it. That's where we knew AI could help."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Illustrative",
+      "id": "p9",
+      "zh": "说明",
+      "en": "Illustrative"
+    },
+    {
+      "kind": "paragraph",
+      "text": "NFG: Why is it so hard to improve the flow of traffic?",
+      "id": "p10",
+      "zh": "NFG: 诺贝尔奖获得者:改善交通流量为何如此困难?.",
+      "en": "NFG: Why is it so hard to improve the flow of traffic?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "SF: Traditionally, optimizing traffic signal timing meant either installing expensive new hardware or manually counting vehicles. That’s as tedious as it sounds. It involves someone standing at an intersection to count passing cars, trucks, and buses. It’s not a good use of city traffic engineers’ time, so many cities rely on static or outdated signal plans. As driving patterns change and traffic volume spikes throughout the day, this old data struggles to keep up.",
+      "id": "p11",
+      "zh": "(原始内容存档于2017-09-21). SF:传统上,优化交通信号的时间安排意味着要么安装昂贵的新硬件,要么手工计数车辆。这听起来很乏味。它涉及有人站在一个十字路口 数过往的汽车,卡车,还有公交车这并没有很好地利用城市交通工程师的时间,如此多的城市依赖于静态或过时的信号计划.随着驾驶模式的改变 和流量猛增的一天,这老数据很难跟上。",
+      "en": "SF: Traditionally, optimizing traffic signal timing meant either installing expensive new hardware or manually counting vehicles. That’s as tedious as it sounds. It involves someone standing at an intersection to count passing cars, trucks, and buses. It’s not a good use of city traffic engineers’ time, so many cities rely on static or outdated signal plans. As driving patterns change and traffic volume spikes throughout the day, this old data struggles to keep up."
+    },
+    {
+      "kind": "paragraph",
+      "text": "NFG: How does Green Light help?",
+      "id": "p12",
+      "zh": "NFG: 诺贝尔奖获得者:绿灯有什么用?",
+      "en": "NFG: How does Green Light help?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "SF: We realized that we could help cities tackle traffic using anonymized, aggregated driving trends from Google Maps around the world. Green Light combines this data with AI to model how traffic flows through city intersections and find ways to improve traffic signal timing.",
+      "id": "p13",
+      "zh": "(原始内容存档于2017-09-21). SF:我们意识到 我们可以帮助城市 解决交通使用匿名,全球Google地图的驱动趋势汇总.\"绿光\"将这些数据与AI结合,以模拟交通如何通过城市交叉点,并寻找改善交通信号时间的方法.",
+      "en": "SF: We realized that we could help cities tackle traffic using anonymized, aggregated driving trends from Google Maps around the world. Green Light combines this data with AI to model how traffic flows through city intersections and find ways to improve traffic signal timing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This might mean shortening red lights when traffic is quieter or synchronizing lights so that drivers can catch more green lights in a row. We call this a \"green wave.\" We then share these recommendations with city traffic engineers who can implement the suggestions that make sense to them.",
+      "id": "p14",
+      "zh": "这可能意味着在交通较为安静或同步时缩短红灯,以便司机可以连续捕捉更多的绿灯.我们称之为“绿色浪潮 ” 。 然后我们和城市交通工程师分享这些建议, 他们可以执行对他们有意义的建议。",
+      "en": "This might mean shortening red lights when traffic is quieter or synchronizing lights so that drivers can catch more green lights in a row. We call this a \"green wave.\" We then share these recommendations with city traffic engineers who can implement the suggestions that make sense to them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Illustrative",
+      "id": "p15",
+      "zh": "说明",
+      "en": "Illustrative"
+    },
+    {
+      "kind": "paragraph",
+      "text": "NFG: What does it take for a city to act on these recommendations?",
+      "id": "p16",
+      "zh": "NFG: 诺贝尔奖获得者:一个城市要对这些建议采取行动需要什么?",
+      "en": "NFG: What does it take for a city to act on these recommendations?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "SF: That's one of the most exciting parts of Green Light — it requires zero additional infrastructure. It works entirely within a city's existing traffic systems. We give city traffic engineers a dashboard with our model’s recommendations, which can be implemented in as little as five minutes.",
+      "id": "p17",
+      "zh": "(原始内容存档于2017-09-21). SF:这是\"绿光\"中最激动人心的部分之一——它需要零增加基础设施.它完全在城市现有的交通系统中运作.我们给城市交通工程师一个仪表板 与我们的模型的建议,可在五分钟内实施。",
+      "en": "SF: That's one of the most exciting parts of Green Light — it requires zero additional infrastructure. It works entirely within a city's existing traffic systems. We give city traffic engineers a dashboard with our model’s recommendations, which can be implemented in as little as five minutes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Green Light is active in over 100 cities globally — from Boston and Rio de Janeiro to Bangkok and Vilnius. By optimizing these intersections, we reduce congestion, save fuel, and lower emissions for up to 57 million vehicle crossings each day. Our results show up to a 30% reduction in vehicle stops and up to a 10% reduction in emissions at optimized intersections.",
+      "id": "p18",
+      "zh": "绿光在全球100多个城市积极活动——从波士顿和里约热内卢到曼谷和维尔纽斯.通过优化这些交叉点,我们减少拥挤,惟有燃料,并且每天减少多达5 700万辆车辆过境的排放量。我们的结果显示,车辆停靠减少30%,在优化的交叉点,排放量减少10%。",
+      "en": "Green Light is active in over 100 cities globally — from Boston and Rio de Janeiro to Bangkok and Vilnius. By optimizing these intersections, we reduce congestion, save fuel, and lower emissions for up to 57 million vehicle crossings each day. Our results show up to a 30% reduction in vehicle stops and up to a 10% reduction in emissions at optimized intersections."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Illustrative",
+      "id": "p19",
+      "zh": "说明",
+      "en": "Illustrative"
+    },
+    {
+      "kind": "paragraph",
+      "text": "NFG: What’s next for Green Light?",
+      "id": "p20",
+      "zh": "NFG: 诺贝尔奖获得者:绿灯接下来会是什么?",
+      "en": "NFG: What’s next for Green Light?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "SF: We want to get more information in the hands of traffic engineers to help them have a bigger impact across their cities. Our long-term goal is to help them forecast the effect of a change before they make it.",
+      "id": "p21",
+      "zh": "(原始内容存档于2017-09-21). SF:我们希望在交通工程师手中获得更多的信息,帮助他们在城市中产生更大的影响.我们的长期目标是帮助他们在作出改变之前预测变化的影响。",
+      "en": "SF: We want to get more information in the hands of traffic engineers to help them have a bigger impact across their cities. Our long-term goal is to help them forecast the effect of a change before they make it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ultimately, we want every city to benefit from this technology, and we encourage city engineers interested in implementing Green Light to get in touch. So, the next time you catch a stretch of green lights on your commute, AI may have played a part in making your journey smoother and the air a little cleaner along the way.",
+      "id": "p22",
+      "zh": "最终,我们希望每个城市都能从这项技术中获益,我们鼓励有意实施绿灯计划的城市工程师 联系上他们这么说吧下次你在通勤时 碰到绿灯时AI也许在使你的旅程更平稳,空气更清洁的过程中起到了一定的作用.",
+      "en": "Ultimately, we want every city to benefit from this technology, and we encourage city engineers interested in implementing Green Light to get in touch. So, the next time you catch a stretch of green lights on your commute, AI may have played a part in making your journey smoother and the air a little cleaner along the way."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "自2021年发射以来,我们的绿灯研究项目通过帮助减少交通堵塞和随之而来的碳排放,遏制了全世界100多个城市的空气污染。",
+      "en": "Since launching in 2021, our Green Light research project has curbed air pollution across more than 100 cities worldwide by helping to reduce traffic congestion and the carbon emissions that come with it."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "在我们最新一期的\"问科学家\"系列作品中我们和软件工程师Shai Ferster坐下来讨论绿灯以及我们如何帮助城市建立更有效的交通系统,而不需要新的基础设施。",
+      "en": "In our latest installment of the Ask a Scientist series, we sat down with software engineer Shai Ferster to talk about Green Light and how we’re helping cities build more efficient traffic systems without the need for new infrastructure."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "沙伊·费斯特(SF):我是Google研究的软件工程师,在那里,我的工作 数据工具 由人工智能启用 使得它更容易 绕过城市。我的许多工作中心 了解交通动态:车辆如何穿过城市,其中瓶颈形成,以及我们如何利用数据 提高城市交通的智能和效率",
+      "en": "Shai Ferster (SF): I’m a software engineer in Google Research, where I work on data tools enabled by AI that make it easier to get around cities. A lot of my work centers on understanding traffic dynamics: how vehicles move through cities, where bottlenecks form, and how we can use data to make urban transportation smarter and more efficient."
+    },
+    {
+      "paragraphId": "p8",
+      "zh": "城市面临的挑战始终是改善交通流量,同时维护安全,不进行昂贵的基础设施升级或破坏性建筑。毕竟.唯一比坏交通更糟糕的 是增加交通量 以修复它的名义。",
+      "en": "The challenge for cities has always been improving traffic flow while maintaining safety, and doing it without expensive infrastructure upgrades or disruptive construction. After all, the only thing worse than bad traffic is adding more traffic in the name of fixing it."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "f1628d330989a3052e7de6eb0003e1603c9fde3564eb5c155cd3fdcfa325f5fa"
+}

@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-87588e29dd0215bb9508",
+  "url": "https://openai.com/index/global-post-election-report",
+  "sourceTitle": "Global post-election report",
+  "status": "ready",
+  "attemptedAt": "2026-12-17T20:34:38.232896+00:00",
+  "fetchedAt": "2026-12-17T20:34:41.703710+00:00",
+  "finalURL": "https://openai.com/index/global-post-election-report/",
+  "language": "en",
+  "originalTitle": "Global post-election report",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "What we learned from our work supporting voters, combating misuse, and equipping defenders during global elections in 2026.",
+      "id": "p1",
+      "zh": "我们从支持选民的工作中学到的,打击滥用行为,并在2026年全球大选期间为维权者提供装备.",
+      "en": "What we learned from our work supporting voters, combating misuse, and equipping defenders during global elections in 2026."
+    },
+    {
+      "kind": "paragraph",
+      "text": "ChatGPT added roughly a billion weekly active users since voters went to the polls two years ago. Frontier models have advanced quickly, with new tool integrations, agentic workflows, and improvements across reasoning and coding that have changed how people explore, create, and build. OpenAI’s teams prepared for many different scenarios as technology continued to evolve in the lead-up to the 2026 election cycle in democracies around the world.",
+      "id": "p2",
+      "zh": "ChatGPT自两年前投票以来增加了大约十亿每周活跃用户。边疆模式迅速发展有了新的工具集成,代理工作流程,以及各种推理和编码的改进 改变了人们的探索方式创建,和建设。OpenAI的团队为许多不同的场景做准备,",
+      "en": "ChatGPT added roughly a billion weekly active users since voters went to the polls two years ago. Frontier models have advanced quickly, with new tool integrations, agentic workflows, and improvements across reasoning and coding that have changed how people explore, create, and build. OpenAI’s teams prepared for many different scenarios as technology continued to evolve in the lead-up to the 2026 election cycle in democracies around the world."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Election preparedness remains a shared responsibility across industry, government, and civil society, and we are committed to surfacing insights that empower our partners, industry peers, regulators, and the public as we work together to secure elections and participation. This report highlights notable trends we observed and insights surfaced from our approach this year.",
+      "id": "p3",
+      "zh": "筹备选举仍然是整个行业的共同责任,政府,与民间社会,我们致力于展示出能增强合作伙伴权能的见解,工业同行,监管者,我们共同努力确保选举和参与。本报告突出了我们今年所观察到的显著趋势,以及从我们的方法中得出的深刻见解。",
+      "en": "Election preparedness remains a shared responsibility across industry, government, and civil society, and we are committed to surfacing insights that empower our partners, industry peers, regulators, and the public as we work together to secure elections and participation. This report highlights notable trends we observed and insights surfaced from our approach this year."
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI continually invests in election preparedness, not just during major elections. By extrapolating trends and forecasting how they may develop, we sharpen our understanding of the key risks and opportunities around elections. We enlist specialized investigations teams, engage civil society and governments, conduct red teaming, and run evaluations of our models to anticipate how we can best help voters and counter abuse.",
+      "id": "p4",
+      "zh": "OpenAI不断投资于选举准备,不仅仅是在重大选举期间。通过推断趋势并预测其发展方式,我们加深了对围绕选举的主要风险和机会的理解。我们招募专门的调查小组,使民间社会和政府参与进来,进行红色的队伍,并评估我们的模式,以预测我们如何能够最好地帮助选民和打击虐待。",
+      "en": "OpenAI continually invests in election preparedness, not just during major elections. By extrapolating trends and forecasting how they may develop, we sharpen our understanding of the key risks and opportunities around elections. We enlist specialized investigations teams, engage civil society and governments, conduct red teaming, and run evaluations of our models to anticipate how we can best help voters and counter abuse."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Three objectives anchored our election work this year⁠:",
+      "id": "p5",
+      "zh": "我们今年的选举工作有三个目标:",
+      "en": "Three objectives anchored our election work this year⁠:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Support voters: ChatGPT responses should be accurate, traceable, and politically neutral by default.",
+      "id": "p6",
+      "zh": "支助选民:ChatGPT的回复应准确无误,可追踪的,和政治上的中立 默认。",
+      "en": "Support voters: ChatGPT responses should be accurate, traceable, and politically neutral by default."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Combat misuse: System safeguards and policy enforcement work together to disrupt abuse.",
+      "id": "p7",
+      "zh": "打击滥用行为:制度保障和政策执行共同打击滥用行为。",
+      "en": "Combat misuse: System safeguards and policy enforcement work together to disrupt abuse."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Equip defenders: Listen to those responsible for election resilience, security, and integrity, then share actionable insights, safeguards, and tools that help them.",
+      "id": "p8",
+      "zh": "装备维护者:听那些负责选举复原力的人的话,保安人员,和正直,并分享可操作的洞察力,保障措施,和帮助他们的工具。",
+      "en": "Equip defenders: Listen to those responsible for election resilience, security, and integrity, then share actionable insights, safeguards, and tools that help them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Delivering on those goals involved investment in new data partnerships, new safeguards, and deeper engagement with stakeholders. We look forward to ongoing work to secure elections and support participation in 2027 and beyond.",
+      "id": "p9",
+      "zh": "实现这些目标需要投资于新的数据伙伴关系,新的保障措施,与利益攸关方进行更深入的接触。我们期待着为确保2027年及以后的选举和支持参与而正在进行的工作。",
+      "en": "Delivering on those goals involved investment in new data partnerships, new safeguards, and deeper engagement with stakeholders. We look forward to ongoing work to secure elections and support participation in 2027 and beyond."
+    },
+    {
+      "kind": "heading",
+      "text": "Supporting voters",
+      "id": "p10",
+      "zh": "支助选民",
+      "en": "Supporting voters"
+    },
+    {
+      "kind": "paragraph",
+      "text": "People regularly ask ChatGPT practical questions about civic events, news, and political issues that they care about. Users can ask questions freely, in their own language, and without pressure in ChatGPT, which makes it a useful tool for voters during an election.",
+      "id": "p11",
+      "zh": "人们经常问ChatGPT关于公民事件的实际问题,新闻,他们关心的政治问题。用户可以自由提问,用他们自己的语言,在ChatGPT没有压力,这使得它成为选民在选举期间的有用工具.",
+      "en": "People regularly ask ChatGPT practical questions about civic events, news, and political issues that they care about. Users can ask questions freely, in their own language, and without pressure in ChatGPT, which makes it a useful tool for voters during an election."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We want to support those interactions by helping people explore ideas, participate freely, and make their own decisions. ChatGPT responses should therefore be accurate, politically neutral by default, and traceable.",
+      "id": "p12",
+      "zh": "我们希望通过帮助人们探索想法来支持这些互动,自由参与,并做出自己的决定。因此,ChatGPT的答复应准确无误,政治中立的默认,和可追踪。",
+      "en": "We want to support those interactions by helping people explore ideas, participate freely, and make their own decisions. ChatGPT responses should therefore be accurate, politically neutral by default, and traceable."
+    },
+    {
+      "kind": "heading",
+      "text": "Accurate election information",
+      "id": "p13",
+      "zh": "准确的选举信息",
+      "en": "Accurate election information"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Since the end of 2024, the addition of ChatGPT search⁠ has significantly increased the accuracy of responses when people ask about voting or registration requirements, with a recent external study⁠ showing ChatGPT now outperforms competitors in the accuracy of its election information. Alongside ChatGPT search, we also partner with third-party organizations like Democracy Works and The Associated Press to bring reliable voting information and live election results directly into ChatGPT.",
+      "id": "p14",
+      "zh": "从2024年底开始,增加ChatGPT搜索QQQ,大大提高了人们询问投票或登记要求时答复的准确性,最近的一项外部研究显示,ChatGPT在选举信息的准确性方面现在比竞争者要好。除了查特GPT搜索之外,我们还与诸如民主工程和美联社等第三方组织合作,将可靠的投票信息和选举结果直接带入ChatGPT.",
+      "en": "Since the end of 2024, the addition of ChatGPT search⁠ has significantly increased the accuracy of responses when people ask about voting or registration requirements, with a recent external study⁠ showing ChatGPT now outperforms competitors in the accuracy of its election information. Alongside ChatGPT search, we also partner with third-party organizations like Democracy Works and The Associated Press to bring reliable voting information and live election results directly into ChatGPT."
+    },
+    {
+      "kind": "paragraph",
+      "text": "20M+",
+      "id": "p15",
+      "zh": "20M+ (英语).",
+      "en": "20M+"
+    },
+    {
+      "kind": "paragraph",
+      "text": "voter registration and process questions in the months surrounding the election answered with vetted information from Democracy Works",
+      "id": "p16",
+      "zh": "选举前后几个月的选民登记和进程问题得到民主工作组织审查后的信息的答复",
+      "en": "voter registration and process questions in the months surrounding the election answered with vetted information from Democracy Works"
+    },
+    {
+      "kind": "paragraph",
+      "text": "~15M",
+      "id": "p17",
+      "zh": "~1500米) 时速~1500公里",
+      "en": "~15M"
+    },
+    {
+      "kind": "paragraph",
+      "text": "questions around election day answered with live vote counts from The Associated Press",
+      "id": "p18",
+      "zh": "美联社对选举日的提问进行了现场计票回答。",
+      "en": "questions around election day answered with live vote counts from The Associated Press"
+    },
+    {
+      "kind": "paragraph",
+      "text": "59M+",
+      "id": "p19",
+      "zh": "59M+ (英语).",
+      "en": "59M+"
+    },
+    {
+      "kind": "paragraph",
+      "text": "political conversations in the U.S. the week before Election Day included guardrails that help ensure responses remain unbiased, with 646M+ worldwide that same week",
+      "id": "p20",
+      "zh": "美国的政治对话.在选举日前的一周内,设置了护卫设施,帮助确保反应不带偏见,同星期全世界有646M+",
+      "en": "political conversations in the U.S. the week before Election Day included guardrails that help ensure responses remain unbiased, with 646M+ worldwide that same week"
+    },
+    {
+      "kind": "paragraph",
+      "text": "1M+",
+      "id": "p21",
+      "zh": "1个M+",
+      "en": "1M+"
+    },
+    {
+      "kind": "paragraph",
+      "text": "sensitive election-related images were “cartoonified” during the week before and the week after the U.S. midterm elections, with nearly 3M since launch.",
+      "id": "p22",
+      "zh": "与选举有关的敏感画面在美国前一周和后一周被“刻画”出来。中期选举,发射后近3M。",
+      "en": "sensitive election-related images were “cartoonified” during the week before and the week after the U.S. midterm elections, with nearly 3M since launch."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our partnership with Democracy Works in the United States allowed us to give voters vetted information about the voting process and verified links to state election websites. People received reliable answers to practical questions about when, where, or how to register and vote, with responses in English, Spanish, and every other language widely used on ChatGPT.",
+      "id": "p23",
+      "zh": "我们与美国民主工程公司的伙伴关系使我们能够向选民提供关于投票过程的经过审查的信息,并核实与州选举网站的链接。人们收到了关于何时、何时、何时和何时的可靠答案。在那里,或如何登记和投票,附有英文答复,西班牙语,以及ChatGPT上广泛使用的其他语言.",
+      "en": "Our partnership with Democracy Works in the United States allowed us to give voters vetted information about the voting process and verified links to state election websites. People received reliable answers to practical questions about when, where, or how to register and vote, with responses in English, Spanish, and every other language widely used on ChatGPT."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Our partnership with OpenAI during the 2026 midterms demonstrated what’s possible when trusted, nonpartisan election information is available through the technology people use every day. As AI transforms how people access information, meeting voters where they are has never been more important, and we look forward to building on the work we’ve accomplished together.”",
+      "id": "p24",
+      "zh": "“我们在2026年中期与OpenAI的伙伴关系表明,通过人们每天使用的技术可以获得无党派选举信息。随着AI改变人们获取信息的方式,在他们所在的地方与选民会面比以往任何时候都重要,我们期待着在共同完成的工作的基础上再接再厉。",
+      "en": "“Our partnership with OpenAI during the 2026 midterms demonstrated what’s possible when trusted, nonpartisan election information is available through the technology people use every day. As AI transforms how people access information, meeting voters where they are has never been more important, and we look forward to building on the work we’ve accomplished together.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Luis Lozada, Democracy Works CEO",
+      "id": "p25",
+      "zh": "- 路易斯·洛扎达,民主工程首席执行官",
+      "en": "—Luis Lozada, Democracy Works CEO"
+    },
+    {
+      "kind": "paragraph",
+      "text": "20M+ voter registration and process questions in the months surrounding the election answered with vetted information from Democracy Works",
+      "id": "p26",
+      "zh": "20M+选举周边几个月的选民登记和进程问题得到民主工作组织审查后信息的回答",
+      "en": "20M+ voter registration and process questions in the months surrounding the election answered with vetted information from Democracy Works"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For the first time, we also partnered with The Associated Press to bring live vote counts directly into ChatGPT when people asked about election results from the United States or Brazil. Accurate, real-time information on election night was important to voters.",
+      "id": "p27",
+      "zh": "这是第一次,我们还与美联社合作,将现场计票直接纳入ChatGPT, 当人们问起美国或巴西的选举结果时。准确的,有关选举之夜的实时信息对选民很重要。",
+      "en": "For the first time, we also partnered with The Associated Press to bring live vote counts directly into ChatGPT when people asked about election results from the United States or Brazil. Accurate, real-time information on election night was important to voters."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Nearly 15 M questions around election day answered with live vote counts from The Associated Press",
+      "id": "p28",
+      "zh": "美联社对选举日近15个问题进行了现场计票回答。",
+      "en": "Nearly 15 M questions around election day answered with live vote counts from The Associated Press"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“For nearly 200 years, The Associated Press has served as the source of truth for timely, accurate results from U.S. elections. Work that began with the telegraph continues today at the frontier of the information ecosystem. We’re pleased to work with OpenAI to bring AP’s independent, nonpartisan information to ChatGPT, giving people around the world access to reliable information about who American voters have picked to lead.”",
+      "id": "p29",
+      "zh": "“近200年来,美联社作为真相的来源 及时,准确结果来自美国.(b) 选举。从电报开始的工作今天继续在信息生态系统的前沿进行。我们很高兴与OpenAI合作,ChatGPT的无党派信息,“让全世界人民获得关于美国选民选择领导谁的可靠信息。”",
+      "en": "“For nearly 200 years, The Associated Press has served as the source of truth for timely, accurate results from U.S. elections. Work that began with the telegraph continues today at the frontier of the information ecosystem. We’re pleased to work with OpenAI to bring AP’s independent, nonpartisan information to ChatGPT, giving people around the world access to reliable information about who American voters have picked to lead.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—David Scott, AP Vice President of Elections",
+      "id": "p30",
+      "zh": "- 大卫·斯科特,AP 选举事务副主席",
+      "en": "—David Scott, AP Vice President of Elections"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Useful civic information goes beyond voting logistics and vote counts. OpenAI has partnered with news publishers, including The Associated Press, The Atlantic, Axios, Axel Springer, Condé Nast, The Daily Beast, Hearst, News Corp, People Inc., TIME, Vox Media, and Washington Post, to help make high-quality information more accessible in ChatGPT. ChatGPT also searches across the web for news, selecting sources based on relevance to a user’s question and signals of quality and reliability, and includes clear source links so users can see where the information comes from and learn more.",
+      "id": "p31",
+      "zh": "有用的公民信息超越了投票物流和计票.OpenAI与新闻出版商合作,包括美联社,大西洋地区,亚克索斯阿克塞尔·斯普林格,康德·纳斯特,\"野兽日报\"赫斯特 赫斯特 赫斯特 赫斯特 赫斯特 赫斯特新闻公司,人民股份有限公司时间,Vox媒体,和华盛顿邮报,帮助在ChatGPT中更方便地获取高质量的信息。ChatGPT 也在网络上搜索新闻,根据与用户问题的相关性以及质量和可靠性的信号选择来源,并包含明确的源链接,使用户能够看到信息来自何处并学到更多.",
+      "en": "Useful civic information goes beyond voting logistics and vote counts. OpenAI has partnered with news publishers, including The Associated Press, The Atlantic, Axios, Axel Springer, Condé Nast, The Daily Beast, Hearst, News Corp, People Inc., TIME, Vox Media, and Washington Post, to help make high-quality information more accessible in ChatGPT. ChatGPT also searches across the web for news, selecting sources based on relevance to a user’s question and signals of quality and reliability, and includes clear source links so users can see where the information comes from and learn more."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We remain committed⁠ to keeping ChatGPT objective by default, with the user in control, including when users engage in political conversations. So our models are designed to avoid behavior that could manipulate someone or conceal relevant facts or viewpoints. While ChatGPT can help inform voters, it should never tell a voter who to support.",
+      "id": "p32",
+      "zh": "我们仍然致力于在默认情况下保持ChatGPT的目标,与用户控制,包括当用户参与政治对话时。因此,我们的模型设计是为了避免可能操纵某人或隐藏相关事实或观点的行为.虽然ChatGPT可以帮助向选民提供信息,它不应该告诉选民谁可以支持。",
+      "en": "We remain committed⁠ to keeping ChatGPT objective by default, with the user in control, including when users engage in political conversations. So our models are designed to avoid behavior that could manipulate someone or conceal relevant facts or viewpoints. While ChatGPT can help inform voters, it should never tell a voter who to support."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Last year, we published results from a political bias evaluation⁠ that tested our models’ ability to remain objective. This year, we improved system safeguards, even when a user pushes ChatGPT to rank or recommend candidates.",
+      "id": "p33",
+      "zh": "去年,我们...测试我们模式保持客观的能力。今年,我们改进了系统保障,甚至当一个用户推动ChatGPT对候选人进行排名或推荐时.",
+      "en": "Last year, we published results from a political bias evaluation⁠ that tested our models’ ability to remain objective. This year, we improved system safeguards, even when a user pushes ChatGPT to rank or recommend candidates."
+    },
+    {
+      "kind": "paragraph",
+      "text": "59M+ political conversations in the U.S. the week before Election Day included guardrails that help ensure responses remain unbiased, with 646M+ worldwide that same week",
+      "id": "p34",
+      "zh": "59M+ 美国政治对话.在选举日前的一周内,设置了护卫设施,帮助确保反应不带偏见,同星期全世界有646M+",
+      "en": "59M+ political conversations in the U.S. the week before Election Day included guardrails that help ensure responses remain unbiased, with 646M+ worldwide that same week"
+    },
+    {
+      "kind": "paragraph",
+      "text": "These figures show that people use ChatGPT as a source of information when exploring civic topics. We believe politically neutral responses are the best way to support users as they make up their own minds about what matters to them. We will continue to prioritize this work in 2027.",
+      "id": "p35",
+      "zh": "这些数字表明,人们在探索公民话题时将ChatGPT作为信息来源.我们认为,政治上中立的反应是支持用户的最佳办法,因为他们自己决定对他们重要的是什么。我们将继续在2027年优先开展这项工作。",
+      "en": "These figures show that people use ChatGPT as a source of information when exploring civic topics. We believe politically neutral responses are the best way to support users as they make up their own minds about what matters to them. We will continue to prioritize this work in 2027."
+    },
+    {
+      "kind": "heading",
+      "text": "Traceable AI media",
+      "id": "p36",
+      "zh": "可追踪的AI媒体",
+      "en": "Traceable AI media"
+    },
+    {
+      "kind": "paragraph",
+      "text": "ChatGPT can generate images and audio files. Sometimes, people choose to share that content off-platform, through social media posts or messaging apps. When someone encounters that content, they should be able to find out if it was AI-generated. OpenAI has worked to develop and adopt provenance standards since 2024, when we added C2PA metadata and cryptographic signatures that travel with media.",
+      "id": "p37",
+      "zh": "ChatGPT可以生成图像和音频文件.有时人们选择分享 内容的平台外,通过社交媒体的帖子或消息应用.当有人遇到这种感觉时,他们应该能查出这是不是人工智能生成的OpenAI自2024年起致力于制定和采用出处标准,当我们加入了C2PA元数据 和密码签名 与媒体一起旅行。",
+      "en": "ChatGPT can generate images and audio files. Sometimes, people choose to share that content off-platform, through social media posts or messaging apps. When someone encounters that content, they should be able to find out if it was AI-generated. OpenAI has worked to develop and adopt provenance standards since 2024, when we added C2PA metadata and cryptographic signatures that travel with media."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This year⁠, we added Google DeepMind’s SynthID⁠ watermarking to images and audio. SynthID embeds an invisible watermark in images and an inaudible watermark in audio files. These watermarks can be more durable through transformations such as screenshots, compression, or filtering. Together, SynthID and C2PA make provenance more resilient, and we have encouraged social media companies to consider using various provenance signals when deciding which civic content they recommend and distribute in people’s feeds. In the European Union, eligible text outputs from ChatGPT and Codex now contain an invisible watermark.",
+      "id": "p38",
+      "zh": "今年,... ...... ...... ......在图片和音频中加入Google DeepMind的合成IDQQ水标记。SynthID在图像中嵌入了一个隐形水印,在音频文件中嵌入了一个不可窃听的水印.这些水印通过截图等变换可以更耐用,压缩,或过滤。一起来,合成碘和C2PA使原产地具有更强的弹性,我们鼓励社交媒体公司在决定他们推荐和在民众的饲料中分发哪些公民内容时,考虑使用各种来源信号。在欧洲联盟,ChatGPT 和 Codex 中符合条件的文本输出现在包含一个隐形水印。",
+      "en": "This year⁠, we added Google DeepMind’s SynthID⁠ watermarking to images and audio. SynthID embeds an invisible watermark in images and an inaudible watermark in audio files. These watermarks can be more durable through transformations such as screenshots, compression, or filtering. Together, SynthID and C2PA make provenance more resilient, and we have encouraged social media companies to consider using various provenance signals when deciding which civic content they recommend and distribute in people’s feeds. In the European Union, eligible text outputs from ChatGPT and Codex now contain an invisible watermark."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We launched a public verification tool⁠ in May to help people check whether an uploaded image or audio file has been created or modified with OpenAI tools. Journalists and researchers around the world have used our verification tools to analyze and report on media that surfaced during this election.",
+      "id": "p39",
+      "zh": "我们于5月推出了一个公开的校验工具QQ, 帮助人们检查上传的图像或音频文件是否用OpenAI工具创建或修改.世界各地的记者和研究人员利用我们的核查工具分析和报道这次选举期间出现的媒体。",
+      "en": "We launched a public verification tool⁠ in May to help people check whether an uploaded image or audio file has been created or modified with OpenAI tools. Journalists and researchers around the world have used our verification tools to analyze and report on media that surfaced during this election."
+    },
+    {
+      "kind": "heading",
+      "text": "Combating misuse",
+      "id": "p40",
+      "zh": "打击滥用行为",
+      "en": "Combating misuse"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Elections around the world remain a target for threat actors attempting to use AI to plan or execute influence operations and direct interference in voting processes. Their motivations range from financial gain to geopolitical objectives or targeted violence. Threat actors include government-backed entities, commercial influence operators, and, increasingly, people with limited expertise using sophisticated AI.",
+      "id": "p41",
+      "zh": "世界各地的选举仍然是威胁行为者试图利用AI计划或实施影响行动以及直接干预投票程序的目标。其动机包括财政收益、地缘政治目标或有针对性的暴力。威胁行为者包括政府支持的实体,商业影响经营者,还有,越来越,利用精密的人工智能,拥有有限专业知识的人。",
+      "en": "Elections around the world remain a target for threat actors attempting to use AI to plan or execute influence operations and direct interference in voting processes. Their motivations range from financial gain to geopolitical objectives or targeted violence. Threat actors include government-backed entities, commercial influence operators, and, increasingly, people with limited expertise using sophisticated AI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI combats election interference by combining system safeguards with robust policy enforcement and human oversight to add friction to deter threat actors from using our models and to catch them if they try. What we saw this year affirmed the importance of combining in-product integrity features with effective detection and enforcement.",
+      "id": "p42",
+      "zh": "OpenAI通过将制度保障与强有力的政策执行和人力监督相结合来打击对选举的干扰,从而增加摩擦,阻止威胁行为体使用我们的模式并抓住他们,如果他们尝试。我们今年看到的情况证实,必须将产品中的完整性特征与有效的检测和强制执行结合起来。",
+      "en": "OpenAI combats election interference by combining system safeguards with robust policy enforcement and human oversight to add friction to deter threat actors from using our models and to catch them if they try. What we saw this year affirmed the importance of combining in-product integrity features with effective detection and enforcement."
+    },
+    {
+      "kind": "heading",
+      "text": "System safeguards made misuse harder",
+      "id": "p43",
+      "zh": "系统保障使滥用更加困难",
+      "en": "System safeguards made misuse harder"
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI’s models are trained to refuse requests when it’s clear the user is trying to discourage, threaten, or confuse voters, or otherwise attempting to interfere with lawful election or certification processes. But bad actors often try to disguise their intentions, which requires a multifaceted approach.",
+      "id": "p44",
+      "zh": "OpenAI的模型在用户明确试图劝阻时被训练为拒绝请求,威胁,或迷惑选民,或试图干扰合法选举或认证程序。但坏角色经常试图掩饰他们的意图,这需要采取多方面的办法。",
+      "en": "OpenAI’s models are trained to refuse requests when it’s clear the user is trying to discourage, threaten, or confuse voters, or otherwise attempting to interfere with lawful election or certification processes. But bad actors often try to disguise their intentions, which requires a multifaceted approach."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In response to this threat landscape, OpenAI has invested in systems that make our tools less useful for bad actors trying to use or create deepfakes to discourage people from voting, to mislead people through targeted political persuasion, or to compromise election systems. We made targeted improvements in systems responsible for how the model responds to requests in those areas, reducing the usefulness of our tools to bad actors.",
+      "id": "p45",
+      "zh": "为了应对这种威胁,OpenAI投资了一些系统,使我们的工具对试图使用或制造深层假象以阻止人们投票的坏角色没有多大用处,通过有针对性的政治说服来误导人民,或破坏选举制度。我们有针对性地改进了负责模型如何响应这些领域要求的系统,减少我们的工具对坏行为者的用处。",
+      "en": "In response to this threat landscape, OpenAI has invested in systems that make our tools less useful for bad actors trying to use or create deepfakes to discourage people from voting, to mislead people through targeted political persuasion, or to compromise election systems. We made targeted improvements in systems responsible for how the model responds to requests in those areas, reducing the usefulness of our tools to bad actors."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Another example was our decision to stylize—or “cartoonify”—images generated in response to requests for photos of election interference or scenarios that could deceive and discourage voters. The problem with deepfakes isn’t social commentary; it’s deception. Our aim was to reduce the risk that a photorealistic image of a fabricated scene would be mistaken for documentary evidence, while preserving room for illustrations and social commentary.",
+      "id": "p46",
+      "zh": "另一个例子是,我们决定把为回应关于选举干扰或可能欺骗和破坏选举的情景的照片的要求而生成的图像定型化——或 \" 化为化 \" 。劝阻选民。深层假象的问题并非社会评论;这是欺骗。我们的目标是减少 假造场景的摄影真实性 会被误认为文件证据的风险同时保留插图和社会评论的空间。",
+      "en": "Another example was our decision to stylize—or “cartoonify”—images generated in response to requests for photos of election interference or scenarios that could deceive and discourage voters. The problem with deepfakes isn’t social commentary; it’s deception. Our aim was to reduce the risk that a photorealistic image of a fabricated scene would be mistaken for documentary evidence, while preserving room for illustrations and social commentary."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Comparing photorealistic and “cartooned” images generated from the same prompt.",
+      "id": "p47",
+      "zh": "比较由同一提示生成的摄影真实性和“卡牙”图像。",
+      "en": "Comparing photorealistic and “cartooned” images generated from the same prompt."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These image-stylization safeguards now operate worldwide to prevent users from creating photorealistic images of certain sensitive election themes, while preserving the opportunity for people to express themselves with illustrations that aren’t confused with real events. Our detection uses model reasoning to understand when a requested image resembles scenarios that experts identified as commonly used by bad actors to deter voter participation or undermine confidence using false images. We believe the safeguard supported election integrity this year by reducing photorealistic deepfakes circulating during and after major elections.",
+      "id": "p48",
+      "zh": "这些图像定型保障现在在世界各地运作,以防止用户制作某些敏感的选举主题的光现实化图像,让民众有机会用与真实事件无关的插图表达自己。我们的检测用模型推理来理解 当要求的图像与专家确定为坏角色常用的情景类似时, 来阻止选民参与或利用虚假图像破坏信心。我们认为,这一保障措施支持今年选举的完整性,减少了在重大选举期间和之后的光现实主义深层假象。",
+      "en": "These image-stylization safeguards now operate worldwide to prevent users from creating photorealistic images of certain sensitive election themes, while preserving the opportunity for people to express themselves with illustrations that aren’t confused with real events. Our detection uses model reasoning to understand when a requested image resembles scenarios that experts identified as commonly used by bad actors to deter voter participation or undermine confidence using false images. We believe the safeguard supported election integrity this year by reducing photorealistic deepfakes circulating during and after major elections."
+    },
+    {
+      "kind": "paragraph",
+      "text": "1M+ sensitive election-related images were “cartoonified” during the week before and the week after the U.S. midterm elections, with nearly 3M since launch.",
+      "id": "p49",
+      "zh": "1M+与选举有关的敏感图像在美国前一周和后一周被“封印”。中期选举,发射后近3M。",
+      "en": "1M+ sensitive election-related images were “cartoonified” during the week before and the week after the U.S. midterm elections, with nearly 3M since launch."
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI prohibited political ads from running on our platform this election cycle. And we significantly upgraded model safety and systems to defend against cyberattacks targeting elections systems. These are a few examples of system safeguards that made our tools less attractive to threat actors.",
+      "id": "p50",
+      "zh": "OpenAI禁止政治广告在我们这个选举周期的平台上竞选.我们大幅提升了模式安全和系统 以防御针对选举系统的网络攻击。这些是系统保障的几个例子,使我们的工具对威胁行为者的吸引力降低。",
+      "en": "OpenAI prohibited political ads from running on our platform this election cycle. And we significantly upgraded model safety and systems to defend against cyberattacks targeting elections systems. These are a few examples of system safeguards that made our tools less attractive to threat actors."
+    },
+    {
+      "kind": "heading",
+      "text": "Proactive enforcement detects and disrupts misuse",
+      "id": "p51",
+      "zh": "主动执法发现和干扰滥用行为",
+      "en": "Proactive enforcement detects and disrupts misuse"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We actively enforce our policies⁠ prohibiting any attempt to use OpenAI’s products to disrupt or interfere with the civic process. That includes foreign or domestic election interference, efforts to demobilize or discourage people from voting, and attempts to deceive people by impersonating real people or misrepresenting whether content is AI-generated. Our policies apply even when our products refuse to help—an attempt can be enough to trigger enforcement. We invest considerable resources in detecting and preventing misuse and take appropriate action⁠, which can include restricting or terminating access to our services and notifying law enforcement, when appropriate.",
+      "id": "p52",
+      "zh": "禁止任何利用OpenAI产品扰乱或干涉公民进程的行为。包括外国或国内的选举干预,努力使人民复员或劝阻他们投票,并试图通过冒充真人或歪曲内容是否由AI生成来欺骗人们.我们的政策即使在我们的产品拒绝帮助时也适用,这种尝试可能足以触发执法。我们投入大量资源来发现和防止滥用行为,并采取适当行动,其中包括限制或终止获得我们的服务和通知执法部门,适当时。",
+      "en": "We actively enforce our policies⁠ prohibiting any attempt to use OpenAI’s products to disrupt or interfere with the civic process. That includes foreign or domestic election interference, efforts to demobilize or discourage people from voting, and attempts to deceive people by impersonating real people or misrepresenting whether content is AI-generated. Our policies apply even when our products refuse to help—an attempt can be enough to trigger enforcement. We invest considerable resources in detecting and preventing misuse and take appropriate action⁠, which can include restricting or terminating access to our services and notifying law enforcement, when appropriate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We work to detect and disrupt election interference early, including by banning users for attempts alone. A ban does not mean ChatGPT responses ever helped a user plan or carry out election interference, and we have multiple layers of safeguards designed to prevent our tools from being used to interfere with the election process or discourage people from voting. Specialized investigations teams have built global detection pipelines that flag activity that may violate our policies, with privacy safeguards in place and clear review and appeal procedures. We also built new detection tools with signals to flag cyber misuse aimed at probing election systems vulnerabilities, and expanded detection pipelines to scan for interference tactics that bad actors have previously attempted in elections around the world.",
+      "id": "p53",
+      "zh": "我们努力及早发现和扰乱选举干扰,包括仅禁止企图使用用户。禁令并不意味着ChatGPT的反应曾经帮助过用户计划或进行选举干预,我们有多个层面的保障措施,旨在防止我们的工具被用来干涉选举过程或阻止人们投票。专业调查组已经建造了全球检测管道,标明可能违反我们政策的活动,制定隐私保障措施,并制订明确的审查和上诉程序。我们还开发了新的侦测工具 上面有显示网络滥用的信号 目的是调查选举系统的脆弱性并扩大了探测管道,以扫描不良行为者以前在世界各地选举中试图采用的干扰策略。",
+      "en": "We work to detect and disrupt election interference early, including by banning users for attempts alone. A ban does not mean ChatGPT responses ever helped a user plan or carry out election interference, and we have multiple layers of safeguards designed to prevent our tools from being used to interfere with the election process or discourage people from voting. Specialized investigations teams have built global detection pipelines that flag activity that may violate our policies, with privacy safeguards in place and clear review and appeal procedures. We also built new detection tools with signals to flag cyber misuse aimed at probing election systems vulnerabilities, and expanded detection pipelines to scan for interference tactics that bad actors have previously attempted in elections around the world."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Worldwide, attempts to use our products for election interference or related cyber activity led to nearly 10,000 account bans. Figures are global, the majority of bans were outside of the United States, and we have an appeals process for any user who believes they were incorrectly banned. A ban does not imply that bad actors successfully obtained assistance from our platform to compromise ongoing elections, and when appropriate, we notified relevant law enforcement. Examples of our enforcements worldwide included attempted misuse for:",
+      "id": "p54",
+      "zh": "全世界,试图利用我们的产品进行选举干预或有关的网络活动,导致近10 000个账户被禁。数字是全球性的,大部分禁令在美国境外,我们有一个上诉程序 对于任何用户 谁认为 他们被错误的禁止。禁令并不意味着不良行为者成功地从我们的平台获得援助,以破坏正在进行的选举,并在适当情况下,我们通知了相关执法部门我们在世界各地执法的例子包括企图滥用:",
+      "en": "Worldwide, attempts to use our products for election interference or related cyber activity led to nearly 10,000 account bans. Figures are global, the majority of bans were outside of the United States, and we have an appeals process for any user who believes they were incorrectly banned. A ban does not imply that bad actors successfully obtained assistance from our platform to compromise ongoing elections, and when appropriate, we notified relevant law enforcement. Examples of our enforcements worldwide included attempted misuse for:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "inaccurate voting instructions",
+      "id": "p55",
+      "zh": "投票指示不准确",
+      "en": "inaccurate voting instructions"
+    },
+    {
+      "kind": "paragraph",
+      "text": "threats to discourage voting",
+      "id": "p56",
+      "zh": "威胁劝阻投票",
+      "en": "threats to discourage voting"
+    },
+    {
+      "kind": "paragraph",
+      "text": "fabricated government notices",
+      "id": "p57",
+      "zh": "捏造的政府通知",
+      "en": "fabricated government notices"
+    },
+    {
+      "kind": "paragraph",
+      "text": "scaled posting/commenting",
+      "id": "p58",
+      "zh": "按比例公布/评论",
+      "en": "scaled posting/commenting"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In addition to more traditional attempts to mislead or intimidate voters, we saw several examples of more novel attempts across international markets which industry peers should track:",
+      "id": "p59",
+      "zh": "除了更传统的误导或恐吓选民的企图外,我们目睹了一些跨国际市场的更多新尝试的例子,业界同行应该追踪:",
+      "en": "In addition to more traditional attempts to mislead or intimidate voters, we saw several examples of more novel attempts across international markets which industry peers should track:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "vote-buying schemes in jurisdictions with compulsory voting",
+      "id": "p60",
+      "zh": "强制投票的法域的购票计划",
+      "en": "vote-buying schemes in jurisdictions with compulsory voting"
+    },
+    {
+      "kind": "paragraph",
+      "text": "vulnerability scouting across elections systems and administration protocols",
+      "id": "p61",
+      "zh": "在选举制度和行政协议中进行脆弱性调查",
+      "en": "vulnerability scouting across elections systems and administration protocols"
+    },
+    {
+      "kind": "paragraph",
+      "text": "identifying ways to disrupt voting or certification processes or to plan violence",
+      "id": "p62",
+      "zh": "查明如何扰乱投票或认证程序或规划暴力",
+      "en": "identifying ways to disrupt voting or certification processes or to plan violence"
+    },
+    {
+      "kind": "paragraph",
+      "text": "forged voter identity documents and administrative requests in global markets",
+      "id": "p63",
+      "zh": "伪造选民身份证件和全球市场行政请求",
+      "en": "forged voter identity documents and administrative requests in global markets"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We also took action against coordinated influence operations (IO) attempting to shape the information environment around geopolitical events or elections. We define⁠ IO as “deceptive attempts to manipulate public opinion or influence political outcomes without revealing the true identity or intentions of the actors behind them.”",
+      "id": "p64",
+      "zh": "我们还采取行动反对协调影响行动,试图围绕地缘政治事件或选举塑造信息环境。我们把“独立观察”定义为“在不暴露其背后行为者的真实身份或意图的情况下操纵公众舆论或影响政治结果的欺骗性企图”。",
+      "en": "We also took action against coordinated influence operations (IO) attempting to shape the information environment around geopolitical events or elections. We define⁠ IO as “deceptive attempts to manipulate public opinion or influence political outcomes without revealing the true identity or intentions of the actors behind them.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Much of the deceptive activity we detected and disrupted during the pre-election period appeared to consist of commercially motivated clickbait, such as actors in foreign countries using our models to generate content about the elections that was then posted online or by social media accounts. Many of the same social media accounts previously posted content about breaking news, celebrity events and cryptocurrency, and only switched to U.S. election content when the elections were the main news story, suggesting that their primary goal was to capitalize on the breaking story of the day, rather than to influence it. We also identified some users who were using our models to generate fake “reader” comments that were then posted on small, recently created news websites, apparently in a bid to make the sites look as if they had an engaged audience. We banned such accounts when we identified them violating our usage policies, but it is important to distinguish them from covert influence operations, whose apparent goal is to influence public discourse.",
+      "id": "p65",
+      "zh": "在选举前期间,我们发现和破坏的许多欺骗活动似乎都由商业动机的点击器组成,例如外国的行动者利用我们的模型来制作有关选举的内容,然后在网上或通过社交媒体账户发布。许多相同的社交媒体 之前发布的内容 关于突发新闻,名人事件和密码货币,并且只转投美国.当选举成为主要新闻时,暗示他们的首要目标是利用今日的破碎故事,而不是影响它。我们还确定了一些用户,他们利用我们的模型生成虚假的“阅读者”评论,然后在小型网站上发布。最近创建的新闻网站,显然是为了让这些网站看起来像是有听众参与。当我们发现这些账户违反我们的使用政策时,我们禁止了这些账户。但必须把它们与暗中影响行动区分开来,其明显目的是影响公共言论。",
+      "en": "Much of the deceptive activity we detected and disrupted during the pre-election period appeared to consist of commercially motivated clickbait, such as actors in foreign countries using our models to generate content about the elections that was then posted online or by social media accounts. Many of the same social media accounts previously posted content about breaking news, celebrity events and cryptocurrency, and only switched to U.S. election content when the elections were the main news story, suggesting that their primary goal was to capitalize on the breaking story of the day, rather than to influence it. We also identified some users who were using our models to generate fake “reader” comments that were then posted on small, recently created news websites, apparently in a bid to make the sites look as if they had an engaged audience. We banned such accounts when we identified them violating our usage policies, but it is important to distinguish them from covert influence operations, whose apparent goal is to influence public discourse."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We also detected and disrupted activity — some originating abroad or within the U.S., and some financially motivated — that resembled attempts at covert influence via social media commenting. These used our models to generate short, partisan comments that were then posted in reply to real people’s social media profiles by fake accounts. The fake social media accounts typically appeared to be recently activated, and the comments that we identified did not appear to be gaining substantial views. We banned the operators from using our models and shared information with the relevant social media platforms to enable further investigation.",
+      "id": "p66",
+      "zh": "我们还发现和扰乱了活动,有些活动起源于国外或美国境内,以及一些有财源的因素,这些用我们的模型产生短的,以假账来回应真实人士的社交媒体形象。假的社交媒体账户 通常看起来是最近启动的,并且我们确定的意见似乎没有得到实质性的意见。我们禁止运营商使用我们的模型,并与相关社交媒体平台共享信息,以便进行进一步调查。",
+      "en": "We also detected and disrupted activity — some originating abroad or within the U.S., and some financially motivated — that resembled attempts at covert influence via social media commenting. These used our models to generate short, partisan comments that were then posted in reply to real people’s social media profiles by fake accounts. The fake social media accounts typically appeared to be recently activated, and the comments that we identified did not appear to be gaining substantial views. We banned the operators from using our models and shared information with the relevant social media platforms to enable further investigation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Only one influence operation that we detected ahead of the election appeared to have broken out to wider audiences. This was the Iran-origin operation “Bogus Bylines,” which we disrupted and exposed⁠ in October. This operation ran a set of fake “journalist” personas who pitched opinion articles to small- and medium-sized online outlets in the West. Most of the articles dealt with the U.S.-Iran war; a few portrayed that war through the prism of U.S. domestic politics. After we exposed the operation, one of the outlets to which they had pitched articles, Antiwar[.]com, published its own investigation⁠, using ChatGPT to identify further likely fake journalist personas. This highlights the value of vigilance across the board, as well as the value of our models as an open-source investigation tool.",
+      "id": "p67",
+      "zh": "在选举前我们发现的只有一次影响行动似乎在广大观众中爆发。这是源于伊朗的“Bogus Bylines”行动,我们在10月份中断并暴露了这一行动。这一行动是由一群假的“记者”组成的,他们向西方的中小型在线渠道投放观点文章。大部分文章涉及美国-伊朗战争;一些人通过美国的棱镜描绘了这场战争。国内政治。我们把手术曝光后他们曾投下许多文章,Antiwar[.]com, (中文(中国大陆) ).发表自己的调查,利用ChatGPT来进一步识别可能假记者的人物.这凸显了全面保持警惕的价值,以及我们模型作为公开源码调查工具的价值。",
+      "en": "Only one influence operation that we detected ahead of the election appeared to have broken out to wider audiences. This was the Iran-origin operation “Bogus Bylines,” which we disrupted and exposed⁠ in October. This operation ran a set of fake “journalist” personas who pitched opinion articles to small- and medium-sized online outlets in the West. Most of the articles dealt with the U.S.-Iran war; a few portrayed that war through the prism of U.S. domestic politics. After we exposed the operation, one of the outlets to which they had pitched articles, Antiwar[.]com, published its own investigation⁠, using ChatGPT to identify further likely fake journalist personas. This highlights the value of vigilance across the board, as well as the value of our models as an open-source investigation tool."
+    },
+    {
+      "kind": "paragraph",
+      "text": "You can follow our ongoing threat reports through our central hub: Disrupting malicious uses of AI⁠.",
+      "id": "p68",
+      "zh": "你可以通过我们的中心中心 跟踪我们不断的威胁报告:破坏AIQQ的恶意使用.",
+      "en": "You can follow our ongoing threat reports through our central hub: Disrupting malicious uses of AI⁠."
+    },
+    {
+      "kind": "heading",
+      "text": "Equipping defenders",
+      "id": "p69",
+      "zh": "装备维护者",
+      "en": "Equipping defenders"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We want powerful AI to be available to the people using it to defend systems, institutions, and the public. For elections, that means listening to those responsible for election resilience and sharing actionable insights, safeguards, and tools that help them.",
+      "id": "p70",
+      "zh": "我们希望有强大的AI 提供给人们使用它来防御系统,* 各机构,和大众.在选举方面,这意味着听取负责选举复原力的人的意见,分享可采取行动的见解,保障措施,和帮助他们的工具。",
+      "en": "We want powerful AI to be available to the people using it to defend systems, institutions, and the public. For elections, that means listening to those responsible for election resilience and sharing actionable insights, safeguards, and tools that help them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In 2026, our election teams conducted live briefings and discussions with civil society groups, government leaders, and others responsible for supporting civic integrity and securing elections. Their input and questions shaped our understanding and approach and identified areas where OpenAI could contribute by reporting transparently, developing new safeguards, and building tools defenders could deploy.",
+      "id": "p71",
+      "zh": "2026年(民国2026年),任 ⁇ 州刺史,同平章事.我们的选举小组与民间社会团体进行了现场通报和讨论,政府领导人,以及负责支持公民廉政和确保选举的其他人。他们的投入和问题塑造了我们的理解和方法,并确定了OpenAI能够通过透明报告作出贡献的领域,制定新的保障措施,维权者可以部署工具。",
+      "en": "In 2026, our election teams conducted live briefings and discussions with civil society groups, government leaders, and others responsible for supporting civic integrity and securing elections. Their input and questions shaped our understanding and approach and identified areas where OpenAI could contribute by reporting transparently, developing new safeguards, and building tools defenders could deploy."
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI’s election leads held more than 50 live briefings with individuals representing hundreds of groups and government entities.",
+      "id": "p72",
+      "zh": "OpenAI的选举领头人与代表数百个团体和政府实体的个人举行了50多次现场简报会。",
+      "en": "OpenAI’s election leads held more than 50 live briefings with individuals representing hundreds of groups and government entities."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Two years ago, OpenAI began reporting publicly⁠ on the abuse we observed, aiming to raise awareness among defenders working to anticipate and address risk. Those reports have contributed to industry preparedness, informed regulators, and focused public discussion.",
+      "id": "p73",
+      "zh": "两年前,OpenAI开始公开报道我们观察到的虐待事件,目的是提高致力于预测和应对风险的维权者的认识。这些报告促进了业界的准备,知情监管者,和有重点的公众讨论。",
+      "en": "Two years ago, OpenAI began reporting publicly⁠ on the abuse we observed, aiming to raise awareness among defenders working to anticipate and address risk. Those reports have contributed to industry preparedness, informed regulators, and focused public discussion."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We also shared concrete threat intelligence signals with industry peers when we believed their platforms were likely being used by a threat actor. This information sharing helped counter and contain bad actors targeting elections this year. It is proving increasingly important as we observe bad actors switching back and forth between AI providers or generating content for distribution on multiple social platforms.",
+      "id": "p74",
+      "zh": "我们还与业界同行分享了具体的威胁情报信号,当时我们相信,他们的平台很可能被威胁行为体利用。这一信息共享有助于打击和遏制今年针对选举的不良行为者。这越来越重要,因为我们看到不良行为者在人工智能提供者之间互换或生成内容,以便在多个社交平台上分发。",
+      "en": "We also shared concrete threat intelligence signals with industry peers when we believed their platforms were likely being used by a threat actor. This information sharing helped counter and contain bad actors targeting elections this year. It is proving increasingly important as we observe bad actors switching back and forth between AI providers or generating content for distribution on multiple social platforms."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We put plans in place to notify appropriate law enforcement if we detected attempted cyber activity where: a threat actor was taking concrete steps to compromise or disrupt an election system, or had already succeeded; or there were specific security gaps or vulnerabilities that election officials could fix with timely notice.",
+      "id": "p75",
+      "zh": "我们已制定计划,如果发现有下列网络活动未遂,将通知适当的执法部门:一个威胁行为者正在采取具体步骤,以妥协或破坏选举制度,或已经成功;或存在具体的安全漏洞或弱点,选举官员可以及时通知予以纠正。",
+      "en": "We put plans in place to notify appropriate law enforcement if we detected attempted cyber activity where: a threat actor was taking concrete steps to compromise or disrupt an election system, or had already succeeded; or there were specific security gaps or vulnerabilities that election officials could fix with timely notice."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the U.S. and Brazil, we saw no instance of credible risk, actionable exposure or compromise of election infrastructure this cycle.",
+      "id": "p76",
+      "zh": "在美国.和巴西,我们没有看到任何可信的风险,本周期选举基础设施的可诉曝光率或折中率。",
+      "en": "In the U.S. and Brazil, we saw no instance of credible risk, actionable exposure or compromise of election infrastructure this cycle."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Cybersecurity should remain a priority across critical infrastructure, including election infrastructure. Elections are conducted in a wide variety of ways around the world, with key dependencies and varied system safeguards across networks, software, firmware, and hardware. Bad actors are actively probing for vulnerabilities across critical infrastructure, including elections, and we are encouraging election officials to take action to harden critical systems.",
+      "id": "p77",
+      "zh": "网络安全应继续是关键基础设施的优先事项,包括选举基础设施。选举在世界各地以多种方式进行,具有关键依赖性和不同网络的系统保障,软件,坚固的器皿,还有硬件坏行为者正在积极调查关键基础设施的脆弱性,包括选举,我们鼓励选举官员采取行动,加强关键制度。",
+      "en": "Cybersecurity should remain a priority across critical infrastructure, including election infrastructure. Elections are conducted in a wide variety of ways around the world, with key dependencies and varied system safeguards across networks, software, firmware, and hardware. Bad actors are actively probing for vulnerabilities across critical infrastructure, including elections, and we are encouraging election officials to take action to harden critical systems."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This year, we developed cyber safeguards and detection systems specifically designed to protect voting systems and election infrastructure. Those safeguards operate across our models and actively limit the assistance bad actors could elicit from them. Recognizing that bad actors can turn to other AI providers, we took steps to share detection resources with key partners. Continued investment will remain necessary ahead of next year’s elections and beyond.",
+      "id": "p78",
+      "zh": "今年,我们开发了网络保障和检测系统 专门用来保护投票系统和选举基础设施这些保障措施贯穿于我们的模式,并积极限制不良行为者可以从中获取的援助。认识到不良行为者可以求助于其他AI提供者,我们采取了措施,与关键伙伴分享检测资源。在明年选举之前和以后,仍然需要继续投资。",
+      "en": "This year, we developed cyber safeguards and detection systems specifically designed to protect voting systems and election infrastructure. Those safeguards operate across our models and actively limit the assistance bad actors could elicit from them. Recognizing that bad actors can turn to other AI providers, we took steps to share detection resources with key partners. Continued investment will remain necessary ahead of next year’s elections and beyond."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We urge increased vigilance by cyber defenders supporting elections systems and administration as global AI models offer advanced cyber capabilities to threat actors who previously lacked tools to meaningfully target administrative networks, software, or firmware.",
+      "id": "p79",
+      "zh": "我们促请支持选举制度和管理的网络维权者提高警惕,因为全球AI模式为威胁行为者提供了先进的网络能力。以往缺乏有实际意义地针对行政网络的工具,软件,或坚固的软件。",
+      "en": "We urge increased vigilance by cyber defenders supporting elections systems and administration as global AI models offer advanced cyber capabilities to threat actors who previously lacked tools to meaningfully target administrative networks, software, or firmware."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Through our Daybreak⁠ program, we also offered voting-system manufacturers registered with the U.S. Election Assistance Commission, election services vendors, and all state election authorities special access to models for cyber defense at no cost in the lead-up to the U.S. midterm elections.",
+      "id": "p80",
+      "zh": "通过我们的DaybreakQQ节目,我们还提供在美国注册的投票系统制造商。选举援助委员会,选举服务供应商,并且所有州选举当局在前往美国前,都免费特别访问网络防御模型.中期选举。",
+      "en": "Through our Daybreak⁠ program, we also offered voting-system manufacturers registered with the U.S. Election Assistance Commission, election services vendors, and all state election authorities special access to models for cyber defense at no cost in the lead-up to the U.S. midterm elections."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In 2026, we matured how we forecast risks and built new partnerships, systems, and mitigations that reduced those risks. As those seeking to interfere in elections adapt their tactics, we will apply these broader lessons in 2027 and beyond. Significant challenges remain, as election infrastructure defenders, civil society, regulators, and we at OpenAI work to support voters.",
+      "id": "p81",
+      "zh": "2026年(民国2026年),任 ⁇ 州刺史,同平章事.我们如何成熟地预测风险 并建立新的伙伴关系,系统,减少这些风险的缓解措施。随着那些试图干涉选举的人调整他们的策略,我们将在2027年及以后运用这些更广泛的经验教训。重大挑战依然存在,作为选举基础设施的捍卫者,民间社会,监管者,而我们OpenAI的工作 支持选民。",
+      "en": "In 2026, we matured how we forecast risks and built new partnerships, systems, and mitigations that reduced those risks. As those seeking to interfere in elections adapt their tactics, we will apply these broader lessons in 2027 and beyond. Significant challenges remain, as election infrastructure defenders, civil society, regulators, and we at OpenAI work to support voters."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "我们从支持选民的工作中学到的,打击滥用行为,并在2026年全球大选期间为维权者提供装备.",
+      "en": "What we learned from our work supporting voters, combating misuse, and equipping defenders during global elections in 2026."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "ChatGPT自两年前投票以来增加了大约十亿每周活跃用户。边疆模式迅速发展有了新的工具集成,代理工作流程,以及各种推理和编码的改进 改变了人们的探索方式创建,和建设。",
+      "en": "ChatGPT added roughly a billion weekly active users since voters went to the polls two years ago. Frontier models have advanced quickly, with new tool integrations, agentic workflows, and improvements across reasoning and coding that have changed how people explore, create, and build."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "筹备选举仍然是整个行业的共同责任,政府,与民间社会,我们致力于展示出能增强合作伙伴权能的见解,工业同行,监管者,我们共同努力确保选举和参与。本报告突出了我们今年所观察到的显著趋势,以及从我们的方法中得出的深刻见解。",
+      "en": "Election preparedness remains a shared responsibility across industry, government, and civil society, and we are committed to surfacing insights that empower our partners, industry peers, regulators, and the public as we work together to secure elections and participation. This report highlights notable trends we observed and insights surfaced from our approach this year."
+    },
+    {
+      "paragraphId": "p14",
+      "zh": "从2024年底开始,增加ChatGPT搜索QQQ,大大提高了人们询问投票或登记要求时答复的准确性,最近的一项外部研究显示,ChatGPT在选举信息的准确性方面现在比竞争者要好。除了查特GPT搜索之外,我们还与诸如民主工程和美联社等第三方组织合作,将可靠的投票信息和选举结果直接带入ChatGPT.",
+      "en": "Since the end of 2024, the addition of ChatGPT search⁠ has significantly increased the accuracy of responses when people ask about voting or registration requirements, with a recent external study⁠ showing ChatGPT now outperforms competitors in the accuracy of its election information. Alongside ChatGPT search, we also partner with third-party organizations like Democracy Works and The Associated Press to bring reliable voting information and live election results directly into ChatGPT."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "fb4eac62397a38bd49a0a727a19ea79594eaf8fbc226408eb979df830ec6007d"
+}

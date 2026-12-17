@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-17T10:58:08.086258+00:00",
-  "revision": "054aefba967a66228d5159eaeffbfe7610da2fe5901d424a11a75d963bc9b686",
+  "generatedAt": "2026-12-17T20:34:33.904336+00:00",
+  "revision": "6c441fa25122e6ee83ffafe94cc52a3688822a777b13182d6c070be5658b7c04",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -418,6 +418,106 @@
         "title": "PerfectTed is making AI everyone’s advantage",
         "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
         "sourceTitle": "PerfectTed is making AI everyone’s advantage",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-c9b9055a5b4c9d154877": {
+      "original": {
+        "title": "Here’s how we help cities time traffic lights to cut emissions.",
+        "summary": "In a new episode of our “Ask a Scientist” video series, Google Research software engineer Shai Ferster explains how our Green Light initiative helps cities time their tr…",
+        "sourceTitle": "Here’s how we help cities time traffic lights to cut emissions.",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "这就是我们如何帮助城市计时交通灯来减少排放。",
+        "summary": "在我们的\"问科学家\"系列视频的新剧集中,Google研究软件工程师Shai Ferster解释了我们的绿灯计划如何帮助城市计时. .",
+        "sourceTitle": "这就是我们如何帮助城市计时交通灯来减少排放。",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Here’s how we help cities time traffic lights to cut emissions.",
+        "summary": "In a new episode of our “Ask a Scientist” video series, Google Research software engineer Shai Ferster explains how our Green Light initiative helps cities time their tr…",
+        "sourceTitle": "Here’s how we help cities time traffic lights to cut emissions.",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-d17bd20c43cb31883adb": {
+      "original": {
+        "title": "Inside our project to curb stop-and-go traffic",
+        "summary": "Google’s Green Light research project helps more than 100 cities reduce stop-and-go traffic and the emissions that come with it.",
+        "sourceTitle": "Inside our project to curb stop-and-go traffic",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "在我们的堵车计划中",
+        "summary": "Google的绿光研究项目帮助100多个城市减少中途停靠流量和随之而来的排放.",
+        "sourceTitle": "在我们的堵车计划中",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Inside our project to curb stop-and-go traffic",
+        "summary": "Google’s Green Light research project helps more than 100 cities reduce stop-and-go traffic and the emissions that come with it.",
+        "sourceTitle": "Inside our project to curb stop-and-go traffic",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-fca3793196762dbcd9dc": {
+      "original": {
+        "title": "A new fund to help scientists validate AI-generated ideas",
+        "summary": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+        "sourceTitle": "A new fund to help scientists validate AI-generated ideas",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "帮助科学家验证AI产生的想法的新基金",
+        "summary": "我们正在启动一个研究激活基金 帮助全球科学家利用AI来加速拯救生命,世界变化的突破。",
+        "sourceTitle": "帮助科学家验证AI产生的想法的新基金",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "A new fund to help scientists validate AI-generated ideas",
+        "summary": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+        "sourceTitle": "A new fund to help scientists validate AI-generated ideas",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-78f8c504bb7bc87e0a27": {
+      "original": {
+        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+        "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+        "sourceTitle": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "尝试iOS上的新Google Financial App 实时市场数据和即时透视.",
+        "summary": "新的Google Financial App现在在iOS上.拥有实时数据的跟踪组合,并获得即时AI的洞察力.今日下载应用.",
+        "sourceTitle": "尝试iOS上的新Google Financial App 实时市场数据和即时透视.",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+        "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+        "sourceTitle": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-87588e29dd0215bb9508": {
+      "original": {
+        "title": "Global post-election report",
+        "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+        "sourceTitle": "Global post-election report",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "全球选举后报告",
+        "summary": "OpenAI评论ChatGPT如何帮助选民在2026年找到可靠信息.报告介绍了为遏制滥用AI行为和保护选举制度所作的努力。",
+        "sourceTitle": "全球选举后报告",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Global post-election report",
+        "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+        "sourceTitle": "Global post-election report",
         "source": "OpenAI News"
       }
     },

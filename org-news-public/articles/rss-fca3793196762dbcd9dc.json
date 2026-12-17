@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-fca3793196762dbcd9dc",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+  "sourceTitle": "A new fund to help scientists validate AI-generated ideas",
+  "status": "ready",
+  "attemptedAt": "2026-12-17T20:34:33.969128+00:00",
+  "fetchedAt": "2026-12-17T20:34:37.648656+00:00",
+  "finalURL": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+  "language": "en",
+  "originalTitle": "A new fund to help scientists validate AI-generated ideas",
+  "author": "Leslie Yeh",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Google.org is establishing a new research activation fund to help scientists move from hypothesis to real-world discovery faster by pairing Google’s most capable AI models and science agents with philanthropic funding.",
+      "id": "p1",
+      "zh": "Google.org正在建立一个新的研究激活基金,以帮助科学家通过对Google最有能力的AI模型进行配对,更快地从假说转向现实世界的发现.拥有慈善资金的科学代理人。",
+      "en": "Google.org is establishing a new research activation fund to help scientists move from hypothesis to real-world discovery faster by pairing Google’s most capable AI models and science agents with philanthropic funding."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Most scientific breakthroughs start with bold ideas, yet researchers often spend months or years sifting through academic papers and debating hypotheses and experimental paths before testing a single theory. As our Gemini models in scientific agentic harnesses — like Co-Scientist and Google Antigravity — help scientists generate complex hypotheses much faster, a new bottleneck has emerged: the limited resources available for lab experimentation. To help close that validation gap, we’re providing researchers with compute, technology, and funding so they can turn ambitious AI-assisted ideas into real-world experiments.",
+      "id": "p2",
+      "zh": "大部分科学突破都从大胆的思想开始,然而,研究人员往往要花数月或数年的时间,通过学术论文筛选,在测试单一理论之前,先辩论假设和实验路径.随着我们Gemini模型在科学代理学中的利用——如联合科学家和谷歌反重力——帮助科学家更快地生成复杂的假设,出现了一个新的瓶颈:用于实验室实验的有限资源。为了帮助缩小这一验证差距,我们为研究人员提供计算,技术,并提供资金,以便他们能够把雄心勃勃的AI辅助思想变成现实世界的实验.",
+      "en": "Most scientific breakthroughs start with bold ideas, yet researchers often spend months or years sifting through academic papers and debating hypotheses and experimental paths before testing a single theory. As our Gemini models in scientific agentic harnesses — like Co-Scientist and Google Antigravity — help scientists generate complex hypotheses much faster, a new bottleneck has emerged: the limited resources available for lab experimentation. To help close that validation gap, we’re providing researchers with compute, technology, and funding so they can turn ambitious AI-assisted ideas into real-world experiments."
+    },
+    {
+      "kind": "heading",
+      "text": "Supporting the innovators putting AI to work",
+      "id": "p3",
+      "zh": "支持创新者让AI发挥作用",
+      "en": "Supporting the innovators putting AI to work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Today, we are announcing nine organizations who will be receiving funding, compute, and tools access to experimentally validate AI-generated hypotheses and address some of the world’s most urgent scientific challenges:",
+      "id": "p4",
+      "zh": "今天,我们...我们将宣布9个接受资助的组织,计算并解决世界上一些最紧迫的科学挑战:",
+      "en": "Today, we are announcing nine organizations who will be receiving funding, compute, and tools access to experimentally validate AI-generated hypotheses and address some of the world’s most urgent scientific challenges:"
+    },
+    {
+      "kind": "list",
+      "text": "The Imperial College London is investigating why some human cells are more vulnerable to carcinogens found in tobacco smoke and air pollution, aiming to uncover the biological mechanisms that shape cancer risk.",
+      "id": "p5",
+      "zh": "伦敦帝国学院正在调查 为什么一些人类细胞 更容易受到烟草烟雾和空气污染中的致癌物的影响旨在发现形成癌症风险的生物机制。",
+      "en": "The Imperial College London is investigating why some human cells are more vulnerable to carcinogens found in tobacco smoke and air pollution, aiming to uncover the biological mechanisms that shape cancer risk."
+    },
+    {
+      "kind": "list",
+      "text": "Alliance Bioversity International and CIAT are using AI to identify plant genes that make bananas vulnerable to a deadly soil fungus, then using gene editing to explore production of disease-resistant banana plants.",
+      "id": "p6",
+      "zh": "国际生物联盟和CIAT正利用人工智能来识别使香蕉易受致命土壤真菌感染的植物基因,然后利用基因编辑来探索生产抗病香蕉植物.",
+      "en": "Alliance Bioversity International and CIAT are using AI to identify plant genes that make bananas vulnerable to a deadly soil fungus, then using gene editing to explore production of disease-resistant banana plants."
+    },
+    {
+      "kind": "list",
+      "text": "The University of Pennsylvania is using AI to rapidly design new genetic instructions that could help a patient's immune cells target and attack hard-to-treat solid tumors.",
+      "id": "p7",
+      "zh": "宾夕法尼亚大学正在利用AI快速设计新的基因指令,可以帮助患者的免疫细胞瞄准并攻击难以治疗的固体肿瘤.",
+      "en": "The University of Pennsylvania is using AI to rapidly design new genetic instructions that could help a patient's immune cells target and attack hard-to-treat solid tumors."
+    },
+    {
+      "kind": "list",
+      "text": "Drugs for Neglected Diseases initiative (DNDi) is using AI to uncover shared weaknesses in parasitic worms, aiming to find treatments that kill both young and adult worms.",
+      "id": "p8",
+      "zh": "被忽视疾病药物倡议正在利用AI发现寄生虫的共同弱点,旨在找到杀死幼虫和成年虫的治疗方法。",
+      "en": "Drugs for Neglected Diseases initiative (DNDi) is using AI to uncover shared weaknesses in parasitic worms, aiming to find treatments that kill both young and adult worms."
+    },
+    {
+      "kind": "list",
+      "text": "Brigham and Women’s Hospital and Beth Israel Deaconess Medical Center are combining AI models and lab experiments to find potential non-stimulant treatments that improve focus, boost brain energy, and reduce required sleep.",
+      "id": "p9",
+      "zh": "Brigham和妇女医院以及Beth Israel Deaconess医疗中心正在合并AI模型和实验室实验,以寻找潜在的非兴奋剂治疗方法,从而改进重点,增强大脑能量,并减少需要的睡眠。",
+      "en": "Brigham and Women’s Hospital and Beth Israel Deaconess Medical Center are combining AI models and lab experiments to find potential non-stimulant treatments that improve focus, boost brain energy, and reduce required sleep."
+    },
+    {
+      "kind": "list",
+      "text": "The Massachusetts General Hospital Center of Genomic Medicine and the MGB Neuroscience Institute are using AI to identify drugs that could clear harmful protein buildup in lab-grown brain cells, aiming to treat Alexander Disease, a rare and fatal childhood brain condition.",
+      "id": "p10",
+      "zh": "马萨诸塞总医院基因组医学中心和MGB神经科学研究所正在利用AI识别能够清除有害蛋白积聚的药物.实验室的脑细胞,旨在治疗亚历山大病,一个罕见和致命的童年大脑状况。",
+      "en": "The Massachusetts General Hospital Center of Genomic Medicine and the MGB Neuroscience Institute are using AI to identify drugs that could clear harmful protein buildup in lab-grown brain cells, aiming to treat Alexander Disease, a rare and fatal childhood brain condition."
+    },
+    {
+      "kind": "list",
+      "text": "MIT is using AI to design longer-lasting mRNA therapies that could eliminate cold-temperature storage requirements, making life-saving vaccines and treatments easier to deliver globally.",
+      "id": "p11",
+      "zh": "麻省理工学院正在利用AI设计更长久的mRNA疗法,可以消除冷温存储要求,使拯救生命的疫苗和治疗更容易在全球提供。",
+      "en": "MIT is using AI to design longer-lasting mRNA therapies that could eliminate cold-temperature storage requirements, making life-saving vaccines and treatments easier to deliver globally."
+    },
+    {
+      "kind": "list",
+      "text": "The International Potato Center (CIP) is testing an AI-designed storage system to preserve in vitro sweetpotato plants at warmer temperatures, potentially cutting maintenance costs in half and protecting vital crop diversity.",
+      "id": "p12",
+      "zh": "国际土豆中心(CIP)正在测试一个AI设计的存储系统,以在更温暖的温度下保存体外甜瓜藤植物,有可能将维修费用减半,保护重要的作物多样性。",
+      "en": "The International Potato Center (CIP) is testing an AI-designed storage system to preserve in vitro sweetpotato plants at warmer temperatures, potentially cutting maintenance costs in half and protecting vital crop diversity."
+    },
+    {
+      "kind": "heading",
+      "text": "Benefiting from a new kind of partner in the lab",
+      "id": "p13",
+      "zh": "从实验室的新型伙伴中受益",
+      "en": "Benefiting from a new kind of partner in the lab"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In research, generating a high-conviction hypothesis is only half the battle. The real test is physical validation — a process that can be incredibly costly, time-consuming, and high-risk.",
+      "id": "p14",
+      "zh": "在研究中,产生一个高定罪假说 只是战斗的一半。真正的考验是物理验证——这个过程成本可能极高,费时的,和高风险。",
+      "en": "In research, generating a high-conviction hypothesis is only half the battle. The real test is physical validation — a process that can be incredibly costly, time-consuming, and high-risk."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Agentic AI can help change that. Integrating AI directly into the scientific method gives researchers a dynamic collaborator that can help them move from idea to breakthrough faster — connecting insights across fields and vast datasets and helping them test their bold hypotheses before investing time or money in the lab.",
+      "id": "p15",
+      "zh": "代理AI可以帮助改变这一点。将AI直接纳入科学方法,让研究人员有一个动态的合作者,可以帮助他们从思想转向更快的突破——连接跨越的洞察力.字段和庞大的数据集,并帮助他们测试其大胆的假设,然后在实验室投入时间或金钱.",
+      "en": "Agentic AI can help change that. Integrating AI directly into the scientific method gives researchers a dynamic collaborator that can help them move from idea to breakthrough faster — connecting insights across fields and vast datasets and helping them test their bold hypotheses before investing time or money in the lab."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our latest Gemini models in agentic harnesses can act as research partners, working together with scientists to generate and refine complex hypotheses. When innovative researchers have these tools at their fingertips, they can dramatically speed up the pace of discovery in critical areas like biomedicine, climate sustainability, and materials science. We're already seeing scientists leverage our AI models to deliver real-world results:",
+      "id": "p16",
+      "zh": "我们最新的Gemini模型 在代理带可以发挥研究伙伴的作用,与科学家合作,生成并完善复杂的假设.当创新研究者掌握这些工具时,它们能大大加快生物医学等关键领域的发现速度,气候可持续性,和材料科学。我们已经看到科学家利用我们的AI模型 来提供现实世界的结果:",
+      "en": "Our latest Gemini models in agentic harnesses can act as research partners, working together with scientists to generate and refine complex hypotheses. When innovative researchers have these tools at their fingertips, they can dramatically speed up the pace of discovery in critical areas like biomedicine, climate sustainability, and materials science. We're already seeing scientists leverage our AI models to deliver real-world results:"
+    },
+    {
+      "kind": "list",
+      "text": "Targeting liver disease: In early lab tests, Gemini models in Co-Scientist helped identify existing drug combinations that could be repurposed to fight metabolic liver disease. The predicted therapies successfully blocked 91% of the scarring response associated with liver disease in lab-grown tissue models.",
+      "id": "p17",
+      "zh": "以肝病为目标:在早期的实验室测试中,Gemini模型在共同科学家中帮助确定了现有的药物组合,这些组合可以重新用于对抗代谢性肝病.预测的疗法成功地阻止了91%的与肝病有关的伤疤反应在实验室组织模型中.",
+      "en": "Targeting liver disease: In early lab tests, Gemini models in Co-Scientist helped identify existing drug combinations that could be repurposed to fight metabolic liver disease. The predicted therapies successfully blocked 91% of the scarring response associated with liver disease in lab-grown tissue models."
+    },
+    {
+      "kind": "list",
+      "text": "Unlocking a new approach to understanding ALS: Co-Scientist is helping researchers quickly navigate complex literature and generate insights that could help develop new therapies to target ALS.",
+      "id": "p18",
+      "zh": "解锁新的理解ALS的方法 :联合科学家正在帮助研究人员快速浏览复杂的文献,并产生能帮助开发新的疗法以针对ALS的洞察力.",
+      "en": "Unlocking a new approach to understanding ALS: Co-Scientist is helping researchers quickly navigate complex literature and generate insights that could help develop new therapies to target ALS."
+    },
+    {
+      "kind": "list",
+      "text": "Discovering clues behind infectious diseases: Researchers are using Gemini models in Co-Scientist to understand what happens at the molecular level when pathogens jump between species and cause severe diseases like sepsis, and to find new ways to prevent these infections from becoming dangerous.",
+      "id": "p19",
+      "zh": "发现传染病背后的线索:研究人员正在使用Gemini模型 在联合科学家 来理解当病原体在物种之间跳跃 并引起严重的疾病,如败血症时, 在分子层面会发生什么,并寻找新的方法防止这些感染变得危险。",
+      "en": "Discovering clues behind infectious diseases: Researchers are using Gemini models in Co-Scientist to understand what happens at the molecular level when pathogens jump between species and cause severe diseases like sepsis, and to find new ways to prevent these infections from becoming dangerous."
+    },
+    {
+      "kind": "heading",
+      "text": "Looking ahead",
+      "id": "p20",
+      "zh": "展望未来",
+      "en": "Looking ahead"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scientific progress is built on the passion and persistence of researchers who have dedicated their lives to expanding our understanding of the world.",
+      "id": "p21",
+      "zh": "科学进步的基础是致力于扩大我们对世界的理解的研究人员的热情和坚持不懈。",
+      "en": "Scientific progress is built on the passion and persistence of researchers who have dedicated their lives to expanding our understanding of the world."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As we look to the future, our hope is that advanced AI won't just help researchers organize existing information, but help them uncover what lies beyond our current understanding. By giving scientists the tools to explore unconventional ideas faster than ever before, we can help shorten the distance between a spark of curiosity in the lab and a real-world breakthrough that improves human health, strengthens global food systems, and protects our planet.",
+      "id": "p22",
+      "zh": "当我们展望未来时我们的希望是,高级AI不会只是帮助研究人员整理现有信息,帮助他们发现我们目前无法理解的东西。通过让科学家拥有比以往更快探索非常规思想的工具,我们能帮助缩短实验室的好奇心 与改善人类健康的现实世界的突破之间的距离加强全球粮食系统,并保护我们的星球。",
+      "en": "As we look to the future, our hope is that advanced AI won't just help researchers organize existing information, but help them uncover what lies beyond our current understanding. By giving scientists the tools to explore unconventional ideas faster than ever before, we can help shorten the distance between a spark of curiosity in the lab and a real-world breakthrough that improves human health, strengthens global food systems, and protects our planet."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "Google.org正在建立一个新的研究激活基金,以帮助科学家通过对Google最有能力的AI模型进行配对,更快地从假说转向现实世界的发现.拥有慈善资金的科学代理人。",
+      "en": "Google.org is establishing a new research activation fund to help scientists move from hypothesis to real-world discovery faster by pairing Google’s most capable AI models and science agents with philanthropic funding."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "大部分科学突破都从大胆的思想开始,然而,研究人员往往要花数月或数年的时间,通过学术论文筛选,在测试单一理论之前,先辩论假设和实验路径.随着我们Gemini模型在科学代理学中的利用——如联合科学家和谷歌反重力——帮助科学家更快地生成复杂的假设,出现了一个新的瓶颈:用于实验室实验的有限资源。为了帮助缩小这一验证差距,我们为研究人员提供计算,技术,并提供资金,以便他们能够把雄心勃勃的AI辅助思想变成现实世界的实验.",
+      "en": "Most scientific breakthroughs start with bold ideas, yet researchers often spend months or years sifting through academic papers and debating hypotheses and experimental paths before testing a single theory. As our Gemini models in scientific agentic harnesses — like Co-Scientist and Google Antigravity — help scientists generate complex hypotheses much faster, a new bottleneck has emerged: the limited resources available for lab experimentation."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "今天,我们...我们将宣布9个接受资助的组织,计算并解决世界上一些最紧迫的科学挑战:",
+      "en": "Today, we are announcing nine organizations who will be receiving funding, compute, and tools access to experimentally validate AI-generated hypotheses and address some of the world’s most urgent scientific challenges:"
+    },
+    {
+      "paragraphId": "p22",
+      "zh": "当我们展望未来时我们的希望是,高级AI不会只是帮助研究人员整理现有信息,帮助他们发现我们目前无法理解的东西。通过让科学家拥有比以往更快探索非常规思想的工具,我们能帮助缩短实验室的好奇心 与改善人类健康的现实世界的突破之间的距离加强全球粮食系统,并保护我们的星球。",
+      "en": "As we look to the future, our hope is that advanced AI won't just help researchers organize existing information, but help them uncover what lies beyond our current understanding. By giving scientists the tools to explore unconventional ideas faster than ever before, we can help shorten the distance between a spark of curiosity in the lab and a real-world breakthrough that improves human health, strengthens global food systems, and protects our planet."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "c9daad9b8a3528be375e7d051ef92915bcba48c1408fad78699ca7253eca7fe2"
+}

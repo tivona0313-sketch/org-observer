@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T10:58:23.956532+00:00",
+  "updatedAt": "2026-12-17T20:35:10.845670+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -71,6 +71,40 @@
       "sourceTitle": "PerfectTed is making AI everyone’s advantage",
       "contentHash": "125a587d1386eb3134caa93b9a6b4167f8f84e1a4e6724af941814f6c950e1ff",
       "fetchedAt": "2026-12-17T10:58:11.613267+00:00"
+    },
+    "rss-c9b9055a5b4c9d154877": {
+      "status": "unavailable",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+      "sourceTitle": "Here’s how we help cities time traffic lights to cut emissions.",
+      "error": "insufficient_body"
+    },
+    "rss-d17bd20c43cb31883adb": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+      "sourceTitle": "Inside our project to curb stop-and-go traffic",
+      "contentHash": "f1628d330989a3052e7de6eb0003e1603c9fde3564eb5c155cd3fdcfa325f5fa",
+      "fetchedAt": "2026-12-17T20:34:37.576007+00:00"
+    },
+    "rss-fca3793196762dbcd9dc": {
+      "status": "ready",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "sourceTitle": "A new fund to help scientists validate AI-generated ideas",
+      "contentHash": "c9daad9b8a3528be375e7d051ef92915bcba48c1408fad78699ca7253eca7fe2",
+      "fetchedAt": "2026-12-17T20:34:37.648656+00:00"
+    },
+    "rss-78f8c504bb7bc87e0a27": {
+      "status": "ready",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "sourceTitle": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "contentHash": "c419032f66f3b06e03988c415d5a40de7a18864edb259c6ea01c65c79e87f816",
+      "fetchedAt": "2026-12-17T20:34:38.031232+00:00"
+    },
+    "rss-87588e29dd0215bb9508": {
+      "status": "ready",
+      "url": "https://openai.com/index/global-post-election-report",
+      "sourceTitle": "Global post-election report",
+      "contentHash": "fb4eac62397a38bd49a0a727a19ea79594eaf8fbc226408eb979df830ec6007d",
+      "fetchedAt": "2026-12-17T20:34:41.703710+00:00"
     },
     "rss-16a1ced0d24a1f2d5b20": {
       "status": "ready",

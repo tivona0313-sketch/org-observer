@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-78f8c504bb7bc87e0a27",
+  "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "sourceTitle": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "status": "ready",
+  "attemptedAt": "2026-12-17T20:34:33.971687+00:00",
+  "fetchedAt": "2026-12-17T20:34:38.031232+00:00",
+  "finalURL": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "language": "en",
+  "originalTitle": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "author": "Barine Tee",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Today, the Google Finance app is launching globally on iOS, following its Android debut earlier this year. With the new app, it’s easier than ever to stay informed on the go. You can:",
+      "id": "p1",
+      "zh": "今天,我们...Google Financial app正在全球iOS上发布,之后,它的Android今年早些时候的首演。有了新的应用程序,也比以往更容易了解情况。你们可以:",
+      "en": "Today, the Google Finance app is launching globally on iOS, following its Android debut earlier this year. With the new app, it’s easier than ever to stay informed on the go. You can:"
+    },
+    {
+      "kind": "list",
+      "text": "Follow the markets with real-time data: Stay on top of breaking news and custom watchlists. Dive deeper through interactive charts and key moments that explain why a stock moved.",
+      "id": "p2",
+      "zh": "以实时数据跟踪市场:保持在突发新闻和自定义监视列表之上.通过互动图表和关键时刻更深入地挖掘,以解释股票为何移动。",
+      "en": "Follow the markets with real-time data: Stay on top of breaking news and custom watchlists. Dive deeper through interactive charts and key moments that explain why a stock moved."
+    },
+    {
+      "kind": "list",
+      "text": "Track and understand your investments: Create or modify portfolios and view your holdings in one place — synced automatically across the mobile app and the web. See a clear breakdown of your asset allocation, concentration risks, and daily moves.",
+      "id": "p3",
+      "zh": "跟踪和了解您的投资:创建或修改组合, 并在一个地方查看您的持有量 —— 自动同步到移动应用程序和网络 。参见你们资产分配明细表,集中风险,和日常的移动。",
+      "en": "Track and understand your investments: Create or modify portfolios and view your holdings in one place — synced automatically across the mobile app and the web. See a clear breakdown of your asset allocation, concentration risks, and daily moves."
+    },
+    {
+      "kind": "list",
+      "text": "Get instant insights: Ask anything about the financial world and get an AI-powered response, with links to relevant info on the web. Unpack market trends, compare stocks, and get context on your portfolio.",
+      "id": "p4",
+      "zh": "获得即时的见解 :问金融界的任何问题 并获得AI的强力响应,,并链接到网上的相关信息。非包装市场趋势,比较库存,并获取您组合的背景。",
+      "en": "Get instant insights: Ask anything about the financial world and get an AI-powered response, with links to relevant info on the web. Unpack market trends, compare stocks, and get context on your portfolio."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Download Google Finance on the App Store or Google Play today.",
+      "id": "p5",
+      "zh": "在今天的App Store或Google Play上下载Google财务.",
+      "en": "Download Google Finance on the App Store or Google Play today."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "今天,我们...Google Financial app正在全球iOS上发布,之后,它的Android今年早些时候的首演。有了新的应用程序,也比以往更容易了解情况。",
+      "en": "Today, the Google Finance app is launching globally on iOS, following its Android debut earlier this year. With the new app, it’s easier than ever to stay informed on the go."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "以实时数据跟踪市场:保持在突发新闻和自定义监视列表之上.通过互动图表和关键时刻更深入地挖掘,以解释股票为何移动。",
+      "en": "Follow the markets with real-time data: Stay on top of breaking news and custom watchlists. Dive deeper through interactive charts and key moments that explain why a stock moved."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "跟踪和了解您的投资:创建或修改组合, 并在一个地方查看您的持有量 —— 自动同步到移动应用程序和网络 。参见你们资产分配明细表,集中风险,和日常的移动。",
+      "en": "Track and understand your investments: Create or modify portfolios and view your holdings in one place — synced automatically across the mobile app and the web. See a clear breakdown of your asset allocation, concentration risks, and daily moves."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "获得即时的见解 :问金融界的任何问题 并获得AI的强力响应,,并链接到网上的相关信息。非包装市场趋势,比较库存,并获取您组合的背景。",
+      "en": "Get instant insights: Ask anything about the financial world and get an AI-powered response, with links to relevant info on the web. Unpack market trends, compare stocks, and get context on your portfolio."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "c419032f66f3b06e03988c415d5a40de7a18864edb259c6ea01c65c79e87f816"
+}

@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-aca19848d698d837b3fd",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "sourceTitle": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "status": "ready",
+  "attemptedAt": "2026-12-17T02:24:57.528720+00:00",
+  "fetchedAt": "2026-12-17T02:25:00.627732+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "language": "en",
+  "originalTitle": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "author": "Slav Petrov",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Today, we’re introducing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "id": "p1",
+      "zh": "今天,我们...我们介绍Gemini1和Gemini1推开自然的疆界,实时音频和视频对话。",
+      "en": "Today, we’re introducing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Both models share an upgraded foundation from our Gemini 4 Live model — with warmer, more natural, expressive voices and real-time video and screen understanding. They also adopt the new naming system introduced in our Gemini Transcribe 1 release to mark a new era of audio models. Each model is designed for a distinct role:",
+      "id": "p2",
+      "zh": "两个模型共享一个升级的基础 从我们的Gemini4 Live模型—— 与温暖,更自然点,表达式声音与实时视频和屏幕理解.他们还采用了我们Gemini转录1版中引入的新命名系统,以纪念音频模型的新时代.每种模式都是为了发挥独特的作用而设计的:",
+      "en": "Both models share an upgraded foundation from our Gemini 4 Live model — with warmer, more natural, expressive voices and real-time video and screen understanding. They also adopt the new naming system introduced in our Gemini Transcribe 1 release to mark a new era of audio models. Each model is designed for a distinct role:"
+    },
+    {
+      "kind": "list",
+      "text": "Gemini Live 1: The next generation of our production-grade real-time dialogue model to power voice agents at global scale across 70+ languages and 2000+ voices, upgraded with stronger multilingual task completion and smoother narration while thinking and executing multi-step tool calls.",
+      "id": "p3",
+      "zh": "Gemini直播1:我们下一代的制作级实时对话模式,在全球范围为70+语言和2000+语音的语音代理提供动力,升级后,在思考和执行多步工具调用时,将更强多语种任务完成,并进行更平滑的描述。",
+      "en": "Gemini Live 1: The next generation of our production-grade real-time dialogue model to power voice agents at global scale across 70+ languages and 2000+ voices, upgraded with stronger multilingual task completion and smoother narration while thinking and executing multi-step tool calls."
+    },
+    {
+      "kind": "list",
+      "text": "Gemini Live Duplex 1: Our first full-duplex model that can see, listen, and talk at the same time — built as a real-time collaborator that actively listens, chimes in, and reacts live to what you show it. Primarily optimized for English, it also supports 2000+ voices.",
+      "id": "p4",
+      "zh": "Gemini:Gemini:我们第一个能看见的全复式模型,听着,并同时进行交谈——建设为一个积极倾听的实时合作者,鸣笛在,并对你展示的东西做出实实在在的反应主要是对英语的优化,它也支持2000+声音.",
+      "en": "Gemini Live Duplex 1: Our first full-duplex model that can see, listen, and talk at the same time — built as a real-time collaborator that actively listens, chimes in, and reacts live to what you show it. Primarily optimized for English, it also supports 2000+ voices."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Starting today, you can try Gemini Live 1 and Gemini Live Duplex 1 in Google AI Studio and build with them via the Live Interactions API. Gemini Live 1 is available today across Gemini Live on mobile in the Gemini app.",
+      "id": "p5",
+      "zh": "从今天开始您可以在 Google AI Studio 中尝试GeminiLive 1 和GeminiLive Dupplex 1,并通过 Live Interactives API 与它们一起构建.GeminiLive 1在今日GeminiLive全程可在Gemini应用中移动使用.",
+      "en": "Starting today, you can try Gemini Live 1 and Gemini Live Duplex 1 in Google AI Studio and build with them via the Live Interactions API. Gemini Live 1 is available today across Gemini Live on mobile in the Gemini app."
+    },
+    {
+      "kind": "heading",
+      "text": "Frontier-level real-time conversation models",
+      "id": "p6",
+      "zh": "前沿级实时对话模式",
+      "en": "Frontier-level real-time conversation models"
+    },
+    {
+      "kind": "paragraph",
+      "text": "On the Artificial Analysis Speech-to-Speech Index, which measures audio dialogue models across task completion, reasoning, and human preference, Gemini Live Duplex 1 debuts at #1 overall while Gemini Live 1 climbs to #3. Gemini Live Duplex 1 also sets a new bar on the Pareto frontier of conversational quality and task completion, pairing top human preference with strong task accuracy. Both models also lead on Hume’s overall Real World VoiceEQ leaderboard, which measures a model's ability to maintain naturalness of voice and conversation quality under challenging and adversarial conditions.",
+      "id": "p7",
+      "zh": "关于人工分析演讲对语言索引,测量整个任务完成过程中的音频对话模式,推理,和人类的喜好,Gemini直播Gemini1的首发时间为总的#1,而Gemini直播Gemini1则攀升到#3.Gemini1号还设置了一个新的栏目,在帕雷托边疆上, 对话质量和任务完成,以强烈的任务精确度来配对人类的最高偏好。两个模型还领先于休姆的整体 Real World VoiceEQ 领导板,衡量一个模型在具有挑战性和对抗性的条件下保持语音和对话质量自然性的能力。",
+      "en": "On the Artificial Analysis Speech-to-Speech Index, which measures audio dialogue models across task completion, reasoning, and human preference, Gemini Live Duplex 1 debuts at #1 overall while Gemini Live 1 climbs to #3. Gemini Live Duplex 1 also sets a new bar on the Pareto frontier of conversational quality and task completion, pairing top human preference with strong task accuracy. Both models also lead on Hume’s overall Real World VoiceEQ leaderboard, which measures a model's ability to maintain naturalness of voice and conversation quality under challenging and adversarial conditions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Implicit context caching is now supported on both models with a 95% discount on cached input tokens, helping lower costs for long, multi-turn voice agent sessions.",
+      "id": "p8",
+      "zh": "两个模型都支持隐性上下文缓存,缓存输入符的折扣率为95%,帮助降低长期成本,多回合语音代理会话.",
+      "en": "Implicit context caching is now supported on both models with a 95% discount on cached input tokens, helping lower costs for long, multi-turn voice agent sessions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Artificial Analysis Speech-to-Speech Index measures reasoning, task completion, and user preference for audio conversation models",
+      "id": "p9",
+      "zh": "人工分析 语音对语音指数 推理,任务完成,和用户对音频对话模式的偏好",
+      "en": "Artificial Analysis Speech-to-Speech Index measures reasoning, task completion, and user preference for audio conversation models"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Tau 2.0 (EN) task accuracy vs. Arena Elo human preference (top-right is better)",
+      "id": "p10",
+      "zh": "Tau 2.0 (EN) 任务精确度对s.埃罗竞技场人类偏好(右上方更好)",
+      "en": "Tau 2.0 (EN) task accuracy vs. Arena Elo human preference (top-right is better)"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Human evaluation on Hume Real World VoiceEQ benchmark (overall mean on a 1 to 5 scale across five conversational factors: voice naturalness, expressive robustness, problem redirecting, emotion understanding, and emotion alignment).",
+      "id": "p11",
+      "zh": "Hume Real World VoiceEQ基准上的人类评价(总体是指1至5个尺度,涉及5个对话因素:声音自然,表现强健,问题重定向,情绪理解,和情感对齐).",
+      "en": "Human evaluation on Hume Real World VoiceEQ benchmark (overall mean on a 1 to 5 scale across five conversational factors: voice naturalness, expressive robustness, problem redirecting, emotion understanding, and emotion alignment)."
+    },
+    {
+      "kind": "heading",
+      "text": "Powering natural, real-time audio-visual conversations with Gemini Live Duplex 1",
+      "id": "p12",
+      "zh": "自然电动,与Gemini双人座直播1进行实时视听对话",
+      "en": "Powering natural, real-time audio-visual conversations with Gemini Live Duplex 1"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Moving beyond turn-taking changes how you work with AI. You can think out loud, show what you're looking at, and riff on ideas in real time instead of waiting your turn to speak.",
+      "id": "p13",
+      "zh": "改变你和AI的工作方式你可以大声思考显示你在看什么,而不是等待轮到你说话。",
+      "en": "Moving beyond turn-taking changes how you work with AI. You can think out loud, show what you're looking at, and riff on ideas in real time instead of waiting your turn to speak."
+    },
+    {
+      "kind": "heading",
+      "text": "Sharing the conversational floor",
+      "id": "p14",
+      "zh": "分享对话的地板",
+      "en": "Sharing the conversational floor"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Real human collaboration can be messy, half-formed, and overlapping. Even fast voice AI still relies on rigid turn-taking: you finish a request, wait for a reply, and if you drop in a quick \"yeah\" or \"got it\" while the model is talking, it abruptly cuts off and forces a pause.",
+      "id": "p15",
+      "zh": "真正的人类合作可能很混乱,半成型的,和重叠。即使快声AI仍然依赖于僵硬的转弯:你完成一个请求,等待一个答复,如果你在模特儿说话的时候 轻轻地说\"是\"或\"有\"它突然切断 并迫使暂停。",
+      "en": "Real human collaboration can be messy, half-formed, and overlapping. Even fast voice AI still relies on rigid turn-taking: you finish a request, wait for a reply, and if you drop in a quick \"yeah\" or \"got it\" while the model is talking, it abruptly cuts off and forces a pause."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini Live Duplex 1 takes a different approach, acting as a real-time collaborator that shares the conversational floor with you:",
+      "id": "p16",
+      "zh": "Gemini1号采用不同的方法作为实时合作者 与你分享对话的地板:",
+      "en": "Gemini Live Duplex 1 takes a different approach, acting as a real-time collaborator that shares the conversational floor with you:"
+    },
+    {
+      "kind": "list",
+      "text": "Natural conversational flow: You can think out loud, pause mid-sentence, or drop in quick acknowledgements without halting Gemini’s train of thought, and still redirect the conversation quickly whenever you want to steer.",
+      "id": "p17",
+      "zh": "自然对话流 :你可以大声思考暂停中刑,或者在不阻止Gemini思想运动的情况下迅速承认,并仍然快速重定向 对话,只要你想引导。",
+      "en": "Natural conversational flow: You can think out loud, pause mid-sentence, or drop in quick acknowledgements without halting Gemini’s train of thought, and still redirect the conversation quickly whenever you want to steer."
+    },
+    {
+      "kind": "list",
+      "text": "Active listening: Gemini stays engaged while you speak, offering brief cues like \"mm-hmm,\" \"right,\" or a quick laugh so you know it’s following along, and chiming in naturally when there’s an opening.",
+      "id": "p18",
+      "zh": "活动监听 :Gemini在说话的时候保持订婚提供\"嗯嗯\",\"右\"等简短提示, 或一笑一笑,自然而然地,",
+      "en": "Active listening: Gemini stays engaged while you speak, offering brief cues like \"mm-hmm,\" \"right,\" or a quick laugh so you know it’s following along, and chiming in naturally when there’s an opening."
+    },
+    {
+      "kind": "list",
+      "text": "Proactive, bidirectional interruption: Gemini Live Duplex 1 can also interject mid-thought to catch a mistake, push back in a live debate, or react in the moment while you brainstorm and critique ideas together.",
+      "id": "p19",
+      "zh": "主动性,双向中断 :Gemini1号也可以中脑插座 来捕捉错误赶回现场辩论,或者在此刻做出反应,同时你们集思广益,一起批判思想.",
+      "en": "Proactive, bidirectional interruption: Gemini Live Duplex 1 can also interject mid-thought to catch a mistake, push back in a live debate, or react in the moment while you brainstorm and critique ideas together."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Critique: Gemini Live Duplex 1 follows along with brief listening cues as the user speaks, then jumps in with live critique and pushback on the fly.",
+      "id": "p20",
+      "zh": "标准 :Gemini1号随同 简短的监听提示 当用户说话,然后跳进去 现场批评 并推回苍蝇。",
+      "en": "Critique: Gemini Live Duplex 1 follows along with brief listening cues as the user speaks, then jumps in with live critique and pushback on the fly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Debate: Gemini Live Duplex 1 keeps up with rapid turn-taking, offers brief listening cues while the user argues, and stays in flow through their quick reactions.",
+      "id": "p21",
+      "zh": "辩论:双人双双双双一号 快速转身提供简短的监听提示,而用户则争论,并保持流动 通过他们的快速反应。",
+      "en": "Debate: Gemini Live Duplex 1 keeps up with rapid turn-taking, offers brief listening cues while the user argues, and stays in flow through their quick reactions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This fluidity also shows up in the benchmarks: Gemini Live Duplex 1 leads Full-Duplex-Bench v1.5 — which measures how models handle interruptions, listening cues, and background chatter—with an 88.4% average.",
+      "id": "p22",
+      "zh": "这种流动性也出现在基准中:Gemini命双双1引导全双双双双奔驰 v1.5——由何种模型来测量如何处理中断,听讯号,和背景对话——平均88.4%。",
+      "en": "This fluidity also shows up in the benchmarks: Gemini Live Duplex 1 leads Full-Duplex-Bench v1.5 — which measures how models handle interruptions, listening cues, and background chatter—with an 88.4% average."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Full-Duplex-Bench v1.5 four-task average (user interruption, listener cues, background speech, and side conversations.",
+      "id": "p23",
+      "zh": "Full-Duplex-Bench v1.5 四个任务平均值(用户中断,听者提示,背景演讲,边聊边聊",
+      "en": "Full-Duplex-Bench v1.5 four-task average (user interruption, listener cues, background speech, and side conversations."
+    },
+    {
+      "kind": "heading",
+      "text": "Seeing, listening, and talking all at once",
+      "id": "p24",
+      "zh": "看见了听着,并一齐说话",
+      "en": "Seeing, listening, and talking all at once"
+    },
+    {
+      "kind": "paragraph",
+      "text": "While both Gemini Live models can see your camera and screen when granted access, Gemini Live Duplex 1 keeps watching even while it speaks, so you can share what’s in front of you and react together in real time. Turning the video on keeps the conversation fast and fluid with sharp real-time visual understanding.",
+      "id": "p25",
+      "zh": "虽然GeminiLive模型都能看到你的相机和屏幕 允许访问时,Gemini一号在说话时 一直看着因此,你可以分享你面前的东西,并一起实时作出反应。把视频打开,让对话保持快速和流畅,具有尖锐的实时视觉理解.",
+      "en": "While both Gemini Live models can see your camera and screen when granted access, Gemini Live Duplex 1 keeps watching even while it speaks, so you can share what’s in front of you and react together in real time. Turning the video on keeps the conversation fast and fluid with sharp real-time visual understanding."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini Live Duplex 1 plays a live guessing game, watching a pirate ship sketch take shape while it speaks and updating its guesses in real time.",
+      "id": "p26",
+      "zh": "Gemini现场1播放一个现场猜测游戏,看着海盗船的草图成形 而它说话 并实时更新它的猜测",
+      "en": "Gemini Live Duplex 1 plays a live guessing game, watching a pirate ship sketch take shape while it speaks and updating its guesses in real time."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini Live Duplex 1 watches a sketch of a person under an apple tree unfold while speaking, connecting the clues in real time to guess Isaac Newton.",
+      "id": "p27",
+      "zh": "Gemini1号看到一个苹果树下的人的草图 一边说话实时连接线索以猜测艾萨克·牛顿.",
+      "en": "Gemini Live Duplex 1 watches a sketch of a person under an apple tree unfold while speaking, connecting the clues in real time to guess Isaac Newton."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Under the hood, Gemini Live Duplex 1 weaves incoming audio, live video, and its own speech into a single continuous stream, so it keeps watching while it speaks without slowing down.",
+      "id": "p28",
+      "zh": "在车盖下,Gemini1号卫星 传送音频现场录像,和自己在一条连续的河中所说的话,所以它不停地看着它说话而不减速。",
+      "en": "Under the hood, Gemini Live Duplex 1 weaves incoming audio, live video, and its own speech into a single continuous stream, so it keeps watching while it speaks without slowing down."
+    },
+    {
+      "kind": "paragraph",
+      "text": "What full-duplex with video looks like: three continuous tracks—your video, your audio, and Gemini’s audio—running in parallel rather than taking turns. Because none of the streams have to pause, Gemini Live Duplex 1 keeps watching and listening even while it speaks—catching a visual mistake, offering cues, and yielding the moment you redirect.",
+      "id": "p29",
+      "zh": "视频的全混音是什么样子的:三个连续的音轨——你的视频,你的音频,和Gemini的音频同步运行,而不是轮流运行。因为没有溪流需要停下来,Gemini一号在说话时 一直监视着听 却发现有视觉错误{\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}提供提示 提供提示并且使你们转瞬即逝。",
+      "en": "What full-duplex with video looks like: three continuous tracks—your video, your audio, and Gemini’s audio—running in parallel rather than taking turns. Because none of the streams have to pause, Gemini Live Duplex 1 keeps watching and listening even while it speaks—catching a visual mistake, offering cues, and yielding the moment you redirect."
+    },
+    {
+      "kind": "heading",
+      "text": "Introducing LiveAV-Bench: A new way to benchmark real-time audio-visual models",
+      "id": "p30",
+      "zh": "介绍 LiveAV- Bench :实时视听模型的新基准方法",
+      "en": "Introducing LiveAV-Bench: A new way to benchmark real-time audio-visual models"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Most existing full-duplex benchmarks test audio in isolation, leaving live video largely unmeasured. To test Gemini Live Duplex 1's real-time audio-visual capabilities, we're also introducing LiveAV-Bench, a new benchmark built to evaluate real-time audio and video conversation together.",
+      "id": "p31",
+      "zh": "大部分现有的全复式基准 单独测试音频,留下的视频 基本上没有测量。为了测试Gemini直播Gemini1的实时视听能力,我们还在介绍LiveAV -Bench为评价实时音频和视频对话而建立的新基准。",
+      "en": "Most existing full-duplex benchmarks test audio in isolation, leaving live video largely unmeasured. To test Gemini Live Duplex 1's real-time audio-visual capabilities, we're also introducing LiveAV-Bench, a new benchmark built to evaluate real-time audio and video conversation together."
+    },
+    {
+      "kind": "paragraph",
+      "text": "LiveAV-Bench tests whether spoken turn-taking and interruption handling hold up while live video is streaming. It also measures real-time visual Q&A, screen understanding, and how well models avoid visual hallucinations as scenes change. By sharing this work, we want to give researchers and developers a shared standard for measuring and advancing full-duplex audio-visual AI. Read the research paper for the full methodology and results.",
+      "id": "p32",
+      "zh": "LiveAV-Bench测试在直播视频流畅时,口语转弯和中断处理是否暂停.也测量实时视觉QQA,屏幕理解,以及模型是如何避免视觉幻觉随着场景的变化而变化的.通过分享这部作品,我们想给研究人员和开发者一个共同的标准 来测量和推进完全复杂的视听AI。阅读研究论文,以了解完整的方法和结果。",
+      "en": "LiveAV-Bench tests whether spoken turn-taking and interruption handling hold up while live video is streaming. It also measures real-time visual Q&A, screen understanding, and how well models avoid visual hallucinations as scenes change. By sharing this work, we want to give researchers and developers a shared standard for measuring and advancing full-duplex audio-visual AI. Read the research paper for the full methodology and results."
+    },
+    {
+      "kind": "paragraph",
+      "text": "LiveAV-Bench results measuring conversational naturalness, response speed, and visual intelligence while live video is streaming.",
+      "id": "p33",
+      "zh": "LiveAV-Bench 测量对话自然性的结果,反应速度,和视觉智能,而现场视频正在流传。",
+      "en": "LiveAV-Bench results measuring conversational naturalness, response speed, and visual intelligence while live video is streaming."
+    },
+    {
+      "kind": "heading",
+      "text": "Scaling voice agents with Gemini Live 1",
+      "id": "p34",
+      "zh": "以Gemini Live 1 放大语音代理",
+      "en": "Scaling voice agents with Gemini Live 1"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Beyond Gemini Live Duplex 1, we’re also introducing Gemini Live 1, built for voice agents running in production at global scale. The model addresses the most pressing developer feedback: better voice quality, caching for more scalable pricing, and stronger task completion across languages.",
+      "id": "p35",
+      "zh": "超越Gemini Gemini 1,我们还在介绍Gemini生活一号为在全球范围进行制作的语音代理商而建。该模型处理最紧迫的开发者反馈:更好的语音质量,寻找更可扩展的定价,并且加强各语种完成任务的能力。",
+      "en": "Beyond Gemini Live Duplex 1, we’re also introducing Gemini Live 1, built for voice agents running in production at global scale. The model addresses the most pressing developer feedback: better voice quality, caching for more scalable pricing, and stronger task completion across languages."
+    },
+    {
+      "kind": "list",
+      "text": "Higher voice quality: Similar to Gemini Live Duplex 1, Gemini Live 1 brings real-time dialogue voice quality comparable to our text-to-speech models, delivering warmer, clearer, and more consistent speech through long conversations. The model is also able to maintain naturalness of voice and conversational fluency as seen in Hume’s Real-World VoiceEQ eval.",
+      "id": "p36",
+      "zh": "更高的语音质量 :与Gemini生活Gemini1类似.Gemini直播1带来了实时对话语音质量 与我们的文字对语音模式相当,送温暖的,更清楚一点,和更加一致的演讲 通过长话短说。该模型还能够维持呼默的Real-World VoiceEQ eval中所见的语音和对话流畅的自然性.",
+      "en": "Higher voice quality: Similar to Gemini Live Duplex 1, Gemini Live 1 brings real-time dialogue voice quality comparable to our text-to-speech models, delivering warmer, clearer, and more consistent speech through long conversations. The model is also able to maintain naturalness of voice and conversational fluency as seen in Hume’s Real-World VoiceEQ eval."
+    },
+    {
+      "kind": "list",
+      "text": "Smoother narration while reasoning: Gemini Live 1 speaks more naturally and keeps the conversation moving forward while executing multi-step function calls, avoiding repetitive phrases like “Let me look that up for you.”",
+      "id": "p37",
+      "zh": "推理时的平滑描述 :GeminiLive 1说话更自然 并保持对话前进 同时执行多步函数调用,避免重复的句子,如“让我帮你查查” 。",
+      "en": "Smoother narration while reasoning: Gemini Live 1 speaks more naturally and keeps the conversation moving forward while executing multi-step function calls, avoiding repetitive phrases like “Let me look that up for you.”"
+    },
+    {
+      "kind": "list",
+      "text": "Stronger multilingual task completion: Gemini Live 1 lifts Tau-Bench 3.0 Voice task completion rate to 88.0% (up from 79.2% for our previous model).",
+      "id": "p38",
+      "zh": "加强多语种任务的完成:GeminiLive 1将Tau-Bench 3.0 Voice任务完成率提升至88.0%(从我们之前的型号的79.2%上升).",
+      "en": "Stronger multilingual task completion: Gemini Live 1 lifts Tau-Bench 3.0 Voice task completion rate to 88.0% (up from 79.2% for our previous model)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Multilingual task completion on Sierra Tau-Bench 3.0 Voice, where Gemini Live 1 leads frontier voice models with a major jump over our previous release",
+      "id": "p39",
+      "zh": "Sierra Tau-Bench 3.0 Voice上的多语种任务完成,Gemini第一 领先前沿语音模型 跳过我们之前的发布",
+      "en": "Multilingual task completion on Sierra Tau-Bench 3.0 Voice, where Gemini Live 1 leads frontier voice models with a major jump over our previous release"
+    },
+    {
+      "kind": "heading",
+      "text": "Getting more done with Gemini Live in the Gemini app",
+      "id": "p40",
+      "zh": "在Gemini应用软件中做更多的Gemini生活",
+      "en": "Getting more done with Gemini Live in the Gemini app"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gemini Live 1 also powers a major update to Gemini Live in the Gemini app 1, helping to enable Gemini Live to have more fluid conversations while handling tasks asynchronously, like acting on what you show it, finishing a job after you hang up, and offloading a few to-dos at once.",
+      "id": "p41",
+      "zh": "GeminiLive 1也授权在Geminiapp1中对GeminiLive进行重大更新.帮助GeminiLive在同步处理任务的同时进行更多的流畅的对话,喜欢演戏 你展示它,在你挂断后完成一份工作,然后马上卸下一些待办事宜。",
+      "en": "Gemini Live 1 also powers a major update to Gemini Live in the Gemini app 1, helping to enable Gemini Live to have more fluid conversations while handling tasks asynchronously, like acting on what you show it, finishing a job after you hang up, and offloading a few to-dos at once."
+    },
+    {
+      "kind": "heading",
+      "text": "Building safely",
+      "id": "p42",
+      "zh": "安全建造",
+      "en": "Building safely"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Full-duplex audio and live video introduce new safety considerations, from helping to ensure brief active-listening cues don't inadvertently affirm harmful content to monitoring continuous audio-visual streams in real time. We’ve adapted our safety evaluations and guardrails for these continuous interactions. Every audio stream from Gemini Live Duplex 1 and Gemini Live 1 carries an imperceptible SynthID watermark so AI-generated speech stays detectable. For more details on evaluations, safeguards, and safety testing, review the Gemini Live Duplex 1 and Gemini Live 1 model cards.",
+      "id": "p43",
+      "zh": "完全混杂的音频和现场视频引入了新的安全考虑,从帮助确保简短的主动征集提示 并不会无意中确认有害的内容 到实时监测连续的视听流。我们调整了安全评价与护栏,来自GeminiLive Dupplex 1和GeminiLive 1的每条音频流都带有无法识别的合成体水印,因此AI生成的语音仍然可以探测.关于评价的更多细节,保障措施,和安全测试,审查Gemini直播Gemini1和Gemini直播Gemini1模式卡.",
+      "en": "Full-duplex audio and live video introduce new safety considerations, from helping to ensure brief active-listening cues don't inadvertently affirm harmful content to monitoring continuous audio-visual streams in real time. We’ve adapted our safety evaluations and guardrails for these continuous interactions. Every audio stream from Gemini Live Duplex 1 and Gemini Live 1 carries an imperceptible SynthID watermark so AI-generated speech stays detectable. For more details on evaluations, safeguards, and safety testing, review the Gemini Live Duplex 1 and Gemini Live 1 model cards."
+    },
+    {
+      "kind": "heading",
+      "text": "Getting started",
+      "id": "p44",
+      "zh": "开始",
+      "en": "Getting started"
+    },
+    {
+      "kind": "list",
+      "text": "Try and build with Gemini Live Duplex 1: Pressure-test a rough pitch, debate an idea out loud, or share your screen for live feedback in Google AI Studio, or build over WebRTC and WebSocket via the Live Interactions API (gemini-live-duplex-1) with async tool calling and Google Search grounding.",
+      "id": "p45",
+      "zh": "尝试与Gemini生活Gemini 1:压力测试一个粗糙的投球,大声辩论一个想法,或者分享您的屏幕在谷歌AI工作室进行现场反馈,或通过Live Interactives API(gemini-live-duplex-1)在WebRTC和WebSocket上通过Async工具调用和Google搜索定位构建.",
+      "en": "Try and build with Gemini Live Duplex 1: Pressure-test a rough pitch, debate an idea out loud, or share your screen for live feedback in Google AI Studio, or build over WebRTC and WebSocket via the Live Interactions API (gemini-live-duplex-1) with async tool calling and Google Search grounding."
+    },
+    {
+      "kind": "list",
+      "text": "Ship globally with Gemini Live 1: Upgrade production voice agents in Google AI Studio and the Gemini API (gemini-live-1). View the developer docs, full model comparison guide, and pricing.",
+      "id": "p46",
+      "zh": "与GeminiLive 1:全球飞船:升级Google AI Studio和GeminiAPI(gemini-live-1)的制作语音代理.查看开发者 Docs,完整的模型比较指南,和定价。",
+      "en": "Ship globally with Gemini Live 1: Upgrade production voice agents in Google AI Studio and the Gemini API (gemini-live-1). View the developer docs, full model comparison guide, and pricing."
+    },
+    {
+      "kind": "list",
+      "text": "Try Gemini Live 1 in the Gemini app: Experience the updated Gemini Live on mobile in the Gemini app, rolling out now. 1",
+      "id": "p47",
+      "zh": "在Gemini应用中尝试GeminiLive 1:体验更新的双子星直播 在双子星应用中移动,开机了页:1",
+      "en": "Try Gemini Live 1 in the Gemini app: Experience the updated Gemini Live on mobile in the Gemini app, rolling out now. 1"
+    },
+    {
+      "kind": "list",
+      "text": "Deploy with developer platforms: Build and ship voice agents faster using Agora, Fishjam, LiveKit, Pipecat, Stream Agents, and Vercel, which integrate the Gemini Live API and handle real-time media streaming infrastructure out of the box.",
+      "id": "p48",
+      "zh": "与开发者平台一起部署 :利用Agora更快地建造和运送语音代理,菲什贾姆,利维基特 LiveKit,管道猫,流线智能体,和凡尔塞,它整合了GeminiLive API,并处理盒外的实时媒体流基础设施.",
+      "en": "Deploy with developer platforms: Build and ship voice agents faster using Agora, Fishjam, LiveKit, Pipecat, Stream Agents, and Vercel, which integrate the Gemini Live API and handle real-time media streaming infrastructure out of the box."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "今天,我们...我们介绍Gemini1和Gemini1推开自然的疆界,实时音频和视频对话。",
+      "en": "Today, we’re introducing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "两个模型共享一个升级的基础 从我们的Gemini4 Live模型—— 与温暖,更自然点,表达式声音与实时视频和屏幕理解.他们还采用了我们Gemini转录1版中引入的新命名系统,以纪念音频模型的新时代.每种模式都是为了发挥独特的作用而设计的:",
+      "en": "Both models share an upgraded foundation from our Gemini 4 Live model — with warmer, more natural, expressive voices and real-time video and screen understanding. They also adopt the new naming system introduced in our Gemini Transcribe 1 release to mark a new era of audio models."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "关于人工分析演讲对语言索引,测量整个任务完成过程中的音频对话模式,推理,和人类的喜好,Gemini直播Gemini1的首发时间为总的#1,而Gemini直播Gemini1则攀升到#3.Gemini1号还设置了一个新的栏目,在帕雷托边疆上, 对话质量和任务完成,以强烈的任务精确度来配对人类的最高偏好。两个模型还领先于休姆的整体 Real World VoiceEQ 领导板,衡量一个模型在具有挑战性和对抗性的条件下保持语音和对话质量自然性的能力。",
+      "en": "On the Artificial Analysis Speech-to-Speech Index, which measures audio dialogue models across task completion, reasoning, and human preference, Gemini Live Duplex 1 debuts at #1 overall while Gemini Live 1 climbs to #3. Gemini Live Duplex 1 also sets a new bar on the Pareto frontier of conversational quality and task completion, pairing top human preference with strong task accuracy."
+    },
+    {
+      "paragraphId": "p36",
+      "zh": "更高的语音质量 :与Gemini生活Gemini1类似.Gemini直播1带来了实时对话语音质量 与我们的文字对语音模式相当,送温暖的,更清楚一点,和更加一致的演讲 通过长话短说。该模型还能够维持呼默的Real-World VoiceEQ eval中所见的语音和对话流畅的自然性.",
+      "en": "Higher voice quality: Similar to Gemini Live Duplex 1, Gemini Live 1 brings real-time dialogue voice quality comparable to our text-to-speech models, delivering warmer, clearer, and more consistent speech through long conversations. The model is also able to maintain naturalness of voice and conversational fluency as seen in Hume’s Real-World VoiceEQ eval."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "b533510eefbc92885b7c22bf5b6ac10517b1cd030038040f839147074340a0c8"
+}

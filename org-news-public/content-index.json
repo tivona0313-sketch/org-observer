@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T19:56:40.974176+00:00",
+  "updatedAt": "2026-12-17T02:25:54.226601+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -106,6 +106,27 @@
       "sourceTitle": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
       "contentHash": "d60ff2d2bf4303e28d7d69337f434735d5a364535ce6b99a5df4f7a41799b588",
       "fetchedAt": "2026-12-16T19:56:30.697252+00:00"
+    },
+    "rss-aca19848d698d837b3fd": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "sourceTitle": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "contentHash": "b533510eefbc92885b7c22bf5b6ac10517b1cd030038040f839147074340a0c8",
+      "fetchedAt": "2026-12-17T02:25:00.627732+00:00"
+    },
+    "rss-11371d5175f359ec60c7": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+      "sourceTitle": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "contentHash": "0d903fd462665f9b30995acdfa4f946c5c506a879b3b1b3a2bb2b4f265f1bde8",
+      "fetchedAt": "2026-12-17T02:25:00.637084+00:00"
+    },
+    "rss-a77c455b7198abc19137": {
+      "status": "ready",
+      "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+      "sourceTitle": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
+      "contentHash": "6758bbb71423ebc384a686e3179755ba1d4f4c0a58247283c3f94bf58ef205ea",
+      "fetchedAt": "2026-12-17T02:25:00.540522+00:00"
     },
     "rss-c876e3b0ceac1fe4b518": {
       "status": "ready",

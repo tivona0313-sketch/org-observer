@@ -97,6 +97,54 @@
       "sourceId": "meta"
     },
     {
+      "id": "rss-aca19848d698d837b3fd",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "date": "2026-12-16",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-11371d5175f359ec60c7",
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "summary": "Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+      "date": "2026-12-16",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-a77c455b7198abc19137",
+      "title": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
+      "summary": "Boost campaign ROI with 2026 Google Marketing Platform launches, including Commerce Media Suite and Gemini tools. See what's new.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+      "date": "2026-12-16",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
+      "sourceId": "google"
+    },
+    {
       "id": "rss-c876e3b0ceac1fe4b518",
       "title": "Gemini Decision 2: A frontier decision model",
       "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
@@ -4778,35 +4826,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-16T19:56:17.801659+00:00",
-      "lastSuccess": "2026-12-16T19:56:17.880083+00:00",
+      "attemptedAt": "2026-12-17T02:24:54.304643+00:00",
+      "lastSuccess": "2026-12-17T02:24:54.439085+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-16T19:56:17.802187+00:00",
-      "lastSuccess": "2026-12-16T19:56:17.931364+00:00",
-      "count": 15
+      "attemptedAt": "2026-12-17T02:24:54.305181+00:00",
+      "lastSuccess": "2026-12-17T02:24:54.603603+00:00",
+      "count": 17
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-16T19:56:17.802548+00:00",
-      "lastSuccess": "2026-12-16T19:56:17.929500+00:00",
+      "attemptedAt": "2026-12-17T02:24:54.305533+00:00",
+      "lastSuccess": "2026-12-17T02:24:54.429852+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-16T19:56:17.802979+00:00",
-      "lastSuccess": "2026-12-16T19:56:18.895046+00:00",
+      "attemptedAt": "2026-12-17T02:24:54.305994+00:00",
+      "lastSuccess": "2026-12-17T02:24:55.454660+00:00",
       "count": 2
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-16T19:56:18.896015+00:00",
-  "nextRefresh": "2026-12-16T22:17:00+00:00",
+  "lastRefresh": "2026-12-17T02:24:55.455586+00:00",
+  "nextRefresh": "2026-12-17T04:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "f9e5b3340dce7534e785218f7c35c26539e13e9e34d73a9a27827ea0857a055e"
+  "bilingualRevision": "6c8250581e2a400c4a08e7bbd4ed81881e0921271d9c96be7df57178efb99608"
 }

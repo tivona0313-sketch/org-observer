@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-11371d5175f359ec60c7",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+  "sourceTitle": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+  "status": "ready",
+  "attemptedAt": "2026-12-17T02:24:57.530503+00:00",
+  "fetchedAt": "2026-12-17T02:25:00.637084+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+  "language": "en",
+  "originalTitle": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Over the past decade at Google, we’ve expanded our Crisis Resilience efforts, including floods, wildfires, cyclones, earthquakes, and extreme heat. By providing critical information and early warnings about crises, we’re helping communities, governments and organizations around the world take action and stay safe.",
+      "id": "p1",
+      "zh": "在过去的十年里,在谷歌,我们扩大了我们的危机抵御能力,包括洪水,野火,气旋,地震,和极端的热。通过提供有关危机的重要信息和预警,我们在帮助社区,世界各国政府和组织采取行动,保持安全。",
+      "en": "Over the past decade at Google, we’ve expanded our Crisis Resilience efforts, including floods, wildfires, cyclones, earthquakes, and extreme heat. By providing critical information and early warnings about crises, we’re helping communities, governments and organizations around the world take action and stay safe."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re now adding Outbreak Resilience to help enable early action against disease outbreaks.",
+      "id": "p2",
+      "zh": "协助及早采取行动, 防止疾病爆发。",
+      "en": "We’re now adding Outbreak Resilience to help enable early action against disease outbreaks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Outbreak Resilience is based on predictive geospatial insights from Google Earth AI, which provides planetary intelligence well suited for public health. It has the potential to help identify threats earlier and strengthen anticipatory action and health system preparedness before crises escalate.",
+      "id": "p3",
+      "zh": "根据Google Earth AI预测的地理空间知觉,它提供非常适合公共卫生的星球情报。它有可能帮助及早查明各种威胁,并在危机升级之前加强预防行动和卫生系统的准备。",
+      "en": "Outbreak Resilience is based on predictive geospatial insights from Google Earth AI, which provides planetary intelligence well suited for public health. It has the potential to help identify threats earlier and strengthen anticipatory action and health system preparedness before crises escalate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Early-access partners are already combining planetary geospatial data with local health records to close data gaps in Malawi, refine dengue forecasts across more than 5,500 Brazilian municipalities, and track Ebola spread in the Democratic Republic of the Congo.",
+      "id": "p4",
+      "zh": "早期接入伙伴已经在将地球地理空间数据与当地卫生记录相结合,以缩小马拉维的数据差距,完善巴西5 500多个城市的登革热预测,并追踪埃博拉在刚果民主共和国的传播情况。",
+      "en": "Early-access partners are already combining planetary geospatial data with local health records to close data gaps in Malawi, refine dengue forecasts across more than 5,500 Brazilian municipalities, and track Ebola spread in the Democratic Republic of the Congo."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Read more on the Google Research blog, or visit the Outbreak Resilience site for details and early access.",
+      "id": "p5",
+      "zh": "在Google Research博客上,或访问疫情抗御能力站点,了解详情并尽早进入。",
+      "en": "Read more on the Google Research blog, or visit the Outbreak Resilience site for details and early access."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "在过去的十年里,在谷歌,我们扩大了我们的危机抵御能力,包括洪水,野火,气旋,地震,和极端的热。通过提供有关危机的重要信息和预警,我们在帮助社区,世界各国政府和组织采取行动,保持安全。",
+      "en": "Over the past decade at Google, we’ve expanded our Crisis Resilience efforts, including floods, wildfires, cyclones, earthquakes, and extreme heat. By providing critical information and early warnings about crises, we’re helping communities, governments and organizations around the world take action and stay safe."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "协助及早采取行动, 防止疾病爆发。",
+      "en": "We’re now adding Outbreak Resilience to help enable early action against disease outbreaks."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "根据Google Earth AI预测的地理空间知觉,它提供非常适合公共卫生的星球情报。它有可能帮助及早查明各种威胁,并在危机升级之前加强预防行动和卫生系统的准备。",
+      "en": "Outbreak Resilience is based on predictive geospatial insights from Google Earth AI, which provides planetary intelligence well suited for public health. It has the potential to help identify threats earlier and strengthen anticipatory action and health system preparedness before crises escalate."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "早期接入伙伴已经在将地球地理空间数据与当地卫生记录相结合,以缩小马拉维的数据差距,完善巴西5 500多个城市的登革热预测,并追踪埃博拉在刚果民主共和国的传播情况。",
+      "en": "Early-access partners are already combining planetary geospatial data with local health records to close data gaps in Malawi, refine dengue forecasts across more than 5,500 Brazilian municipalities, and track Ebola spread in the Democratic Republic of the Congo."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "0d903fd462665f9b30995acdfa4f946c5c506a879b3b1b3a2bb2b4f265f1bde8"
+}

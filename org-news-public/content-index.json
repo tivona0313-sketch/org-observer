@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T02:25:54.226601+00:00",
+  "updatedAt": "2026-12-17T10:58:23.956532+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,13 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-a9e79e8ade0e86345d99": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "sourceTitle": "PerfectTed is making AI everyone’s advantage",
+      "contentHash": "125a587d1386eb3134caa93b9a6b4167f8f84e1a4e6724af941814f6c950e1ff",
+      "fetchedAt": "2026-12-17T10:58:11.613267+00:00"
     },
     "rss-16a1ced0d24a1f2d5b20": {
       "status": "ready",

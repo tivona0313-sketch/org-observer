@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "id": "rss-a9e79e8ade0e86345d99",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "date": "2026-12-17",
+      "categories": [
+        "运营模式",
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "PerfectTed is making AI everyone’s advantage",
+      "sourceId": "openai"
+    },
+    {
       "id": "rss-16a1ced0d24a1f2d5b20",
       "title": "Generate more AI videos in Google Vids through January 31",
       "summary": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
@@ -4826,35 +4843,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-17T02:24:54.304643+00:00",
-      "lastSuccess": "2026-12-17T02:24:54.439085+00:00",
+      "attemptedAt": "2026-12-17T10:58:04.787591+00:00",
+      "lastSuccess": "2026-12-17T10:58:04.912524+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-17T02:24:54.305181+00:00",
-      "lastSuccess": "2026-12-17T02:24:54.603603+00:00",
+      "attemptedAt": "2026-12-17T10:58:04.788359+00:00",
+      "lastSuccess": "2026-12-17T10:58:04.990455+00:00",
       "count": 17
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-17T02:24:54.305533+00:00",
-      "lastSuccess": "2026-12-17T02:24:54.429852+00:00",
+      "attemptedAt": "2026-12-17T10:58:04.788861+00:00",
+      "lastSuccess": "2026-12-17T10:58:04.987794+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-17T02:24:54.305994+00:00",
-      "lastSuccess": "2026-12-17T02:24:55.454660+00:00",
+      "attemptedAt": "2026-12-17T10:58:04.789356+00:00",
+      "lastSuccess": "2026-12-17T10:58:05.929007+00:00",
       "count": 2
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-17T02:24:55.455586+00:00",
-  "nextRefresh": "2026-12-17T04:17:00+00:00",
+  "lastRefresh": "2026-12-17T10:58:05.930249+00:00",
+  "nextRefresh": "2026-12-17T16:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "6c8250581e2a400c4a08e7bbd4ed81881e0921271d9c96be7df57178efb99608"
+  "bilingualRevision": "054aefba967a66228d5159eaeffbfe7610da2fe5901d424a11a75d963bc9b686"
 }

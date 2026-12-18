@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-4f3661a5955767928c8c",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "sourceTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "status": "ready",
+  "attemptedAt": "2026-12-18T20:31:48.814769+00:00",
+  "fetchedAt": "2026-12-18T20:31:52.910906+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "language": "en",
+  "originalTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "author": "James Manyika",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "The pace of progress in AI this year was astounding. Advances at the frontier ushered in the agentic era and transformed how people work, create, and solve problems. The ingenious ways people are using these tools and the breakthroughs AI is helping to drive in science and medicine reinforce our conviction that, built and deployed safely and responsibly, AI could be one of the most beneficial technologies ever invented.",
+      "id": "p1",
+      "zh": "AI今年的进展速度令人吃惊。边境的进步开创了代理时代,改变了人们的工作方式,创建,并解决问题。人们使用这些工具的巧妙方式,以及AI帮助推动科学和医学的突破,强化了我们的信念:安全和负责任地建造和部署,AI可能是有史以来发明的最有益的技术之一.",
+      "en": "The pace of progress in AI this year was astounding. Advances at the frontier ushered in the agentic era and transformed how people work, create, and solve problems. The ingenious ways people are using these tools and the breakthroughs AI is helping to drive in science and medicine reinforce our conviction that, built and deployed safely and responsibly, AI could be one of the most beneficial technologies ever invented."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To realize that ambitious goal, we take a bold approach to building AI and push the frontier of capabilities in ways that are useful for humanity and in service of human progress. AI is often framed in future terms, but the extraordinary advances our teams made in 2026, as we detail below, show how this technology is already improving lives and accelerating progress. It is our belief that the most advanced AI is the one that helps the most.",
+      "id": "p2",
+      "zh": "为了实现这一雄心勃勃的目标,我们采取大胆的办法,以有益于人类和为人类进步服务的方式建立大赦国际,并推进能力前沿。AI经常被设定为未来的术语,但是我们的团队在2026年取得的非凡进步,如下文所述,显示这种技术如何改善生活和加速进步。我们认为,最先进的AI是最有帮助的。",
+      "en": "To realize that ambitious goal, we take a bold approach to building AI and push the frontier of capabilities in ways that are useful for humanity and in service of human progress. AI is often framed in future terms, but the extraordinary advances our teams made in 2026, as we detail below, show how this technology is already improving lives and accelerating progress. It is our belief that the most advanced AI is the one that helps the most."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We pair our bold vision with an unshakable commitment to responsibility. To us, a big part of being responsible means not letting AI capabilities outpace our safety and risk mitigation. We put this approach into practice by developing new safety and security safeguards, tools and techniques, helping to convene much-needed conversations around frontier developments, and sharing what we learn as we go. We also work with and learn from developers, researchers, scientists, community leaders, and creatives who are experts in their fields to push the limits of the technology and expand what they can do in their respective domains. To all of them we extend our sincere gratitude.",
+      "id": "p3",
+      "zh": "我们把我们大胆的愿景与对责任的坚定承诺结合起来。对我们来说,责任的很大一部分意味着不让AI的能力超过我们的安全和风险缓解。我们通过制定新的安全和安保保障措施,将这一办法付诸实施,工具和技术,* 协助就前沿事态发展举行急需的对话,分享我们学到的一切我们还与开发者合作并学习,研究人员,科学家们,社区领袖,以及作为本领域专家的创造者,推动技术的极限,扩大他们在各自领域所能做的工作。我们向他们所有人表示诚挚的感谢。",
+      "en": "We pair our bold vision with an unshakable commitment to responsibility. To us, a big part of being responsible means not letting AI capabilities outpace our safety and risk mitigation. We put this approach into practice by developing new safety and security safeguards, tools and techniques, helping to convene much-needed conversations around frontier developments, and sharing what we learn as we go. We also work with and learn from developers, researchers, scientists, community leaders, and creatives who are experts in their fields to push the limits of the technology and expand what they can do in their respective domains. To all of them we extend our sincere gratitude."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We can’t think of a more effective illustration of our approach than some of this year’s most impressive research breakthroughs — all made possible by the many incredible teams across Google.",
+      "id": "p4",
+      "zh": "我们想不出比今年最令人印象深刻的研究突破 — — 由许多令人难以置信的团队促成的 — — 更有效说明我们的方法。横跨谷歌.",
+      "en": "We can’t think of a more effective illustration of our approach than some of this year’s most impressive research breakthroughs — all made possible by the many incredible teams across Google."
+    },
+    {
+      "kind": "heading",
+      "text": "Redefining the frontier",
+      "id": "p5",
+      "zh": "重新划定边界",
+      "en": "Redefining the frontier"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Over the course of the year, we rapidly iterated on our foundation model, culminating in our latest Gemini models. From frontier intelligence to fast, efficient execution, our models allow people to match AI tools with particular tasks, while the range means we’re able to balance performance with cost, speed, and safety. These advances aren’t limited to Gemini: we also made significant steps forward on open models, interactive world models, and robotics.",
+      "id": "p6",
+      "zh": "一年来,我们快速地在基础模型上运动,最终形成了我们最新的Gemini模型从边境情报到快速高效执行,我们的模型允许人们将AI工具与特定任务相匹配,而范围意味着我们能够平衡 性能与成本,速度 , 速度 ,保护安全。这些进步并不限于Gemini:我们还在开放模式方面迈出了重要一步,交互式世界模式,和机器人。",
+      "en": "Over the course of the year, we rapidly iterated on our foundation model, culminating in our latest Gemini models. From frontier intelligence to fast, efficient execution, our models allow people to match AI tools with particular tasks, while the range means we’re able to balance performance with cost, speed, and safety. These advances aren’t limited to Gemini: we also made significant steps forward on open models, interactive world models, and robotics."
+    },
+    {
+      "kind": "list",
+      "text": "Our new Gemini Helium model brings best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, adding to the array of Gemini Argon, Carbon, and Neon models that deliver long-horizon autonomous engineering, scientific, and cyber-defense capabilities alongside our cutting-edge models like Hydrogen for fast, efficient execution. And there's more to come!",
+      "id": "p7",
+      "zh": "我们的新Gemini氦气模型 带来了最优秀的智能 速度和效率 对于大量的工作量,平行亚剂,和复杂的日常工作,增加Gemini亚刚的阵列,碳矿,和提供长视距自主工程的尼永模型,科学,和网络防御能力 与我们的尖端模型,如氢气快速,高效执行。还有更多要来!",
+      "en": "Our new Gemini Helium model brings best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks, adding to the array of Gemini Argon, Carbon, and Neon models that deliver long-horizon autonomous engineering, scientific, and cyber-defense capabilities alongside our cutting-edge models like Hydrogen for fast, efficient execution. And there's more to come!"
+    },
+    {
+      "kind": "list",
+      "text": "Our frontier cybersecurity model, Gemini Titanium, is built to help defenders find, validate, and fix vulnerabilities faster and is rolling out to select partners through Fairwind Beacon.",
+      "id": "p8",
+      "zh": "我们的前沿网络安全模式双子化石,帮助维权者发现,验证,并且更快地解决弱点 并且通过Fairwind灯塔来选择合作伙伴",
+      "en": "Our frontier cybersecurity model, Gemini Titanium, is built to help defenders find, validate, and fix vulnerabilities faster and is rolling out to select partners through Fairwind Beacon."
+    },
+    {
+      "kind": "list",
+      "text": "Building on advances in whole-body intelligence, Gemini Robotics 2.5 expanded robots’ dexterity, reliability, and safety. Gemini Argon and Carbon brought frontier physical reasoning to robotics, and Hydrogen accelerated research by bringing that reasoning to a faster, more efficient model.",
+      "id": "p9",
+      "zh": "在整体情报的进步的基础上,双子机器人 2.5 扩大的机器人的节奏,可靠性,保护安全。Gemini阿尔贡和卡波尔为机器人带来了前沿物理推理,氢能加速了研究 加速了研究的进度更有效率的模型。",
+      "en": "Building on advances in whole-body intelligence, Gemini Robotics 2.5 expanded robots’ dexterity, reliability, and safety. Gemini Argon and Carbon brought frontier physical reasoning to robotics, and Hydrogen accelerated research by bringing that reasoning to a faster, more efficient model."
+    },
+    {
+      "kind": "list",
+      "text": "Genie 4, our natively multimodal world model, introduced unprecedented realism and real-time interactive simulation, including audio-like music, ambient noises, and interactive dialogue.",
+      "id": "p10",
+      "zh": "精灵4,我们本地的多模式世界模式,引入了前所未有的现实主义和实时互动模拟,包括类似音频的音乐,环境噪声,和互动对话。",
+      "en": "Genie 4, our natively multimodal world model, introduced unprecedented realism and real-time interactive simulation, including audio-like music, ambient noises, and interactive dialogue."
+    },
+    {
+      "kind": "list",
+      "text": "Gemini Omni was the first step toward our goal of creating a model that can generate anything from any input, starting with video.",
+      "id": "p11",
+      "zh": "Gemini奥姆尼是朝着我们的目标迈出的第一步 创建一个能够从任何投入中产生任何东西的模型从视频开始。",
+      "en": "Gemini Omni was the first step toward our goal of creating a model that can generate anything from any input, starting with video."
+    },
+    {
+      "kind": "list",
+      "text": "Collaborating with artists and creatives, we launched our newest image and music models. Nano Banana 3 gives people more precise control over image editing while Lyria 4 allows you to rework audio elements and build tracks from your own recordings.",
+      "id": "p12",
+      "zh": "与艺术家和创作者合作,我们推出了我们最新的图像和音乐模式。Nano Banana 3让人们更准确地控制图像编辑,而Lyria 4则允许您从自己的录音中重新制作音频元素并构建音轨.",
+      "en": "Collaborating with artists and creatives, we launched our newest image and music models. Nano Banana 3 gives people more precise control over image editing while Lyria 4 allows you to rework audio elements and build tracks from your own recordings."
+    },
+    {
+      "kind": "list",
+      "text": "Our Gemma 4 open models made breakthrough capabilities around advanced reasoning and agentic workflows widely accessible under an Apache 2.0 license, while EmbeddingGemma 2 made advanced on-device search across text, code, images, and audio accessible to developers everywhere.",
+      "id": "p13",
+      "zh": "我们的Gemma 4开放型号 在Apache 2.0许可下 以先进的推理和代理工作流程 实现突破能力EmbeddingGemma 2对文本进行了高级的在线搜索,代码,图像,和音频,可供各地的开发者使用。",
+      "en": "Our Gemma 4 open models made breakthrough capabilities around advanced reasoning and agentic workflows widely accessible under an Apache 2.0 license, while EmbeddingGemma 2 made advanced on-device search across text, code, images, and audio accessible to developers everywhere."
+    },
+    {
+      "kind": "heading",
+      "text": "Designing for AI infrastructure and moonshots",
+      "id": "p14",
+      "zh": "设计人工智能基础设施和月光拍摄",
+      "en": "Designing for AI infrastructure and moonshots"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Google’s full-stack approach to AI, from chips and models to trust and safety research, gives us a unique understanding of the infrastructure needed for the AI era. In 2026, as use cases for Tensor Processing Units (TPUs) exploded, we took a specialized approach, designing different chips and systems to meet different needs for training and inference. Our vantage point also helps us anticipate the engineering, research, and technical challenges we need to address as we pursue our research moonshots.",
+      "id": "p15",
+      "zh": "Google对AI的全封闭方式,从芯片和模型到信任和安全研究,使我们对AI时代所需的基础设施有独特的了解.2026年(民国2026年),任 ⁇ 州刺史,同平章事.由于日用处理装置(TPU)的使用箱发生爆炸,我们采取了一种专门的方法,设计不同的芯片和系统,以满足不同的培训和推断需要。我们的优势也帮助我们预测工程研究,在研究月球拍摄时,我们需要应对技术挑战。",
+      "en": "Google’s full-stack approach to AI, from chips and models to trust and safety research, gives us a unique understanding of the infrastructure needed for the AI era. In 2026, as use cases for Tensor Processing Units (TPUs) exploded, we took a specialized approach, designing different chips and systems to meet different needs for training and inference. Our vantage point also helps us anticipate the engineering, research, and technical challenges we need to address as we pursue our research moonshots."
+    },
+    {
+      "kind": "list",
+      "text": "The launch of our eighth-generation TPUs in April marked the end of the “one-chip-fits-all” approach, with two specialized versions purpose-built for training (TPU 8t) and inference (TPU 8i), respectively.",
+      "id": "p16",
+      "zh": "我们第八代TPU于4月推出,标志着“一刀切”办法的结束,为培训(TPU 8t)和推理(TPU 8i)专门设计了两个版本,分别是:",
+      "en": "The launch of our eighth-generation TPUs in April marked the end of the “one-chip-fits-all” approach, with two specialized versions purpose-built for training (TPU 8t) and inference (TPU 8i), respectively."
+    },
+    {
+      "kind": "list",
+      "text": "Then this fall, we took that specialization a step further with two additional TPU systems for the agentic era: TPU 8i Max is optimized for massive context windows and maximum compute density, while TPU 8tx is designed for secure and confidential computing.",
+      "id": "p17",
+      "zh": "然后,今年秋天,我们通过在代理时代增设两个TPU系统,进一步推进了这一专业化:TPU 8i Max 优化了大型上下文窗口和最大计算密度,而TPU 8tx则设计用于安全和保密的计算.",
+      "en": "Then this fall, we took that specialization a step further with two additional TPU systems for the agentic era: TPU 8i Max is optimized for massive context windows and maximum compute density, while TPU 8tx is designed for secure and confidential computing."
+    },
+    {
+      "kind": "list",
+      "text": "We opened up key bottlenecks in the field toward our goal of a useful, fault-tolerant quantum computer, demonstrating magic state cultivation works on Google Quantum AI hardware with a 40x reduction in errors, and that contextuality (a property that may power certain quantum algorithms) survives at scale on our quantum processor.",
+      "id": "p18",
+      "zh": "我们打开了这个领域的关键瓶颈 我们的目标,一个有用的,容错量子计算机,在Google Quantum AI硬件上展示魔法状态的栽培工作,并减少40x误差,而这种上下文性(一种可能为某些量子算法提供动力的属性)在我们的量子处理器上在规模上存活下来.",
+      "en": "We opened up key bottlenecks in the field toward our goal of a useful, fault-tolerant quantum computer, demonstrating magic state cultivation works on Google Quantum AI hardware with a 40x reduction in errors, and that contextuality (a property that may power certain quantum algorithms) survives at scale on our quantum processor."
+    },
+    {
+      "kind": "list",
+      "text": "In a first, Google Quantum AI sold Massachusetts Institute of Technology (MIT) access to a state-of-the-art on-premises quantum computer to accelerate scientific discovery.",
+      "id": "p19",
+      "zh": "在第一次的时候,Google Quantum AI出售了麻省理工学院(MIT)对一款最先进的关于前提的量子计算机的访问,以加速科学发现.",
+      "en": "In a first, Google Quantum AI sold Massachusetts Institute of Technology (MIT) access to a state-of-the-art on-premises quantum computer to accelerate scientific discovery."
+    },
+    {
+      "kind": "list",
+      "text": "We reached a major milestone for Project Suncatcher, our moonshot to put AI in space: we launched our prototype satellite with four Google TPUs on board and successfully made contact for the first TPU-generated AI response from space for a ‘Hello World’ moment.",
+      "id": "p20",
+      "zh": "我们到达了\"太阳捕捉者计划\"的重要里程碑我们的月光拍摄让AI进入太空:我们用四个Google TPU发射我们的原型卫星,",
+      "en": "We reached a major milestone for Project Suncatcher, our moonshot to put AI in space: we launched our prototype satellite with four Google TPUs on board and successfully made contact for the first TPU-generated AI response from space for a ‘Hello World’ moment."
+    },
+    {
+      "kind": "heading",
+      "text": "Accelerating scientific discovery",
+      "id": "p21",
+      "zh": "加速科学发现",
+      "en": "Accelerating scientific discovery"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In 2026, we continued our track record of applying AI to advance scientific discovery. We made progress at a rate that would have been unimaginable only a few years ago by developing specialized models for specific domains as well as applying general-purpose Gemini-based models to a range of scientific problems. In our view, it’s critical that we use AI to tackle problems in science and medicine for the benefit of people everywhere.",
+      "id": "p22",
+      "zh": "2026年(民国2026年),任 ⁇ 州刺史,同平章事.我们继续我们应用AI来推进科学发现的历史记录.我们以几年前无法想象的速度取得了进展,为具体领域开发了专门模式,并应用了一般用途。Gemini模型到一系列科学问题.我们认为,需要我们利用人工智能来解决科学和医学方面的问题,",
+      "en": "In 2026, we continued our track record of applying AI to advance scientific discovery. We made progress at a rate that would have been unimaginable only a few years ago by developing specialized models for specific domains as well as applying general-purpose Gemini-based models to a range of scientific problems. In our view, it’s critical that we use AI to tackle problems in science and medicine for the benefit of people everywhere."
+    },
+    {
+      "kind": "heading",
+      "text": "New tools for scientific research",
+      "id": "p23",
+      "zh": "科学研究的新工具",
+      "en": "New tools for scientific research"
+    },
+    {
+      "kind": "list",
+      "text": "We made Google Antigravity an agentic workbench for scientific domains like chemistry and structural biology, and introduced scientific literature customizations. Partnering with academic institutions, we used Antigravity’s /teamwork multiagent systems to tackle open problems in math, science, and complex systems engineering.",
+      "id": "p24",
+      "zh": "我们让Google反重力公司成为化学和结构生物学等科学领域的代理工作平台,并引入了科学文献定制.与学术机构建立伙伴关系,我们利用安提重力的/团队工作多剂系统 来解决数学中的开放问题,科学,和复杂的系统工程。",
+      "en": "We made Google Antigravity an agentic workbench for scientific domains like chemistry and structural biology, and introduced scientific literature customizations. Partnering with academic institutions, we used Antigravity’s /teamwork multiagent systems to tackle open problems in math, science, and complex systems engineering."
+    },
+    {
+      "kind": "list",
+      "text": "We also broke decades-old barriers across number theory, combinatorics, game theory, and learning theory with Cogentic, a coordinated multi-agent system built with Gemini models that discovers, stress-tests, refines, and formalizes research-level proofs across mathematics and theoretical computer science.",
+      "id": "p25",
+      "zh": "我们还打破了数理上几十年的壁垒,组合器,游戏理论,和与科根蒂克的学习理论,一种与Gemini模型相协调的多剂系统 发现,压力测试,精细,并正式确定跨数学和理论计算机科学的研究级证明.",
+      "en": "We also broke decades-old barriers across number theory, combinatorics, game theory, and learning theory with Cogentic, a coordinated multi-agent system built with Gemini models that discovers, stress-tests, refines, and formalizes research-level proofs across mathematics and theoretical computer science."
+    },
+    {
+      "kind": "list",
+      "text": "Gemini and Google Antigravity helped scientists make discoveries more quickly, from quantum computing to open-source simulation software, engineering, and design. We launched a pilot giving more than 10,000 academic and nonprofit researchers in over 100 countries complimentary access to Google Antigravity’s highest usage tier.",
+      "id": "p26",
+      "zh": "Gemini和谷歌反重力 帮助科学家更快地做出发现从量子计算到开源模拟软件,工程学,设计。我们启动了一个试点,让100多个国家的10 000多名学术和非盈利研究人员获得Google Antigravity使用率最高的辅助访问。",
+      "en": "Gemini and Google Antigravity helped scientists make discoveries more quickly, from quantum computing to open-source simulation software, engineering, and design. We launched a pilot giving more than 10,000 academic and nonprofit researchers in over 100 countries complimentary access to Google Antigravity’s highest usage tier."
+    },
+    {
+      "kind": "list",
+      "text": "Co-Scientist showed how a multi-agent system that iteratively generates, debates, and evolves novel hypotheses for complex scientific problems can accelerate the pace of research in areas ranging from antimicrobial resistance to treatment for liver fibrosis.",
+      "id": "p27",
+      "zh": "共同科学家展示了一个多剂系统如何迭代生成,辩论,并进化出对复杂科学问题的新假设,可以加快从抗微生物抗药性到治疗肝纤维化等领域的研究步伐.",
+      "en": "Co-Scientist showed how a multi-agent system that iteratively generates, debates, and evolves novel hypotheses for complex scientific problems can accelerate the pace of research in areas ranging from antimicrobial resistance to treatment for liver fibrosis."
+    },
+    {
+      "kind": "list",
+      "text": "Empirical Research Assistance (ERA), a research tool that uses Gemini models to write and optimize scientific code, demonstrated AI’s use in automating empirical scientific methodology with state-of-the-art results in areas including epidemiological forecasting and mapping atmospheric CO2 concentration.",
+      "id": "p28",
+      "zh": "经验研究援助(ERA);一个使用Gemini模型来编写和优化科学代码的研究工具,表明AI在将经验科学方法自动化方面,在流行病学预测和大气CO2绘图等领域,应用了最新成果集中起来。",
+      "en": "Empirical Research Assistance (ERA), a research tool that uses Gemini models to write and optimize scientific code, demonstrated AI’s use in automating empirical scientific methodology with state-of-the-art results in areas including epidemiological forecasting and mapping atmospheric CO2 concentration."
+    },
+    {
+      "kind": "heading",
+      "text": "Scientific advances",
+      "id": "p29",
+      "zh": "科学进步",
+      "en": "Scientific advances"
+    },
+    {
+      "kind": "list",
+      "text": "To better understand the brain, we worked with academic partners to use AI connectomics tools to map the complete male fruit fly brain. With more than 166,000 neurons, it is the largest cellular brain map to date and a step toward revealing the mechanics of how all brains work.",
+      "id": "p30",
+      "zh": "为了更好的理解大脑我们与学术伙伴们合作 使用人工智能连接学工具 来绘制完整的雄性果蝇脑图超过166,000个神经元,这是迄今为止最大的细胞脑图 也是揭示所有大脑的功能的一个步骤。",
+      "en": "To better understand the brain, we worked with academic partners to use AI connectomics tools to map the complete male fruit fly brain. With more than 166,000 neurons, it is the largest cellular brain map to date and a step toward revealing the mechanics of how all brains work."
+    },
+    {
+      "kind": "list",
+      "text": "In genomics, we mapped the predicted impact of all 9 billion possible single letter genetic changes across the human genome with AlphaGenome Atlas and made the predictions available at no cost for academic researchers. We then released AlphaGenome 2, a next-generation DNA sequence model that predicts how genetic variants affect hundreds of human cell types.",
+      "id": "p31",
+      "zh": "在基因组学中,我们用AlphaGenome Atlas绘制了人类基因组中所有90亿个可能的单字母遗传变化的预测影响图,并免费提供预测。供学术研究者使用。然后我们释放了AlphaGenome 2,一个下一代DNA序列模型,它预测基因变异如何影响上百种人类细胞类型.",
+      "en": "In genomics, we mapped the predicted impact of all 9 billion possible single letter genetic changes across the human genome with AlphaGenome Atlas and made the predictions available at no cost for academic researchers. We then released AlphaGenome 2, a next-generation DNA sequence model that predicts how genetic variants affect hundreds of human cell types."
+    },
+    {
+      "kind": "list",
+      "text": "We furthered our work in proteins with our new molecular biology model AlphaFold Kinome. Built on AlphaFold 3, it maps the internal wiring of the cell by predicting how signaling enzymes switch proteins on and off to coordinate cellular decisions, helping us better understand how cells function and the mechanisms of diseases like cancer. We also extended our Nobel Prize winning work in protein structure prediction, delivering major accuracy gains for difficult-to-predict proteins.",
+      "id": "p32",
+      "zh": "我们用新的分子生物学模型 AlphaFold Kinome 推进了蛋白质方面的工作。建于AlphaFold 3号上.它通过预测信号酶 如何在细胞中调换蛋白质 以协调细胞的决定 来映射细胞的内部线条,帮助我们更好地了解细胞的功能以及癌症等疾病的机理.我们还延长了诺贝尔奖获得者在蛋白质结构预测方面的工作,为难以预测的蛋白质提供重大的精度增益。",
+      "en": "We furthered our work in proteins with our new molecular biology model AlphaFold Kinome. Built on AlphaFold 3, it maps the internal wiring of the cell by predicting how signaling enzymes switch proteins on and off to coordinate cellular decisions, helping us better understand how cells function and the mechanisms of diseases like cancer. We also extended our Nobel Prize winning work in protein structure prediction, delivering major accuracy gains for difficult-to-predict proteins."
+    },
+    {
+      "kind": "list",
+      "text": "With our academic collaborators, we used AlphaProtein Novo to rapidly create enzymes from scratch, including one for a new-to-nature reaction that could help manufacture pharmaceuticals. This tool gives researchers new ways of tackling challenges in medicine, industry, and sustainability.",
+      "id": "p33",
+      "zh": "与我们的学术合作者,我们用AlphaProtein Novo从头开始快速生成酶,包括一种新到自然反应,可以帮助制造药品。这一工具为研究人员提供了应对医学挑战的新途径,工业,和可持续性。",
+      "en": "With our academic collaborators, we used AlphaProtein Novo to rapidly create enzymes from scratch, including one for a new-to-nature reaction that could help manufacture pharmaceuticals. This tool gives researchers new ways of tackling challenges in medicine, industry, and sustainability."
+    },
+    {
+      "kind": "list",
+      "text": "Isomorphic Labs’ Drug Design Engine more than doubles the accuracy of AlphaFold 3 in predicting the structure of complex, previously unseen molecular interactions and drastically reduces from years to days the time it takes to discover promising compounds that could become future medicines.",
+      "id": "p34",
+      "zh": "Isomorphic Labs的药物设计引擎 比AlphaFold 3在预测复杂结构时的精度增加了一倍以上,并且将发现有可能成为未来药物的有前途的化合物所需的时间从数年到数日急剧减少。",
+      "en": "Isomorphic Labs’ Drug Design Engine more than doubles the accuracy of AlphaFold 3 in predicting the structure of complex, previously unseen molecular interactions and drastically reduces from years to days the time it takes to discover promising compounds that could become future medicines."
+    },
+    {
+      "kind": "list",
+      "text": "AI is helping us make progress on quantum research: We used teams of agents built with Gemini models to improve well-known quantum algorithms, creating highly efficient quantum circuits that cut compute costs for simulations in fusion energy development, photochemistry, and drug metabolism.",
+      "id": "p35",
+      "zh": "AI帮助我们在量子研究上取得进展:我们利用用Gemini模型建造的智能体团队 来改进著名的量子算法创造高效的量子电路,减少聚变能量开发模拟的计算成本,光化学,和药物代谢。",
+      "en": "AI is helping us make progress on quantum research: We used teams of agents built with Gemini models to improve well-known quantum algorithms, creating highly efficient quantum circuits that cut compute costs for simulations in fusion energy development, photochemistry, and drug metabolism."
+    },
+    {
+      "kind": "heading",
+      "text": "Benefiting society",
+      "id": "p36",
+      "zh": "造福社会",
+      "en": "Benefiting society"
+    },
+    {
+      "kind": "paragraph",
+      "text": "When advancing the frontiers of technology and science, we should consistently ask questions like: Why? What’s this all for? To what end? Accelerating progress with AI is making it possible for us to pursue bold and ambitious work to benefit people, and to ask and begin to address questions once considered impossible to solve including: What if we could detect, treat and prevent diseases before they take their toll? What if people and communities were never caught off guard by natural disasters? And what if we could unlock human potential, and make information and the benefits of AI universally accessible and useful? While there is much more to do, here is some of the encouraging progress we made this year.",
+      "id": "p37",
+      "zh": "在推进科技前沿时,我们应始终如一地提出如下问题:为什么?这都是为了什么?为了什么目的?在大赦国际方面加快进展,使我们得以开展大胆和雄心勃勃的工作,造福人民,提出和开始解决被认为无法解决的问题,包括:如果我们能发现,治疗和预防疾病之前,他们付出的代价?如果人们和社区从未受到自然灾害的困扰呢?如果我们能释放出人类的潜力,* 使资料和大赦国际的好处能够普遍获得和有用?虽然还有许多事情要做,在此,我们今年取得了一些令人鼓舞的进展。",
+      "en": "When advancing the frontiers of technology and science, we should consistently ask questions like: Why? What’s this all for? To what end? Accelerating progress with AI is making it possible for us to pursue bold and ambitious work to benefit people, and to ask and begin to address questions once considered impossible to solve including: What if we could detect, treat and prevent diseases before they take their toll? What if people and communities were never caught off guard by natural disasters? And what if we could unlock human potential, and make information and the benefits of AI universally accessible and useful? While there is much more to do, here is some of the encouraging progress we made this year."
+    },
+    {
+      "kind": "heading",
+      "text": "Health",
+      "id": "p38",
+      "zh": "卫生",
+      "en": "Health"
+    },
+    {
+      "kind": "list",
+      "text": "Our new open model CellGemma was designed to help accelerate cancer research by predicting how cells react to small-molecule drugs, cytokines, CRISPR perturbations, and treatments from patient tumor datasets.",
+      "id": "p39",
+      "zh": "我们新的开放模式细胞Gemma 旨在通过预测细胞如何与小分子药物反应来帮助加速癌症研究,细胞基,CRISPR扰动,以及来自患者肿瘤数据集的治疗.",
+      "en": "Our new open model CellGemma was designed to help accelerate cancer research by predicting how cells react to small-molecule drugs, cytokines, CRISPR perturbations, and treatments from patient tumor datasets."
+    },
+    {
+      "kind": "list",
+      "text": "We released MedGemma 2, an open model trained on clinical knowledge that helps developers build tools for healthcare.",
+      "id": "p40",
+      "zh": "我们释放了MedGemma 2,在临床知识方面受过培训的开放模式,帮助开发者建立保健工具。",
+      "en": "We released MedGemma 2, an open model trained on clinical knowledge that helps developers build tools for healthcare."
+    },
+    {
+      "kind": "list",
+      "text": "With AMIE and Co-Clinician, our research medical AI systems, we introduced the first audio-video telemedical agent, further tested real-time clinical video consultation capabilities, and conducted the first prospective real-world clinical study of conversational diagnostic AI with promising results. Putting doctors at the heart of our work, we are also testing helpful tools to support them in IRB-approved studies in U.S. centers.",
+      "id": "p41",
+      "zh": "与AMIE和联合临床师,我们的研究医学AI系统,我们引进了第一个 音频视频远程医疗智能体,进一步测试实时临床视频咨询能力,并进行了关于对话诊断AI的第一次预期现实世界临床研究,取得了有希望的结果。把医生放在我们工作的核心我们还在测试有用的工具 支持它们在美国的IRB批准的研究。中心。",
+      "en": "With AMIE and Co-Clinician, our research medical AI systems, we introduced the first audio-video telemedical agent, further tested real-time clinical video consultation capabilities, and conducted the first prospective real-world clinical study of conversational diagnostic AI with promising results. Putting doctors at the heart of our work, we are also testing helpful tools to support them in IRB-approved studies in U.S. centers."
+    },
+    {
+      "kind": "list",
+      "text": "In our breast cancer study with Imperial College London and the U.K.’s NHS, AI detected 25% of interval cancers previously missed in mammograms of 125,000 women, and a second study of 50,000 women found AI assistance could cut radiologist screening workloads by an estimated 40% by serving as an effective second reader.",
+      "id": "p42",
+      "zh": "在英国伦敦帝国学院和英国国民健康调查研究所的乳腺癌研究中,大赦国际发现,在125,000名妇女的乳房X光检查中,25%的间隔癌以前缺失。对50 000名妇女进行的第二次研究发现,AI的协助通过成为第二名有效的读者,可以将放射科医生的检查工作量减少约40%。",
+      "en": "In our breast cancer study with Imperial College London and the U.K.’s NHS, AI detected 25% of interval cancers previously missed in mammograms of 125,000 women, and a second study of 50,000 women found AI assistance could cut radiologist screening workloads by an estimated 40% by serving as an effective second reader."
+    },
+    {
+      "kind": "list",
+      "text": "Our AI research model for diabetic retinopathy screening (a leading cause of preventable blindness) hit an exciting milestone this year; it enabled our partners to conduct more than 1 million screenings for patients across hundreds of clinics in India, Thailand, and Australia. Our CXR model was used to screen more than 25,000 chest X-rays for lung disease like tuberculosis (TB) — an important step in the right direction, as 30-40% of people with TB go undiagnosed.",
+      "id": "p43",
+      "zh": "今年,我们AI的糖尿病肾上腺病筛查研究模式(可预防的失明的一个主要原因)达到了令人振奋的里程碑;它使我们的合作伙伴能够在印度数百个诊所对病人进行100多万次检查,泰国和澳大利亚。我们的CXR模型被用于筛选超过25,000个胸X射线的肺病如肺结核(TB)——这是朝着正确方向迈出的重要一步,30-40%的肺结核患者得不到诊断。",
+      "en": "Our AI research model for diabetic retinopathy screening (a leading cause of preventable blindness) hit an exciting milestone this year; it enabled our partners to conduct more than 1 million screenings for patients across hundreds of clinics in India, Thailand, and Australia. Our CXR model was used to screen more than 25,000 chest X-rays for lung disease like tuberculosis (TB) — an important step in the right direction, as 30-40% of people with TB go undiagnosed."
+    },
+    {
+      "kind": "heading",
+      "text": "Climate and crisis prediction, detection, and resilience",
+      "id": "p44",
+      "zh": "气候和危机预测,检测,和复原力",
+      "en": "Climate and crisis prediction, detection, and resilience"
+    },
+    {
+      "kind": "list",
+      "text": "In June, our Earthquake Alert system warned millions of people in Venezuela ahead of an earthquake, and in October, we extended Android earthquake alerts to cover more than 200 regions.",
+      "id": "p45",
+      "zh": "6月时,我们的地震警报系统 在地震发生前 警告了委内瑞拉数百万人并在10月,我们把Android地震警报扩大到200多个区域",
+      "en": "In June, our Earthquake Alert system warned millions of people in Venezuela ahead of an earthquake, and in October, we extended Android earthquake alerts to cover more than 200 regions."
+    },
+    {
+      "kind": "list",
+      "text": "We expanded our contrail avoidance technology to the Asia-Pacific region (partnering with Cathay Pacific) and over the North Atlantic (partnering with the U.K. government).",
+      "id": "p46",
+      "zh": "我们把我们的反向避免技术推广到亚太地区(与Cathay太平洋合作)和北大西洋(与英国合作)。国家权力机关和政府。",
+      "en": "We expanded our contrail avoidance technology to the Asia-Pacific region (partnering with Cathay Pacific) and over the North Atlantic (partnering with the U.K. government)."
+    },
+    {
+      "kind": "list",
+      "text": "To help detect and respond to wildfires, the FireSat program launched three new satellites and we expanded our wildfire boundary tracking to 34 countries. We saw the impact of this work in action: During wildfires in Spain and France, local news channels pointed people to Google Maps as an important source of information.",
+      "id": "p47",
+      "zh": "为了帮助侦测和应对野火,FireSat方案发射了三颗新的卫星,我们把我们的野火边界追踪扩大到34个国家。我们看到这项工作在行动方面的影响:在西班牙和法国的野火中当地新闻频道指出人们将Google地图作为重要信息来源.",
+      "en": "To help detect and respond to wildfires, the FireSat program launched three new satellites and we expanded our wildfire boundary tracking to 34 countries. We saw the impact of this work in action: During wildfires in Spain and France, local news channels pointed people to Google Maps as an important source of information."
+    },
+    {
+      "kind": "list",
+      "text": "Earlier this year, we shared how the National Hurricane Center used our WeatherNext model to better predict Hurricane Melissa’s landfall in Jamaica five days in advance.",
+      "id": "p48",
+      "zh": "今年早些时候,我们分享了国家飓风中心如何利用我们的WeatherNext模型,更好地预测飓风梅丽莎提前5天在牙买加登陆.",
+      "en": "Earlier this year, we shared how the National Hurricane Center used our WeatherNext model to better predict Hurricane Melissa’s landfall in Jamaica five days in advance."
+    },
+    {
+      "kind": "list",
+      "text": "Our Earth AI Planetary Prediction Engine (PPE) helped pinpoint 83% of emerging hotspots in the ongoing Ebola outbreak in the Democratic Republic of the Congo, beating current forecasting systems. In the U.S., PPE outperformed traditional models in identifying vulnerable communities across 21 CDC health indicators.",
+      "id": "p49",
+      "zh": "我们的地球AI行星预测引擎(PPE)帮助确定了刚果民主共和国当前埃博拉疫情中83%的新兴热点,击败当前预报系统 。在美国,个人防护设备在21个疾病控制中心健康指标中,在确定弱势社区方面,表现优于传统模式。",
+      "en": "Our Earth AI Planetary Prediction Engine (PPE) helped pinpoint 83% of emerging hotspots in the ongoing Ebola outbreak in the Democratic Republic of the Congo, beating current forecasting systems. In the U.S., PPE outperformed traditional models in identifying vulnerable communities across 21 CDC health indicators."
+    },
+    {
+      "kind": "list",
+      "text": "We continued to improve weather forecasting by open-sourcing models and datasets, and advancing the state of the art with WeatherNext 3, which learns directly from real-time observations to provide more timely and more localized predictions. Our open-source hybrid atmospheric model NeuralGCM combines a physics-based model and neural network model to more accurately simulate long-range global precipitation.",
+      "id": "p50",
+      "zh": "我们继续通过开源模型和数据集改进天气预报,并且与WeatherNext 3一起推进最新状态.直接从实时观测中吸取教训,以提供更及时和更本地化的预测。我国开源混合大气模型NeuralGCM结合物理模型和神经网络模型,更准确地模拟长程全球降水.",
+      "en": "We continued to improve weather forecasting by open-sourcing models and datasets, and advancing the state of the art with WeatherNext 3, which learns directly from real-time observations to provide more timely and more localized predictions. Our open-source hybrid atmospheric model NeuralGCM combines a physics-based model and neural network model to more accurately simulate long-range global precipitation."
+    },
+    {
+      "kind": "heading",
+      "text": "Economy",
+      "id": "p51",
+      "zh": "经济",
+      "en": "Economy"
+    },
+    {
+      "kind": "list",
+      "text": "We released the first AI & Economy ATLAS, which provided the most comprehensive look to date at how people are actually using AI at work and in daily life. ATLAS’s many findings included broad but shallow adoption of AI, its use as a complement to work and workers, as well as its extensive use outside of work.",
+      "id": "p52",
+      "zh": "我们发布了第一个AI & Economic ATLAS,它提供了迄今为止人们如何在工作和日常生活中实际使用AI的最全面的看法。ATLAS的许多结论包括广泛但肤浅地采用AI,将它用作对工作和工人的补充,及其在工作之外的广泛使用。",
+      "en": "We released the first AI & Economy ATLAS, which provided the most comprehensive look to date at how people are actually using AI at work and in daily life. ATLAS’s many findings included broad but shallow adoption of AI, its use as a complement to work and workers, as well as its extensive use outside of work."
+    },
+    {
+      "kind": "list",
+      "text": "We updated and expanded that work with the AI & Economy ATLAS 2.0, which highlighted 14 key findings, among them that internet access, not a person’s enthusiasm for using AI, is the biggest constraint to adoption of AI technology around the world.",
+      "id": "p53",
+      "zh": "我们更新并扩大了与AI & Economic ATLAS 2.0的合作,其中强调了14项关键调查结果,其中,互联网接入,而不是一个人对使用AI的热情,是全世界采用人工智能技术的最大制约因素。",
+      "en": "We updated and expanded that work with the AI & Economy ATLAS 2.0, which highlighted 14 key findings, among them that internet access, not a person’s enthusiasm for using AI, is the biggest constraint to adoption of AI technology around the world."
+    },
+    {
+      "kind": "list",
+      "text": "We found that scientists are using AI at higher rates than people in other professions, and those using AI report it helps them save an average of 8 hours a week. Scientists also reported that AI is enabling them to tackle new questions and areas of research exploration.",
+      "id": "p54",
+      "zh": "我们发现科学家使用AI的比率高于其他专业的人,以及使用人工智能报告的人 帮助他们 平均节省每周8小时。科学家们还报告说,大赦国际正在使它们能够处理新的问题和研究探索领域。",
+      "en": "We found that scientists are using AI at higher rates than people in other professions, and those using AI report it helps them save an average of 8 hours a week. Scientists also reported that AI is enabling them to tackle new questions and areas of research exploration."
+    },
+    {
+      "kind": "heading",
+      "text": "Languages and accessibility",
+      "id": "p55",
+      "zh": "语言和无障碍",
+      "en": "Languages and accessibility"
+    },
+    {
+      "kind": "list",
+      "text": "As we continue to use technology to break down the barriers between languages, we hit an exciting milestone: Our technologies and products now power everyday interactions in more than 300 languages, spoken by more than 7 billion people, representing 86% of the world’s population.",
+      "id": "p56",
+      "zh": "随着我们继续使用技术 打破语言之间的障碍,我们遇到一个令人兴奋的里程碑:我们的科技和产品 每天都用300多种语言进行交流超过70亿人发言,占世界人口的86%。",
+      "en": "As we continue to use technology to break down the barriers between languages, we hit an exciting milestone: Our technologies and products now power everyday interactions in more than 300 languages, spoken by more than 7 billion people, representing 86% of the world’s population."
+    },
+    {
+      "kind": "list",
+      "text": "We introduced Natively Adaptive Interfaces (NAI), an approach that uses AI to make accessibility a product’s default, not an afterthought.",
+      "id": "p57",
+      "zh": "我们引入了本土适应界面(NAI),一种利用人工智能使产品无法实现无障碍的方法,不是事后想出来的。",
+      "en": "We introduced Natively Adaptive Interfaces (NAI), an approach that uses AI to make accessibility a product’s default, not an afterthought."
+    },
+    {
+      "kind": "list",
+      "text": "We launched sign-language-to-text (SL2T), our breakthrough model powering new sign language features for Deaf and hard of hearing people.",
+      "id": "p58",
+      "zh": "我们推出了手语对文字(SL2T),我们的突破模式为聋人和听力困难的人 提供了新的手语功能",
+      "en": "We launched sign-language-to-text (SL2T), our breakthrough model powering new sign language features for Deaf and hard of hearing people."
+    },
+    {
+      "kind": "list",
+      "text": "We worked with the United Nations system to make UN data easier for anyone to search, understand, and use via the UN System Data Commons, which brings together data from across 26 UN system entities covering more than 4 billion people.",
+      "id": "p59",
+      "zh": "我们与联合国系统合作,使联合国的数据更容易供任何人搜索,明白吗?并通过联合国系统数据共同系统加以使用,它汇集了来自联合国系统26个实体的数据,涉及40多亿人。",
+      "en": "We worked with the United Nations system to make UN data easier for anyone to search, understand, and use via the UN System Data Commons, which brings together data from across 26 UN system entities covering more than 4 billion people."
+    },
+    {
+      "kind": "heading",
+      "text": "Advancing safety and responsibility",
+      "id": "p60",
+      "zh": "推进安全责任制.",
+      "en": "Advancing safety and responsibility"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Any transformative technology presents challenges, and this year we saw a glimpse of the potential risks with advanced AI systems. As part of our bold and responsible approach, we continued to update our Frontier Safety Framework for addressing severe risks that may emerge from frontier models, such as biosecurity or loss of control, and shared progress on how we’re applying our AI Principles to the development of our products and research. We also launched a number of tools to help ensure safety and security keep pace with technological developments.",
+      "id": "p61",
+      "zh": "任何变革性技术都带来挑战,今年我们看到了使用先进的人工智能系统的潜在风险。作为我们大胆和负责任的方针的一部分,我们继续更新我们的边境安全框架,以应对边境模式可能产生的严重风险,诸如生物安保或失去控制,分享我们如何运用AI原则开发产品与研究的进展。我们还推出了一些工具,帮助确保安全和安保跟上技术发展的步伐。",
+      "en": "Any transformative technology presents challenges, and this year we saw a glimpse of the potential risks with advanced AI systems. As part of our bold and responsible approach, we continued to update our Frontier Safety Framework for addressing severe risks that may emerge from frontier models, such as biosecurity or loss of control, and shared progress on how we’re applying our AI Principles to the development of our products and research. We also launched a number of tools to help ensure safety and security keep pace with technological developments."
+    },
+    {
+      "kind": "list",
+      "text": "We improved and expanded SynthID, our industry-leading digital watermarking technology that was named one of TIME’s best inventions of 2026. SynthID Detector makes it easy for anyone to check if an image, video, or audio file was made with AI models from Google or our partners.",
+      "id": "p62",
+      "zh": "我们改进和扩充了合成器,我们工业领先的数码水印技术 被命名为时代最优秀的发明之一 2026年。合成ID探测器让任何人很容易 检查一个图像,视频,或用Google或我们合作伙伴的AI模型制作音频文件.",
+      "en": "We improved and expanded SynthID, our industry-leading digital watermarking technology that was named one of TIME’s best inventions of 2026. SynthID Detector makes it easy for anyone to check if an image, video, or audio file was made with AI models from Google or our partners."
+    },
+    {
+      "kind": "list",
+      "text": "With SynthID Bio, we pushed this approach further and developed a proof-of-concept watermarking technology for labeling and detecting AI-generated proteins. And we established our bioresilience program that aims to prevent threat actors from misusing our models, while ensuring that governments, experts, and our teams can harness AI to build a more resilient world.",
+      "id": "p63",
+      "zh": "与合成生物公司,我们进一步推进了这个方法,并开发了一种证明概念的水标记技术,用于标签和检测AI生成的蛋白质.我们建立了我们的生物复原力方案 旨在防止威胁行为者滥用我们的模型,在确保各国政府,专家,我们的团队可以利用人工智能来建立一个更具有复原力的世界。",
+      "en": "With SynthID Bio, we pushed this approach further and developed a proof-of-concept watermarking technology for labeling and detecting AI-generated proteins. And we established our bioresilience program that aims to prevent threat actors from misusing our models, while ensuring that governments, experts, and our teams can harness AI to build a more resilient world."
+    },
+    {
+      "kind": "list",
+      "text": "Our Fairwind Program gives trusted cyber defenders in government and enterprises access to powerful Gemini models like Gemini Titanium to help them defend critical systems.",
+      "id": "p64",
+      "zh": "我们的Fairwind计划让政府和企业中受信任的网络维权者能够接触强大的双子星模型,如双子星泰坦尼姆,帮助他们防御关键系统.",
+      "en": "Our Fairwind Program gives trusted cyber defenders in government and enterprises access to powerful Gemini models like Gemini Titanium to help them defend critical systems."
+    },
+    {
+      "kind": "list",
+      "text": "AlphaProof Code solved a grand security challenge: mathematically proving key security properties of the code underlying the protocol that protects private conversations in apps like Signal and Google Messages. This lays the foundation for securing other critical systems across health, energy, governments, infrastructure, and other sectors.",
+      "id": "p65",
+      "zh": "AlphaProof代码解决了重大安全挑战:在Signal和Google Messages等应用软件中保护私人对话的协议背后的代码的关键安全属性进行数学验证.这为确保整个卫生领域的其他关键系统奠定了基础,能源,各国政府,基础设施,以及其他部门。",
+      "en": "AlphaProof Code solved a grand security challenge: mathematically proving key security properties of the code underlying the protocol that protects private conversations in apps like Signal and Google Messages. This lays the foundation for securing other critical systems across health, energy, governments, infrastructure, and other sectors."
+    },
+    {
+      "kind": "list",
+      "text": "We also continued to share our approach to building data centers in a way that benefits local communities and detailed our sustainability performance and work to minimize AI’s footprint while maximizing its positive impact on the environment, people, and communities.",
+      "id": "p66",
+      "zh": "我们还继续分享我们建立数据中心的方法,其方式有利于当地社区,并详细介绍我们的可持续性业绩和尽量减少AI的工作。在最大限度地扩大其对环境的积极影响的同时,人类,社区。",
+      "en": "We also continued to share our approach to building data centers in a way that benefits local communities and detailed our sustainability performance and work to minimize AI’s footprint while maximizing its positive impact on the environment, people, and communities."
+    },
+    {
+      "kind": "list",
+      "text": "Stewarding this transformative technology safely and responsibly also requires bold thinking about its implications for society. This year, we founded the DeepMind Institute to spur the interdisciplinary research, collaboration, and debate that can help answer the most critical technical and societal questions that arise with advanced AI, from a standards framework for frontier AI and understanding model reasoning to the technology’s economic implications and why everyone should benefit from AI.",
+      "id": "p67",
+      "zh": "安全和负责任地管理这种变革性技术也需要大胆地思考它对社会的影响。今年,我们创建了深明研究所 以刺激跨学科的研究,合作,以及有助于回答高级大赦国际提出的最关键的技术和社会问题的辩论,从前沿AI的标准框架到理解技术的经济影响和为什么每个人都应该从AI中受益。",
+      "en": "Stewarding this transformative technology safely and responsibly also requires bold thinking about its implications for society. This year, we founded the DeepMind Institute to spur the interdisciplinary research, collaboration, and debate that can help answer the most critical technical and societal questions that arise with advanced AI, from a standards framework for frontier AI and understanding model reasoning to the technology’s economic implications and why everyone should benefit from AI."
+    },
+    {
+      "kind": "heading",
+      "text": "Looking ahead",
+      "id": "p68",
+      "zh": "展望未来",
+      "en": "Looking ahead"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The incredible array of advances in 2026 reflects our approach to developing AI that is useful and benefits people, the economy, science, and society. With so much happening in AI at such a rapid pace, it can be difficult to follow developments in the field and understand what they mean for people’s lives. So we wanted to provide specifics to help show with tangible examples what we mean when we say our approach to AI is bold and responsible. Being bold doesn’t mean being reckless — it means being ambitious about building and applying this technology to solve urgent problems and create new opportunities for humanity’s progress.",
+      "id": "p69",
+      "zh": "2026年令人难以置信的进步 反映了我们开发人工智能的方法 有用而且有益于人们经济,科学,以及社会。如此之快的AI里发生了这么多事很难跟踪实地的发展,也很难了解这些发展对人民生活的意义。因此,我们想提供具体细节,帮助以具体的例子来显示,当我们说我们对待AI的方法是大胆和负责任的时,我们意味着什么.大胆并不意味着鲁莽——这意味着雄心勃勃地建设和应用这一技术来解决紧迫问题,并为人类创造新的机会。进展。",
+      "en": "The incredible array of advances in 2026 reflects our approach to developing AI that is useful and benefits people, the economy, science, and society. With so much happening in AI at such a rapid pace, it can be difficult to follow developments in the field and understand what they mean for people’s lives. So we wanted to provide specifics to help show with tangible examples what we mean when we say our approach to AI is bold and responsible. Being bold doesn’t mean being reckless — it means being ambitious about building and applying this technology to solve urgent problems and create new opportunities for humanity’s progress."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As we look to 2027, we’re excited to continue partnering across society to advance the frontier safely and responsibly, and to deliver benefits from AI to people everywhere.",
+      "id": "p70",
+      "zh": "当我们展望2027年,我们兴奋地继续结成全社会的伙伴关系, 以安全和负责任地推进边境,并且向各地人民提供AI的好处。",
+      "en": "As we look to 2027, we’re excited to continue partnering across society to advance the frontier safely and responsibly, and to deliver benefits from AI to people everywhere."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p3",
+      "zh": "我们把我们大胆的愿景与对责任的坚定承诺结合起来。对我们来说,责任的很大一部分意味着不让AI的能力超过我们的安全和风险缓解。",
+      "en": "We pair our bold vision with an unshakable commitment to responsibility. To us, a big part of being responsible means not letting AI capabilities outpace our safety and risk mitigation."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "我们想不出比今年最令人印象深刻的研究突破 — — 由许多令人难以置信的团队促成的 — — 更有效说明我们的方法。横跨谷歌.",
+      "en": "We can’t think of a more effective illustration of our approach than some of this year’s most impressive research breakthroughs — all made possible by the many incredible teams across Google."
+    },
+    {
+      "paragraphId": "p15",
+      "zh": "Google对AI的全封闭方式,从芯片和模型到信任和安全研究,使我们对AI时代所需的基础设施有独特的了解.2026年(民国2026年),任 ⁇ 州刺史,同平章事.由于日用处理装置(TPU)的使用箱发生爆炸,我们采取了一种专门的方法,设计不同的芯片和系统,以满足不同的培训和推断需要。我们的优势也帮助我们预测工程研究,在研究月球拍摄时,我们需要应对技术挑战。",
+      "en": "Google’s full-stack approach to AI, from chips and models to trust and safety research, gives us a unique understanding of the infrastructure needed for the AI era. In 2026, as use cases for Tensor Processing Units (TPUs) exploded, we took a specialized approach, designing different chips and systems to meet different needs for training and inference."
+    },
+    {
+      "paragraphId": "p16",
+      "zh": "我们第八代TPU于4月推出,标志着“一刀切”办法的结束,为培训(TPU 8t)和推理(TPU 8i)专门设计了两个版本,分别是:",
+      "en": "The launch of our eighth-generation TPUs in April marked the end of the “one-chip-fits-all” approach, with two specialized versions purpose-built for training (TPU 8t) and inference (TPU 8i), respectively."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "175fc9d438d7971e645e0c9da5d8e49a9a4ebb5aebb8778bb9d5b39a70dc4110"
+}

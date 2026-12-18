@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-d83a856607b58afde171",
+  "url": "https://openai.com/index/market-beyond-your-means",
+  "sourceTitle": "Market beyond your means",
+  "status": "ready",
+  "attemptedAt": "2026-12-18T20:31:48.815925+00:00",
+  "fetchedAt": "2026-12-18T20:31:52.225381+00:00",
+  "finalURL": "https://openai.com/index/market-beyond-your-means/",
+  "language": "en",
+  "originalTitle": "Market beyond your means",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team.",
+      "id": "p1",
+      "zh": "ChatGPT for Marketing 帮助你把一个想法变成整个运动,不论你的团队大小",
+      "en": "ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As marketers, we’ve learned to edit our ambition to fit our resources, often before we’ve even written the brief.",
+      "id": "p2",
+      "zh": "作为推销员,我们学会了编辑我们的雄心壮志 以适应我们的资源,我们经常在写简报之前,",
+      "en": "As marketers, we’ve learned to edit our ambition to fit our resources, often before we’ve even written the brief."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Today we’re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have. The new Marketing plugin connects ChatGPT to the tools you already use and draws on your customer research, brand guidelines, and past campaigns to help you plan, create, and measure your next one.",
+      "id": "p3",
+      "zh": "今天我们推出ChatGPT供市场营销, 帮助团队用他们拥有的资源,新的营销插件将ChatGPT与您已经使用的工具连接起来,并借鉴您的客户研究,品牌准则,以及过去为帮助你们而设的计划,创建,并测量你的下一个。",
+      "en": "Today we’re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have. The new Marketing plugin connects ChatGPT to the tools you already use and draws on your customer research, brand guidelines, and past campaigns to help you plan, create, and measure your next one."
+    },
+    {
+      "kind": "paragraph",
+      "text": "When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process. You show ChatGPT where your context lives - guides, templates, design systems, research, and more. Every time you use the Marketing plugin, it pulls in the right context to ensure that all the work you produce is consistent and on brand.",
+      "id": "p4",
+      "zh": "当你开始ChatGPT的营销,该插件帮助 ChatGPT 学习您如何运行您的进程 。你向ChatGPT展示你住的地方 - 向导,模板,设计系统,研究,还有更多每次你使用营销插件,它在正确的背景中拉动,以确保你所制作的所有作品都是一致的,在品牌上.",
+      "en": "When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process. You show ChatGPT where your context lives - guides, templates, design systems, research, and more. Every time you use the Marketing plugin, it pulls in the right context to ensure that all the work you produce is consistent and on brand."
+    },
+    {
+      "kind": "heading",
+      "text": "Find out what your customers really think",
+      "id": "p5",
+      "zh": "问问你的顾客到底怎么想的",
+      "en": "Find out what your customers really think"
+    },
+    {
+      "kind": "paragraph",
+      "text": "See how ChatGPT uses interview notes from Slack, past projects, and a survey to suggest what to explore and how to reach your audience.",
+      "id": "p6",
+      "zh": "看看ChatGPT如何使用来自Slack的采访笔记,过去的项目,并进行一项调查,建议如何探索和如何向观众传达。",
+      "en": "See how ChatGPT uses interview notes from Slack, past projects, and a survey to suggest what to explore and how to reach your audience."
+    },
+    {
+      "kind": "paragraph",
+      "text": "What’s stopping [audience] from trying [product]? Compare our customer interviews with recent public reviews. Show me where they disagree and link each finding to its source.",
+      "id": "p7",
+      "zh": "是什么阻止[观众]尝试[产 ?比较我们的客户访谈 与最近的公开评论。给我看看他们不同意的地方 把每个发现都和它的源头联系起来",
+      "en": "What’s stopping [audience] from trying [product]? Compare our customer interviews with recent public reviews. Show me where they disagree and link each finding to its source."
+    },
+    {
+      "kind": "paragraph",
+      "text": "(opens in a new window)",
+      "id": "p8",
+      "zh": "(在新窗口打开)",
+      "en": "(opens in a new window)"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Illustrative examples. App access depends on your setup and permissions.",
+      "id": "p9",
+      "zh": "譬喻诸法.应用访问取决于您的设置和权限 。",
+      "en": "Illustrative examples. App access depends on your setup and permissions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Turn a toothpaste brief into an eight-second ad",
+      "id": "p10",
+      "zh": "把牙膏简况变成八秒的广告",
+      "en": "Turn a toothpaste brief into an eight-second ad"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Partner plugins let you bring the tools you already use into ChatGPT, from the first question you ask about your audience to the results you review after launch.",
+      "id": "p11",
+      "zh": "合伙人插件允许您将您已经使用的工具带入 ChatGPT,从你问的第一个问题 关于你的听众 到发布后你审查的结果。",
+      "en": "Partner plugins let you bring the tools you already use into ChatGPT, from the first question you ask about your audience to the results you review after launch."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Gather brand guidelines and assets. Find the approved product photos in Dropbox or Brandfolder, check the voice guide in Notion, or catch up on the changes your team agreed to in Slack.",
+      "id": "p12",
+      "zh": "收集品牌准则和资产。在 Dropbox 或 Brandfolder 中查找批准的产品照片,请检查Notion中的语音指南,或者赶上你团队在Slack同意的改变",
+      "en": "Gather brand guidelines and assets. Find the approved product photos in Dropbox or Brandfolder, check the voice guide in Notion, or catch up on the changes your team agreed to in Slack."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Research customers and markets. Compare what people search for in Ahrefs or Profound with what they tell you in SurveyMonkey. Use Exa or Tinyfish to see how competitors answer the same questions.",
+      "id": "p13",
+      "zh": "研究客户和市场.比较人们在Ahrefs或Profound中寻找的东西 和他们在SurveyMonkey中告诉你的东西使用Exa或Tinyfish来观察竞争对手如何回答同样的问题.",
+      "en": "Research customers and markets. Compare what people search for in Ahrefs or Profound with what they tell you in SurveyMonkey. Use Exa or Tinyfish to see how competitors answer the same questions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Plan campaigns and write briefs. Start with the launch plan in Asana, Airtable, Hightouch, or monday.com, then turn the brief into a pitch your team can review in Gamma or Beautiful.ai.",
+      "id": "p14",
+      "zh": "计划运动和编写简报。从阿萨纳的发射计划开始机票,海图奇,或 周一.com, (中文(简体) ).然后把简报变成一个 团队可以用Gamma或Beautiful.ai来审查的投手。",
+      "en": "Plan campaigns and write briefs. Start with the launch plan in Asana, Airtable, Hightouch, or monday.com, then turn the brief into a pitch your team can review in Gamma or Beautiful.ai."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Design visuals and landing pages. Explore ad concepts in Adobe Creative Cloud, Canva, or Figma. With Replit or Lovable you can mock up the page people see when they click.",
+      "id": "p15",
+      "zh": "设计视觉和登陆页.探索Adobe Creative Cloud中的广告概念,坎瓦岛,或法格玛。有了Replit或Lovable,你可以嘲笑人们点击时看到的页面.",
+      "en": "Design visuals and landing pages. Explore ad concepts in Adobe Creative Cloud, Canva, or Figma. With Replit or Lovable you can mock up the page people see when they click."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Create videos, audio, and ads. Explore a new opening shot with Higgsfield or Magnific, cut a shorter version with CapCut, vidIQ, Adobe Express, or Remotion, or try a different soundtrack with Suno.",
+      "id": "p16",
+      "zh": "创建视频,音频,还有广告探索与希格斯菲尔德或壮丽的新开场镜头,与 CapCut 剪接一个较短的版本,维迪尔克,阿多比快车或恢复,或者和Suno一起尝试不同的音轨.",
+      "en": "Create videos, audio, and ads. Explore a new opening shot with Higgsfield or Magnific, cut a shorter version with CapCut, vidIQ, Adobe Express, or Remotion, or try a different soundtrack with Suno."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Manage channels and measure results. Draft emails for ActiveCampaign, Salesforce Marketing Cloud or HubSpot and social posts for Postiz. After launch, compare results with Adobe Customer Journey Analytics and Supermetrics to see which channels brought people back.",
+      "id": "p17",
+      "zh": "管理渠道和衡量结果。为 ActiveCampaign 起草邮件草稿,销售力量营销云或HubSpot 和 Postiz 的社会职位。发射后,将结果与Adobe客户机分析仪和超度测量仪进行比较,以了解哪些频道将人带回.",
+      "en": "Manage channels and measure results. Draft emails for ActiveCampaign, Salesforce Marketing Cloud or HubSpot and social posts for Postiz. After launch, compare results with Adobe Customer Journey Analytics and Supermetrics to see which channels brought people back."
+    },
+    {
+      "kind": "paragraph",
+      "text": "1 of 7",
+      "id": "p18",
+      "zh": "7个中的1个",
+      "en": "1 of 7"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Adspirer with ChatGPT has changed how our marketing and Ads team works. Building a campaign used to take about one-two hours; now it takes under ten minutes. The same goes for analysis: instead of logging into each platform and building reports by hand, anyone on the team can ask what is driving conversions and where budget is being wasted, then decide what to do and make the change in the same conversation. That speed means reporting is quick and every campaign manager has in-depth analysis capabilities, so we make better decisions faster because the analysis is always there when we need it.”",
+      "id": "p19",
+      "zh": "我们的市场营销和Ads团队运作方式已经改变。开展一场运动,用时约1至2小时;现在需要不到十分钟。分析也是如此:而不是通过人工登录每个平台和建筑报告,团队中的任何人都可以问什么是驱动转换 和在哪里预算被浪费,然后决定怎么做 并做出改变 在同一个谈话。速度意味着报告速度快 每个竞选经理都有深入分析能力因此,我们更快地作出更好的决定,因为分析总是在我们需要的时候进行。”",
+      "en": "“Adspirer with ChatGPT has changed how our marketing and Ads team works. Building a campaign used to take about one-two hours; now it takes under ten minutes. The same goes for analysis: instead of logging into each platform and building reports by hand, anyone on the team can ask what is driving conversions and where budget is being wasted, then decide what to do and make the change in the same conversation. That speed means reporting is quick and every campaign manager has in-depth analysis capabilities, so we make better decisions faster because the analysis is always there when we need it.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Rima Mattok, Demand Generation Director, Taboola",
+      "id": "p20",
+      "zh": "- 里玛·马托克,需求生成主任,塔博拉语Name",
+      "en": "—Rima Mattok, Demand Generation Director, Taboola"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Taboola",
+      "id": "p21",
+      "zh": "塔博拉语Name",
+      "en": "Taboola"
+    },
+    {
+      "kind": "paragraph",
+      "text": "TheStreet",
+      "id": "p22",
+      "zh": "街头",
+      "en": "TheStreet"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Showpass",
+      "id": "p23",
+      "zh": "显示通道",
+      "en": "Showpass"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Webistry",
+      "id": "p24",
+      "zh": "网络作家",
+      "en": "Webistry"
+    },
+    {
+      "kind": "paragraph",
+      "text": "TinyTap",
+      "id": "p25",
+      "zh": "微缩图",
+      "en": "TinyTap"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Stoke",
+      "id": "p26",
+      "zh": "斯托克语Name",
+      "en": "Stoke"
+    },
+    {
+      "kind": "paragraph",
+      "text": "NRG",
+      "id": "p27",
+      "zh": "NRG 国家资源局",
+      "en": "NRG"
+    },
+    {
+      "kind": "list",
+      "text": "Taboola",
+      "id": "p28",
+      "zh": "塔博拉语Name",
+      "en": "Taboola"
+    },
+    {
+      "kind": "list",
+      "text": "TheStreet",
+      "id": "p29",
+      "zh": "街头",
+      "en": "TheStreet"
+    },
+    {
+      "kind": "list",
+      "text": "Showpass",
+      "id": "p30",
+      "zh": "显示通道",
+      "en": "Showpass"
+    },
+    {
+      "kind": "list",
+      "text": "Webistry",
+      "id": "p31",
+      "zh": "网络作家",
+      "en": "Webistry"
+    },
+    {
+      "kind": "list",
+      "text": "TinyTap",
+      "id": "p32",
+      "zh": "微缩图",
+      "en": "TinyTap"
+    },
+    {
+      "kind": "list",
+      "text": "Stoke",
+      "id": "p33",
+      "zh": "斯托克语Name",
+      "en": "Stoke"
+    },
+    {
+      "kind": "list",
+      "text": "NRG",
+      "id": "p34",
+      "zh": "NRG 国家资源局",
+      "en": "NRG"
+    },
+    {
+      "kind": "heading",
+      "text": "You can just make things.",
+      "id": "p35",
+      "zh": "你可以随便做点什么",
+      "en": "You can just make things."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Think of the last idea you talked yourself out of. What would you make first?",
+      "id": "p36",
+      "zh": "想想你劝自己放弃的最后一个想法你要先做点什么?",
+      "en": "Think of the last idea you talked yourself out of. What would you make first?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Install the Marketing plugin⁠ To get started, install the Marketing plugin in ChatGPT, connect your tools, and build your brand identity in a marketing Space. Tell ChatGPT where to look for brand guidelines, templates, and past campaigns, then review what it finds and choose what to save for future projects.",
+      "id": "p37",
+      "zh": "安装营销插件QQ 启动安装 ChatGPT 的营销插件,连接您的工具,并在市场空间里建立你的品牌身份告诉ChatGPT在哪里寻找品牌指南,模板,和过去的运动,然后审查它发现什么,并选择为未来项目节省什么。",
+      "en": "Install the Marketing plugin⁠ To get started, install the Marketing plugin in ChatGPT, connect your tools, and build your brand identity in a marketing Space. Tell ChatGPT where to look for brand guidelines, templates, and past campaigns, then review what it finds and choose what to save for future projects."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Availability varies by plan, region, and workspace settings. See the Help Center⁠ for admin controls.",
+      "id": "p38",
+      "zh": "提供情况因计划而异,区域,和工作空间设置。管理控制请见帮助中心。",
+      "en": "Availability varies by plan, region, and workspace settings. See the Help Center⁠ for admin controls."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "ChatGPT for Marketing 帮助你把一个想法变成整个运动,不论你的团队大小",
+      "en": "ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "今天我们推出ChatGPT供市场营销, 帮助团队用他们拥有的资源,新的营销插件将ChatGPT与您已经使用的工具连接起来,并借鉴您的客户研究,品牌准则,以及过去为帮助你们而设的计划,创建,并测量你的下一个。",
+      "en": "Today we’re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have. The new Marketing plugin connects ChatGPT to the tools you already use and draws on your customer research, brand guidelines, and past campaigns to help you plan, create, and measure your next one."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "当你开始ChatGPT的营销,该插件帮助 ChatGPT 学习您如何运行您的进程 。你向ChatGPT展示你住的地方 - 向导,模板,设计系统,研究,还有更多每次你使用营销插件,它在正确的背景中拉动,以确保你所制作的所有作品都是一致的,在品牌上.",
+      "en": "When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process. You show ChatGPT where your context lives - guides, templates, design systems, research, and more."
+    },
+    {
+      "paragraphId": "p19",
+      "zh": "我们的市场营销和Ads团队运作方式已经改变。开展一场运动,用时约1至2小时;现在需要不到十分钟。",
+      "en": "“Adspirer with ChatGPT has changed how our marketing and Ads team works. Building a campaign used to take about one-two hours; now it takes under ten minutes."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "cc62ff00a4b5edca5e662a257731d93b210eb6d777fd58755d0310882a79e5a5"
+}

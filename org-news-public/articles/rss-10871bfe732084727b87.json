@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-10871bfe732084727b87",
+  "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+  "sourceTitle": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+  "status": "ready",
+  "attemptedAt": "2026-12-18T20:32:00.821797+00:00",
+  "fetchedAt": "2026-12-18T20:32:16.422041+00:00",
+  "finalURL": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+  "language": "en",
+  "originalTitle": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+  "author": "heathera",
+  "blocks": [
+    {
+      "kind": "heading",
+      "text": "Muse: The AI Agent That Works for You",
+      "id": "p1",
+      "zh": "缪斯:为你效劳的AI智能体",
+      "en": "Muse: The AI Agent That Works for You"
+    },
+    {
+      "kind": "heading",
+      "text": "Personal Superintelligence for Everyone",
+      "id": "p2",
+      "zh": "为每个人提供个人超级情报",
+      "en": "Personal Superintelligence for Everyone"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We launched Muse, the world’s first personal AI agent. Muse doesn’t just answer questions, it actually does the work for you and connects to apps you already use everyday. Have it fill out forms, send invites for a party, or sell your car for the best price.",
+      "id": "p3",
+      "zh": "我们启动了Muse,全球首个个人AI代理商.Muse不只是回答问题,它实际上为您做了工作,并连接到您已经每天使用的应用程序。叫它填写表格发宴邀请函,或者以最好的价格卖掉你的车",
+      "en": "We launched Muse, the world’s first personal AI agent. Muse doesn’t just answer questions, it actually does the work for you and connects to apps you already use everyday. Have it fill out forms, send invites for a party, or sell your car for the best price."
+    },
+    {
+      "kind": "heading",
+      "text": "The Models Behind Muse and Meta AI",
+      "id": "p4",
+      "zh": "Muse和Meta AI背后的模型",
+      "en": "The Models Behind Muse and Meta AI"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We launched more than a dozen AI models within the Muse family, starting with Muse Spark, our flagship model purpose-built for our products. It’s used within Muse and Meta AI along with specialized models trained using our frontier model Muse Wonder to bring capabilities like Active Memory and Active Focus to our products.",
+      "id": "p5",
+      "zh": "我们在Muse家族里推出了十多个AI模型,从Muse Spark开始,我们的旗舰模型 专为我们的产品而设。在Muse和Meta AI内部使用, 以及使用我们的前沿模型Muse Wonder训练的专业模型,产品。",
+      "en": "We launched more than a dozen AI models within the Muse family, starting with Muse Spark, our flagship model purpose-built for our products. It’s used within Muse and Meta AI along with specialized models trained using our frontier model Muse Wonder to bring capabilities like Active Memory and Active Focus to our products."
+    },
+    {
+      "kind": "heading",
+      "text": "Your Muse, Your Way",
+      "id": "p6",
+      "zh": "你的缪斯,汝之道则",
+      "en": "Your Muse, Your Way"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We developed ways to customize your Muse.",
+      "id": "p7",
+      "zh": "我们研究了如何定制你的Muse",
+      "en": "We developed ways to customize your Muse."
+    },
+    {
+      "kind": "list",
+      "text": "Muse Charm is the first device made for your personal AI agent, with your Muse front and center. Hand off a task and your Muse gets it done.",
+      "id": "p8",
+      "zh": "Muse Charm是为您的个人人工智能代理制造的第一台设备,与你的缪斯前方和中心。交出一个任务,你的缪斯得到它。",
+      "en": "Muse Charm is the first device made for your personal AI agent, with your Muse front and center. Hand off a task and your Muse gets it done."
+    },
+    {
+      "kind": "list",
+      "text": "Design a shopping hub, school dashboard, trip planner, and more with Muse Spaces.",
+      "id": "p9",
+      "zh": "设计一个购物中心,学校仪表板,旅行计划员,以及更多关于Muse Spaces。",
+      "en": "Design a shopping hub, school dashboard, trip planner, and more with Muse Spaces."
+    },
+    {
+      "kind": "list",
+      "text": "Think out loud and give your Muse a voice.",
+      "id": "p10",
+      "zh": "大声想想,给你的缪斯一个声音。",
+      "en": "Think out loud and give your Muse a voice."
+    },
+    {
+      "kind": "heading",
+      "text": "Bring Your Ideas to Life With Muse Video 2 and Muse Image 2",
+      "id": "p11",
+      "zh": "用Muse Video 2 和 Muse Image 2 将你的想法带给生活",
+      "en": "Bring Your Ideas to Life With Muse Video 2 and Muse Image 2"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We introduced Muse Video 2 and Muse Image 2, our most capable models for creating and editing videos and images. Build full stories scene-by-scene with synchronized sound, dialogue, and consistent characters. You set the creative direction and Muse works as your creative partner to get it done.",
+      "id": "p12",
+      "zh": "我们介绍了Muse视频2和Muse图像2。我们最能创造和编辑视频和图像的模型。以同步声音制作完整的故事场景对话,和一致的人物。你设定了创作方向,穆斯作为你的创作伙伴来完成它.",
+      "en": "We introduced Muse Video 2 and Muse Image 2, our most capable models for creating and editing videos and images. Build full stories scene-by-scene with synchronized sound, dialogue, and consistent characters. You set the creative direction and Muse works as your creative partner to get it done."
+    },
+    {
+      "kind": "heading",
+      "text": "Muse for Small Business",
+      "id": "p13",
+      "zh": "小企业博物馆",
+      "en": "Muse for Small Business"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In September, we announced Muse for Small Business to help the over 500M small businesses on Meta’s apps grow and run their businesses. Give Muse a goal like finding customers or managing inventory, and it gets it done. Muse connects to Meta Business Manager, Canva, HubSpot, QuickBooks, and more to turn insights into action.",
+      "id": "p14",
+      "zh": "九月, ⁇ .我们宣布Muse for Small Business帮助Meta的应用上超过500万家小企业成长并经营企业。给Muse一个目标,比如寻找客户或管理库存,并得到了它做到这一点。Muse 连接到 Meta 商业管理器,坎瓦岛,枢纽点,快书以及更多的将见解转化为行动。",
+      "en": "In September, we announced Muse for Small Business to help the over 500M small businesses on Meta’s apps grow and run their businesses. Give Muse a goal like finding customers or managing inventory, and it gets it done. Muse connects to Meta Business Manager, Canva, HubSpot, QuickBooks, and more to turn insights into action."
+    },
+    {
+      "kind": "heading",
+      "text": "The Future Is for Everyone",
+      "id": "p15",
+      "zh": "未来是每个人的",
+      "en": "The Future Is for Everyone"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Mark laid out his vision for a positive AI future in which personal superintelligence improves lives and empowers individuals. We’re building on this vision to help ensure the future is for everyone – not just by advancing technology, but by supporting education, economic opportunity, and sustainable communities so everyone can share in the benefits.",
+      "id": "p16",
+      "zh": "马克阐述了他对于一个积极的AI未来的愿景,在这个未来中,个人的超级智能可以改善生活,增强个人的能力.不仅通过科技进步,但通过支持教育,经济机会,和可持续社区,以便每个人都能分享利益。",
+      "en": "Mark laid out his vision for a positive AI future in which personal superintelligence improves lives and empowers individuals. We’re building on this vision to help ensure the future is for everyone – not just by advancing technology, but by supporting education, economic opportunity, and sustainable communities so everyone can share in the benefits."
+    },
+    {
+      "kind": "heading",
+      "text": "Data Centers, Sustainability, and Community Investment",
+      "id": "p17",
+      "zh": "数据中心可持续性,社区投资",
+      "en": "Data Centers, Sustainability, and Community Investment"
+    },
+    {
+      "kind": "heading",
+      "text": "Creating Jobs and Supporting Our Data Center Communities",
+      "id": "p18",
+      "zh": "创造就业和支持我们的数据中心社区",
+      "en": "Creating Jobs and Supporting Our Data Center Communities"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re building industry-leading AI data centers to help deliver personal superintelligence for all. We launched America’s Workforce Academy to provide free, paid training and guaranteed job placement for skilled workers to build and grow this infrastructure. And our grants programs continue to provide direct funding to schools and nonprofits in the towns where we operate data centers.",
+      "id": "p19",
+      "zh": "帮助为所有人提供个人超级情报。我们创办了美国劳动力学院 提供免费的,为技术工人提供有偿培训和有保障的工作安置,以建设和发展这一基础设施。我们的赠款方案继续向我们经营数据中心的城镇的学校和非营利组织提供直接资金。",
+      "en": "We’re building industry-leading AI data centers to help deliver personal superintelligence for all. We launched America’s Workforce Academy to provide free, paid training and guaranteed job placement for skilled workers to build and grow this infrastructure. And our grants programs continue to provide direct funding to schools and nonprofits in the towns where we operate data centers."
+    },
+    {
+      "kind": "heading",
+      "text": "Sustainability and Energy Advancements",
+      "id": "p20",
+      "zh": "可持续性和能源进步",
+      "en": "Sustainability and Energy Advancements"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We continued to advance clean energy and low carbon solutions for our data centers with:",
+      "id": "p21",
+      "zh": "我们继续推进我们数据中心的清洁能源和低碳解决方案,方法是:",
+      "en": "We continued to advance clean energy and low carbon solutions for our data centers with:"
+    },
+    {
+      "kind": "list",
+      "text": "Three nuclear energy agreements to support up to 6.6 GW of reliable energy by 2035",
+      "id": "p22",
+      "zh": "三项核能协定,到2035年支持高达6.6千兆瓦的可靠能源",
+      "en": "Three nuclear energy agreements to support up to 6.6 GW of reliable energy by 2035"
+    },
+    {
+      "kind": "list",
+      "text": "Several long-term purchase agreements to bring clean manufacturing to the industries that support our data centers",
+      "id": "p23",
+      "zh": "达成若干长期采购协议,为支持我们数据中心的行业提供清洁制造业服务",
+      "en": "Several long-term purchase agreements to bring clean manufacturing to the industries that support our data centers"
+    },
+    {
+      "kind": "list",
+      "text": "Two partnerships to help deliver reliable power with space solar and long duration storage",
+      "id": "p24",
+      "zh": "建立两个伙伴关系,帮助提供可靠的空间太阳能和长期储存电力",
+      "en": "Two partnerships to help deliver reliable power with space solar and long duration storage"
+    },
+    {
+      "kind": "heading",
+      "text": "A Look Inside Our Data Centers",
+      "id": "p25",
+      "zh": "我们的数据中心内部的外观",
+      "en": "A Look Inside Our Data Centers"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We gave developer creator Tom Shaw an inside look at our AI infrastructure to debunk some common myths about data centers.",
+      "id": "p26",
+      "zh": "我们让开发商创造者汤姆·肖从内部查看我们的人工智能基础设施,以揭开一些关于数据中心的常见神话。",
+      "en": "We gave developer creator Tom Shaw an inside look at our AI infrastructure to debunk some common myths about data centers."
+    },
+    {
+      "kind": "list",
+      "text": "AI-optimized closed-loop cooling helps us save water and conserve energy.",
+      "id": "p27",
+      "zh": "人工智能优化闭路冷却有助于节省水和节能。",
+      "en": "AI-optimized closed-loop cooling helps us save water and conserve energy."
+    },
+    {
+      "kind": "list",
+      "text": "We’re building new infrastructure to supply enough energy and shield consumers from the costs.",
+      "id": "p28",
+      "zh": "我们正在建设新的基础设施,以供应足够的能源并保护消费者免受成本的影响。",
+      "en": "We’re building new infrastructure to supply enough energy and shield consumers from the costs."
+    },
+    {
+      "kind": "list",
+      "text": "Our data centers are ushering in thousands of jobs across construction and operations.",
+      "id": "p29",
+      "zh": "我们的数据中心在建筑和运营中 带来了成千上万的就业机会。",
+      "en": "Our data centers are ushering in thousands of jobs across construction and operations."
+    },
+    {
+      "kind": "heading",
+      "text": "Expanding Silicon Solutions to Power AI Workloads",
+      "id": "p30",
+      "zh": "将硅解决方案扩展为电源AI 工作负荷",
+      "en": "Expanding Silicon Solutions to Power AI Workloads"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We expanded our chip partnerships and advanced our custom silicon to support the future of AI.",
+      "id": "p31",
+      "zh": "我们扩大了芯片伙伴关系,并推进了我们的定制硅,以支持AI的未来.",
+      "en": "We expanded our chip partnerships and advanced our custom silicon to support the future of AI."
+    },
+    {
+      "kind": "list",
+      "text": "We expanded our partnerships with AMD, AWS, Nvidia, ARM, and Broadcom to supply the technology needed to advance our AI roadmap.",
+      "id": "p32",
+      "zh": "我们扩大了与AMD的伙伴关系,AWS, (美国英语),恩维迪亚,阿尔默,和Broadcom公司提供推进AI路线图所需的技术.",
+      "en": "We expanded our partnerships with AMD, AWS, Nvidia, ARM, and Broadcom to supply the technology needed to advance our AI roadmap."
+    },
+    {
+      "kind": "list",
+      "text": "A new generation of custom silicon MTIA chips is on the way to support our AI workloads.",
+      "id": "p33",
+      "zh": "新一代定制硅MTIA芯片 支持AI工作量.",
+      "en": "A new generation of custom silicon MTIA chips is on the way to support our AI workloads."
+    },
+    {
+      "kind": "heading",
+      "text": "A Pair of Glasses for Everyone",
+      "id": "p34",
+      "zh": "一对眼镜给大家",
+      "en": "A Pair of Glasses for Everyone"
+    },
+    {
+      "kind": "heading",
+      "text": "A New Era of VR Is Here",
+      "id": "p35",
+      "zh": "VR 新时代在这里",
+      "en": "A New Era of VR Is Here"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We introduced Meta VR Glasses, which bring virtual reality to a pair of lightweight glasses you can comfortably wear for hours. With a 5K micro-OLED display, intuitive navigation, and Muse integration, you can immerse yourself in an IMAX film or courtside game from home. The open sides and passthrough camera keep you aware of your surroundings.",
+      "id": "p36",
+      "zh": "我们介绍了Meta VR眼镜,这给一对轻量级眼镜带来了虚拟现实,你可以舒适地戴上几个小时.有了5K显微立体仪直观导航,与Muse融合,你可以自家沉浸在IMAX电影或宫廷游戏中.开阔的侧面和通过摄像头可以让你了解周围的环境.",
+      "en": "We introduced Meta VR Glasses, which bring virtual reality to a pair of lightweight glasses you can comfortably wear for hours. With a 5K micro-OLED display, intuitive navigation, and Muse integration, you can immerse yourself in an IMAX film or courtside game from home. The open sides and passthrough camera keep you aware of your surroundings."
+    },
+    {
+      "kind": "heading",
+      "text": "Meet Our Latest AI Glasses",
+      "id": "p37",
+      "zh": "满足我们最新的AI眼镜",
+      "en": "Meet Our Latest AI Glasses"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Experience our newest line of AI glasses, Meta Glasses, designed to offer even more choices for style, fit, and price. Explore more than 50 pairs across five unique frame shapes including collections designed by Kylie Jenner and LISA. Take photos and videos hands-free to capture the moment and stay present.",
+      "id": "p38",
+      "zh": "体验我们最新的AI眼镜梅塔眼镜,旨在为风格提供更多的选择,合适吗?价钱。探索超过50对,跨越5个独特的框架形状,包括由Kylie Jenner和LISA设计的收藏品.拍照和录像 手无寸铁的抓住时机 并留在现场。",
+      "en": "Experience our newest line of AI glasses, Meta Glasses, designed to offer even more choices for style, fit, and price. Explore more than 50 pairs across five unique frame shapes including collections designed by Kylie Jenner and LISA. Take photos and videos hands-free to capture the moment and stay present."
+    },
+    {
+      "kind": "heading",
+      "text": "Listen and Talk Hands-Free With Ray-Ban Meta Audio",
+      "id": "p39",
+      "zh": "与 Ray- Ban Meta 音频聊天和畅谈",
+      "en": "Listen and Talk Hands-Free With Ray-Ban Meta Audio"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We released our first-ever audio glasses, with our lightest frame and longest battery life in the iconic Ray-Ban style. Built for all-day wear, you can listen to music, make a call, or talk to your AI assistant on the move. Shop 23 color and lens combinations, with a wide range of prescription compatibility and maximum comfort.",
+      "id": "p40",
+      "zh": "我们释放了我们有史以来第一次的音频眼镜,我们最轻的帧和最长的电池寿命 以标志性的雷班风格。建造为全天穿戴,你可以听音乐,打电话,或者跟你的人工智能助理谈谈23号店的颜色和镜头组合,具有广泛的处方兼容性和最大舒适度.",
+      "en": "We released our first-ever audio glasses, with our lightest frame and longest battery life in the iconic Ray-Ban style. Built for all-day wear, you can listen to music, make a call, or talk to your AI assistant on the move. Shop 23 color and lens combinations, with a wide range of prescription compatibility and maximum comfort."
+    },
+    {
+      "kind": "heading",
+      "text": "New Ways to Use Meta Ray-Ban Display",
+      "id": "p41",
+      "zh": "使用 Meta ray- Ban 显示的新方式",
+      "en": "New Ways to Use Meta Ray-Ban Display"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We expanded Meta Ray-Ban Display glasses to more people and added new features.",
+      "id": "p42",
+      "zh": "我们把Meta Ray-Ban 显示镜扩展到更多的人,并增加了新的功能.",
+      "en": "We expanded Meta Ray-Ban Display glasses to more people and added new features."
+    },
+    {
+      "kind": "list",
+      "text": "Hands-free navigation for cycling and public transit",
+      "id": "p43",
+      "zh": "自行车和公共交通的无手导航",
+      "en": "Hands-free navigation for cycling and public transit"
+    },
+    {
+      "kind": "list",
+      "text": "Personalized holograms for video calls",
+      "id": "p44",
+      "zh": "视频通话专用全息图",
+      "en": "Personalized holograms for video calls"
+    },
+    {
+      "kind": "list",
+      "text": "A suite of new experiences available through Explore, a new on-glasses app",
+      "id": "p45",
+      "zh": "通过Explore、一个新的眼镜应用",
+      "en": "A suite of new experiences available through Explore, a new on-glasses app"
+    },
+    {
+      "kind": "list",
+      "text": "Capture and relive videos in Dolby Atmos with spatial surround sound",
+      "id": "p46",
+      "zh": "在 Dolby Atmos 捕捉和重播带空间环绕声音的视频",
+      "en": "Capture and relive videos in Dolby Atmos with spatial surround sound"
+    },
+    {
+      "kind": "heading",
+      "text": "Supporting Blinded Veterans With Free AI Glasses",
+      "id": "p47",
+      "zh": "以免费AI眼镜支持盲人退伍军人",
+      "en": "Supporting Blinded Veterans With Free AI Glasses"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Meta is partnering with the Blinded Veterans Association to donate free Ray-Ban Meta glasses to every blind veteran in America. We’re also providing hands-on training to ensure recipients feel confident using our AI glasses to read documents, navigate their surroundings, and live more independently.",
+      "id": "p48",
+      "zh": "Meta正在与盲人退伍军人协会合作,向美国每个盲人退伍军人赠送免费雷班梅塔眼镜.我们亦提供实训, 以确保受助者有自信使用人工智能眼镜阅读文件,在他们的周围航行,并更独立地生活。",
+      "en": "Meta is partnering with the Blinded Veterans Association to donate free Ray-Ban Meta glasses to every blind veteran in America. We’re also providing hands-on training to ensure recipients feel confident using our AI glasses to read documents, navigate their surroundings, and live more independently."
+    },
+    {
+      "kind": "heading",
+      "text": "Enhancing Our Apps",
+      "id": "p49",
+      "zh": "增强我们的应用程序",
+      "en": "Enhancing Our Apps"
+    },
+    {
+      "kind": "heading",
+      "text": "Meta One: Our New Subscription Service",
+      "id": "p50",
+      "zh": "梅塔一号:我们的新订阅服务",
+      "en": "Meta One: Our New Subscription Service"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We introduced Meta One, a new subscription service that offers higher AI usage, enhanced expression features, and professional tools across Instagram, Facebook, WhatsApp, Edits and Meta AI. Our core apps and everyday Meta AI remain free — Meta One just gives you more, with plans for individuals, creators, and businesses.",
+      "id": "p51",
+      "zh": "我们介绍了Meta One,新的订阅服务,提供更高的AI使用率;增强表达特性,和整个Instagram的专业工具,脸书,或编辑和Meta AI.我们的核心应用和日常的Meta AI仍然免费——Meta One只是给你更多,有个人计划,创造者,和企业。",
+      "en": "We introduced Meta One, a new subscription service that offers higher AI usage, enhanced expression features, and professional tools across Instagram, Facebook, WhatsApp, Edits and Meta AI. Our core apps and everyday Meta AI remain free — Meta One just gives you more, with plans for individuals, creators, and businesses."
+    },
+    {
+      "kind": "heading",
+      "text": "Threads Overtook X in Monthly Actives",
+      "id": "p52",
+      "zh": "每月活动时覆盖 X 的线索",
+      "en": "Threads Overtook X in Monthly Actives"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Threads continued to grow as we introduced more ways for people to curate and control their Feed.",
+      "id": "p53",
+      "zh": "随着我们引入了更多方法 让人们能够管理和控制他们的饲料,线条继续增长。",
+      "en": "Threads continued to grow as we introduced more ways for people to curate and control their Feed."
+    },
+    {
+      "kind": "list",
+      "text": "We made it easier to find, start, and join communities, no matter how niche.",
+      "id": "p54",
+      "zh": "我们让它更容易找到,开始,并加入社区,不论身处何方",
+      "en": "We made it easier to find, start, and join communities, no matter how niche."
+    },
+    {
+      "kind": "list",
+      "text": "Our Dear Algo update lets you tell your Feed what you want to see more or less of, in your own words.",
+      "id": "p55",
+      "zh": "我们亲爱的阿尔戈更新 让你告诉你的饲料 你想看到多少用你自己的话来说",
+      "en": "Our Dear Algo update lets you tell your Feed what you want to see more or less of, in your own words."
+    },
+    {
+      "kind": "heading",
+      "text": "Additional Features and Protections on WhatsApp",
+      "id": "p56",
+      "zh": "在WhatsApp上的额外特征和保护",
+      "en": "Additional Features and Protections on WhatsApp"
+    },
+    {
+      "kind": "list",
+      "text": "You can now reserve a username on WhatsApp.",
+      "id": "p57",
+      "zh": "您现在可以在WhatsApp上保留一个用户名.",
+      "en": "You can now reserve a username on WhatsApp."
+    },
+    {
+      "kind": "list",
+      "text": "Take audio and video calls directly from WhatsApp Web and invite anyone, even if they aren’t on WhatsApp.",
+      "id": "p58",
+      "zh": "直接从WhatsApp Web接收音频和视频通话,邀请任何人,即使他们不在WhatsApp上,",
+      "en": "Take audio and video calls directly from WhatsApp Web and invite anyone, even if they aren’t on WhatsApp."
+    },
+    {
+      "kind": "list",
+      "text": "We made it easier to organize Events on WhatsApp, with invites for everyone — even friends not on WhatsApp — and a centralized Events Home to manage your plans.",
+      "id": "p59",
+      "zh": "我们让组织关于什么App的活动变得更容易一些,包括邀请每个人——甚至是朋友们在WhatsApp上都没有——以及一个集中的Events Home来管理你的计划.",
+      "en": "We made it easier to organize Events on WhatsApp, with invites for everyone — even friends not on WhatsApp — and a centralized Events Home to manage your plans."
+    },
+    {
+      "kind": "heading",
+      "text": "Protecting Teens on Our Apps",
+      "id": "p60",
+      "zh": "保护我们应用软件上的青少年",
+      "en": "Protecting Teens on Our Apps"
+    },
+    {
+      "kind": "heading",
+      "text": "Setting the Industry Standard for Protecting Teens",
+      "id": "p61",
+      "zh": "制定保护青少年的行业标准",
+      "en": "Setting the Industry Standard for Protecting Teens"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We agreed with 52 bipartisan attorneys general to create stronger protections for teens on Instagram and Facebook. This agreement will add strict daily time limits, muted notifications during school, new controls for parents, and more. We urged TikTok and Youtube to join us so teens can be consistently protected across the apps they use most.",
+      "id": "p62",
+      "zh": "我们同意52名两党律师在Instagram和Facebook上为青少年提供更强有力的保护。该协议将增加严格的每日时限,在学校里听不到通知,对父母的新控制,还有更多我们敦促TikTok和Youtube加入我们,",
+      "en": "We agreed with 52 bipartisan attorneys general to create stronger protections for teens on Instagram and Facebook. This agreement will add strict daily time limits, muted notifications during school, new controls for parents, and more. We urged TikTok and Youtube to join us so teens can be consistently protected across the apps they use most."
+    },
+    {
+      "kind": "heading",
+      "text": "Partnering With Parents on AI",
+      "id": "p63",
+      "zh": "在大赦国际上与父母建立伙伴关系",
+      "en": "Partnering With Parents on AI"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re helping parents understand how their teen interacts with AI. Parents can now see what their teen asked Meta AI in the last seven days and access expert guidance on how to talk with their teen about AI. We also launched the AI Wellbeing Expert Council to help ensure our AI experiences are safe and age-appropriate.",
+      "id": "p64",
+      "zh": "我们帮助父母了解青少年与AI的相互作用。家长们现在可以看到他们青少年在过去七天里向Meta AI询问什么,并获得专家指导,说明如何与青少年谈论AI.我们还启动了AI福利专家理事会,以帮助确保AI的经验安全和适龄。",
+      "en": "We’re helping parents understand how their teen interacts with AI. Parents can now see what their teen asked Meta AI in the last seven days and access expert guidance on how to talk with their teen about AI. We also launched the AI Wellbeing Expert Council to help ensure our AI experiences are safe and age-appropriate."
+    },
+    {
+      "kind": "heading",
+      "text": "Expanding Teen Protections and AI Age Assurance Worldwide",
+      "id": "p65",
+      "zh": "在全世界扩大青少年保护和年龄保障",
+      "en": "Expanding Teen Protections and AI Age Assurance Worldwide"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re expanding our use of AI to strengthen our age detection technology, so we can place more teens in Teen Account protections and remove more profiles belonging to those who are under 13. We also expanded 13+ content settings globally to limit age-inappropriate content on Teen Accounts across Instagram, Facebook, and Messenger.",
+      "id": "p66",
+      "zh": "我们正在扩大对AI的使用,以加强我们的年龄检测技术,因此,我们可以在青少年账户保护中安置更多的青少年,并删除更多属于13岁以下青少年的简介。我们还在全球扩展了13+内容设置,以限制整个Instagram的青少年账户上年龄不合适的内容,脸书,和使者们。",
+      "en": "We’re expanding our use of AI to strengthen our age detection technology, so we can place more teens in Teen Account protections and remove more profiles belonging to those who are under 13. We also expanded 13+ content settings globally to limit age-inappropriate content on Teen Accounts across Instagram, Facebook, and Messenger."
+    },
+    {
+      "kind": "heading",
+      "text": "Fighting Sextortion and Flagging Signs of Distress",
+      "id": "p67",
+      "zh": "战斗分解和标志性危难迹象",
+      "en": "Fighting Sextortion and Flagging Signs of Distress"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We continued working with law enforcement to fight sextortion scammers, removing over 1.8 million suspected sextortion accounts in three months. We launched new alerts for parents if their teen interacts with a possible sextortion scammer, repeatedly tries to search for suicide or self harm on Facebook or Instagram within a short period of time, or asks Meta AI about hurting themselves.",
+      "id": "p68",
+      "zh": "我们继续与执法部门合作,打击性变态骗子,三个月内删除180万个疑似分泌账户我们向父母发出新的警报 如果他们的十几岁 与可能的sixtortion骗局者互动,试图在短时间内在Facebook或Instagram上寻找自杀或自我伤害,或者问Meta AI 关于伤害自己。",
+      "en": "We continued working with law enforcement to fight sextortion scammers, removing over 1.8 million suspected sextortion accounts in three months. We launched new alerts for parents if their teen interacts with a possible sextortion scammer, repeatedly tries to search for suicide or self harm on Facebook or Instagram within a short period of time, or asks Meta AI about hurting themselves."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p14",
+      "zh": "九月, ⁇ .我们宣布Muse for Small Business帮助Meta的应用上超过500万家小企业成长并经营企业。给Muse一个目标,比如寻找客户或管理库存,并得到了它做到这一点。",
+      "en": "In September, we announced Muse for Small Business to help the over 500M small businesses on Meta’s apps grow and run their businesses. Give Muse a goal like finding customers or managing inventory, and it gets it done."
+    },
+    {
+      "paragraphId": "p16",
+      "zh": "马克阐述了他对于一个积极的AI未来的愿景,在这个未来中,个人的超级智能可以改善生活,增强个人的能力.不仅通过科技进步,但通过支持教育,经济机会,和可持续社区,以便每个人都能分享利益。",
+      "en": "Mark laid out his vision for a positive AI future in which personal superintelligence improves lives and empowers individuals. We’re building on this vision to help ensure the future is for everyone – not just by advancing technology, but by supporting education, economic opportunity, and sustainable communities so everyone can share in the benefits."
+    },
+    {
+      "paragraphId": "p19",
+      "zh": "帮助为所有人提供个人超级情报。我们创办了美国劳动力学院 提供免费的,为技术工人提供有偿培训和有保障的工作安置,以建设和发展这一基础设施。",
+      "en": "We’re building industry-leading AI data centers to help deliver personal superintelligence for all. We launched America’s Workforce Academy to provide free, paid training and guaranteed job placement for skilled workers to build and grow this infrastructure."
+    },
+    {
+      "paragraphId": "p36",
+      "zh": "我们介绍了Meta VR眼镜,这给一对轻量级眼镜带来了虚拟现实,你可以舒适地戴上几个小时.有了5K显微立体仪直观导航,与Muse融合,你可以自家沉浸在IMAX电影或宫廷游戏中.开阔的侧面和通过摄像头可以让你了解周围的环境.",
+      "en": "We introduced Meta VR Glasses, which bring virtual reality to a pair of lightweight glasses you can comfortably wear for hours. With a 5K micro-OLED display, intuitive navigation, and Muse integration, you can immerse yourself in an IMAX film or courtside game from home."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "b1154cbbca71cef8acf5229fd482e008a1eb35a38f1034608e4ee4de6d59d68e"
+}

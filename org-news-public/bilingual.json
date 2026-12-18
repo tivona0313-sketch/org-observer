@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-17T20:34:33.904336+00:00",
-  "revision": "6c441fa25122e6ee83ffafe94cc52a3688822a777b13182d6c070be5658b7c04",
+  "generatedAt": "2026-12-18T20:31:48.768884+00:00",
+  "revision": "8a4e3c8514458dda613eae7741e8cd36c9320fc7e290cd75931fdbab0c81bf37",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -399,6 +399,106 @@
         "takeaway": "Record management's judgments about the future separately from the changes that actually occur, and then continuously track subsequent organizational actions.",
         "question": "Are we providing employees with time, real tasks, and feedback for AI learning, rather than just making demands?",
         "caveat": "The forward-looking judgments in the 2025 open letter are not realized results; they should be continuously reassessed in light of subsequent facts."
+      }
+    },
+    "rss-4f3661a5955767928c8c": {
+      "original": {
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+        "sourceTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "谷歌2026年回顾:代理时代的研究突破",
+        "summary": "回首谷歌的一年进展 改变了人们的工作方式创建,并解决问题。",
+        "sourceTitle": "谷歌2026年回顾:代理时代的研究突破",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+        "sourceTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-bbc9f70e777a5d3f8d06": {
+      "original": {
+        "title": "Introducing Gemini Helium",
+        "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+        "sourceTitle": "Introducing Gemini Helium",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "引入双子氦",
+        "summary": "双子氦能为高工作量带来最佳智能速度和效率,平行亚剂,和日常任务。",
+        "sourceTitle": "引入双子氦",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Introducing Gemini Helium",
+        "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+        "sourceTitle": "Introducing Gemini Helium",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-88f5bfc0a828ea1a25fb": {
+      "original": {
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "sourceTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "保持循环 :衡量人类对由人工智能代理研究的监督",
+        "summary": "OpenAI 测量人工智能研究中的人类监督,追踪Codex在设计实验时做出的决定,以及研究人员能够识别这些实验的频率。",
+        "sourceTitle": "保持循环 :衡量人类对由人工智能代理研究的监督",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "sourceTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-d83a856607b58afde171": {
+      "original": {
+        "title": "Market beyond your means",
+        "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "sourceTitle": "Market beyond your means",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "市场超出你的能力",
+        "summary": "利用ChatGPT进行营销 将客户研究变成竞选简报在品牌上的电子邮件,广告,和带新营销插件的视频。",
+        "sourceTitle": "市场超出你的能力",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Market beyond your means",
+        "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "sourceTitle": "Market beyond your means",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-10871bfe732084727b87": {
+      "original": {
+        "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+        "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, A…",
+        "sourceTitle": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+        "source": "Meta Newsroom"
+      },
+      "zh": {
+        "title": "Meta的2026年大事记:缪斯AI眼镜,建设积极的AI未来",
+        "summary": "今年,我们启动了Muse,世界第一个个人AI代理商,引进了新的AI眼镜和能力,继续推进我们的AI基础设施,加强对青少年的保护;和这么多。今天,我们...个人的超级智能的力量 向所有人开放 并嵌入我们的应用程序和产品。Meta的2026年主要文章:缪斯一个...",
+        "sourceTitle": "Meta的2026年大事记:缪斯AI眼镜,建设积极的AI未来",
+        "source": "Meta 新闻中心"
+      },
+      "en": {
+        "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+        "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, A…",
+        "sourceTitle": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+        "source": "Meta Newsroom"
       }
     },
     "rss-a9e79e8ade0e86345d99": {

@@ -1,6 +1,87 @@
 {
   "articles": [
     {
+      "id": "rss-4f3661a5955767928c8c",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "date": "2026-12-18",
+      "categories": [
+        "运营模式",
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-bbc9f70e777a5d3f8d06",
+      "title": "Introducing Gemini Helium",
+      "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "date": "2026-12-18",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Introducing Gemini Helium",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-88f5bfc0a828ea1a25fb",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "date": "2026-12-18",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-d83a856607b58afde171",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "date": "2026-12-18",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Market beyond your means",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-10871bfe732084727b87",
+      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, A…",
+      "company": "Meta",
+      "source": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "date": "2026-12-18",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "sourceId": "meta"
+    },
+    {
       "id": "rss-a9e79e8ade0e86345d99",
       "title": "PerfectTed is making AI everyone’s advantage",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
@@ -4923,35 +5004,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-18T10:33:23.361074+00:00",
-      "lastSuccess": "2026-12-18T10:33:23.466479+00:00",
+      "attemptedAt": "2026-12-18T20:31:44.684970+00:00",
+      "lastSuccess": "2026-12-18T20:31:44.802465+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-18T10:33:23.361822+00:00",
-      "lastSuccess": "2026-12-18T10:33:23.539549+00:00",
-      "count": 14
+      "attemptedAt": "2026-12-18T20:31:44.685823+00:00",
+      "lastSuccess": "2026-12-18T20:31:44.846603+00:00",
+      "count": 15
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-18T10:33:23.362359+00:00",
-      "lastSuccess": "2026-12-18T10:33:23.504004+00:00",
+      "attemptedAt": "2026-12-18T20:31:44.686366+00:00",
+      "lastSuccess": "2026-12-18T20:31:44.844065+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-18T10:33:23.363046+00:00",
-      "lastSuccess": "2026-12-18T10:33:24.458847+00:00",
-      "count": 2
+      "attemptedAt": "2026-12-18T20:31:44.688305+00:00",
+      "lastSuccess": "2026-12-18T20:31:45.837471+00:00",
+      "count": 3
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-18T10:33:24.460235+00:00",
-  "nextRefresh": "2026-12-18T16:17:00+00:00",
+  "lastRefresh": "2026-12-18T20:31:45.838878+00:00",
+  "nextRefresh": "2026-12-18T22:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "6c441fa25122e6ee83ffafe94cc52a3688822a777b13182d6c070be5658b7c04"
+  "bilingualRevision": "8a4e3c8514458dda613eae7741e8cd36c9320fc7e290cd75931fdbab0c81bf37"
 }

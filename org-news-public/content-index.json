@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T10:33:34.367740+00:00",
+  "updatedAt": "2026-12-18T20:32:31.034249+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,41 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-4f3661a5955767928c8c": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "sourceTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "contentHash": "175fc9d438d7971e645e0c9da5d8e49a9a4ebb5aebb8778bb9d5b39a70dc4110",
+      "fetchedAt": "2026-12-18T20:31:52.910906+00:00"
+    },
+    "rss-bbc9f70e777a5d3f8d06": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "sourceTitle": "Introducing Gemini Helium",
+      "contentHash": "078249d09d2223fdb922d5499c5cdb3b8b214b78bdfb654b51e6e05873262e76",
+      "fetchedAt": "2026-12-18T20:31:53.206949+00:00"
+    },
+    "rss-88f5bfc0a828ea1a25fb": {
+      "status": "ready",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "sourceTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "contentHash": "172da05aa5c0de3c1209958b09a25529cdeff5b3e8e7dabb00c44ba6d57dd8da",
+      "fetchedAt": "2026-12-18T20:31:52.792539+00:00"
+    },
+    "rss-d83a856607b58afde171": {
+      "status": "ready",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "sourceTitle": "Market beyond your means",
+      "contentHash": "cc62ff00a4b5edca5e662a257731d93b210eb6d777fd58755d0310882a79e5a5",
+      "fetchedAt": "2026-12-18T20:31:52.225381+00:00"
+    },
+    "rss-10871bfe732084727b87": {
+      "status": "ready",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "sourceTitle": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "contentHash": "b1154cbbca71cef8acf5229fd482e008a1eb35a38f1034608e4ee4de6d59d68e",
+      "fetchedAt": "2026-12-18T20:32:16.422041+00:00"
     },
     "rss-a9e79e8ade0e86345d99": {
       "status": "ready",

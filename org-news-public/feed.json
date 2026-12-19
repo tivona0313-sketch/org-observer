@@ -82,6 +82,38 @@
       "sourceId": "meta"
     },
     {
+      "id": "rss-5bd559d3620895a8d14f",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "date": "2026-12-18",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-30bc467cf00aa22895aa",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "date": "2026-12-18",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "From better models to faster inference with Etched",
+      "sourceId": "openai"
+    },
+    {
       "id": "rss-a9e79e8ade0e86345d99",
       "title": "PerfectTed is making AI everyone’s advantage",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
@@ -5004,35 +5036,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-18T20:31:44.684970+00:00",
-      "lastSuccess": "2026-12-18T20:31:44.802465+00:00",
+      "attemptedAt": "2026-12-19T01:17:48.896247+00:00",
+      "lastSuccess": "2026-12-19T01:17:49.014966+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-18T20:31:44.685823+00:00",
-      "lastSuccess": "2026-12-18T20:31:44.846603+00:00",
+      "attemptedAt": "2026-12-19T01:17:48.896813+00:00",
+      "lastSuccess": "2026-12-19T01:17:49.048068+00:00",
       "count": 15
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-18T20:31:44.686366+00:00",
-      "lastSuccess": "2026-12-18T20:31:44.844065+00:00",
+      "attemptedAt": "2026-12-19T01:17:48.897212+00:00",
+      "lastSuccess": "2026-12-19T01:17:49.031816+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-18T20:31:44.688305+00:00",
-      "lastSuccess": "2026-12-18T20:31:45.837471+00:00",
+      "attemptedAt": "2026-12-19T01:17:48.897647+00:00",
+      "lastSuccess": "2026-12-19T01:17:49.992578+00:00",
       "count": 3
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-18T20:31:45.838878+00:00",
-  "nextRefresh": "2026-12-18T22:17:00+00:00",
+  "lastRefresh": "2026-12-19T01:17:49.993697+00:00",
+  "nextRefresh": "2026-12-19T04:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "8a4e3c8514458dda613eae7741e8cd36c9320fc7e290cd75931fdbab0c81bf37"
+  "bilingualRevision": "b9d25e94c4ac5fd9438f0131614bfd789b9976e1dbb2bb3d5673b1353fa13653"
 }

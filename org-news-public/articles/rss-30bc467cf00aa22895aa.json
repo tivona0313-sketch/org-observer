@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-30bc467cf00aa22895aa",
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "sourceTitle": "From better models to faster inference with Etched",
+  "status": "ready",
+  "attemptedAt": "2026-12-19T01:17:51.898291+00:00",
+  "fetchedAt": "2026-12-19T01:17:54.439120+00:00",
+  "finalURL": "https://openai.com/index/faster-inference-with-etched/",
+  "language": "en",
+  "originalTitle": "From better models to faster inference with Etched",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target hardware and painstaking kernel engineering.",
+      "id": "p1",
+      "zh": "开发和优化新硅的内核传统上需要深入了解目标硬件和艰苦的内核工程.",
+      "en": "Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target hardware and painstaking kernel engineering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models’ training data in a matter of hours.",
+      "id": "p2",
+      "zh": "OpenAI和Etched合作,证明我们的模型如何能够大大加快这一进程,在数小时内自动开发和优化模型训练数据中没有的架构推理软件。",
+      "en": "OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models’ training data in a matter of hours."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours.",
+      "id": "p3",
+      "zh": "鉴于Etched的编程模式和架构的文件,我们的模型创造了一个数字精确的Kimi-K3 Gated MLA内核,并在28小时内将其优化到97%的屋顶线.",
+      "en": "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours."
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI models were also able to improve inference performance of already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware, across both prefill and decode.",
+      "id": "p4",
+      "zh": "OpenAI模型还能够提高已经优化的模型的推理性能,如Kimi-K3-2.8T和Etched硬件上的DeepSeek-V3.1,跨越预填和解码。",
+      "en": "OpenAI models were also able to improve inference performance of already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware, across both prefill and decode."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These early results demonstrate the potential of our models to generalize across heterogeneous compute platforms.",
+      "id": "p5",
+      "zh": "这些早期的结果表明,我们的模式具有将各种计算平台概括起来的潜力。",
+      "en": "These early results demonstrate the potential of our models to generalize across heterogeneous compute platforms."
+    },
+    {
+      "kind": "heading",
+      "text": "Reaching near-roofline performance from scratch",
+      "id": "p6",
+      "zh": "从零开始接近屋顶的性能",
+      "en": "Reaching near-roofline performance from scratch"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our models can develop software for newly supported models much faster than engineers can alone.",
+      "id": "p7",
+      "zh": "我们的模型可以为新支持的模型开发软件比工程师单独开发要快得多.",
+      "en": "Our models can develop software for newly supported models much faster than engineers can alone."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Gated MLA kernel and optimized it to 97% of roofline in 28 hours. Roofline estimates the performance ceiling for a workload given the hardware’s compute and memory-bandwidth limits.",
+      "id": "p8",
+      "zh": "鉴于Etched的编程模式和架构的文件,我们的模型创造了一个数字精确的Gated MLA内核,并在28小时内将其优化到屋顶线的97%.鉴于硬件的计算和内存带宽限度,屋顶线估计工作量的性能上限。",
+      "en": "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Gated MLA kernel and optimized it to 97% of roofline in 28 hours. Roofline estimates the performance ceiling for a workload given the hardware’s compute and memory-bandwidth limits."
+    },
+    {
+      "kind": "paragraph",
+      "text": "97% of roofline on Kimi K3 MLA kernel for Etched, with >0.999 cosine similarity.",
+      "id": "p9",
+      "zh": "Kimi K3 MLA内核上97%的屋顶线用于Etched,与 > 0.999 余弦相似。",
+      "en": "97% of roofline on Kimi K3 MLA kernel for Etched, with >0.999 cosine similarity."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This demonstrates how our models can accelerate development on new hardware, achieving in hours and days what historically has taken teams weeks and months.",
+      "id": "p10",
+      "zh": "这表明我们的模型可以加速开发新的硬件,以数小时和数天的时间完成历史上各小组所花费的数周和数月的时间。",
+      "en": "This demonstrates how our models can accelerate development on new hardware, achieving in hours and days what historically has taken teams weeks and months."
+    },
+    {
+      "kind": "heading",
+      "text": "Optimizing for unfamiliar hardware",
+      "id": "p11",
+      "zh": "优化不熟悉的硬件",
+      "en": "Optimizing for unfamiliar hardware"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Etched’s architecture and programming environment were not included in our models’ training data. Starting from a Kimi-K3 implementation already optimized by both expert kernel engineers and AI agents, our models increased prefill throughput per chip by 14.2% in 30 hours. Strong prefill performance is key for modern inference workloads, which process increasingly long context lengths and prompt sizes. The optimized version produced nearly identical outputs to the original, scoring above 0.999 on cosine similarity.",
+      "id": "p12",
+      "zh": "Etched的架构和编程环境没有纳入我们的模型训练数据。从专家内核工程师和AI代理已经优化的 Kimi-K3 执行开始,我们的模型在30小时内将每块芯片的预填吞吐量增加了14.2%。强大的预填性能是现代推理工作量的关键,其处理的上下文长度越来越长,并迅速缩小。优化版产出与原版几乎相同,在0.999以上对余弦相似性评分.",
+      "en": "Etched’s architecture and programming environment were not included in our models’ training data. Starting from a Kimi-K3 implementation already optimized by both expert kernel engineers and AI agents, our models increased prefill throughput per chip by 14.2% in 30 hours. Strong prefill performance is key for modern inference workloads, which process increasingly long context lengths and prompt sizes. The optimized version produced nearly identical outputs to the original, scoring above 0.999 on cosine similarity."
+    },
+    {
+      "kind": "paragraph",
+      "text": "14.21% increased prefill throughput for engineer-optimized Kimi K3 2.8T, with >0.999 cosine similarity.",
+      "id": "p13",
+      "zh": "14.21% 优化的Kimi K3 2.8T的预填吞吐量增加,与 > 0.999 余弦相似。",
+      "en": "14.21% increased prefill throughput for engineer-optimized Kimi K3 2.8T, with >0.999 cosine similarity."
+    },
+    {
+      "kind": "paragraph",
+      "text": "After prefill comes decode, the phase of inference where a model generates an output to return to the user. For DeepSeek-V3.1 671B, we improved decode performance across concurrencies C=1 (27%), C=16 (49%), and C=256 (116%).",
+      "id": "p14",
+      "zh": "预填完成后 解码一个模型生成输出以返回用户的推断阶段。对于DeepSeek-V3.1 671B,我们改进了C=1(27%)共识的解码性能,C=16(49%),C=256(116%)。",
+      "en": "After prefill comes decode, the phase of inference where a model generates an output to return to the user. For DeepSeek-V3.1 671B, we improved decode performance across concurrencies C=1 (27%), C=16 (49%), and C=256 (116%)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Increased decode speed for DeepSeek-V3.1 on concurrencies 1, 16, and 256, with KL divergences of ≤ 0.015 each.",
+      "id": "p15",
+      "zh": "关于协议1的DeepSeek-V3.1的解码速度增加,16号,16号以及第256号决议,KL 差异为 0.015 。",
+      "en": "Increased decode speed for DeepSeek-V3.1 on concurrencies 1, 16, and 256, with KL divergences of ≤ 0.015 each."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The approach generalized well to different classes of kernels within the model. For the Kimi KDA Decode kernel at concurrency 8, we saw a 21.25% improvement over the engineer-optimized baseline.",
+      "id": "p16",
+      "zh": "这种方法很好地概括到模型内的不同类内核.Kimi KDA 密码内核, 以 货币 8 计算 。我们看到比工程优化基线有21.25%的改进。",
+      "en": "The approach generalized well to different classes of kernels within the model. For the Kimi KDA Decode kernel at concurrency 8, we saw a 21.25% improvement over the engineer-optimized baseline."
+    },
+    {
+      "kind": "paragraph",
+      "text": "21.25% improvement in Kimi KDA decode performance at concurrency 8, relative to the engineer baseline.",
+      "id": "p17",
+      "zh": "21.25%的Kimi KDA解码性能以第8货币计算相对于工程师基线。",
+      "en": "21.25% improvement in Kimi KDA decode performance at concurrency 8, relative to the engineer baseline."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These results show the models applying optimization techniques to hardware outside their training data, using measured feedback to discover which changes work.",
+      "id": "p18",
+      "zh": "这些结果显示,模型将优化技术应用到培训数据以外的硬件上,使用测量反馈来发现哪些变化是可行的。",
+      "en": "These results show the models applying optimization techniques to hardware outside their training data, using measured feedback to discover which changes work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Model capabilities continue to improve with generalization across heterogeneous compute platforms being an important new skill.",
+      "id": "p19",
+      "zh": "模型能力继续提高,各种计算平台的通用是一个重要的新技能。",
+      "en": "Model capabilities continue to improve with generalization across heterogeneous compute platforms being an important new skill."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re excited to continue collaborating with Etched to unlock the best possible performance on their first-gen system as they scale into mass production.",
+      "id": "p20",
+      "zh": "我们兴奋地继续和Etched合作,",
+      "en": "We’re excited to continue collaborating with Etched to unlock the best possible performance on their first-gen system as they scale into mass production."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p2",
+      "zh": "OpenAI和Etched合作,证明我们的模型如何能够大大加快这一进程,在数小时内自动开发和优化模型训练数据中没有的架构推理软件。",
+      "en": "OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models’ training data in a matter of hours."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "鉴于Etched的编程模式和架构的文件,我们的模型创造了一个数字精确的Kimi-K3 Gated MLA内核,并在28小时内将其优化到97%的屋顶线.",
+      "en": "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "OpenAI模型还能够提高已经优化的模型的推理性能,如Kimi-K3-2.8T和Etched硬件上的DeepSeek-V3.1,跨越预填和解码。",
+      "en": "OpenAI models were also able to improve inference performance of already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware, across both prefill and decode."
+    },
+    {
+      "paragraphId": "p12",
+      "zh": "Etched的架构和编程环境没有纳入我们的模型训练数据。从专家内核工程师和AI代理已经优化的 Kimi-K3 执行开始,我们的模型在30小时内将每块芯片的预填吞吐量增加了14.2%。",
+      "en": "Etched’s architecture and programming environment were not included in our models’ training data. Starting from a Kimi-K3 implementation already optimized by both expert kernel engineers and AI agents, our models increased prefill throughput per chip by 14.2% in 30 hours."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "bfeeeea6a103f97467ca3f981057ad0c3bb2688b06ed9aa642e2ef85fdb8170b"
+}

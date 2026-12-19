@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-5bd559d3620895a8d14f",
+  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "sourceTitle": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "status": "ready",
+  "attemptedAt": "2026-12-19T01:17:51.898810+00:00",
+  "fetchedAt": "2026-12-19T01:17:54.768377+00:00",
+  "finalURL": "https://openai.com/business/customer-stories/abundance-wealth-counselors/",
+  "language": "en",
+  "originalTitle": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "id": "p1",
+      "zh": "丰富财富顾问利用AI实现文件自动化,构建自定义工具,在他们成为问题之前抓住问题。",
+      "en": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Company size: SMB",
+      "id": "p2",
+      "zh": "公司规模 :SMB 调制组",
+      "en": "Company size: SMB"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Region: North America",
+      "id": "p3",
+      "zh": "区域 :北美",
+      "en": "Region: North America"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Industry: Finance",
+      "id": "p4",
+      "zh": "工业:财务",
+      "en": "Industry: Finance"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Products: ChatGPT, Codex",
+      "id": "p5",
+      "zh": "产品:查特GPT,你觉得呢? ChatGPT,代码",
+      "en": "Products: ChatGPT, Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "A person may have an accountant, an attorney, and an investment adviser but still lack a financial plan. Abundance Wealth Counselors ⁠ aims to bring all that advice together and help clients make a plan for building and protecting their wealth in line with their values.",
+      "id": "p6",
+      "zh": "一个人可能有一个会计师,一个律师,以及一名投资顾问,但仍缺乏财务计划。丰富财富顾问(Afundance Wealth Advisors QQ)旨在汇集所有的建议,帮助客户制定符合其价值的建设和保护其财富的计划.",
+      "en": "A person may have an accountant, an attorney, and an investment adviser but still lack a financial plan. Abundance Wealth Counselors ⁠ aims to bring all that advice together and help clients make a plan for building and protecting their wealth in line with their values."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ryan Ohlson, chief operating officer and chief compliance officer, oversees the operations, technology, HR, and finance behind that service. At a small firm, he’s constantly moving between day-to-day problems and longer-term plans.",
+      "id": "p7",
+      "zh": "瑞安・奥森首席业务干事和首席合规干事,监督业务,技术,人力资源,和资金 背后的服务。在一家小公司,他不断在日常问题和长期计划之间移动。",
+      "en": "Ryan Ohlson, chief operating officer and chief compliance officer, oversees the operations, technology, HR, and finance behind that service. At a small firm, he’s constantly moving between day-to-day problems and longer-term plans."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To manage that workload, Ryan has helped the firm adopt AI, starting with administrative tasks in ChatGPT ⁠ and expanding access as team members found more uses. Today, his team also builds tools with Codex, while his dot, Cayde, helps him stay on top of it all.",
+      "id": "p8",
+      "zh": "为了应付这种工作量,Ryan帮助律所收养了AI开始于ChatGPT QQ的行政任务,随着团队成员发现更多用途而扩大访问范围.今天,我们...他的团队还用 Codex 建造工具,他的圆点,凯德,帮助他保持所有这一切。",
+      "en": "To manage that workload, Ryan has helped the firm adopt AI, starting with administrative tasks in ChatGPT ⁠ and expanding access as team members found more uses. Today, his team also builds tools with Codex, while his dot, Cayde, helps him stay on top of it all."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“The common thread with my dot is continuity. I can tell it what I’m waiting for, what is worth interrupting me about, and what should remain a draft or require my decision. It keeps the context across conversations and helps me follow through on those small, ongoing commitments.”",
+      "id": "p9",
+      "zh": "“与我的点的共同点是连续性。我可以告诉我在等什么,有什么值得打断我,和什么应该仍然是一个草案 或者需要我的决定。它把背景贯穿在对话中 并且帮助我追踪那些小,现行承诺。”",
+      "en": "“The common thread with my dot is continuity. I can tell it what I’m waiting for, what is worth interrupting me about, and what should remain a draft or require my decision. It keeps the context across conversations and helps me follow through on those small, ongoing commitments.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Ryan Ohlson, COO and CCO, Abundance Wealth Counselors",
+      "id": "p10",
+      "zh": "- 瑞安·奥尔森,COO和COCO, (英语:CCO).丰富财富顾问",
+      "en": "—Ryan Ohlson, COO and CCO, Abundance Wealth Counselors"
+    },
+    {
+      "kind": "heading",
+      "text": "Automating everyday tasks with ChatGPT",
+      "id": "p11",
+      "zh": "使用 ChatGPT 自动化日常任务",
+      "en": "Automating everyday tasks with ChatGPT"
+    },
+    {
+      "kind": "paragraph",
+      "text": "One of the team’s first ChatGPT automations split PDFs containing K-1 tax forms into separate files and named them according to the firm’s naming convention. The team also used ChatGPT to transfer information from retirement-plan administrators’ emails into forms for a custodian, freeing staff from repeatedly copying and pasting between emails and paperwork.",
+      "id": "p12",
+      "zh": "团队的首个ChatGPT自动化之一将包含K-1税表的PDF拆分为单独的文件,并根据事务所的命名惯例命名.团队还利用ChatGPT将退休计划管理员电子邮件中的信息传送到保管人表格中,使工作人员不再反复复制和粘贴电子邮件和文件。",
+      "en": "One of the team’s first ChatGPT automations split PDFs containing K-1 tax forms into separate files and named them according to the firm’s naming convention. The team also used ChatGPT to transfer information from retirement-plan administrators’ emails into forms for a custodian, freeing staff from repeatedly copying and pasting between emails and paperwork."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Keeping a record of client communications, including who received them, was another task the team used ChatGPT to automate. The firm built a workflow that gathered sent campaigns and recipient information from Mailchimp, packaged the records with Excel templates, and saved them to Box. Ryan later refined it with ChatGPT’s help into a Python script that no longer needed an AI API call on each run.",
+      "id": "p13",
+      "zh": "保持客户通信记录,包括谁接受了他们,是团队使用ChatGPT实现自动化的另一项任务.该公司建立了一个工作流程,收集了Mailchimp的宣传活动和接收信息,用 Excel 模板对记录进行包装,然后把他们救到Box那里Ryan后来在ChatGPT的帮助下将其完善为Python脚本,每一次运行不再需要AI API呼叫.",
+      "en": "Keeping a record of client communications, including who received them, was another task the team used ChatGPT to automate. The firm built a workflow that gathered sent campaigns and recipient information from Mailchimp, packaged the records with Excel templates, and saved them to Box. Ryan later refined it with ChatGPT’s help into a Python script that no longer needed an AI API call on each run."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ryan’s responsibilities at the firm include producing market update videos for clients in which he interviews portfolio managers about their funds’ performance and investments. He built a set of skills in ChatGPT to help him prepare for each interview.",
+      "id": "p14",
+      "zh": "Ryan在公司的职责包括为客户制作市场更新视频,在视频中采访投资组合管理人员,介绍他们的资金业绩和投资情况。他在ChatGPT建立了一套技能,帮助他为每次采访做准备.",
+      "en": "Ryan’s responsibilities at the firm include producing market update videos for clients in which he interviews portfolio managers about their funds’ performance and investments. He built a set of skills in ChatGPT to help him prepare for each interview."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ryan starts by telling ChatGPT who he’s interviewing, who the video is for, and what he wants viewers to take away. He provides background on new guests and specifies any topics he wants to avoid, such as politics or subjects he’s covered recently.",
+      "id": "p15",
+      "zh": "Ryan首先告诉ChatGPT,录像是给谁的,以及他想要观众拿走的东西他提供新来宾的背景资料 并具体说明他想要避免的任何话题,例如政治或他最近所报道的科目。",
+      "en": "Ryan starts by telling ChatGPT who he’s interviewing, who the video is for, and what he wants viewers to take away. He provides background on new guests and specifies any topics he wants to avoid, such as politics or subjects he’s covered recently."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“Then a team of agents springs to life to put together a comprehensive packet,” Ryan said.",
+      "id": "p16",
+      "zh": "Ryan说,“然后,一群智能体将生机勃勃地拼凑起来,把一个全面的包装起来。”",
+      "en": "“Then a team of agents springs to life to put together a comprehensive packet,” Ryan said."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The packet includes two versions of an interview guide that Ryan shares with his guest. One gives a brief overview of the conversation, while the other includes excerpts from the portfolio manager’s materials and specific talking points. Ryan also gets a packet for his video producer, who uses his own ChatGPT skills to assemble the final video for compliance review.",
+      "id": "p17",
+      "zh": "该包包括两个版本的采访指南,莱恩与他的客人分享.简略地概括一下谈话,而其他部分则包括投资组合经理材料的节选和具体的谈话要点。莱恩还得到了一个包 他的视频制作人,他们使用自己的ChatGPT技术 来组装最后的视频来进行遵守审查.",
+      "en": "The packet includes two versions of an interview guide that Ryan shares with his guest. One gives a brief overview of the conversation, while the other includes excerpts from the portfolio manager’s materials and specific talking points. Ryan also gets a packet for his video producer, who uses his own ChatGPT skills to assemble the final video for compliance review."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“With ChatGPT, I’ve taken what was hours of work down to minutes of work. And the material is better. The interviews are better.”",
+      "id": "p18",
+      "zh": "“与ChatGPT,我将工作时间缩短到工作几分钟。材料也比较好.面试情况较好。”",
+      "en": "“With ChatGPT, I’ve taken what was hours of work down to minutes of work. And the material is better. The interviews are better.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Ryan Ohlson, COO and CCO, Abundance Wealth Counselors",
+      "id": "p19",
+      "zh": "- 瑞安·奥尔森,COO和COCO, (英语:CCO).丰富财富顾问",
+      "en": "—Ryan Ohlson, COO and CCO, Abundance Wealth Counselors"
+    },
+    {
+      "kind": "paragraph",
+      "text": "A person always reviews AI output, and client-facing material must be checked by a second person before it goes out. The firm also discloses AI use and retains the associated context in client records.",
+      "id": "p20",
+      "zh": "一个人总是审查AI的输出,和客户端材料,必须先由第二人检查后再出厂.该公司还披露AI的使用,并保留客户记录中的相关上下文.",
+      "en": "A person always reviews AI output, and client-facing material must be checked by a second person before it goes out. The firm also discloses AI use and retains the associated context in client records."
+    },
+    {
+      "kind": "heading",
+      "text": "Catching issues proactively with dots",
+      "id": "p21",
+      "zh": "积极处理问题",
+      "en": "Catching issues proactively with dots"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ryan’s dot, Cayde, operates in the background, viewing incoming messages and flagging what needs his attention. “My dot flagged a time-sensitive email, reviewed the attached spreadsheet, and caught a formula error before it became a problem. I didn’t even have to ask,” Ryan said. He finds Cayde so helpful that he lets its notifications through on his phone and watch, even though he silences most alerts.",
+      "id": "p22",
+      "zh": "莱恩的点,凯德,在背景中运作,收看传来的信息,并标出需要他注意的内容.“我的点标了一个对时间敏感的电子邮件,审查了所附的电子表格,并发现一个公式错误 之前它成为一个问题。我甚至不用问,他发现Cayde很有帮助 他通过他的电话和监视来通知他即使他沉默了最警示。",
+      "en": "Ryan’s dot, Cayde, operates in the background, viewing incoming messages and flagging what needs his attention. “My dot flagged a time-sensitive email, reviewed the attached spreadsheet, and caught a formula error before it became a problem. I didn’t even have to ask,” Ryan said. He finds Cayde so helpful that he lets its notifications through on his phone and watch, even though he silences most alerts."
+    },
+    {
+      "kind": "paragraph",
+      "text": "During the firm’s move to a new custodian, the institution that holds clients’ assets, Cayde helped Ryan follow a stream of emails about forms, signatures, and timing. Ryan wanted to know when batches of documents were ready to go out because other parts of the process depended on them. Cayde surfaced an update that 15 DocuSign envelopes were scheduled to go out the next morning.",
+      "id": "p23",
+      "zh": "在公司向新的托管人转移期间,持有客户资产的机构,Cayde帮助Ryan跟随一串关于表格的电子邮件签名,和时机。瑞安想知道,几批文件何时准备好出厂,因为这一过程的其他部分都依赖于它们.Cayde浮出水面更新,15个DocuSign信封定于次日早上外出.",
+      "en": "During the firm’s move to a new custodian, the institution that holds clients’ assets, Cayde helped Ryan follow a stream of emails about forms, signatures, and timing. Ryan wanted to know when batches of documents were ready to go out because other parts of the process depended on them. Cayde surfaced an update that 15 DocuSign envelopes were scheduled to go out the next morning."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In another case, Ryan had contacted someone to discuss an urgent issue and was awaiting a reply. Cayde spotted an out-of-office response with no backup contact and let Ryan know right away. Cayde then pointed Ryan to another email he could answer to arrange the conversation.",
+      "id": "p24",
+      "zh": "在另一个情况中,瑞安曾与某人联系讨论一个紧急问题,并正在等待答复.Cayde发现了一个没有后备联系的外出反应,立刻通知Ryan.Cayde然后将Ryan指向另一个他可以回答的电子邮件来安排对话.",
+      "en": "In another case, Ryan had contacted someone to discuss an urgent issue and was awaiting a reply. Cayde spotted an out-of-office response with no backup contact and let Ryan know right away. Cayde then pointed Ryan to another email he could answer to arrange the conversation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "“At a small firm, I’m juggling a lot. I love having my dot in my corner. It’s another set of eyes on things I haven’t even looked at yet, and it remembers what I’m waiting for. I don’t have to keep checking everything myself.”",
+      "id": "p25",
+      "zh": "“在一家小型公司,我经常玩杂耍。我喜欢我的点在我的角落。这是另一套我还没有看过的事物的眼光,也记得我在等待什么。我不必继续自己检查所有东西。",
+      "en": "“At a small firm, I’m juggling a lot. I love having my dot in my corner. It’s another set of eyes on things I haven’t even looked at yet, and it remembers what I’m waiting for. I don’t have to keep checking everything myself.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "—Ryan Ohlson, COO and CCO, Abundance Wealth Counselors",
+      "id": "p26",
+      "zh": "- 瑞安·奥尔森,COO和COCO, (英语:CCO).丰富财富顾问",
+      "en": "—Ryan Ohlson, COO and CCO, Abundance Wealth Counselors"
+    },
+    {
+      "kind": "heading",
+      "text": "Managing schedules and tasks with dots",
+      "id": "p27",
+      "zh": "以点管理时间表和任务",
+      "en": "Managing schedules and tasks with dots"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ryan needed to set up a group meeting and sent an email with proposed dates. Cayde monitored the replies and proactively pulled the answers into an availability table. Ryan could compare everyone’s availability status without having to reconcile the replies himself.",
+      "id": "p28",
+      "zh": "瑞恩需要组织一个小组会议,并发了一封邮件,上面有提议的日期.Cayde监测了答复,并积极主动地将答复拉入一个可用表。Ryan可以比较每个人的可用状态,",
+      "en": "Ryan needed to set up a group meeting and sent an email with proposed dates. Cayde monitored the replies and proactively pulled the answers into an availability table. Ryan could compare everyone’s availability status without having to reconcile the replies himself."
+    },
+    {
+      "kind": "paragraph",
+      "text": "When Ryan has a new task in mind away from his desk, he can also call or text Cayde the details from his phone. Cayde adds the task to the right project in Microsoft Planner, assigns it to Ryan, and includes a checklist, status, and due date.",
+      "id": "p29",
+      "zh": "当瑞安在书桌外有新任务时他也可以打电话或发短信给Cayde 他手机上的细节。Cayde在Microsoft Planner的右侧项目中添加了任务,交给瑞安并包括一份核对表,状态,和到期日。",
+      "en": "When Ryan has a new task in mind away from his desk, he can also call or text Cayde the details from his phone. Cayde adds the task to the right project in Microsoft Planner, assigns it to Ryan, and includes a checklist, status, and due date."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ryan also uses ChatGPT to manage his task list in Microsoft To Do and his inbox and calendar in Outlook. In Obsidian, his note-taking app, ChatGPT can read and update the notes he keeps on meetings he leads and on his own goals and priorities.",
+      "id": "p30",
+      "zh": "瑞安还使用ChatGPT来管理他在Microsoft To Do中的任务列表和他在Outlook中的收件箱和日历.在欧比迪亚语中,他的笔记应用,ChatGPT可以阅读和更新他所保持的关于他所领导的会议以及他自己的目标和优先事项的笔记.",
+      "en": "Ryan also uses ChatGPT to manage his task list in Microsoft To Do and his inbox and calendar in Outlook. In Obsidian, his note-taking app, ChatGPT can read and update the notes he keeps on meetings he leads and on his own goals and priorities."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ryan connects Cayde to his work and personal email and calendars. As treasurer of the Nittany Lion Aquatic Club, a USA Swimming club, he uses his dot to surface time-sensitive questions, including ones that affect payroll. Cayde also tracks returns, warranty credits, and certified mail; for one return, it distinguished delivery from refund processing and notified him when the full refund had been processed.",
+      "id": "p31",
+      "zh": "Ryans Cayde将他的工作和私人电子邮件和日历连接起来.作为尼塔尼狮子水产俱乐部的司库,美国游泳俱乐部,他用他的点 表面的时间敏感的问题,包括影响薪给的薪给。Cayde 也追踪返回,保证信贷,和经核证的邮件;为了一次回归,它将交付与退款处理区分开来,并在处理全额退款时通知了他。",
+      "en": "Ryan connects Cayde to his work and personal email and calendars. As treasurer of the Nittany Lion Aquatic Club, a USA Swimming club, he uses his dot to surface time-sensitive questions, including ones that affect payroll. Cayde also tracks returns, warranty credits, and certified mail; for one return, it distinguished delivery from refund processing and notified him when the full refund had been processed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Driving home with his kids after his son’s flag football game, Ryan called Cayde to explain an NFL knockout pool they wanted to play and asked Cayde to set it up. Before they got home, Cayde had emailed Ryan a PDF with the matchups for the rest of the season. Ryan and his son have been filling in their picks each week.",
+      "id": "p32",
+      "zh": "在他儿子的旗下橄榄球赛后 和孩子一起开车回家瑞恩给凯德打电话,解释他们想玩的NFL淘汰赛游泳池,并要求凯德设置.在他们回家之前Cayde给Ryan发了邮件 一个PDF 和赛季的比赛。瑞安和他儿子每周都填满他们的选手",
+      "en": "Driving home with his kids after his son’s flag football game, Ryan called Cayde to explain an NFL knockout pool they wanted to play and asked Cayde to set it up. Before they got home, Cayde had emailed Ryan a PDF with the matchups for the rest of the season. Ryan and his son have been filling in their picks each week."
+    },
+    {
+      "kind": "heading",
+      "text": "Building tools the team can use with Codex",
+      "id": "p33",
+      "zh": "团队可以使用 Codex 的构建工具",
+      "en": "Building tools the team can use with Codex"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ryan’s first Codex app also grew out of a family project: a spinning wheel to help his son and friends choose birthday-party activities. He transcribed their recorded ideas with ChatGPT and built the app with Codex, showing him he could create software himself without a full-stack development background.",
+      "id": "p34",
+      "zh": "Ryan的首个Codex应用也来源于一个家庭计划:一个旋转轮子,帮助他的儿子和朋友选择生日派对活动.他用ChatGPT转录了他们录制的想法 用Codex制作的应用程序告诉他他可以自己创建软件 而不需要一个完整的开发背景。",
+      "en": "Ryan’s first Codex app also grew out of a family project: a spinning wheel to help his son and friends choose birthday-party activities. He transcribed their recorded ideas with ChatGPT and built the app with Codex, showing him he could create software himself without a full-stack development background."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ryan now uses Codex at work to bring together notes from reading, conferences, and OneNote for weekly planning. He shares his values and priorities to help distinguish urgent from important work, asks for summaries or next steps, and returns to ongoing sessions from his phone.",
+      "id": "p35",
+      "zh": "莱恩现在在工作时使用Codex来收集阅读时的笔记会议,和每周规划的 \" 一注 \" 。他赞同自己的价值观和优先事项,以帮助区分紧迫的工作和重要的工作,要求摘要或下一步步骤,回到他电话里 继续讲课",
+      "en": "Ryan now uses Codex at work to bring together notes from reading, conferences, and OneNote for weekly planning. He shares his values and priorities to help distinguish urgent from important work, asks for summaries or next steps, and returns to ongoing sessions from his phone."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Codex also helps Abundance’s advisers prepare for client meetings. When reviewing a client’s spending plan, for example, an adviser needs to know how much money has gone into and out of the client’s accounts. A Codex skill summarizes those contributions and distributions using transaction data from Tamarac, the firm’s portfolio management platform.",
+      "id": "p36",
+      "zh": "Codex还帮助丰富顾问为客户会议做准备。当审查客户的支出计划时,举例来说,顾问需要知道客户账户中有多少资金流入或流出。使用来自Tamarac的交易数据来总结这些贡献和分布,公司的投资组合管理平台。",
+      "en": "Codex also helps Abundance’s advisers prepare for client meetings. When reviewing a client’s spending plan, for example, an adviser needs to know how much money has gone into and out of the client’s accounts. A Codex skill summarizes those contributions and distributions using transaction data from Tamarac, the firm’s portfolio management platform."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Through The Abundance Experience, the firm’s internship program, three students known as Catalysts are replacing a tedious onboarding PDF with a redesigned bespoke onboarding experience delivered through an online platform they are building entirely in Codex.",
+      "id": "p37",
+      "zh": "通过丰富的经验,公司实习计划,三个叫催化器的学生正在用他们正在建造的在线平台提供的重新设计的登机演讲经验来取代一个乏味的登机PDF。完全在法典中。",
+      "en": "Through The Abundance Experience, the firm’s internship program, three students known as Catalysts are replacing a tedious onboarding PDF with a redesigned bespoke onboarding experience delivered through an online platform they are building entirely in Codex."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ryan sees another opportunity for AI in the work that happens between client meetings.",
+      "id": "p38",
+      "zh": "莱恩在客户会议之间发生的工作中看到了AI的另一个机会.",
+      "en": "Ryan sees another opportunity for AI in the work that happens between client meetings."
+    },
+    {
+      "kind": "paragraph",
+      "text": "At Abundance, advisers capture the details of a client conversation or an idea they want the team to act on in what they call a “dictation.” Ryan wants to use AI to make those dictations useful throughout the client relationship.",
+      "id": "p39",
+      "zh": "在丰盛时期,他们希望团队在所谓的“起诉”中采取行动。 瑞安希望使用AI来让这些描述变得有用。整个客户关系。",
+      "en": "At Abundance, advisers capture the details of a client conversation or an idea they want the team to act on in what they call a “dictation.” Ryan wants to use AI to make those dictations useful throughout the client relationship."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The firm is beginning to roll out a beta plugin that brings together the Tamarac skill with others for dictation and meeting preparation. In the workflow Ryan envisions, advisers would share their dictations with ChatGPT, which would help document them in the firm’s books and records and turn them into follow-up tasks. Ahead of the next meeting, ChatGPT could draw on that same information to help the adviser prepare.",
+      "id": "p40",
+      "zh": "该公司开始推出一个β插件,将Tamarac技能与其他人聚集在一起,进行口语化和会议筹备.在工作流程瑞安设想,顾问们会和ChatGPT分享他们的相片,帮助记录在公司的帐簿和记录中,并把它们变成后续任务。在下次会议之前,ChatGPT可以利用同样的信息来帮助顾问做好准备.",
+      "en": "The firm is beginning to roll out a beta plugin that brings together the Tamarac skill with others for dictation and meeting preparation. In the workflow Ryan envisions, advisers would share their dictations with ChatGPT, which would help document them in the firm’s books and records and turn them into follow-up tasks. Ahead of the next meeting, ChatGPT could draw on that same information to help the adviser prepare."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For Ryan, it comes back to the same quality he values in his dot. Continuity is part of how Abundance earns its clients’ trust. His goal is to give his small team more time to focus on the relationships behind that work.",
+      "id": "p41",
+      "zh": "对于瑞安,回到他所珍视的品质连续性是丰富获得客户信任的一部分。他的目标是让他的小团队有更多的时间专注于这项工作背后的关系.",
+      "en": "For Ryan, it comes back to the same quality he values in his dot. Continuity is part of how Abundance earns its clients’ trust. His goal is to give his small team more time to focus on the relationships behind that work."
+    },
+    {
+      "kind": "heading",
+      "text": "Join the new era of work",
+      "id": "p42",
+      "zh": "加入新的工作时代",
+      "en": "Join the new era of work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "More than 1 million businesses around the world are achieving meaningful results with OpenAI.",
+      "id": "p43",
+      "zh": "世界各地100多万家企业正在OpenAI公司取得有意义的成果。",
+      "en": "More than 1 million businesses around the world are achieving meaningful results with OpenAI."
+    },
+    {
+      "kind": "heading",
+      "text": "Get OpenAI for Business updates",
+      "id": "p44",
+      "zh": "获取 OpenAI 的商业更新",
+      "en": "Get OpenAI for Business updates"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Product updates, practical guides, upcoming events, and more.",
+      "id": "p45",
+      "zh": "产品更新,实用指南,即将发生的事件,还有更多",
+      "en": "Product updates, practical guides, upcoming events, and more."
+    },
+    {
+      "kind": "heading",
+      "text": "Keep reading",
+      "id": "p46",
+      "zh": "继续读",
+      "en": "Keep reading"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "id": "p47",
+      "zh": "Smart Biz iT 为有点的小企业建立一个网络导师",
+      "en": "Smart Biz iT builds a cyber coach for small businesses with dots"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p8",
+      "zh": "为了应付这种工作量,Ryan帮助律所收养了AI开始于ChatGPT QQ的行政任务,随着团队成员发现更多用途而扩大访问范围.今天,我们...他的团队还用 Codex 建造工具,他的圆点,凯德,帮助他保持所有这一切。",
+      "en": "To manage that workload, Ryan has helped the firm adopt AI, starting with administrative tasks in ChatGPT ⁠ and expanding access as team members found more uses. Today, his team also builds tools with Codex, while his dot, Cayde, helps him stay on top of it all."
+    },
+    {
+      "paragraphId": "p12",
+      "zh": "团队的首个ChatGPT自动化之一将包含K-1税表的PDF拆分为单独的文件,并根据事务所的命名惯例命名.团队还利用ChatGPT将退休计划管理员电子邮件中的信息传送到保管人表格中,使工作人员不再反复复制和粘贴电子邮件和文件。",
+      "en": "One of the team’s first ChatGPT automations split PDFs containing K-1 tax forms into separate files and named them according to the firm’s naming convention. The team also used ChatGPT to transfer information from retirement-plan administrators’ emails into forms for a custodian, freeing staff from repeatedly copying and pasting between emails and paperwork."
+    },
+    {
+      "paragraphId": "p14",
+      "zh": "Ryan在公司的职责包括为客户制作市场更新视频,在视频中采访投资组合管理人员,介绍他们的资金业绩和投资情况。他在ChatGPT建立了一套技能,帮助他为每次采访做准备.",
+      "en": "Ryan’s responsibilities at the firm include producing market update videos for clients in which he interviews portfolio managers about their funds’ performance and investments. He built a set of skills in ChatGPT to help him prepare for each interview."
+    },
+    {
+      "paragraphId": "p36",
+      "zh": "Codex还帮助丰富顾问为客户会议做准备。当审查客户的支出计划时,举例来说,顾问需要知道客户账户中有多少资金流入或流出。",
+      "en": "Codex also helps Abundance’s advisers prepare for client meetings. When reviewing a client’s spending plan, for example, an adviser needs to know how much money has gone into and out of the client’s accounts."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "c9d61264c7795d7f4cd7c111e52a384213ca7320cda3ad9bdb79ada803029c0c"
+}

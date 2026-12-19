@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-18T20:31:48.768884+00:00",
-  "revision": "8a4e3c8514458dda613eae7741e8cd36c9320fc7e290cd75931fdbab0c81bf37",
+  "generatedAt": "2026-12-19T01:17:51.857372+00:00",
+  "revision": "b9d25e94c4ac5fd9438f0131614bfd789b9976e1dbb2bb3d5673b1353fa13653",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -499,6 +499,46 @@
         "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, A…",
         "sourceTitle": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
         "source": "Meta Newsroom"
+      }
+    },
+    "rss-5bd559d3620895a8d14f": {
+      "original": {
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+        "sourceTitle": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "一家小财富公司如何让ChatGPT,代码和工作点",
+        "summary": "丰富财富顾问利用AI实现文件自动化,构建自定义工具,在他们成为问题之前抓住问题。",
+        "sourceTitle": "一家小财富公司如何让ChatGPT,代码和工作点",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+        "sourceTitle": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-30bc467cf00aa22895aa": {
+      "original": {
+        "title": "From better models to faster inference with Etched",
+        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "sourceTitle": "From better models to faster inference with Etched",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "从更好的模型到更快的推理 Etched",
+        "summary": "OpenAI模型加快了对Etched芯片的推理.28小时后他们建造并优化了基米-K3内核,达到其估计性能上限的97%.",
+        "sourceTitle": "从更好的模型到更快的推理 Etched",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "From better models to faster inference with Etched",
+        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "sourceTitle": "From better models to faster inference with Etched",
+        "source": "OpenAI News"
       }
     },
     "rss-a9e79e8ade0e86345d99": {

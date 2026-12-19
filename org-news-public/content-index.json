@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T20:32:31.034249+00:00",
+  "updatedAt": "2026-12-19T01:18:07.537102+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -99,6 +99,20 @@
       "sourceTitle": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
       "contentHash": "b1154cbbca71cef8acf5229fd482e008a1eb35a38f1034608e4ee4de6d59d68e",
       "fetchedAt": "2026-12-18T20:32:16.422041+00:00"
+    },
+    "rss-5bd559d3620895a8d14f": {
+      "status": "ready",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "sourceTitle": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "contentHash": "c9d61264c7795d7f4cd7c111e52a384213ca7320cda3ad9bdb79ada803029c0c",
+      "fetchedAt": "2026-12-19T01:17:54.768377+00:00"
+    },
+    "rss-30bc467cf00aa22895aa": {
+      "status": "ready",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "sourceTitle": "From better models to faster inference with Etched",
+      "contentHash": "bfeeeea6a103f97467ca3f981057ad0c3bb2688b06ed9aa642e2ef85fdb8170b",
+      "fetchedAt": "2026-12-19T01:17:54.439120+00:00"
     },
     "rss-a9e79e8ade0e86345d99": {
       "status": "ready",

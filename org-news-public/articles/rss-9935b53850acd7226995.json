@@ -1,0 +1,734 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-9935b53850acd7226995",
+  "url": "https://openai.com/index/voyager",
+  "sourceTitle": "Introducing OpenAI Voyager",
+  "status": "ready",
+  "attemptedAt": "2026-12-21T23:02:12.315141+00:00",
+  "fetchedAt": "2026-12-21T23:02:16.300066+00:00",
+  "finalURL": "https://openai.com/index/voyager/",
+  "language": "en",
+  "originalTitle": "Introducing OpenAI Voyager",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Everything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run.",
+      "id": "p1",
+      "zh": "你在这段视频中看到的一切都是由GPT-Ada从一个提示中制作的.我确已奔驰,但整个视频都来自一次运行。",
+      "en": "Everything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run."
+    },
+    {
+      "kind": "paragraph",
+      "text": "1 of 5",
+      "id": "p2",
+      "zh": "5个中的1个",
+      "en": "1 of 5"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.”",
+      "id": "p3",
+      "zh": "“GPT-Ada公司通过Voyager公司展示了在复杂的硅设计任务方面的能力,这些任务包括:为了我们无法使用以前的模型 。AI驱动设计中这个插座的到达速度比预期的要快,我们期待着看到这种情况的发展。”",
+      "en": "“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.”"
+    },
+    {
+      "kind": "caption",
+      "text": "Alex Starr, Corporate Fellow Applied AI, AMD",
+      "id": "p4",
+      "zh": "亚历克斯·斯塔尔公司研究员应用AI,AMD (英语).",
+      "en": "Alex Starr, Corporate Fellow Applied AI, AMD"
+    },
+    {
+      "kind": "paragraph",
+      "text": "If your organization is interested in being part of OpenAI Voyager, please get in touch⁠.",
+      "id": "p5",
+      "zh": "如果你的组织有兴趣加入OpenAI Voyager,请联系我",
+      "en": "If your organization is interested in being part of OpenAI Voyager, please get in touch⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership. Voyager builds on the principle of iterative deployment. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.",
+      "id": "p6",
+      "zh": "我们介绍OpenAI Voyager,一个新的方案,使公司和研究组织更接近AI前沿。为帮助合作伙伴在其最重要的项目上取得变革性成果,我们将让他们获得新兴的人工智能能力,包括可能为每个伙伴关系特有的一些伙伴关系。Voyager基于迭代部署的原则。我们将会利用这些伙伴关系的经验, 尽可能迅速安全地推广我们提供给每个人的模式。",
+      "en": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership. Voyager builds on the principle of iterative deployment. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The first model we’re making available through Voyager is GPT-Ada. Although we’re still exploring GPT-Ada’s capabilities, it has already been transformative within OpenAI. It has surprised us by being able to meaningfully improve already heavily-optimized software, including improvements exceeding what we’d expect from a new generation of hardware. It also has allowed individuals to build much larger pieces of software than ever before—such as a single engineer who, in two days, built a JavaScript engine now used internally and being prepared for production.",
+      "id": "p7",
+      "zh": "我们通过Voyager提供的第一个模型是GPT-Ada。虽然我们仍在探索GPT-Ada的能力,它已经在OpenAI内部发生了变革。它令我们惊讶的是,它能够有意义地改进已经非常优化的软件,包括超过我们期待的新一代硬件的改进。它还使个人能够制造比以往大得多的软件——例如,一个工程师,他,两天后建造了一台现在内部使用的JavaScript引擎,并正在准备生产.",
+      "en": "The first model we’re making available through Voyager is GPT-Ada. Although we’re still exploring GPT-Ada’s capabilities, it has already been transformative within OpenAI. It has surprised us by being able to meaningfully improve already heavily-optimized software, including improvements exceeding what we’d expect from a new generation of hardware. It also has allowed individuals to build much larger pieces of software than ever before—such as a single engineer who, in two days, built a JavaScript engine now used internally and being prepared for production."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To get a sense of what’s possible with Voyager, we are sharing some early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. If your organization is interested in being part of OpenAI Voyager, please get in touch⁠.",
+      "id": "p8",
+      "zh": "为了了解Voyager有什么可能,我们分享了我们自己的使用和我们伙伴应用GPT-Ada和其他发展前沿能力的早期成果。如果你的组织有兴趣加入OpenAI Voyager,请联系我",
+      "en": "To get a sense of what’s possible with Voyager, we are sharing some early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. If your organization is interested in being part of OpenAI Voyager, please get in touch⁠."
+    },
+    {
+      "kind": "heading",
+      "text": "What can Voyager models do?",
+      "id": "p9",
+      "zh": "沃耶格模特儿能做什么?",
+      "en": "What can Voyager models do?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Chip design capability is one of the biggest levers for making AI systems faster and more efficient. We’ve previously shown⁠ how our models helped improve Jalapeño, our first custom inference chip, as well as AMD’s flagship GPU and CPU designs. Our latest results with GPT-Ada suggest we’ve reached an inflection point in AI’s ability to design increasingly complex chips from scratch.",
+      "id": "p10",
+      "zh": "芯片设计能力是使AI系统更快更有效率的最大杠杆之一.我们之前曾展示过我们的模型如何帮助改善哈拉佩尼奥,我们的第一个定制推理芯片,以及AMD旗舰GPU和CPU的设计.GPT-Ada的最新结果显示, 在AI从零开始设计越来越复杂的芯片的能力方面,",
+      "en": "Chip design capability is one of the biggest levers for making AI systems faster and more efficient. We’ve previously shown⁠ how our models helped improve Jalapeño, our first custom inference chip, as well as AMD’s flagship GPU and CPU designs. Our latest results with GPT-Ada suggest we’ve reached an inflection point in AI’s ability to design increasingly complex chips from scratch."
+    },
+    {
+      "kind": "heading",
+      "text": "Designing an out-of-order RISC-V CPU core from scratch",
+      "id": "p11",
+      "zh": "从零开始设计一个序外 RISC-V CPU 核心",
+      "en": "Designing an out-of-order RISC-V CPU core from scratch"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In our work on complex proprietary chip designs, GPT-Ada solved problems that were beyond the capabilities of our earlier models. To illustrate that progress, we expanded on our previous evaluation, where we asked models to design relatively simple 32-bit RISC-V cores. This time, we gave GPT-Ada a written specification and asked it to design a significantly more complex, high-performance 64-bit RISC-V CPU core from scratch. The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area. The core had to correctly execute the standard RISC-V RV64GC instruction set and follow the rules governing how data is shared across the system. We left the microarchitecture up to the model, which then wrote the register-transfer level (RTL) code to implement it.",
+      "id": "p12",
+      "zh": "在我们关于复杂专有芯片设计的工作中,GPT-Ada解决了超出我们早期模型能力的问题.为说明这一进展,我们扩展了我们之前的评估,其中我们要求模型设计相对简单的32位RISC-V核.这一次我们给了GPT-Ada一个书面的规格, 要求它设计一个更复杂的,高性能64位的RISC-V CPU核心从零开始.目标是在芯片区保持在固定限度内的同时,超越一个超出订单的RISC-V参考核心.该核心必须正确执行标准的RISC-V RV64GC指令集,并遵循关于整个系统如何共享数据的规则。我们把微结构的图案放在模型上然后写了注册 - 传输级别(RTL)代码来实施它。",
+      "en": "In our work on complex proprietary chip designs, GPT-Ada solved problems that were beyond the capabilities of our earlier models. To illustrate that progress, we expanded on our previous evaluation, where we asked models to design relatively simple 32-bit RISC-V cores. This time, we gave GPT-Ada a written specification and asked it to design a significantly more complex, high-performance 64-bit RISC-V CPU core from scratch. The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area. The core had to correctly execute the standard RISC-V RV64GC instruction set and follow the rules governing how data is shared across the system. We left the microarchitecture up to the model, which then wrote the register-transfer level (RTL) code to implement it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We used electronic design automation (EDA) tools throughout the process to check the designs and estimate their performance. To verify that each core worked as intended, we compared behavior in simulation against Spike, a RISC‑V reference simulator. At maximum reasoning effort, 90% of designs from our model met all three criteria, outperforming the reference core on every held-out workload.",
+      "id": "p13",
+      "zh": "我们在整个过程中使用电子设计自动化(EDA)工具来检查设计和估计其性能.为了证实每个核心都如预期的那样工作,我们把模拟中的行为比作斯派克a RISC ⁇ V参考模拟器。在最大的推理努力,90%的设计来自我们的模型 符合所有三个标准,超过每个被搁置工作量的参考核心。",
+      "en": "We used electronic design automation (EDA) tools throughout the process to check the designs and estimate their performance. To verify that each core worked as intended, we compared behavior in simulation against Spike, a RISC‑V reference simulator. At maximum reasoning effort, 90% of designs from our model met all three criteria, outperforming the reference core on every held-out workload."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In simulation, the RISC‑V core designed by GPT-Ada boots Linux and passes a memory test.",
+      "id": "p14",
+      "zh": "在模拟中,由GPT-Ada靴子Linux设计并通过内存测试的RISC ⁇ V核心.",
+      "en": "In simulation, the RISC‑V core designed by GPT-Ada boots Linux and passes a memory test."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To estimate throughput, measured in instructions per second, we multiplied the number of instructions each design completed per clock cycle in simulation by its estimated maximum clock speed. Our model’s passing designs achieved an average estimated throughput of 5.0× that of the reference core. By comparison, GPT-6.3 Astra’s passing designs averaged 2.1×, while GPT-6.2 Astra’s averaged 1.6×.",
+      "id": "p15",
+      "zh": "为了估计吞吐量,按指示每秒测量,我们乘以每个在模拟时钟周期中完成的设计的指令数 乘以估计的最大时钟速度。我们模型的过往设计平均估计通过量为参考核心的5.0xx。相比之下,GPT-6.3 Astra的通过设计平均为2.1xx,而GPT-6.2 Astra的平均值为1.6×.",
+      "en": "To estimate throughput, measured in instructions per second, we multiplied the number of instructions each design completed per clock cycle in simulation by its estimated maximum clock speed. Our model’s passing designs achieved an average estimated throughput of 5.0× that of the reference core. By comparison, GPT-6.3 Astra’s passing designs averaged 2.1×, while GPT-6.2 Astra’s averaged 1.6×."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We averaged estimated throughput across passing designs and weighted token counts across all attempts with available usage data.",
+      "id": "p16",
+      "zh": "我们利用现有使用数据,在所有尝试中,通过各种设计估计的吞吐量和加权指数计数。",
+      "en": "We averaged estimated throughput across passing designs and weighted token counts across all attempts with available usage data."
+    },
+    {
+      "kind": "heading",
+      "text": "GDPx Benchmark",
+      "id": "p17",
+      "zh": "GDPx 基准值",
+      "en": "GDPx Benchmark"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We also evaluated our model on the chip design portion of GDPx⁠, a benchmark developed by SemiAnalysis measuring whether AI can identify design flaws, improve performance within tight limits on power consumption and chip area, and optimize a chip’s physical layout.",
+      "id": "p18",
+      "zh": "我们还对GDPxX的芯片设计部分评价了我们的模型,由SemiAnalysis制定的基准,衡量AI是否能够识别设计缺陷,提高电能消耗和芯片区间 的性能,并优化芯片的物理布局。",
+      "en": "We also evaluated our model on the chip design portion of GDPx⁠, a benchmark developed by SemiAnalysis measuring whether AI can identify design flaws, improve performance within tight limits on power consumption and chip area, and optimize a chip’s physical layout."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT-Ada scores 37.1 in persistent mode, more than twice Claude Fable 5.2’s score of 15.6. These results suggest that AI can take on increasingly complex tasks across the chip development process, from designing circuits to verifying that they work as intended.",
+      "id": "p19",
+      "zh": "GPT-Ada在持续模式下得分37.1,Claude Fable 5.2的15.6分比分超过两倍.这些结果表明,AI可以承担芯片开发过程中日益复杂的任务,从设计电路到验证电路是否正常。",
+      "en": "GPT-Ada scores 37.1 in persistent mode, more than twice Claude Fable 5.2’s score of 15.6. These results suggest that AI can take on increasingly complex tasks across the chip development process, from designing circuits to verifying that they work as intended."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT-Ada and GPT-6.3 Astra used Persistent mode. Claude Fable 5.2 and GPT-6.2 Astra used Max reasoning.",
+      "id": "p20",
+      "zh": "GPT-Ada和GPT-6.3 Astra使用持久模式.Claude Fable 5.2和GPT-6.2 Astra使用了马克斯推理法.",
+      "en": "GPT-Ada and GPT-6.3 Astra used Persistent mode. Claude Fable 5.2 and GPT-6.2 Astra used Max reasoning."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Optimizing the kernels that run on GPUs can significantly improve the performance of existing hardware, allowing teams to do more work with the same computing resources. A few months ago, we documented how GPT‑5.6 Sol⁠ helped us improve the software that powers our inference services and pass efficiency gains back to people and businesses. Since, GPT-Ada has helped us deliver significantly greater performance gains with far less guidance from our engineers. For example, a team of agents using GPT-Ada increased throughput for GPT-6.3 Astra in Codex by more than 30% at comparable latency.",
+      "id": "p21",
+      "zh": "优化运行在GPU上的内核可以显著改善现有硬件的性能,允许团队用相同的计算资源做更多的工作.几个月前我们记录了GPT ⁇ 5.6 Sol ⁇ 帮助我们改进了软件,这些软件赋予我们推理服务的权力,并将效率收益传递给人们和企业.从那以后GPT-Ada帮助我们取得了显著的更大的业绩收益,而我们的工程师却没有给予更多的指导。举例来说,一组使用GPT-Ada的毒剂使GPT-6.3编码中的Astra的吞吐量在相当的耐久性下增加了30%以上.",
+      "en": "Optimizing the kernels that run on GPUs can significantly improve the performance of existing hardware, allowing teams to do more work with the same computing resources. A few months ago, we documented how GPT‑5.6 Sol⁠ helped us improve the software that powers our inference services and pass efficiency gains back to people and businesses. Since, GPT-Ada has helped us deliver significantly greater performance gains with far less guidance from our engineers. For example, a team of agents using GPT-Ada increased throughput for GPT-6.3 Astra in Codex by more than 30% at comparable latency."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To test how much GPT-Ada can accelerate an already strong baseline, we applied our workflow to Moonshot AI’s Kimi K3.1-Pro on NVIDIA GB300 NVL72 (72 GPUs per rack) and AMD Instinct MI355X (8 GPUs per server). We used the AgentX 1.0 benchmark to compare the model’s code to the most efficient public implementations of Kimi K3.1-Pro.",
+      "id": "p22",
+      "zh": "为了测试GPT-Ada能加速一个已经很强的基线,我们把工作流程应用到月球射击AI的Kimi K3.1-Pro上NVIDIA GB300 NVL72(每架72GPU)和AMD Instinct MI355X(每台服务器8GPU)上.我们用AgentX 1.0基准来比较模型的代码与Kimi K3.1-Pro最有效的公共执行.",
+      "en": "To test how much GPT-Ada can accelerate an already strong baseline, we applied our workflow to Moonshot AI’s Kimi K3.1-Pro on NVIDIA GB300 NVL72 (72 GPUs per rack) and AMD Instinct MI355X (8 GPUs per server). We used the AgentX 1.0 benchmark to compare the model’s code to the most efficient public implementations of Kimi K3.1-Pro."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For each platform, one of our engineers gave Codex access to GPUs, along with a simple prompt to speed up the existing code while preserving model quality. The model then coordinated a team of agents to run experiments in parallel, rewriting GPU kernels and changing how they were scheduled across GPUs.",
+      "id": "p23",
+      "zh": "每个平台,我们的一位工程师让Codex进入了GPU,以及一个简单的提示,在保持模型质量的同时加快现有的代码。该模型随后协调了一组物剂进行平行的实验,重写 GPU 内核,并改变它们是如何在 GPU 中被安排的 。",
+      "en": "For each platform, one of our engineers gave Codex access to GPUs, along with a simple prompt to speed up the existing code while preserving model quality. The model then coordinated a team of agents to run experiments in parallel, rewriting GPU kernels and changing how they were scheduled across GPUs."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our benchmarks, validated by SemiAnalysis, suggest GPT-Ada’s software could cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on the target generation speed.",
+      "id": "p24",
+      "zh": "我们的基准,经半解析确认,表示GPT-Ada的软件可以削减1亿美元的硬件账单,取决于目标生成速度。",
+      "en": "Our benchmarks, validated by SemiAnalysis, suggest GPT-Ada’s software could cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on the target generation speed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Source: SemiAnalysis",
+      "id": "p25",
+      "zh": "资料来源:半解析",
+      "en": "Source: SemiAnalysis"
+    },
+    {
+      "kind": "paragraph",
+      "text": "On AMD GPUs, MI355x code written by our model outperforms (on a per-dollar basis) the best external public GB300 NVL72 implementation of KK3.1Pro. We saw similar generational gains on Nvidia GPUs, where GB300 NVL72 code written by our model outperforms (on a per-dollar basis) the best external public Vera Rubin NVL72 implementation of KK3.1Pro at inference speeds greater than 300 tok/s/user.",
+      "id": "p26",
+      "zh": "在AMD GPU上,MI355x代码由我们模式的成绩(按每美元计算)超越了KK3.1Pro最佳的外部公开 GB300 NVL72执行.我们在Nvidia GPU上也看到了类似的代际收益,其中,由我们的模型(按每美元计算)所写的GB300 NVL72代码超过了最佳的外部公众Vera Rubin NVL72在推理中执行KK3.1Pro的速度更大超过300吨/秒/用户。",
+      "en": "On AMD GPUs, MI355x code written by our model outperforms (on a per-dollar basis) the best external public GB300 NVL72 implementation of KK3.1Pro. We saw similar generational gains on Nvidia GPUs, where GB300 NVL72 code written by our model outperforms (on a per-dollar basis) the best external public Vera Rubin NVL72 implementation of KK3.1Pro at inference speeds greater than 300 tok/s/user."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re now training our next-generation models to write kernels for AMD’s MI455X and Nvidia’s Vera Rubin platform.",
+      "id": "p27",
+      "zh": "现在,我们正在训练下一代模型为AMD的MI455X和Nvidia的Vera Rubin平台写内核。",
+      "en": "We’re now training our next-generation models to write kernels for AMD’s MI455X and Nvidia’s Vera Rubin platform."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Models in the Voyager program can create increasingly realistic, fully editable 3D worlds.",
+      "id": "p28",
+      "zh": "Voyager计划中的模型可以创造出越来越现实的,完全可编辑的3D世界.",
+      "en": "Models in the Voyager program can create increasingly realistic, fully editable 3D worlds."
+    },
+    {
+      "kind": "paragraph",
+      "text": "They can take on much of the work involved in building these worlds while also giving artists precise control over how they look, move, and sound. With these models, we’re seeing a step change in the level of realism possible.",
+      "id": "p29",
+      "zh": "他们可以承担建设这些世界的大部分工作 同时让艺术家精确控制他们的外观移动,和声音。有了这些模型,我们正看到现实主义水平的一步变迁。",
+      "en": "They can take on much of the work involved in building these worlds while also giving artists precise control over how they look, move, and sound. With these models, we’re seeing a step change in the level of realism possible."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Starting with a written description, a candidate model for Voyager built a 3D scene of a rally car on a wet forest road using Blender. To get the camera shake right, it wrote a physics simulation that checks the road beneath each tire 480 times a second. Each bump compresses the suspension, rocks the driver in their seat, and sends vibrations through the camera mount.",
+      "id": "p30",
+      "zh": "从书面描述开始一个Voyager的候选模特 利用Blender 在湿润的森林路上 搭建了一辆集会车的3D场景为了把相机摇好,它写了一个物理模拟 检查每个轮胎下方的路面 每秒480次。每个凸起压缩悬浮,驾驶员在他们的座位上摇晃,并发出振动 通过相机挂载。",
+      "en": "Starting with a written description, a candidate model for Voyager built a 3D scene of a rally car on a wet forest road using Blender. To get the camera shake right, it wrote a physics simulation that checks the road beneath each tire 480 times a second. Each bump compresses the suspension, rocks the driver in their seat, and sends vibrations through the camera mount."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The model even captured the sky reflected in puddles on the road and the way reflections of passing trees shift across the driver’s visor with each turn of their head. It generated all 12 audio tracks entirely in code. The sound of rain hitting the windshield comes from the very same droplets you see the wipers sweep aside.",
+      "id": "p31",
+      "zh": "这个模型甚至捕捉到路边水坑所反映出的天空, 以及路过的树木每转一转头,它产生了全部12个音频音轨 完全用代码。雨声吹向挡风玻璃的声音 来源于你看到的擦拭机在一边扫荡的同样的水滴。",
+      "en": "The model even captured the sky reflected in puddles on the road and the way reflections of passing trees shift across the driver’s visor with each turn of their head. It generated all 12 audio tracks entirely in code. The sound of rain hitting the windshield comes from the very same droplets you see the wipers sweep aside."
+    },
+    {
+      "kind": "paragraph",
+      "text": "And because the underlying scene is fully editable, an animator could change the weather outside while leaving the rest of the scene intact.",
+      "id": "p32",
+      "zh": "因为基本场景是完全可以编辑的一个动画师可以改变外面的天气,同时让其余的场景完好无损.",
+      "en": "And because the underlying scene is fully editable, an animator could change the weather outside while leaving the rest of the scene intact."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The 3D wireframe and finished animation of a rally car on a wet forest road.",
+      "id": "p33",
+      "zh": "3D线框和完成动画 一辆集会车在湿润的森林路上。",
+      "en": "The 3D wireframe and finished animation of a rally car on a wet forest road."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re also seeing what these capabilities could mean for the scale of creative work a small team can take on and the iteration speed of larger teams.",
+      "id": "p34",
+      "zh": "我们还看到这些能力对于一个小团队能够承担的创造性工作的规模以及大团队的迭代速度意味着什么。",
+      "en": "We’re also seeing what these capabilities could mean for the scale of creative work a small team can take on and the iteration speed of larger teams."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Over the course of a short sprint, a small team at OpenAI, working alongside the CRITTERZ⁠ team behind the animated film, used GPT-Ada to turn CRITTERZ Island into a playable game in Unreal Engine (download it for Mac⁠ and Windows⁠).",
+      "id": "p35",
+      "zh": "在短短的短跑中,在OpenAI的一个小团队,在动画片幕后与CRITTERZ 团队合作,使用GPT-Ada将CRITTERZ岛变成一个不真实引擎中的可玩游戏(为MacQQ和WindowsQQ).",
+      "en": "Over the course of a short sprint, a small team at OpenAI, working alongside the CRITTERZ⁠ team behind the animated film, used GPT-Ada to turn CRITTERZ Island into a playable game in Unreal Engine (download it for Mac⁠ and Windows⁠)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Game developers are often limited on what ideas they can try due to development cost and time tradeoffs. For CRITTERZ, the model built all the characters, animations, environment, and game mechanics so the developers could try more ideas and focus on the creative tasks of bringing CRITTERZ Island to life. Everything in the demo below, excluding the music, was generated by the model.",
+      "id": "p36",
+      "zh": "由于开发成本和时间的权衡,游戏开发者往往在可以尝试什么想法方面受到限制.对于克里特尔兹,模型造就了所有的角色,动画,环境,和游戏力学,使开发者可以尝试更多的想法,并专注于使CRITTERZ岛复活的创造性任务.下方的演示内容不包括音乐,由模型生成。",
+      "en": "Game developers are often limited on what ideas they can try due to development cost and time tradeoffs. For CRITTERZ, the model built all the characters, animations, environment, and game mechanics so the developers could try more ideas and focus on the creative tasks of bringing CRITTERZ Island to life. Everything in the demo below, excluding the music, was generated by the model."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For film and production studios, this makes it practical to turn more of the worlds and characters audiences love into games. For game developers, faster prototyping leads to more creative freedom to explore different ideas in parallel and ultimately better experiences in their games. Read more about the model’s game development capabilities here⁠.",
+      "id": "p37",
+      "zh": "对于电影和制片厂,这使得将更多的世界和人物观众的爱变成游戏变得实用.对于游戏开发者来说,更快的原型化导致更多的创造性自由,在他们的游戏中平行地探索不同的想法,并最终更好的体验.更多关于模型的游戏开发能力,请在这里阅读 QQ 。",
+      "en": "For film and production studios, this makes it practical to turn more of the worlds and characters audiences love into games. For game developers, faster prototyping leads to more creative freedom to explore different ideas in parallel and ultimately better experiences in their games. Read more about the model’s game development capabilities here⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT-Ada sets a new high on Higgsfield’s new code-to-video benchmark⁠:",
+      "id": "p38",
+      "zh": "GPT-Ada在希格斯菲尔德的新代码对视频基准上设定了一个新的高点:QQ:",
+      "en": "GPT-Ada sets a new high on Higgsfield’s new code-to-video benchmark⁠:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "For decades, one of the hardest challenges in robotics has been the trade-off between performance and generality. With GPT-Ada, we’re seeing a step change in our ability to overcome it.",
+      "id": "p39",
+      "zh": "几十年来,机器人方面最严峻的挑战之一是性能和通俗性之间的权衡。与GPT -Ada, , , , , , ,我们正看到我们克服这种困难的能力有了一步的改变。",
+      "en": "For decades, one of the hardest challenges in robotics has been the trade-off between performance and generality. With GPT-Ada, we’re seeing a step change in our ability to overcome it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As our models have become more intelligent, more efficient, and better at understanding their surroundings, they’ve also become remarkably good at operating robots. Our internal robotics evaluations measure how well a single model can perform a wide range of tasks common in homes and factories. We’ve been particularly surprised by how well the model handles tasks and objects it’s never encountered during training. As the range of tasks it can perform has grown, it’s also gotten faster and more proficient at individual tasks.",
+      "id": "p40",
+      "zh": "随着我们的模型 变得更聪明,更高效,更能了解他们的四周,他们也变得非常擅长操作机器人。我们的内部机器人评估 衡量一个单一的模型能在多大程度上完成 家庭和工厂中常见的广泛任务。我们感到特别惊讶的是, 模型如何很好地处理训练期间从未遇到的任务和物体。随着它能够完成的任务范围不断扩大,也越来越快、更精通个人任务。",
+      "en": "As our models have become more intelligent, more efficient, and better at understanding their surroundings, they’ve also become remarkably good at operating robots. Our internal robotics evaluations measure how well a single model can perform a wide range of tasks common in homes and factories. We’ve been particularly surprised by how well the model handles tasks and objects it’s never encountered during training. As the range of tasks it can perform has grown, it’s also gotten faster and more proficient at individual tasks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The video below shows a few of the tasks we tested. On the left, the model controls a virtual robot in a 3D physics simulation. An AI model built each scene to closely match the real-world setting, and the simulator calculates how objects respond to the robot’s movements. On the right, GPT-Ada performs those tasks with a real robot in our lab.",
+      "id": "p41",
+      "zh": "下面的视频显示了我们测试过的一些任务.左边该模型在3D物理模拟中控制一个虚拟机器人.每个场景都有一个AI模型 与现实世界的设定紧密匹配而模拟器则计算物体如何响应机器人的动作.右边GPT-Ada在我们实验室里用真正的机器人来完成这些任务.",
+      "en": "The video below shows a few of the tasks we tested. On the left, the model controls a virtual robot in a 3D physics simulation. An AI model built each scene to closely match the real-world setting, and the simulator calculates how objects respond to the robot’s movements. On the right, GPT-Ada performs those tasks with a real robot in our lab."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The multiplier indicates how much the video is sped up in that moment.",
+      "id": "p42",
+      "zh": "乘数表示影片在那一刻加速了多少.",
+      "en": "The multiplier indicates how much the video is sped up in that moment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our internal benchmarks test how well models can control a robot across the same 50 tasks, from opening a padlock with a key to sorting blocks on a moving conveyor belt. GPT-Ada outperformed earlier OpenAI models both in the real world and in simulation.",
+      "id": "p43",
+      "zh": "我们的内部基准测试模型如何能控制机器人 完成同样的50项任务,从打开带有密钥的挂锁,到对移动的传送带上的块进行排序.GPT-Ada在现实世界和模拟中都比早期的OpenAI模型表现得更好.",
+      "en": "Our internal benchmarks test how well models can control a robot across the same 50 tasks, from opening a padlock with a key to sorting blocks on a moving conveyor belt. GPT-Ada outperformed earlier OpenAI models both in the real world and in simulation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "BEHAVIOR-1K evaluates robots on 100 everyday household tasks in simulated environments.",
+      "id": "p44",
+      "zh": "BEHAVIOR-1K在模拟环境下对100项日常家务任务进行机器人评价.",
+      "en": "BEHAVIOR-1K evaluates robots on 100 everyday household tasks in simulated environments."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In one experiment, we asked GPT-Ada to operate a robot to open a 3D printer, remove a freshly printed vase, and close the door. As the robot lifted the vase out, the model noticed it was tilted. It raised the robot’s free hand to get a side view through the camera on its wrist, then used that view to guide the other hand as it straightened the vase and set it down beside the printer.",
+      "id": "p45",
+      "zh": "在一个实验中,我们要求GPT-Ada操作一个机器人来打开一个3D打印机,移除新打印的花瓶,并关上门。当机器人把花瓶拿出来时模型发现它是倾斜的。它举起机器人的自由手,通过手腕上的摄像头获得侧视,然后用这个观点来引导另一只手,因为它把花瓶理直了,放在打印机旁边。",
+      "en": "In one experiment, we asked GPT-Ada to operate a robot to open a 3D printer, remove a freshly printed vase, and close the door. As the robot lifted the vase out, the model noticed it was tilted. It raised the robot’s free hand to get a side view through the camera on its wrist, then used that view to guide the other hand as it straightened the vase and set it down beside the printer."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The video condenses approximately 73 minutes across four sessions into 58 seconds. The total time includes interruptions due to connectivity issues.",
+      "id": "p46",
+      "zh": "视频在四场比赛中压缩约73分钟,达到58秒.总时间包括因连通性问题而中断的时间.",
+      "en": "The video condenses approximately 73 minutes across four sessions into 58 seconds. The total time includes interruptions due to connectivity issues."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ve also been surprised by how well GPT-Ada responds to feedback. In the video below, one of our researchers helped a robot practice Tchaikovsky’s Dance of the Sugar Plum Fairy, giving it feedback much like a piano teacher might give a student.",
+      "id": "p47",
+      "zh": "我们也很惊讶GPT-Ada如何回应反馈。在下面的视频中,我们的一位研究者帮助了一个机器人练习柴可夫斯基的\"糖浆仙女之舞\",给它很多反馈 就像一个钢琴老师可能给一个学生。",
+      "en": "We’ve also been surprised by how well GPT-Ada responds to feedback. In the video below, one of our researchers helped a robot practice Tchaikovsky’s Dance of the Sugar Plum Fairy, giving it feedback much like a piano teacher might give a student."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Between takes, the model tested different hand movements in simulation before trying them on the piano. In one passage, the robot went from missing 12 of 59 notes to playing all 59 correctly in less than 20 minutes.",
+      "id": "p48",
+      "zh": "在摄像头之间模型在模拟中测试了不同的手动,然后在钢琴上尝试它们.在一个段落中,机器人从59个音符中的12个消失 到了不到20分钟内正确播放所有59个音符",
+      "en": "Between takes, the model tested different hand movements in simulation before trying them on the piano. In one passage, the robot went from missing 12 of 59 notes to playing all 59 correctly in less than 20 minutes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re particularly excited about what this ability to learn from feedback and experiment in the physical world could mean for science and engineering. So much of what we learn comes from building things, taking them apart, or trying them out. Just as Voyager models help our engineers develop and test ideas in software, it’s also helping them iterate on physical products, including our own robots. Soon, Voyager models will help scientists design and carry out experiments from start to finish. By bringing general intelligence into the physical world, we hope to fundamentally change the bottlenecks that limit what humanity can build, produce, and provide.",
+      "id": "p49",
+      "zh": "我们感到特别兴奋的是,从物理世界的反馈和实验中学习这种能力对科学和工程可能意味着什么。我们学到的很多东西都来自建筑拆散他们,或尝试他们出来。正如Voyager模型 帮助我们的工程师开发 和测试想法的软件,也帮助他们在实际产品上发展,包括我们自己的机器人马上就Voyager模型将帮助科学家从头到尾设计和进行实验.通过把一般智能带入物理世界,我们希望从根本上改变限制人类能够建设的瓶颈,生产,和提供。",
+      "en": "We’re particularly excited about what this ability to learn from feedback and experiment in the physical world could mean for science and engineering. So much of what we learn comes from building things, taking them apart, or trying them out. Just as Voyager models help our engineers develop and test ideas in software, it’s also helping them iterate on physical products, including our own robots. Soon, Voyager models will help scientists design and carry out experiments from start to finish. By bringing general intelligence into the physical world, we hope to fundamentally change the bottlenecks that limit what humanity can build, produce, and provide."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Through the Voyager program, we’re looking to partner with organizations that build or use robots. Whether you want to automate a task more reliably, get complex systems up and running faster, or use our real-time robotics API to control your robots as they encounter unfamiliar objects or situations, we’d like to work with you.",
+      "id": "p50",
+      "zh": "通过Voyager计划,我们期待与制造或使用机器人的组织合作。如果您想要更可靠地实现任务自动化,使复杂的系统 运行更快,或者利用我们的实时机器人API控制你的机器人 当它们遇到陌生的物体或情况时,我们想与你合作。",
+      "en": "Through the Voyager program, we’re looking to partner with organizations that build or use robots. Whether you want to automate a task more reliably, get complex systems up and running faster, or use our real-time robotics API to control your robots as they encounter unfamiliar objects or situations, we’d like to work with you."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re still in the early days of understanding how the model’s capabilities will translate to robotics. This work will demand considerably higher standards of safety and reliability. Ensuring these systems act safely, in accordance with human intent, and within their defined limits will continue to be a core part of our efforts.",
+      "id": "p51",
+      "zh": "我们仍处在了解模型能力如何转化为机器人的早期。这项工作将要求大大提高安全和可靠性标准。确保这些系统安全运作,根据人类的意图,并且在其确定的限度内,将继续是我们努力的核心部分。",
+      "en": "We’re still in the early days of understanding how the model’s capabilities will translate to robotics. This work will demand considerably higher standards of safety and reliability. Ensuring these systems act safely, in accordance with human intent, and within their defined limits will continue to be a core part of our efforts."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We believe accelerating R&D is one of the biggest commercial opportunities in AI. Designing and shipping physical products has historically required immense energy, coordination, and technical expertise from hundreds to thousands of engineers.",
+      "id": "p52",
+      "zh": "我们认为,加速研发是大赦国际最大的商业机会之一。设计和运输有形产品历来需要巨大的能量,协调,以及数以百计至数千名工程师的技术专长。",
+      "en": "We believe accelerating R&D is one of the biggest commercial opportunities in AI. Designing and shipping physical products has historically required immense energy, coordination, and technical expertise from hundreds to thousands of engineers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Recent gains in quantitative reasoning, 2D/3D understanding, coding ability, and now engineering knowledge are creating a new opportunity for firms that make physical products to compress every aspect of their operations, from ideation to design to manufacturing.",
+      "id": "p53",
+      "zh": "最近在定量推理方面的进步,2D/3D 理解,编码能力,现在工程知识正在为生产实际产品的公司创造新的机会,以压缩其业务的每一个方面,从思想到设计到制造",
+      "en": "Recent gains in quantitative reasoning, 2D/3D understanding, coding ability, and now engineering knowledge are creating a new opportunity for firms that make physical products to compress every aspect of their operations, from ideation to design to manufacturing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Voyager program models set a new standard for performance in high-complexity engineering workflows. As we highlighted in our work with Mazda⁠, our models are now able to combine engineering design, simulation, and agent orchestration to explore dozens of iterations in parallel while keeping changes grounded in real-world physics. With Mazda, a candidate model for Voyager identified a design that reduced CX-5 simulated drag by 9.3%.",
+      "id": "p54",
+      "zh": "Voyager程序模型为高复杂度工程工作流程中的性能设定了新的标准.正如我们在与马兹达合作时所强调的那样,我们的模型现在能够结合工程设计,模拟,和代理组织 探索数十个迭代 同时保持 变化基于现实世界的物理。和马兹达,一个Voyager的候选模型确定了一种设计,将CX-5模拟拖拉减少9.3%。",
+      "en": "Voyager program models set a new standard for performance in high-complexity engineering workflows. As we highlighted in our work with Mazda⁠, our models are now able to combine engineering design, simulation, and agent orchestration to explore dozens of iterations in parallel while keeping changes grounded in real-world physics. With Mazda, a candidate model for Voyager identified a design that reduced CX-5 simulated drag by 9.3%."
+    },
+    {
+      "kind": "paragraph",
+      "text": "On the hardest problems in Diode’s PCB Gym benchmark⁠, which tests circuit board placement and routing, GPT-Ada achieved the highest score to date, more than double that of competitor frontier models.",
+      "id": "p55",
+      "zh": "关于Diode的PCB Gym基准 中最棘手的问题,测试电路板的布置和路由,GPT-Ada取得了迄今为止最高的分数,双倍以上是竞争对手的前沿模型。",
+      "en": "On the hardest problems in Diode’s PCB Gym benchmark⁠, which tests circuit board placement and routing, GPT-Ada achieved the highest score to date, more than double that of competitor frontier models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Placement and routing scores on a scale of 0 to 100.",
+      "id": "p56",
+      "zh": "安置和路线分数为0至100分.",
+      "en": "Placement and routing scores on a scale of 0 to 100."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We also tested the model across a range of engineering tasks. In automotive design studies, the model independently explored material choices, optimized the geometry of load-bearing components, and adjusted the chassis to balance downforce, drag, and speed.",
+      "id": "p57",
+      "zh": "我们还在一系列工程任务中测试了这个模型.在汽车设计研究中,该模型独立地探索了物质选择,优化了负载组件的几何结构,并调整底盘,以平衡下力,拖动( D)和速度。 和速度。",
+      "en": "We also tested the model across a range of engineering tasks. In automotive design studies, the model independently explored material choices, optimized the geometry of load-bearing components, and adjusted the chassis to balance downforce, drag, and speed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the example below, GPT-Ada designed a laptop from scratch, bringing together the motherboard, battery, cooling system, and case in a single 3D design. In separate tests, it also performed the detailed engineering checks needed to ensure products work reliably when manufactured at scale.",
+      "id": "p58",
+      "zh": "以下文为例,GPT-Ada从头设计了一台笔记本电脑,将母板连在一起,电池,冷却系统,和单三维设计中的大小写。在不同的测试中,它还进行了必要的详细工程检查,以确保产品在大规模生产时能够可靠地工作。",
+      "en": "In the example below, GPT-Ada designed a laptop from scratch, bringing together the motherboard, battery, cooling system, and case in a single 3D design. In separate tests, it also performed the detailed engineering checks needed to ensure products work reliably when manufactured at scale."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Voyager models are OpenAI’s best at estimating how likely an event is to happen and at identifying the signals that help predict it.",
+      "id": "p59",
+      "zh": "OpenAI最能估计事件发生的可能性,",
+      "en": "Voyager models are OpenAI’s best at estimating how likely an event is to happen and at identifying the signals that help predict it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Accurate probability estimates are critical across industries. The difference between a 55% and a 95% chance of an event can change how much risk a trader hedges, whether an airline reroutes flights, or how much inventory a manufacturer keeps on hand. Even small improvements in these estimates can create significant economic value when compounded across thousands of decisions at a firm.",
+      "id": "p60",
+      "zh": "准确的概率估计对各行业都至关重要。55%和95%的事件机率的差别可以改变交易者套期保值的风险程度,航空公司是否改变航班路线,或制造商持有多少库存。如果公司作出数千项决定,即使这些估计稍有改进,也会产生重大的经济价值。",
+      "en": "Accurate probability estimates are critical across industries. The difference between a 55% and a 95% chance of an event can change how much risk a trader hedges, whether an airline reroutes flights, or how much inventory a manufacturer keeps on hand. Even small improvements in these estimates can create significant economic value when compounded across thousands of decisions at a firm."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In a backtest using 824 questions from ForecastBench, a candidate model for Voyager reduced forecast error by 14.5% compared to the consensus of prediction markets and forecasting communities, where both humans and automated systems participate. The questions came from nine ForecastBench rounds held after all five models’ knowledge cutoffs, eliminating memorization risk.",
+      "id": "p61",
+      "zh": "在一次背面测试中,使用来自预测奔驰的824个问题,与预测市场和预测社区的共识相比,Voyager的候选模型将预测误差减少了14.5%,人类和自动化系统都参与其中。问题来自所有五个模型的知识断层后举行的九轮预测奔驰,消除记忆风险。",
+      "en": "In a backtest using 824 questions from ForecastBench, a candidate model for Voyager reduced forecast error by 14.5% compared to the consensus of prediction markets and forecasting communities, where both humans and automated systems participate. The questions came from nine ForecastBench rounds held after all five models’ knowledge cutoffs, eliminating memorization risk."
+    },
+    {
+      "kind": "paragraph",
+      "text": "During the backtest, we limited web searches to pages archived before each forecast was due. For each question, we compared the models’ estimates with the probability implied by the market price or community forecast at that deadline.",
+      "id": "p62",
+      "zh": "在后台测试期间,我们把网页搜索限制在每次预报到期前存档的网页。对于每一个问题,我们比较了模型的估计数和市场价格或社区预测在该截止日期内所隐含的概率。",
+      "en": "During the backtest, we limited web searches to pages archived before each forecast was due. For each question, we compared the models’ estimates with the probability implied by the market price or community forecast at that deadline."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Early industry adopters highlighted GPT-Ada’s strength in independently generating and pursuing novel, impactful ideas on open-ended research problems.",
+      "id": "p63",
+      "zh": "早期的产业收养者强调GPT-Ada在独立创作和追求小说方面的实力,对不限成员名额的研究问题有影响的想法。",
+      "en": "Early industry adopters highlighted GPT-Ada’s strength in independently generating and pursuing novel, impactful ideas on open-ended research problems."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We measure forecast error using the Brier score, which compares predicted probabilities with actual outcomes and penalizes confident mistakes more heavily.",
+      "id": "p64",
+      "zh": "我们用Brier的分数来测量预测错误,它将预测的概率与实际结果相比较,并更严厉地惩罚自信的错误。",
+      "en": "We measure forecast error using the Brier score, which compares predicted probabilities with actual outcomes and penalizes confident mistakes more heavily."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ve observed a step change in GPT-Ada’s ability to autonomously build complex software. The model excels at working on ambitious multistep, multi-agent software projects like low-level infrastructure and migrations. In an internal example, an engineer on the Codex team used it to build a JavaScript engine tailored to OpenAI’s security and infrastructure needs in two days.",
+      "id": "p65",
+      "zh": "我们观察到GPT-Ada自主构建复杂软件的能力发生了一步变化。该模式在雄心勃勃的多步骤上表现出色,多代理软件项目,如低级基础设施和迁移.在一个内部的例子中,使用它来制造适合OpenAI安全及基础设施需要的JavaScript引擎。",
+      "en": "We’ve observed a step change in GPT-Ada’s ability to autonomously build complex software. The model excels at working on ambitious multistep, multi-agent software projects like low-level infrastructure and migrations. In an internal example, an engineer on the Codex team used it to build a JavaScript engine tailored to OpenAI’s security and infrastructure needs in two days."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Instead of staffing a team of experts to supervise incremental output of carefully prompted agents, this model produced a deeply complex project’s first version to spec with minimal steering. The model’s architectural judgment let us provide a set of constraints and a goal, so agents could do the work. This project demonstrates GPT-Ada’s unprecedented ability to orchestrate fleets of agents with software design taste to build complex systems.",
+      "id": "p66",
+      "zh": "而不是为一个专家小组配备人员,以监督精心推动的代理人的增量产出,这个模型产生了一个非常复杂的项目的第一个版本,以最小的导线来观察。这个模型的建筑判断让我们提供一系列的限制和目标,所以智能体可以做这个工作。这个项目显示了GPT-Ada史无前例的能力,使具有软件设计品味的代理机队来构建复杂的系统.",
+      "en": "Instead of staffing a team of experts to supervise incremental output of carefully prompted agents, this model produced a deeply complex project’s first version to spec with minimal steering. The model’s architectural judgment let us provide a set of constraints and a goal, so agents could do the work. This project demonstrates GPT-Ada’s unprecedented ability to orchestrate fleets of agents with software design taste to build complex systems."
+    },
+    {
+      "kind": "heading",
+      "text": "Motivations to attempt a fully custom solution",
+      "id": "p67",
+      "zh": "B. 寻求完全自定义解决办法的动机",
+      "en": "Motivations to attempt a fully custom solution"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In our products, models can write JavaScript to call tools. This is commonly called Programmatic Tool Calling⁠ or Code Mode. We’ve offered this since March, and it has been the default for our models since GPT-5.6. While beneficial for users, our implementation has limitations around long-running programs and has also required significant investment in securing related infrastructure.",
+      "id": "p68",
+      "zh": "在我们的产品中,模型可以写入JavaScript来调用工具.这通常被称为程序工具调用(Programmatic Tool Calling)或代码模式(Code Mode).我们从三月份起就提出这个建议,从GPT-5.6开始,它一直是我们的模型的默认值.虽然对用户有利,我们的执行在长期方案方面是有局限性的,还需要大量投资来保障相关的基础设施。",
+      "en": "In our products, models can write JavaScript to call tools. This is commonly called Programmatic Tool Calling⁠ or Code Mode. We’ve offered this since March, and it has been the default for our models since GPT-5.6. While beneficial for users, our implementation has limitations around long-running programs and has also required significant investment in securing related infrastructure."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The engine we currently use doesn’t support saving and restoring at arbitrary times. It is common for the model to use JS to wait for some operation and in our infrastructure today there are roughly 100 waiting programs at any given time for each actively executing program. Because our engine does not support arbitrary save/restore, our products rely on individual JS instances being easy for a model to reconstruct if it was waiting on something when we discard JS instances during maintenance.",
+      "id": "p69",
+      "zh": "目前我们使用的引擎不支持在任意时间保存和恢复。该模式通常使用JS等待一些操作,在今天的基础设施中,每个积极活动者在任何特定时间都有大约100个等待程序。执行程序。因为我们的引擎不支持任意保存/恢复,我们的产品依赖于单个的联署机构实例,如果在维护期间我们放弃联署机构实例时,一个模型在等待某种东西,那么它就很容易重建。",
+      "en": "The engine we currently use doesn’t support saving and restoring at arbitrary times. It is common for the model to use JS to wait for some operation and in our infrastructure today there are roughly 100 waiting programs at any given time for each actively executing program. Because our engine does not support arbitrary save/restore, our products rely on individual JS instances being easy for a model to reconstruct if it was waiting on something when we discard JS instances during maintenance."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We continue to find meaningful vulnerabilities in the V8 JS engine⁠ when applying our frontier models for red teaming despite having disabled its just-in-time (JIT) compiler. To some extent this is to be expected given the massive complexity of JS specifications and the memory-unsafe implementation of the JS engine we use. We mitigate this concern by investing heavily in proactive and continual scanning, along with many layers of sandboxing, from in-process memory isolation to full hypervisor and network isolation.",
+      "id": "p70",
+      "zh": "我们继续发现V8 JS引擎在应用我们的前沿模型进行红色团队合作时存在有意义的弱点,尽管它已经停用了即时编译器。鉴于联署材料规格极为复杂,而且我们使用的联署材料引擎在记忆上不安全,在某种程度上可以预料到这种情况。我们通过大力投入积极主动和持续的扫描工作来减轻这一关切,与许多层次的沙箱,从进程内存隔离到全超显像器和网络隔离.",
+      "en": "We continue to find meaningful vulnerabilities in the V8 JS engine⁠ when applying our frontier models for red teaming despite having disabled its just-in-time (JIT) compiler. To some extent this is to be expected given the massive complexity of JS specifications and the memory-unsafe implementation of the JS engine we use. We mitigate this concern by investing heavily in proactive and continual scanning, along with many layers of sandboxing, from in-process memory isolation to full hypervisor and network isolation."
+    },
+    {
+      "kind": "heading",
+      "text": "Building a JavaScript engine for domain-specific constraints",
+      "id": "p71",
+      "zh": "为特定域限制构建 JavaScript 引擎",
+      "en": "Building a JavaScript engine for domain-specific constraints"
+    },
+    {
+      "kind": "paragraph",
+      "text": "One of our engineers had two primary goals existing options don’t support: first, secure in-process execution (to reduce the cost of protection against malicious JS) and second, granularly versioned snapshots of runtime state at arbitrary pause points (to prevent needing to regenerate code).",
+      "id": "p72",
+      "zh": "我们的一位工程师有两个主要目标:首先,我们...安全执行(以减少防范恶意联署材料的费用),第二,在任意暂停点(以防止需要重新生成代码)对运行时状态的颗粒化版本快照.",
+      "en": "One of our engineers had two primary goals existing options don’t support: first, secure in-process execution (to reduce the cost of protection against malicious JS) and second, granularly versioned snapshots of runtime state at arbitrary pause points (to prevent needing to regenerate code)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our engineer set the initial design, chose the tests, and required the engine to use only safe Rust without the standard library or external dependencies. Using GPT-Ada, agents divided up the work, built the engine, and ran the tests, with only sporadic guidance from the engineer. Our engineer used only 2,130 words across 88 messages to get the engine to a >98% conformance pass rate, contributing to a total of 4,157 words across 178 messages for all the outputs described here. In total, agents wrote over 375,000 non-empty lines of code and tests, about 90 lines of thoroughly tested code per word of the input prompts. GPT-Ada took all of the engineer’s conversations with agents on the project and made this interactive tour⁠:",
+      "id": "p73",
+      "zh": "我们的工程师设定了最初的设计,选择了测试,并且要求引擎只使用安全的Rust,而没有标准的库或外部的依赖性.使用GPT-Ada(英语:GPT-Ada),探员们把工作分开了造了发动机,并做了测试,只有工程师的零星指导我们的工程师在88条信息中只用了2,130个字,使引擎达到大于98%的合格率,为本文所述所有产出总共提供了178条信息中的4 157个字。总计智能体写了37.5万条非空线 密码和测试,大约90行经过彻底测试的代码 每个字的输入提示。GPT-Ada接过工程师与代理商关于这个项目的所有谈话,",
+      "en": "Our engineer set the initial design, chose the tests, and required the engine to use only safe Rust without the standard library or external dependencies. Using GPT-Ada, agents divided up the work, built the engine, and ran the tests, with only sporadic guidance from the engineer. Our engineer used only 2,130 words across 88 messages to get the engine to a >98% conformance pass rate, contributing to a total of 4,157 words across 178 messages for all the outputs described here. In total, agents wrote over 375,000 non-empty lines of code and tests, about 90 lines of thoroughly tested code per word of the input prompts. GPT-Ada took all of the engineer’s conversations with agents on the project and made this interactive tour⁠:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Click through to see a log of the engineer-written prompts and what the current Voyager model built at each turn. We share this to give a sense of how little steering was needed to get to a working engine.",
+      "id": "p74",
+      "zh": "点击可查看工程师写提示的日志, 以及当前 Voyager 模型在每个转弯时所构建的内容 。我们同意这样做,是为了让大家了解,要找到一个工作引擎,需要多少指导。",
+      "en": "Click through to see a log of the engineer-written prompts and what the current Voyager model built at each turn. We share this to give a sense of how little steering was needed to get to a working engine."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In two days, a fleet of ~70 GPT-Ada agents at a time collaborated over 3,000 cumulative agent-hours to build jillclimb⁠, using an average of ~270 CPUs and over 1TiB of RAM at a time. Workers cumulatively used over 12,000 vCPU-hours and nearly 50,000 RAM-GiB-hours. At the end of two days, the project passed nearly all the JS tests the engineer selected.",
+      "id": "p75",
+      "zh": "两天后,一次由~70GPT-Ada代理组成的舰队合作了超过3000个累计代理小时来建造jillclimb ⁇ ,一次使用平均为~270 CPU和超过1TiB的RAM.工人累计使用超过1.2万伏CPU时数和近5万RAM-GiB时数.两天后工程几乎通过所有JS测试 工程师选择。",
+      "en": "In two days, a fleet of ~70 GPT-Ada agents at a time collaborated over 3,000 cumulative agent-hours to build jillclimb⁠, using an average of ~270 CPUs and over 1TiB of RAM at a time. Workers cumulatively used over 12,000 vCPU-hours and nearly 50,000 RAM-GiB-hours. At the end of two days, the project passed nearly all the JS tests the engineer selected."
+    },
+    {
+      "kind": "paragraph",
+      "text": "8%57m",
+      "id": "p76",
+      "zh": "8%57m (单位:百万美元)",
+      "en": "8%57m"
+    },
+    {
+      "kind": "paragraph",
+      "text": "41%2.5h",
+      "id": "p77",
+      "zh": "41%2.5小时",
+      "en": "41%2.5h"
+    },
+    {
+      "kind": "paragraph",
+      "text": "59%3h",
+      "id": "p78",
+      "zh": "59%3小时",
+      "en": "59%3h"
+    },
+    {
+      "kind": "paragraph",
+      "text": "97%9.5h",
+      "id": "p79",
+      "zh": "97%9.5小时",
+      "en": "97%9.5h"
+    },
+    {
+      "kind": "paragraph",
+      "text": "98%45.5h",
+      "id": "p80",
+      "zh": "98%45.5小时",
+      "en": "98%45.5h"
+    },
+    {
+      "kind": "paragraph",
+      "text": "100%Final",
+      "id": "p81",
+      "zh": "100% 最终",
+      "en": "100%Final"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Uppercase.js",
+      "id": "p82",
+      "zh": "大写.js",
+      "en": "Uppercase.js"
+    },
+    {
+      "kind": "paragraph",
+      "text": "One of the 2% still missing",
+      "id": "p83",
+      "zh": "仍然失踪的2%之一",
+      "en": "One of the 2% still missing"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The final result includes work with several models. Earlier scores are estimates.",
+      "id": "p84",
+      "zh": "最后的结果包括同几个模型合作。早期的分数是估计数.",
+      "en": "The final result includes work with several models. Earlier scores are estimates."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In two days, the jillclimb engine dramatically improved its pass rate.",
+      "id": "p85",
+      "zh": "两天后,jillclimb引擎大大提高了它的通过率.",
+      "en": "In two days, the jillclimb engine dramatically improved its pass rate."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For the engineer, the surprise was the agents’ ability to create sustainable architecture decisions as the software changed, a property we hadn’t observed to this degree with previous models. Without causing architectural erosion or brittle software layers, agents autonomously built the system from scratch. How we built jillclimb",
+      "id": "p86",
+      "zh": "对于工程师来说,令人惊讶的是,随着软件的改变,代理商能够做出可持续的建筑决策,一个我们没有在以前模型中观察到的地产。没有引起建筑侵蚀 或软体层,智能体从零开始自主构建系统.我们是如何建造jillclimb的",
+      "en": "For the engineer, the surprise was the agents’ ability to create sustainable architecture decisions as the software changed, a property we hadn’t observed to this degree with previous models. Without causing architectural erosion or brittle software layers, agents autonomously built the system from scratch. How we built jillclimb"
+    },
+    {
+      "kind": "heading",
+      "text": "Safety",
+      "id": "p87",
+      "zh": "安全性",
+      "en": "Safety"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models. Alongside our own safety and alignment evaluations, we’ve worked with independent evaluators to assess GPT-Ada’s capabilities and test its safeguards. Like GPT-6.3 Astra, GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and AI self-improvement under our Preparedness Framework⁠. Through Voyager, we’ll work closely with select companies and research organizations to introduce new capabilities iteratively, assess their performance and risks in specific applications, and refine safeguards as we learn.",
+      "id": "p88",
+      "zh": "GPT -Ada已经通过 我们的全套安全套,保安人员,和校正测试,包括第三方,并有内在的保障 就像我们所有广泛可用的模型。除了我们自己的安全和协调评估之外,我们已与独立评估人员合作, 评估GPT-Ada的能力,像GPT -6.3 Astra一样,GPT-Ada达到了网络安全临界阈值,生物和化学能力高度阈值,以及我们准备框架的AI自我改进。通过Voyager,我们将与选定的公司和研究组织密切合作,迭代地引进新的能力,评估它们在具体应用中的绩效和风险,并完善我们所学到的保障措施。",
+      "en": "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models. Alongside our own safety and alignment evaluations, we’ve worked with independent evaluators to assess GPT-Ada’s capabilities and test its safeguards. Like GPT-6.3 Astra, GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and AI self-improvement under our Preparedness Framework⁠. Through Voyager, we’ll work closely with select companies and research organizations to introduce new capabilities iteratively, assess their performance and risks in specific applications, and refine safeguards as we learn."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As AI capabilities advance, our ability to understand, align, and secure these systems must stay ahead. As we’ve previously shared⁠, we’ve strengthened the safeguards and alignment requirements for how we train, test, and deploy our models.",
+      "id": "p89",
+      "zh": "随着AI能力的进步,我们理解的能力,校对,并保障这些系统的安全,必须保持领先。正如我们先前所分享的那样,我们加强了我们如何训练的保障和调整要求,测试,并部署我们的模型。",
+      "en": "As AI capabilities advance, our ability to understand, align, and secure these systems must stay ahead. As we’ve previously shared⁠, we’ve strengthened the safeguards and alignment requirements for how we train, test, and deploy our models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT-Ada advances the frontier in several areas where new capabilities can have a meaningful impact, and also warrant particular care in how we deploy them. Improvements in chip design and kernel optimization could significantly accelerate the development of future AI systems, while advances in robotics and physical engineering will require increasingly high standards of safety and reliability as AI takes on more complex tasks in the physical world. We will grant access to partners on specific use cases based on the problems they want to solve. What we learn together will inform how we think about expanding access to these capabilities in the future.",
+      "id": "p90",
+      "zh": "GPT-Ada在新能力可产生有意义的影响的几个领域推进前沿,还要特别小心我们如何部署他们。芯片设计和内核优化的改进可大大加快未来AI系统的发展,而在机器人和物理工程方面的进步,随着AI在物理世界中承担更复杂的任务,将要求越来越高的安全性和可靠性标准.我们将根据合作伙伴想要解决的问题,允许其接触具体使用案例。我们共同学到的东西将指导我们今后如何考虑扩大获得这些能力的机会。",
+      "en": "GPT-Ada advances the frontier in several areas where new capabilities can have a meaningful impact, and also warrant particular care in how we deploy them. Improvements in chip design and kernel optimization could significantly accelerate the development of future AI systems, while advances in robotics and physical engineering will require increasingly high standards of safety and reliability as AI takes on more complex tasks in the physical world. We will grant access to partners on specific use cases based on the problems they want to solve. What we learn together will inform how we think about expanding access to these capabilities in the future."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Read more about our evaluations and safeguards in our system card⁠.",
+      "id": "p91",
+      "zh": "更多关于我们的评估 和保障 我们的系统卡。",
+      "en": "Read more about our evaluations and safeguards in our system card⁠."
+    },
+    {
+      "kind": "heading",
+      "text": "Availability",
+      "id": "p92",
+      "zh": "可用性",
+      "en": "Availability"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Many of the people best positioned to put our most advanced AI to work are outside OpenAI. We’re starting OpenAI Voyager with a small group of these companies and research organizations. How we work with each partner will depend on the problem they’re trying to solve and the capabilities required to solve it.",
+      "id": "p93",
+      "zh": "许多最能让我们最先进的AI工作的人都在OpenAI之外.我们开始使用OpenAI Voyager,我们如何与每个合作伙伴合作将取决于他们试图解决的问题和解决问题所需的能力。",
+      "en": "Many of the people best positioned to put our most advanced AI to work are outside OpenAI. We’re starting OpenAI Voyager with a small group of these companies and research organizations. How we work with each partner will depend on the problem they’re trying to solve and the capabilities required to solve it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI. What we learn together will help shape the research we pursue next.",
+      "id": "p94",
+      "zh": "在某些情况下,合作伙伴将直接使用我们的模型。在另一些情况下,我们的研究人员将使用OpenAI仍在开发的模型 代表他们进行实验。我们一起学到的东西将有助于塑造我们接下来的研究。",
+      "en": "In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI. What we learn together will help shape the research we pursue next."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT-Ada, one of the models behind the results we’ve shared here, is the first we’re making available through Voyager. Customers will be able to use it in Codex, through the OpenAI API, and through partner platforms.",
+      "id": "p95",
+      "zh": "GPT -阿达,我们分享的结果背后的模型之一,这是第一个通过Voyager提供的机会。顾客可以用在Codex上通过OpenAI API,和通过伙伴平台。",
+      "en": "GPT-Ada, one of the models behind the results we’ve shared here, is the first we’re making available through Voyager. Customers will be able to use it in Codex, through the OpenAI API, and through partner platforms."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.",
+      "id": "p96",
+      "zh": "我们用Ada Lovelace命名了GPT-Ada,19世纪的数学家,他想象着一个设计用来算术的机器 总有一天可以作曲.她的发现精神体现了我们用这个模型来加速实现的目标。",
+      "en": "We named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As our research advances, we’ll continue to bring new models and capabilities to Voyager partners. We also plan to bring many of these capabilities to our broadly available models.",
+      "id": "p97",
+      "zh": "随着我们的研究进展,我们将继续为Voyager的合作伙伴带来新的模式和能力。我们还计划将其中许多能力纳入我们广泛可用的模式。",
+      "en": "As our research advances, we’ll continue to bring new models and capabilities to Voyager partners. We also plan to bring many of these capabilities to our broadly available models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "If there’s a problem your organization has spent years trying to solve, an idea that’s always been too time-consuming to pursue, or a challenge that would transform your industry, we’d like to hear from you. Register your interest⁠",
+      "id": "p98",
+      "zh": "如果有一个问题,你的组织 花了多年的时间试图解决,这个想法总是太费时了,或挑战 将改变你的产业,我们想从你那里得到消息。登记您的兴趣 {}",
+      "en": "If there’s a problem your organization has spent years trying to solve, an idea that’s always been too time-consuming to pursue, or a challenge that would transform your industry, we’d like to hear from you. Register your interest⁠"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Ada Lovelace, painted by Margaret Sarah Carpenter, 1836. UK Government Art Collection, via Wikimedia Commons.",
+      "id": "p99",
+      "zh": "艾达·洛芙蕾丝由玛格丽特·萨拉·卡彭特(Margaret Sarah Carpenter)绘画,1836 (英语).联合王国政府艺术收藏,透过维基媒体常识.",
+      "en": "Ada Lovelace, painted by Margaret Sarah Carpenter, 1836. UK Government Art Collection, via Wikimedia Commons."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p6",
+      "zh": "我们介绍OpenAI Voyager,一个新的方案,使公司和研究组织更接近AI前沿。为帮助合作伙伴在其最重要的项目上取得变革性成果,我们将让他们获得新兴的人工智能能力,包括可能为每个伙伴关系特有的一些伙伴关系。",
+      "en": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership."
+    },
+    {
+      "paragraphId": "p8",
+      "zh": "为了了解Voyager有什么可能,我们分享了我们自己的使用和我们伙伴应用GPT-Ada和其他发展前沿能力的早期成果。如果你的组织有兴趣加入OpenAI Voyager,请联系我",
+      "en": "To get a sense of what’s possible with Voyager, we are sharing some early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. If your organization is interested in being part of OpenAI Voyager, please get in touch⁠."
+    },
+    {
+      "paragraphId": "p27",
+      "zh": "现在,我们正在训练下一代模型为AMD的MI455X和Nvidia的Vera Rubin平台写内核。",
+      "en": "We’re now training our next-generation models to write kernels for AMD’s MI455X and Nvidia’s Vera Rubin platform."
+    },
+    {
+      "paragraphId": "p28",
+      "zh": "Voyager计划中的模型可以创造出越来越现实的,完全可编辑的3D世界.",
+      "en": "Models in the Voyager program can create increasingly realistic, fully editable 3D worlds."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "c2bf73b6745ff4e4ea8346804bdf1da2767f58e0dd91ca1c21a1b9a0913eed93"
+}

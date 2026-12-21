@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-19T01:17:51.857372+00:00",
-  "revision": "b9d25e94c4ac5fd9438f0131614bfd789b9976e1dbb2bb3d5673b1353fa13653",
+  "generatedAt": "2026-12-21T23:02:12.277447+00:00",
+  "revision": "33c48102c7a8c4ba60a584efc48ad4ef8b4ac6940dd4c9bdaa0c3c1490708abc",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -399,6 +399,86 @@
         "takeaway": "Record management's judgments about the future separately from the changes that actually occur, and then continuously track subsequent organizational actions.",
         "question": "Are we providing employees with time, real tasks, and feedback for AI learning, rather than just making demands?",
         "caveat": "The forward-looking judgments in the 2025 open letter are not realized results; they should be continuously reassessed in light of subsequent facts."
+      }
+    },
+    "rss-f4ae65540302e79dac62": {
+      "original": {
+        "title": "70 of our most helpful tips and prompts of 2026",
+        "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+        "sourceTitle": "70 of our most helpful tips and prompts of 2026",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "70个最有用的提示和提示 2026年",
+        "summary": "这是Google从2026年开始 最有帮助的AI提示和提示Gemini笔记本,搜索中的 AI 模式,谷歌图片,还有更多",
+        "sourceTitle": "70个最有用的提示和提示 2026年",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "70 of our most helpful tips and prompts of 2026",
+        "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+        "sourceTitle": "70 of our most helpful tips and prompts of 2026",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-9935b53850acd7226995": {
+      "original": {
+        "title": "Introducing OpenAI Voyager",
+        "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+        "sourceTitle": "Introducing OpenAI Voyager",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "引入 OpenAI Voyager",
+        "summary": "OpenAI Voyager是一个新程序,让公司和研究人员能够进入AI能力的下一个大跃进,以解决长期存在的问题,实现以前不可能实现的目标.成果。",
+        "sourceTitle": "引入 OpenAI Voyager",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Introducing OpenAI Voyager",
+        "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+        "sourceTitle": "Introducing OpenAI Voyager",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-446ffdd3202a17c57ae8": {
+      "original": {
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+        "sourceTitle": "GPT-Ada helps physicists make progress on decades-old problems",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "GPT-Ada 帮助物理学家在数十年的问题上取得进展",
+        "summary": "在两个预印,物理学家描述了GPT-Ada如何帮助他们模拟一个加速的宇宙,并更接近实时模拟标准模型.",
+        "sourceTitle": "GPT-Ada 帮助物理学家在数十年的问题上取得进展",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+        "sourceTitle": "GPT-Ada helps physicists make progress on decades-old problems",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-7bcfd617ed679f324479": {
+      "original": {
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+        "sourceTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "在《黎明》中引入GPT6.2 网络和网络关键模型",
+        "summary": "见GPT-6.2网络,OpenAI最新的网络安全模型 弱点研究和二进制反向工程,早期通过\"黎明红\"进入.",
+        "sourceTitle": "在《黎明》中引入GPT6.2 网络和网络关键模型",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+        "sourceTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "source": "OpenAI News"
       }
     },
     "rss-4f3661a5955767928c8c": {
@@ -1438,6 +1518,26 @@
         "title": "Reconstructing molecular structures with AI",
         "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
         "sourceTitle": "Reconstructing molecular structures with AI",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-cb335a570ca5c6d21bff": {
+      "original": {
+        "title": "Firmware Vulnerability Research With Codex",
+        "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+        "sourceTitle": "Firmware Vulnerability Research With Codex",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "公司软件易碎性研究",
+        "summary": "学习安全小组如何使用 Codex 检查固件二进制,追踪可达到的攻击路径,并验证关于他们获准测试的装置的调查结果。",
+        "sourceTitle": "公司软件易碎性研究",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Firmware Vulnerability Research With Codex",
+        "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+        "sourceTitle": "Firmware Vulnerability Research With Codex",
         "source": "OpenAI News"
       }
     },

@@ -1,6 +1,70 @@
 {
   "articles": [
     {
+      "id": "rss-f4ae65540302e79dac62",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "date": "2026-12-21",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "70 of our most helpful tips and prompts of 2026",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-9935b53850acd7226995",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/voyager",
+      "date": "2026-12-21",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Introducing OpenAI Voyager",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-446ffdd3202a17c57ae8",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "date": "2026-12-21",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "GPT-Ada helps physicists make progress on decades-old problems",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-7bcfd617ed679f324479",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "date": "2026-12-21",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "sourceId": "openai"
+    },
+    {
       "id": "rss-4f3661a5955767928c8c",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
@@ -836,6 +900,22 @@
       "type": "官方订阅",
       "live": true,
       "sourceTitle": "Reconstructing molecular structures with AI",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-cb335a570ca5c6d21bff",
+      "title": "Firmware Vulnerability Research With Codex",
+      "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "date": "2026-12-10",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Firmware Vulnerability Research With Codex",
       "sourceId": "openai"
     },
     {
@@ -5036,35 +5116,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-21T11:49:36.818760+00:00",
-      "lastSuccess": "2026-12-21T11:49:36.912440+00:00",
+      "attemptedAt": "2026-12-21T23:02:08.750550+00:00",
+      "lastSuccess": "2026-12-21T23:02:08.841143+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-21T11:49:36.819602+00:00",
-      "lastSuccess": "2026-12-21T11:49:36.982534+00:00",
-      "count": 15
+      "attemptedAt": "2026-12-21T23:02:08.751112+00:00",
+      "lastSuccess": "2026-12-21T23:02:08.902761+00:00",
+      "count": 14
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-21T11:49:36.820647+00:00",
-      "lastSuccess": "2026-12-21T11:49:36.951622+00:00",
+      "attemptedAt": "2026-12-21T23:02:08.751627+00:00",
+      "lastSuccess": "2026-12-21T23:02:08.868352+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-21T11:49:36.821442+00:00",
-      "lastSuccess": "2026-12-21T11:49:37.932597+00:00",
+      "attemptedAt": "2026-12-21T23:02:08.752255+00:00",
+      "lastSuccess": "2026-12-21T23:02:09.838633+00:00",
       "count": 3
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-21T11:49:37.933887+00:00",
-  "nextRefresh": "2026-12-21T16:17:00+00:00",
+  "lastRefresh": "2026-12-21T23:02:09.839599+00:00",
+  "nextRefresh": "2026-12-22T04:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "b9d25e94c4ac5fd9438f0131614bfd789b9976e1dbb2bb3d5673b1353fa13653"
+  "bilingualRevision": "33c48102c7a8c4ba60a584efc48ad4ef8b4ac6940dd4c9bdaa0c3c1490708abc"
 }

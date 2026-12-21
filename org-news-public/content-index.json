@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T11:49:49.242881+00:00",
+  "updatedAt": "2026-12-21T23:03:03.023824+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,34 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-f4ae65540302e79dac62": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "sourceTitle": "70 of our most helpful tips and prompts of 2026",
+      "contentHash": "c6acff123213eb7f45eaef8139722a987fb10597491a382c68201a9600303691",
+      "fetchedAt": "2026-12-21T23:02:15.596838+00:00"
+    },
+    "rss-9935b53850acd7226995": {
+      "status": "ready",
+      "url": "https://openai.com/index/voyager",
+      "sourceTitle": "Introducing OpenAI Voyager",
+      "contentHash": "c2bf73b6745ff4e4ea8346804bdf1da2767f58e0dd91ca1c21a1b9a0913eed93",
+      "fetchedAt": "2026-12-21T23:02:16.300066+00:00"
+    },
+    "rss-446ffdd3202a17c57ae8": {
+      "status": "ready",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "sourceTitle": "GPT-Ada helps physicists make progress on decades-old problems",
+      "contentHash": "7c96d1a3bc8e87c38f97fff0083dcbc72709ff1329930706c2cd85df63628244",
+      "fetchedAt": "2026-12-21T23:02:14.341106+00:00"
+    },
+    "rss-7bcfd617ed679f324479": {
+      "status": "ready",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "sourceTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "contentHash": "4196ee047fff9dfc9f42e2dd28e98d987f96f4cf019d6c02dbd471036bbc14e5",
+      "fetchedAt": "2026-12-21T23:02:15.456136+00:00"
     },
     "rss-4f3661a5955767928c8c": {
       "status": "ready",
@@ -426,6 +454,12 @@
       "sourceTitle": "Reconstructing molecular structures with AI",
       "contentHash": "6a2b6a75359659190aa40e82c3cb6aa381a68ab30c9c5819f9d13b7a8e2e3f2c",
       "fetchedAt": "2026-12-11T11:34:53.397104+00:00"
+    },
+    "rss-cb335a570ca5c6d21bff": {
+      "status": "unavailable",
+      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "sourceTitle": "Firmware Vulnerability Research With Codex",
+      "error": "insufficient_body"
     },
     "rss-08814ecb4c0014b7279a": {
       "status": "ready",

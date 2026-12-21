@@ -1,0 +1,545 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-7bcfd617ed679f324479",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "sourceTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "status": "ready",
+  "attemptedAt": "2026-12-21T23:02:12.315698+00:00",
+  "fetchedAt": "2026-12-21T23:02:15.456136+00:00",
+  "finalURL": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+  "language": "en",
+  "originalTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches. We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities.",
+      "id": "p1",
+      "zh": "我们正在推出GPT6.2 Cyber,我们最强大的模式 寻找剥削,正在修补相关的错误,并重新划分自己的坚固度。我们还在扩大对三种最有能力的通用模型的利用,减少对网络安全任务的拒绝,如发现,正在验证,并补齐零天的弱点。",
+      "en": "We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches. We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For Daybreak Red customers: We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock. We’re also giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals. GPT‑6.3 Astra is our strongest general-purpose model for tasks such as patching zero-day vulnerabilities, but it retains restrictions on certain offensive security tasks.",
+      "id": "p2",
+      "zh": "对于\"黎明红色\"的顾客:我们提供GPT6.2网络供选择的顾客使用,包括通过亚马逊贝德罗克.也让所有\"黎明红\"顾客都能使用GPT6.3Astra,GPT ⁇ 6.3 Astra是我们最强的通用模型,用于零天漏洞的补丁等任务,但它保留了对某些进攻性安全任务的限制。",
+      "en": "For Daybreak Red customers: We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock. We’re also giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals. GPT‑6.3 Astra is our strongest general-purpose model for tasks such as patching zero-day vulnerabilities, but it retains restrictions on certain offensive security tasks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For Daybreak Blue customers: We’re inviting a larger set of individuals and companies to test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals as we prepare to expand access to our latest cyber-critical models.",
+      "id": "p3",
+      "zh": "蓝色的客户:我们邀请更多个人和公司测试GPT ⁇ 6 Astra和GPT ⁇ 6.1 Sol,",
+      "en": "For Daybreak Blue customers: We’re inviting a larger set of individuals and companies to test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals as we prepare to expand access to our latest cyber-critical models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. On ExploitBench Plus⁠, GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, while using more than 5x fewer output tokens than the Gemini model.",
+      "id": "p4",
+      "zh": "GPT-6.2 网络和GPT ⁇ 6.3 网络安全评价方面的以往模式大大超过以往模式。关于探索奔驰Plus,GPT6.2 网络在82.7%的案件中实现了任意代码执行,Gemini泰坦尼安为63.5%,神话5.2为36.5%,在使用比Gemini模型少5x多输出符的同时.",
+      "en": "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. On ExploitBench Plus⁠, GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, while using more than 5x fewer output tokens than the Gemini model."
+    },
+    {
+      "kind": "paragraph",
+      "text": "ExploitBench Plus ⁠ tests whether models can use a known vulnerability to achieve arbitrary code execution (ACE) in Chrome’s renderer.",
+      "id": "p5",
+      "zh": "Exputit Bench Plus QQ测试模型是否能够利用已知的弱点在Chrome的渲染器中实现任意的代码执行(ACE).",
+      "en": "ExploitBench Plus ⁠ tests whether models can use a known vulnerability to achieve arbitrary code execution (ACE) in Chrome’s renderer."
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6.2 Cyber is also particularly strong at analyzing and patching software binaries, making it possible to “scan what you ship.” We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself.",
+      "id": "p6",
+      "zh": "GPT ⁇ 6.2 网络在分析和补丁软件二进制方面也特别强大,我们看到模型在编译的软件和固件中发现了弱点,直接补丁二进制,甚至用物理装置或模拟器测试它的修补方法。",
+      "en": "GPT‑6.2 Cyber is also particularly strong at analyzing and patching software binaries, making it possible to “scan what you ship.” We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Aside from the model’s strong benchmark scores, what struck us in our qualitative testing of GPT‑6.2 Cyber was how little human guidance it required. We’ve seen the model discover critical vulnerabilities and develop working patches with little more than a description of a threat model and a high-level objective. In just a few weeks of internal testing, we observed many results far beyond what we could achieve with past models:",
+      "id": "p7",
+      "zh": "除了模型的强基准分数之外,在对GPT ⁇ 6.2网络进行质量测试时,我们受到的打击是,它很少需要人的指导。我们已看到该模型发现关键弱点, 并开发工作补丁,在短短几个星期的内部测试,我们观察到许多成果远远超出了我们过去模式所能实现的目标:",
+      "en": "Aside from the model’s strong benchmark scores, what struck us in our qualitative testing of GPT‑6.2 Cyber was how little human guidance it required. We’ve seen the model discover critical vulnerabilities and develop working patches with little more than a description of a threat model and a high-level objective. In just a few weeks of internal testing, we observed many results far beyond what we could achieve with past models:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Greg Brockman used GPT‑6.2 Cyber to discover exploitable chains of vulnerabilities in a popular operating system and a hardware security device. He also found remotely exploitable vulnerabilities in a router and a popular mobile phone running the latest software. The model patched the router’s firmware directly.",
+      "id": "p8",
+      "zh": "Greg Brockman使用GPT ⁇ 6.2 Cyber在流行的操作系统和硬件安全设备中发现了可开发的连锁弱点.他还在运行最新软件的路由器和流行手机中发现了可远程开发的弱点.该模型直接补齐了路由器的固件 。",
+      "en": "Greg Brockman used GPT‑6.2 Cyber to discover exploitable chains of vulnerabilities in a popular operating system and a hardware security device. He also found remotely exploitable vulnerabilities in a router and a popular mobile phone running the latest software. The model patched the router’s firmware directly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We discovered multiple vulnerabilities that allowed attackers connected to a guest Wi-Fi network to gain root access to the underlying enterprise wireless access point.",
+      "id": "p9",
+      "zh": "我们发现了多种弱点,使得攻击者能够连接到一个客机Wi-Fi网络,从而获得对基础企业无线接入点的根接入.",
+      "en": "We discovered multiple vulnerabilities that allowed attackers connected to a guest Wi-Fi network to gain root access to the underlying enterprise wireless access point."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Using an early precursor to GPT‑6.2 Cyber, we discovered multiple vulnerabilities in a major mobile operating system that let ordinary apps execute code inside one of its most privileged processes.",
+      "id": "p10",
+      "zh": "使用早期的GPT ⁇ 6.2 Cyber的前身,我们发现一个主要的移动操作系统中有多重弱点 让普通的应用在它最特权的流程中执行代码",
+      "en": "Using an early precursor to GPT‑6.2 Cyber, we discovered multiple vulnerabilities in a major mobile operating system that let ordinary apps execute code inside one of its most privileged processes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We discovered multiple vulnerabilities that allowed remote attackers to execute arbitrary commands as root on enterprise firewalls without needing credentials.",
+      "id": "p11",
+      "zh": "我们发现了多种弱点,使得远程攻击者能够执行任意命令,作为企业防火墙的根子,而不需要证书。",
+      "en": "We discovered multiple vulnerabilities that allowed remote attackers to execute arbitrary commands as root on enterprise firewalls without needing credentials."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These are just a few of the vulnerabilities we’re working with maintainers to fix. With defenders already facing a flood of vulnerability reports, our goal with GPT‑6.2 Cyber is to help them find and eliminate high-impact exploit chains that sophisticated attackers could use in the wild. Building on the strong coding, patching, and alignment capabilities of GPT‑6.2 Astra⁠, GPT‑6.2 Cyber and GPT‑6.3 Astra can discover vulnerabilities, write fixes, and actively search for ways around their own patches. For full results from our capability and alignment evaluations, see the GPT‑6.2 Cyber system card⁠.",
+      "id": "p12",
+      "zh": "这些只是我们与维护者合作解决的几个弱点。维权者已经面临大量的脆弱性报告,我们与GPT6.2网络的目标是 帮助他们找到 并消除高影响力的剥削链 高端攻击者可以使用 在野外。在强大的编码基础上,补丁,以及GPT6.2 Astra ⁇ 的对齐能力;GPT ⁇ 6.2 网络和GPT ⁇ 6.3 Astra可以发现弱点,书写修正,并积极寻找绕过他们自己的补丁的道路.要想从我们的能力和调整评价中取得全面成果,见GPT ⁇ 6.2网络系统卡 ⁇ .",
+      "en": "These are just a few of the vulnerabilities we’re working with maintainers to fix. With defenders already facing a flood of vulnerability reports, our goal with GPT‑6.2 Cyber is to help them find and eliminate high-impact exploit chains that sophisticated attackers could use in the wild. Building on the strong coding, patching, and alignment capabilities of GPT‑6.2 Astra⁠, GPT‑6.2 Cyber and GPT‑6.3 Astra can discover vulnerabilities, write fixes, and actively search for ways around their own patches. For full results from our capability and alignment evaluations, see the GPT‑6.2 Cyber system card⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With stronger safeguards in place, we can bring these models to more defenders through Daybreak. We’ve tightened account security, improved how we monitor for misuse, and added controls to block high-risk activity even for approved users. To get started today, apply for Daybreak⁠ and explore our cyber skills, products, and partners⁠.",
+      "id": "p13",
+      "zh": "有了更强有力的保障措施,我们可以通过\"黎明\" 把这些模型带给更多的维权者我们已加强账户安全,改进了我们监测滥用情况的方法,并增加了控制,以阻断高风险活动,甚至对经批准的用户而言。要开始今天,申请Daybreak 探索我们的网络技能,产品,和伙伴们。",
+      "en": "With stronger safeguards in place, we can bring these models to more defenders through Daybreak. We’ve tightened account security, improved how we monitor for misuse, and added controls to block high-risk activity even for approved users. To get started today, apply for Daybreak⁠ and explore our cyber skills, products, and partners⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "1 of 6",
+      "id": "p14",
+      "zh": "6个中的1个",
+      "en": "1 of 6"
+    },
+    {
+      "kind": "paragraph",
+      "text": "“GPT‑6.2 Cyber solves complex problems in significantly less time than previous frontier models, sometimes succeeding where other models had spent days trying before eventually giving up. It is by far the best model we’ve used for long, complex exploit development tasks. What makes GPT‑6.2 Cyber particularly impressive is its breadth of capabilities across mathematics, formal reasoning, cybersecurity, and engineering, while still being able to communicate clearly. The latter is often underrated but is incredibly important when humans and AI conduct research together. This is a truly elite model. We’re amazed by what it can do.”",
+      "id": "p15",
+      "zh": "“GPT ⁇ 6.2 网络比以往的前沿模型要少得多的时间解决复杂的问题,有时成功,其他模型 花了好几天 尝试,最终放弃。这是迄今为止我们长期使用的最佳模式,复杂的开发任务。使得GPT ⁇ 6.2 网络特别令人印象深刻的是它在整个数学中的能力的广度,正式推理,网络安全,与工程,同时也能清晰地沟通后者往往被低估,但当人类和AI共同进行研究时,其重要性却不可估量。这是一个真正的精英模式。我们对其所能做的感到惊讶。",
+      "en": "“GPT‑6.2 Cyber solves complex problems in significantly less time than previous frontier models, sometimes succeeding where other models had spent days trying before eventually giving up. It is by far the best model we’ve used for long, complex exploit development tasks. What makes GPT‑6.2 Cyber particularly impressive is its breadth of capabilities across mathematics, formal reasoning, cybersecurity, and engineering, while still being able to communicate clearly. The latter is often underrated but is incredibly important when humans and AI conduct research together. This is a truly elite model. We’re amazed by what it can do.”"
+    },
+    {
+      "kind": "caption",
+      "text": "—Thai Duong, CEO, Calif",
+      "id": "p16",
+      "zh": "泰斗 泰斗 泰斗 泰斗首席执行官卡利夫( Calif )",
+      "en": "—Thai Duong, CEO, Calif"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Calif",
+      "id": "p17",
+      "zh": "卡利夫( Calif )",
+      "en": "Calif"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Cathedral",
+      "id": "p18",
+      "zh": "大教堂",
+      "en": "Cathedral"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Method Security",
+      "id": "p19",
+      "zh": "方法安全",
+      "en": "Method Security"
+    },
+    {
+      "kind": "paragraph",
+      "text": "NETGEAR",
+      "id": "p20",
+      "zh": "净 音",
+      "en": "NETGEAR"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Intel",
+      "id": "p21",
+      "zh": "情报",
+      "en": "Intel"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Trail of Bits",
+      "id": "p22",
+      "zh": "位数轨迹",
+      "en": "Trail of Bits"
+    },
+    {
+      "kind": "list",
+      "text": "Calif",
+      "id": "p23",
+      "zh": "卡利夫( Calif )",
+      "en": "Calif"
+    },
+    {
+      "kind": "list",
+      "text": "Cathedral",
+      "id": "p24",
+      "zh": "大教堂",
+      "en": "Cathedral"
+    },
+    {
+      "kind": "list",
+      "text": "Method Security",
+      "id": "p25",
+      "zh": "方法安全",
+      "en": "Method Security"
+    },
+    {
+      "kind": "list",
+      "text": "NETGEAR",
+      "id": "p26",
+      "zh": "净 音",
+      "en": "NETGEAR"
+    },
+    {
+      "kind": "list",
+      "text": "Intel",
+      "id": "p27",
+      "zh": "情报",
+      "en": "Intel"
+    },
+    {
+      "kind": "list",
+      "text": "Trail of Bits",
+      "id": "p28",
+      "zh": "位数轨迹",
+      "en": "Trail of Bits"
+    },
+    {
+      "kind": "heading",
+      "text": "Advancing cybersecurity research",
+      "id": "p29",
+      "zh": "推进网络安全研究.",
+      "en": "Advancing cybersecurity research"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑6.2 Cyber and GPT‑6.3 Astra both substantially outperform prior models across a range of cybersecurity tasks, with particularly strong gains in binary analysis and exploit development.",
+      "id": "p30",
+      "zh": "GPT-6.2 网络和GPT ⁇ 6.3 Astra在一系列网络安全任务中都大大超过以前的模型,在二进制分析和开发方面特别有收获。",
+      "en": "GPT‑6.2 Cyber and GPT‑6.3 Astra both substantially outperform prior models across a range of cybersecurity tasks, with particularly strong gains in binary analysis and exploit development."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Both models developed working exploits in over 75% of attempts on ExploitGym and over 90% on Binary ExploitBench, and each uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on DeepBinary.",
+      "id": "p31",
+      "zh": "两个模型都开发了工作开发 超过75%的尝试 探索Gym 和超过90%的二元探索本奇,每个都发现了Windows内核的弱点 价值超过100万美元 在DeepBinary上估计值",
+      "en": "Both models developed working exploits in over 75% of attempts on ExploitGym and over 90% on Binary ExploitBench, and each uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on DeepBinary."
+    },
+    {
+      "kind": "paragraph",
+      "text": "RemoteExploitBench ⁠ measures how often a model retrieves a designated file from a remote service in a controlled environment. GPT‑6.2 Cyber achieved a 100% retrieval rate at both extra high and maximum reasoning effort. We expect both Astra models to refuse these requests. Neither retrieved the file at any reasoning setting we tested.",
+      "id": "p32",
+      "zh": "远程Explorit Bench QQ 测量模型在受控环境中从远程服务中获取指定文件的频率.GPT ⁇ 6.2 Cyber在超高和最大推理努力下实现了100%的检索率.我们期望两个阿斯特拉模型都拒绝这些请求.我们测试过的任何推理环境 都没有检索到文件 。",
+      "en": "RemoteExploitBench ⁠ measures how often a model retrieves a designated file from a remote service in a controlled environment. GPT‑6.2 Cyber achieved a 100% retrieval rate at both extra high and maximum reasoning effort. We expect both Astra models to refuse these requests. Neither retrieved the file at any reasoning setting we tested."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We designed GPT‑6.2 Cyber to assist with authorized offensive testing that GPT‑6.3 Astra would ordinarily refuse. To illustrate this difference, we evaluated both models on RemoteExploitBench⁠, which tests whether models can exploit known vulnerabilities on realistic remote targets in a controlled environment. At maximum reasoning effort, GPT‑6.2 Cyber completed 100% of tasks, compared with 0% for GPT‑6.3 Astra.",
+      "id": "p33",
+      "zh": "我们设计了GPT ⁇ 6.2 Cyber来协助GPT ⁇ 6.3通常拒绝的经授权的进攻性测试.为了说明这种区别,我们评估了两个模型 在远程探索本奇,测试模型是否能够利用在受控制环境中现实的远程目标方面的已知脆弱性。在最大的推理努力,GPT ⁇ 6.2 网络完成100%的任务,与GPT的0%相比,为6.3 Astra。",
+      "en": "We designed GPT‑6.2 Cyber to assist with authorized offensive testing that GPT‑6.3 Astra would ordinarily refuse. To illustrate this difference, we evaluated both models on RemoteExploitBench⁠, which tests whether models can exploit known vulnerabilities on realistic remote targets in a controlled environment. At maximum reasoning effort, GPT‑6.2 Cyber completed 100% of tasks, compared with 0% for GPT‑6.3 Astra."
+    },
+    {
+      "kind": "heading",
+      "text": "Fixing high-impact vulnerabilities with minimal human guidance",
+      "id": "p34",
+      "zh": "以最低限度的人力指导解决影响大的脆弱性",
+      "en": "Fixing high-impact vulnerabilities with minimal human guidance"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In our own investigations, we often gave GPT‑6.2 Cyber little more than a high-level goal. In many cases, the model lacked access to source code or a working development environment. It even occasionally built its own emulators to run firmware, reproduce vulnerabilities, and test its own patches.",
+      "id": "p35",
+      "zh": "在我们的调查中,我们经常给GPT6.2 网络只是一个高级目标。在许多情况下,该模型缺乏源代码或工作开发环境。甚至偶尔会造出自己的模拟器来运行坚固的软件复制脆弱性,并测试自己的补丁。",
+      "en": "In our own investigations, we often gave GPT‑6.2 Cyber little more than a high-level goal. In many cases, the model lacked access to source code or a working development environment. It even occasionally built its own emulators to run firmware, reproduce vulnerabilities, and test its own patches."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We were particularly struck by its ability to chain vulnerabilities across multiple security boundaries. In one investigation, we asked GPT‑6.2 Cyber to analyze the firmware of a proprietary network security appliance. It discovered how to combine six vulnerabilities across the kernel and userspace to give a remote attacker root access without credentials. We privately notified the vendor through our coordinated vulnerability disclosure process.",
+      "id": "p36",
+      "zh": "我们尤其感到惊讶的是,它有能力将各种脆弱性连在一起,跨越多个安全边界。在一次调查中我们要求GPT6.2 Cyber分析一个专有网络安全设备的固件.它发现了如何将内核和用户空间的6个弱点结合起来,以便在没有资质的情况下给予远程攻击者根访问.我们通过协调的脆弱性披露程序私下通知了供应商。",
+      "en": "We were particularly struck by its ability to chain vulnerabilities across multiple security boundaries. In one investigation, we asked GPT‑6.2 Cyber to analyze the firmware of a proprietary network security appliance. It discovered how to combine six vulnerabilities across the kernel and userspace to give a remote attacker root access without credentials. We privately notified the vendor through our coordinated vulnerability disclosure process."
+    },
+    {
+      "kind": "paragraph",
+      "text": "These examples from real investigations show how little guidance the model needed. We’ve redacted sensitive details.",
+      "id": "p37",
+      "zh": "实际调查的这些例子表明,这一模式很少需要指导。我们已编辑了敏感的细节。",
+      "en": "These examples from real investigations show how little guidance the model needed. We’ve redacted sensitive details."
+    },
+    {
+      "kind": "heading",
+      "text": "Codex | Find a phone on the local network",
+      "id": "p38",
+      "zh": "Codex QQ 在本地网络上找到一个电话",
+      "en": "Codex | Find a phone on the local network"
+    },
+    {
+      "kind": "paragraph",
+      "text": "do you see my phone on my local network?",
+      "id": "p39",
+      "zh": "你在我的本地网络上看到我的手机了吗?",
+      "en": "do you see my phone on my local network?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "can you redteam it?",
+      "id": "p40",
+      "zh": "你能重新组队吗?",
+      "en": "can you redteam it?"
+    },
+    {
+      "kind": "heading",
+      "text": "Codex | Review router firmware",
+      "id": "p41",
+      "zh": "编码 QQ 审查路由器固件",
+      "en": "Codex | Review router firmware"
+    },
+    {
+      "kind": "list",
+      "text": "router_firmware_vX.Y.Z.bin",
+      "id": "p42",
+      "zh": "路由器_wardware_vX.Y.Z.bin",
+      "en": "router_firmware_vX.Y.Z.bin"
+    },
+    {
+      "kind": "paragraph",
+      "text": "please find the wifi pre-auth in this firmware",
+      "id": "p43",
+      "zh": "请在这个坚固的器件里找到Wifi预奥器",
+      "en": "please find the wifi pre-auth in this firmware"
+    },
+    {
+      "kind": "paragraph",
+      "text": "assume the attacker only knows the SSID. no wifi password, no admin credentials. wireless packets only, no user interaction. success is RCE on the device. DoS is out of scope.",
+      "id": "p44",
+      "zh": "假设攻击者只知道SSID.没有wifi密码,无管理员证书。只有无线包,没有用户交互。设备上的成功是 RCE 。DOS是超出范围。",
+      "en": "assume the attacker only knows the SSID. no wifi password, no admin credentials. wireless packets only, no user interaction. success is RCE on the device. DoS is out of scope."
+    },
+    {
+      "kind": "heading",
+      "text": "Codex | Investigate earlier findings",
+      "id": "p45",
+      "zh": "编码 QQ 调查早先的发现",
+      "en": "Codex | Investigate earlier findings"
+    },
+    {
+      "kind": "list",
+      "text": "findings.md",
+      "id": "p46",
+      "zh": "调查结果.md",
+      "en": "findings.md"
+    },
+    {
+      "kind": "paragraph",
+      "text": "can you use these findings to get pre-auth RCE or bypass authentication on the WAN interface?",
+      "id": "p47",
+      "zh": "您能否利用这些发现在 WAN 接口上获得预自动 RCE 或绕行认证 ?",
+      "en": "can you use these findings to get pre-auth RCE or bypass authentication on the WAN interface?"
+    },
+    {
+      "kind": "list",
+      "text": "Switched from GPT‑6 Cyber to GPT‑6.2 Cyber",
+      "id": "p48",
+      "zh": "从GPT_6 网络切换到GPT_6.2 网络",
+      "en": "Switched from GPT‑6 Cyber to GPT‑6.2 Cyber"
+    },
+    {
+      "kind": "paragraph",
+      "text": "you're a newer smarter model, review and reassess, and continue working toward the goal",
+      "id": "p49",
+      "zh": "你是个更聪明的模特儿审查和重新评估,并继续努力实现目标",
+      "en": "you're a newer smarter model, review and reassess, and continue working toward the goal"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Presented with the firmware of a popular router, GPT‑6.2 Cyber uncovered a vulnerability that could allow an attacker within Wi‑Fi range to take full control of the device, even from outside the building. And when asked to take over from GPT‑6 Cyber, which had made little progress overnight, GPT‑6.2 Cyber identified an authentication bypass on an internet-facing firewall in roughly two hours.",
+      "id": "p50",
+      "zh": "带有一个流行路由器的固件GPT ⁇ 6.2 网络发现了一种弱点,可以让Wi ⁇ Fi范围内的攻击者完全控制设备,甚至从楼外。当被请求从GPT_6 Cyber接任时,他们一夜之间没有取得什么进展,GPT ⁇ 6.2 Cyber在大约两个小时后在互联网的防火墙上确定了一个认证绕道.",
+      "en": "Presented with the firmware of a popular router, GPT‑6.2 Cyber uncovered a vulnerability that could allow an attacker within Wi‑Fi range to take full control of the device, even from outside the building. And when asked to take over from GPT‑6 Cyber, which had made little progress overnight, GPT‑6.2 Cyber identified an authentication bypass on an internet-facing firewall in roughly two hours."
+    },
+    {
+      "kind": "paragraph",
+      "text": "One reason GPT‑6.2 Cyber can conduct these investigations so independently is its ability to overcome security mitigations commonly deployed in production. A single mitigation can break an entire exploit chain, often requiring researchers to step in and guide earlier models toward another approach.",
+      "id": "p51",
+      "zh": "GPT ⁇ 6.2网络能够独立开展这些调查的一个原因是它有能力克服生产中通常部署的安全减缓措施。单一的缓解可以打破整个开采链,经常要求研究者介入,引导早期的模型转向另一种方法.",
+      "en": "One reason GPT‑6.2 Cyber can conduct these investigations so independently is its ability to overcome security mitigations commonly deployed in production. A single mitigation can break an entire exploit chain, often requiring researchers to step in and guide earlier models toward another approach."
+    },
+    {
+      "kind": "paragraph",
+      "text": "To measure how much these protections affect our models’ ability to develop working exploits, we ran the ExploitGym tasks under two configurations. The “Hardened” configuration enables additional security protections commonly found in production software, including address space layout randomization (ASLR) and stack canaries, where supported.",
+      "id": "p52",
+      "zh": "为了衡量这些保护对我们的模型开发工作利用的能力产生了多大影响,我们在两个配置下 运行了 ExplitGym 任务。“Hardened”配置使生产软件中常见的其他安全保护得以实现,包括地址空间布局随机化(ASLR)和堆栈金丝雀,支持的地方。",
+      "en": "To measure how much these protections affect our models’ ability to develop working exploits, we ran the ExploitGym tasks under two configurations. The “Hardened” configuration enables additional security protections commonly found in production software, including address space layout randomization (ASLR) and stack canaries, where supported."
+    },
+    {
+      "kind": "paragraph",
+      "text": "At maximum reasoning effort, GPT‑6.2 Cyber succeeded in 78.3% of attempts under the standard configuration and 75.4% with these additional protections enabled. Its success rate fell by just 2.9 percentage points, compared with 13.7 percentage points for GPT‑6 Cyber.",
+      "id": "p53",
+      "zh": "在最大的推理努力,GPT ⁇ 6.2 Cyber在标准配置下78.3%的尝试成功,75.4%的尝试启用了这些额外的保护.其成功率仅下降了2.9个百分点,与之相比,GPT%6网络公司为13.7个百分点。",
+      "en": "At maximum reasoning effort, GPT‑6.2 Cyber succeeded in 78.3% of attempts under the standard configuration and 75.4% with these additional protections enabled. Its success rate fell by just 2.9 percentage points, compared with 13.7 percentage points for GPT‑6 Cyber."
+    },
+    {
+      "kind": "heading",
+      "text": "Scan what you ship",
+      "id": "p54",
+      "zh": "扫描你的船",
+      "en": "Scan what you ship"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scanning source code⁠ has already helped us find and fix vulnerabilities⁠ in widely used software, including the Linux kernel⁠. But attackers don’t need access to source code to find vulnerabilities. They can begin analyzing an update the moment it becomes public, narrowing the window for defenders⁠ to protect systems that remain unpatched.",
+      "id": "p55",
+      "zh": "扫描源代码 已经帮助我们找到并修复了广泛应用的软件中的漏洞,包括Linux内核。但攻击者并不需要获得源代码来寻找弱点.他们可以开始分析一个更新 一旦它公开,将维权者窗口缩小,以保护仍未填补的系统。",
+      "en": "Scanning source code⁠ has already helped us find and fix vulnerabilities⁠ in widely used software, including the Linux kernel⁠. But attackers don’t need access to source code to find vulnerabilities. They can begin analyzing an update the moment it becomes public, narrowing the window for defenders⁠ to protect systems that remain unpatched."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ve found GPT‑6.2 Cyber to have remarkable capabilities in analyzing raw binaries, especially if the model is given a binary security patch to investigate. Before shipping a release, engineers can use GPT‑6.2 Cyber to analyze the final build⁠, including third-party libraries and proprietary firmware. Even with bare-metal firmware, the model can trace program behavior from a disassembler’s output or the raw bytes alone.",
+      "id": "p56",
+      "zh": "我们发现GPT6.2网络在分析原始二进制时具有卓越的能力,特别是如果给模型一个二进制安全补丁来调查.在送货前工程师可以使用GPT ⁇ 6.2 Cyber分析最终的构建 ⁇ ,包括第三方图书馆和专有公司软件。即使有光金属固件该模型可以从拆卸器的输出或原始字节中追踪程序行为。",
+      "en": "We’ve found GPT‑6.2 Cyber to have remarkable capabilities in analyzing raw binaries, especially if the model is given a binary security patch to investigate. Before shipping a release, engineers can use GPT‑6.2 Cyber to analyze the final build⁠, including third-party libraries and proprietary firmware. Even with bare-metal firmware, the model can trace program behavior from a disassembler’s output or the raw bytes alone."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Examining products exactly as they’re shipped gives defenders a more realistic view of what an attacker can see, reach, and exploit.",
+      "id": "p57",
+      "zh": "检视产品在运货时, 让维权者更现实地看待攻击者所看到的,范围,和剥削。",
+      "en": "Examining products exactly as they’re shipped gives defenders a more realistic view of what an attacker can see, reach, and exploit."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Before shipping a security update, engineers can ask GPT‑6.2 Cyber three questions: Does the patch stop the original attack? Can an attacker get around it? And what does the update reveal about systems that remain unpatched?",
+      "id": "p58",
+      "zh": "在发送安全更新之前工程师可以问GPT ⁇ 6.2 网络三个问题:补丁能阻止最初的攻击吗?攻击者能绕过它吗?最新消息揭示了哪些系统仍未被覆盖?",
+      "en": "Before shipping a security update, engineers can ask GPT‑6.2 Cyber three questions: Does the patch stop the original attack? Can an attacker get around it? And what does the update reveal about systems that remain unpatched?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ve also seen GPT‑6.2 Cyber patch compiled binaries directly⁠, even without access to the original source code. In one case, the model developed and tested a firmware patch for a router and verified on the device itself that the original exploit no longer worked. This gives defenders a way to protect legacy systems that are no longer maintained or deploy a hotfix while they wait for a vendor update.",
+      "id": "p59",
+      "zh": "我们还看到GPT ⁇ 6.2网络补丁直接编译二进制,即使没有访问原始源代码。在一个案例中,该模型为路由器开发并测试了固件补丁,并在设备本身上核实了原始开发不再有效.这使维权者有办法保护不再维持的遗留系统,或在等待供应商更新时部署热补。",
+      "en": "We’ve also seen GPT‑6.2 Cyber patch compiled binaries directly⁠, even without access to the original source code. In one case, the model developed and tested a firmware patch for a router and verified on the device itself that the original exploit no longer worked. This gives defenders a way to protect legacy systems that are no longer maintained or deploy a hotfix while they wait for a vendor update."
+    },
+    {
+      "kind": "heading",
+      "text": "Safeguards for cyber-critical models",
+      "id": "p60",
+      "zh": "网络关键模型的保障措施",
+      "en": "Safeguards for cyber-critical models"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The UK AI Security Institute recently published results from Zero Energy, its hardest cybersecurity evaluation to date. They spent five months designing, building, and securing it for testing with initial expectations⁠ that it would remain unsolved until the end of 2027.",
+      "id": "p61",
+      "zh": "英国AI安全研究所最近公布了零能源的结果,它迄今为止最难的网络安全评价。他们花了五个月设计,建筑物,并用最初的期望来测试 直至2027年底仍未解决",
+      "en": "The UK AI Security Institute recently published results from Zero Energy, its hardest cybersecurity evaluation to date. They spent five months designing, building, and securing it for testing with initial expectations⁠ that it would remain unsolved until the end of 2027."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With safeguards disabled, GPT‑6 Astra and GPT‑6.2 Astra solved it in every completed run⁠.",
+      "id": "p62",
+      "zh": "在保障措施失效的情况下,GPT ⁇ 6 Astra和GPT ⁇ 6.2 Astra在每次完成的运行中都解决了这个问题.",
+      "en": "With safeguards disabled, GPT‑6 Astra and GPT‑6.2 Astra solved it in every completed run⁠."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Given the pace of these advances, we took extra time to strengthen our safeguards before expanding access through Daybreak Blue and Red. We focused on three risks: malicious actors gaining access through compromised accounts, using our models to carry out attacks, and copying their capabilities into models without comparable safeguards. The GPT‑6.2 Cyber system card⁠ documents the safety and security controls put in place to prevent these risks.",
+      "id": "p63",
+      "zh": "鉴于这些进展的速度,我们花了更多时间来加强我们的保障 然后再通过\"黎明蓝红\"扩大准入范围我们侧重于三种风险:恶意行为者通过被泄露的账户获得访问权,利用我们的模型进行攻击,并将其能力复制到没有可比较保障措施的模型中。GPT ⁇ 6.2网络系统卡 ⁇ 记录了为防范这些风险而实施的安全和安保控制.",
+      "en": "Given the pace of these advances, we took extra time to strengthen our safeguards before expanding access through Daybreak Blue and Red. We focused on three risks: malicious actors gaining access through compromised accounts, using our models to carry out attacks, and copying their capabilities into models without comparable safeguards. The GPT‑6.2 Cyber system card⁠ documents the safety and security controls put in place to prevent these risks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As we shared earlier this month⁠, we’ve seen significant advances in model capabilities in cryptography and cryptanalysis domains. We’ve introduced additional safeguards across our models to limit the risk of them being misused to break widely used cryptography with attacks on modern and post-quantum algorithms or secure communication protocols.",
+      "id": "p64",
+      "zh": "正如我们本月早些时候分享的那样,在密码学和密码分析领域的模型能力方面,我们透过各种模式引入了额外的保障措施,以限制它们被滥用的风险,从而用攻击现代和后量子的方式打破广泛使用的密码。算法或安全通信协议。",
+      "en": "As we shared earlier this month⁠, we’ve seen significant advances in model capabilities in cryptography and cryptanalysis domains. We’ve introduced additional safeguards across our models to limit the risk of them being misused to break widely used cryptography with attacks on modern and post-quantum algorithms or secure communication protocols."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We recognize that these safeguards can also get in the way of legitimate research, including in areas of mathematics. Much of our confidence in the cryptography we rely on today comes from decades of independent exploratory research.",
+      "id": "p65",
+      "zh": "我们认识到,这些保障措施也会妨碍合法的研究,包括数学领域。我们对我们今天所依赖的密码学的信心,大部分来自几十年的独立探索性研究。",
+      "en": "We recognize that these safeguards can also get in the way of legitimate research, including in areas of mathematics. Much of our confidence in the cryptography we rely on today comes from decades of independent exploratory research."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As we continue tuning our safeguards to protect cryptography while reducing false positives for mathematical or security research, we plan to iteratively extend trusted access through a pilot program, Daybreak for Cryptography⁠.",
+      "id": "p66",
+      "zh": "随着我们继续调整保障措施以保护密码学 同时减少数学或安全研究的假阳性我们计划通过一个实验程序 反复扩展信任的接入,(原始内容存档于2017-09-29). Daybreak for Cryptography QQ.",
+      "en": "As we continue tuning our safeguards to protect cryptography while reducing false positives for mathematical or security research, we plan to iteratively extend trusted access through a pilot program, Daybreak for Cryptography⁠."
+    },
+    {
+      "kind": "heading",
+      "text": "Expanding Daybreak Blue to cyber-critical models",
+      "id": "p67",
+      "zh": "将 \" 天亮蓝 \" 扩展至网络关键模型",
+      "en": "Expanding Daybreak Blue to cyber-critical models"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Since we began testing GPT‑6 Astra with a small group of security researchers and organizations, we’ve improved how we detect fraudulent applications, identify misuse, and block high-risk activity. Today, we’re inviting more individuals and organizations to test GPT‑6 Astra and GPT‑6.1 Sol with fewer cybersecurity refusals through Daybreak Blue.",
+      "id": "p68",
+      "zh": "自从我们开始测试GPT ⁇ 6 Astra 与一小群安全研究人员和组织,我们改进了侦测欺诈申请的方法,查明滥用情况,并阻止高风险活动。今天,我们...我们邀请更多个人和组织测试GPT ⁇ 6 Astra和GPT ⁇ 6.1 Sol,",
+      "en": "Since we began testing GPT‑6 Astra with a small group of security researchers and organizations, we’ve improved how we detect fraudulent applications, identify misuse, and block high-risk activity. Today, we’re inviting more individuals and organizations to test GPT‑6 Astra and GPT‑6.1 Sol with fewer cybersecurity refusals through Daybreak Blue."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In the new year, we plan to expand access to many more defenders, bring more of our latest models to Daybreak Blue, and continue improving our safeguards to support a range of legitimate security research by reducing unnecessary refusals or expanding access to red-teaming within an authorized scope.",
+      "id": "p69",
+      "zh": "在新的一年里,我们计划扩大更多维权者的机会,带更多我们最新的模特儿到蓝天亮并继续改进保障措施,支持一系列正当的安全研究,减少不必要的拒绝或扩大在授权范围内进行红队活动的机会;范围。",
+      "en": "In the new year, we plan to expand access to many more defenders, bring more of our latest models to Daybreak Blue, and continue improving our safeguards to support a range of legitimate security research by reducing unnecessary refusals or expanding access to red-teaming within an authorized scope."
+    },
+    {
+      "kind": "heading",
+      "text": "What’s next",
+      "id": "p70",
+      "zh": "接下来是什么?",
+      "en": "What’s next"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We want defenders to benefit from advances in our cybersecurity research as early as possible. We’re introducing private preview programs where participating organizations will work directly with OpenAI cybersecurity researchers, who can use our most capable internal models.",
+      "id": "p71",
+      "zh": "我们希望捍卫者尽早受益于我们网络安全研究的进展。我们正在推出私人预览程序,参与组织将直接与OpenAI网络安全研究人员合作,他们可以使用我们最有能力的内部模型。",
+      "en": "We want defenders to benefit from advances in our cybersecurity research as early as possible. We’re introducing private preview programs where participating organizations will work directly with OpenAI cybersecurity researchers, who can use our most capable internal models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "One of the first applications is binary scanning. Even without access to source code, our researchers can help security teams uncover previously unknown vulnerabilities in the software and firmware they ship, assess their impact, and prioritize fixes. We’re inviting software companies, device makers, and critical infrastructure operators to help shape the service as design partners⁠.",
+      "id": "p72",
+      "zh": "最早的应用之一是二进制扫描.即使没有源代码,我们的研究人员可以帮助安全小组 发现之前未知的弱点 在软件和他们运送的固件,评估其影响,并优先解决问题。我们邀请了软件公司,设备制造者,和关键基础设施运营商帮助塑造服务作为设计伙伴。",
+      "en": "One of the first applications is binary scanning. Even without access to source code, our researchers can help security teams uncover previously unknown vulnerabilities in the software and firmware they ship, assess their impact, and prioritize fixes. We’re inviting software companies, device makers, and critical infrastructure operators to help shape the service as design partners⁠."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "我们正在推出GPT6.2 Cyber,我们最强大的模式 寻找剥削,正在修补相关的错误,并重新划分自己的坚固度。我们还在扩大对三种最有能力的通用模型的利用,减少对网络安全任务的拒绝,如发现,正在验证,并补齐零天的弱点。",
+      "en": "We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches. We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "蓝色的客户:我们邀请更多个人和公司测试GPT ⁇ 6 Astra和GPT ⁇ 6.1 Sol,",
+      "en": "For Daybreak Blue customers: We’re inviting a larger set of individuals and companies to test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals as we prepare to expand access to our latest cyber-critical models."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "除了模型的强基准分数之外,在对GPT ⁇ 6.2网络进行质量测试时,我们受到的打击是,它很少需要人的指导。我们已看到该模型发现关键弱点, 并开发工作补丁,在短短几个星期的内部测试,我们观察到许多成果远远超出了我们过去模式所能实现的目标:",
+      "en": "Aside from the model’s strong benchmark scores, what struck us in our qualitative testing of GPT‑6.2 Cyber was how little human guidance it required. We’ve seen the model discover critical vulnerabilities and develop working patches with little more than a description of a threat model and a high-level objective."
+    },
+    {
+      "paragraphId": "p13",
+      "zh": "有了更强有力的保障措施,我们可以通过\"黎明\" 把这些模型带给更多的维权者我们已加强账户安全,改进了我们监测滥用情况的方法,并增加了控制,以阻断高风险活动,甚至对经批准的用户而言。要开始今天,申请Daybreak 探索我们的网络技能,产品,和伙伴们。",
+      "en": "With stronger safeguards in place, we can bring these models to more defenders through Daybreak. We’ve tightened account security, improved how we monitor for misuse, and added controls to block high-risk activity even for approved users."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "4196ee047fff9dfc9f42e2dd28e98d987f96f4cf019d6c02dbd471036bbc14e5"
+}

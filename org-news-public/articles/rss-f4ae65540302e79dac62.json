@@ -1,0 +1,545 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-f4ae65540302e79dac62",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "sourceTitle": "70 of our most helpful tips and prompts of 2026",
+  "status": "ready",
+  "attemptedAt": "2026-12-21T23:02:12.312719+00:00",
+  "fetchedAt": "2026-12-21T23:02:15.596838+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "language": "en",
+  "originalTitle": "70 of our most helpful tips and prompts of 2026",
+  "author": "Molly McHugh-Johnson",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Consider this a year's worth of tips all in one place. We spent 2026 sharing ways to get more out of our latest Gemini models, AI Mode in Search, Ask Maps, Gemini in Chrome, and more, and here are 70 of the most helpful. Read on to get help with whatever's on your plate, like prototyping a working web app, planning a trip on a budget, organizing dense research, and plenty of other day-to-day tasks.",
+      "id": "p1",
+      "zh": "想想这一年的提示价值 在一个地方。我们花了2026年时间 分享更多方法 利用我们最新的Gemini模型,搜索中的 AI 模式,问地图,在Chrome的Gemini,还有更多,这里有70位最有帮助的人读到得到帮助 在你的盘子里,就像制作一个工作网络应用软件,计划一次预算旅行,组织密集的研究,还有很多其他的日常任务",
+      "en": "Consider this a year's worth of tips all in one place. We spent 2026 sharing ways to get more out of our latest Gemini models, AI Mode in Search, Ask Maps, Gemini in Chrome, and more, and here are 70 of the most helpful. Read on to get help with whatever's on your plate, like prototyping a working web app, planning a trip on a budget, organizing dense research, and plenty of other day-to-day tasks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "1. Turn rough notes into a polished resume with Gemini. Share your raw accomplishments and a target job description in the Gemini app to tighten action verbs, quantify results, and align your experiences with the role. Try a prompt like: “Act as a professional resume writer. Use my raw, unedited notes about my past work and turn it into four high-impact resume bullets for a _____ role. Start each bullet with a strong action verb. Keep the tone executive, clear, and ATS-friendly.”",
+      "id": "p2",
+      "zh": "一、导 言把粗糙的笔记变成与Gemini一起被磨损的简历.在Gemini应用中分享你的原始成就和目标职务说明 以收紧动作动词量化结果,并调整你的经验 与角色。尝试一个提示如下 :“担任职业履历作家。用我的生来,用我的生来关于我过去的工作的未经编辑的笔记, 并把它变成四个高影响 恢复子弹的作用。用强力动作动词启动每颗子弹.保持音调高管,清楚了吗?以及方便苯丙胺类兴奋剂。”",
+      "en": "1. Turn rough notes into a polished resume with Gemini. Share your raw accomplishments and a target job description in the Gemini app to tighten action verbs, quantify results, and align your experiences with the role. Try a prompt like: “Act as a professional resume writer. Use my raw, unedited notes about my past work and turn it into four high-impact resume bullets for a _____ role. Start each bullet with a strong action verb. Keep the tone executive, clear, and ATS-friendly.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "2. Draft docs and search your inbox hands-free with Workspace voice features. Get work and life admin done, no hands needed. Speak naturally across Gmail, Google Docs, and Google Keep to dictate rough drafts, pull key details from your inbox, and jot down quick ideas while moving around.",
+      "id": "p3",
+      "zh": "2. 国家使用 Workspace 语音功能搜索您的收件箱。完成工作和生活管理,不需要任何手来。自然在Gmail对面说谷歌医生,和Google继续支配粗略的草稿,从您的收件箱中提取密钥细节,然后在移动时点出快速的主意。",
+      "en": "2. Draft docs and search your inbox hands-free with Workspace voice features. Get work and life admin done, no hands needed. Speak naturally across Gmail, Google Docs, and Google Keep to dictate rough drafts, pull key details from your inbox, and jot down quick ideas while moving around."
+    },
+    {
+      "kind": "paragraph",
+      "text": "3. Speak across 63 languages in real time during Google Meet calls. Powered by Gemini 4 Live Translate, real-time speech translation in Google Meet now works across any combination of 63 languages during one-on-one and team meetings. Any attendee can turn on translated spoken audio and captions in their preferred language in a few clicks without interrupting everyone else.",
+      "id": "p4",
+      "zh": "3 (简体中文).在Google Meet通话时实时讲63种语言.由Gemini四号现场翻译在一对一和小组会议期间,Google Meet的实时语音翻译目前跨越63种语言的任何组合。任何参与者都可以在不打扰其他人的情况下,点击几下即可打开他们首选语言的翻译语音和字幕。",
+      "en": "3. Speak across 63 languages in real time during Google Meet calls. Powered by Gemini 4 Live Translate, real-time speech translation in Google Meet now works across any combination of 63 languages during one-on-one and team meetings. Any attendee can turn on translated spoken audio and captions in their preferred language in a few clicks without interrupting everyone else."
+    },
+    {
+      "kind": "paragraph",
+      "text": "4. Fill up to 3,000 spreadsheet cells with clickable web citations in Google Sheets. Use Fill with Gemini and the =AI function in Google Sheets to populate, categorize, or research up to 3,000 cells per request, complete with cell-level web source citations so you can double-check facts quickly.",
+      "id": "p5",
+      "zh": "4个。在 Google 工作表上以可点击的网页引用填充最多 3,000 个电子表格单元格 。在 Google 工作表中使用填充Gemini和 =AI 函数来填充,分类,或每个请求最多3 000个细胞的研究,完成单元格级的网络源引用,以便你能够快速双查事实。",
+      "en": "4. Fill up to 3,000 spreadsheet cells with clickable web citations in Google Sheets. Use Fill with Gemini and the =AI function in Google Sheets to populate, categorize, or research up to 3,000 cells per request, complete with cell-level web source citations so you can double-check facts quickly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "5. Coauthor AI prompts and docs in Markdown in Google Docs and Drive. Markdown (.md) is the backbone of AI prompting and technical documentation, and now you can preview, edit, and collaborate on Markdown files natively in Google Docs and Google Drive, complete with real-time comments, version history, and rendered previews — no file conversions required.",
+      "id": "p6",
+      "zh": "5 (韩语).合作作者AI在Google Docs和Drive的Markdown中提示和Docs.Markdown(.md)是AI催化和技术文件的支柱,现在你可以预览了,编辑,并在Google Docs 和 Google Drive 的 Markdown 原始文件上合作,以实时评论完成,版本历史,并提供了预览——不需要文件转换。",
+      "en": "5. Coauthor AI prompts and docs in Markdown in Google Docs and Drive. Markdown (.md) is the backbone of AI prompting and technical documentation, and now you can preview, edit, and collaborate on Markdown files natively in Google Docs and Google Drive, complete with real-time comments, version history, and rendered previews — no file conversions required."
+    },
+    {
+      "kind": "paragraph",
+      "text": "6. Turn your best AI prompts into one-click Skills in Chrome. Tired of retyping the same prompt on every page? With Skills in Chrome on desktop, you can save a prompt you love from your Gemini in Chrome chat history, or pick one from the built-in Skills library, and rerun it anytime by typing slash ( / ) or clicking plus ( + ). Use a Skill to calculate protein macros on any recipe page or pull side-by-side spec comparisons across open shopping tabs in one click.",
+      "id": "p7",
+      "zh": "6 (韩语).在Chrome将最好的AI提示转换为一击技能。厌倦每页重刻相同的提示吗?在桌面上使用 Chrome 技能,你可以在Chrome聊天史上 从你的Gemini中拯救你爱的快感或从内置技能库中选一个,并随时通过键入斜线( /) 或点击加( + ) 重新运行 。使用 Skill 来计算任意食谱页面上的蛋白质宏,或在打开的购物标签中一击就拉出侧面的光谱比较.",
+      "en": "6. Turn your best AI prompts into one-click Skills in Chrome. Tired of retyping the same prompt on every page? With Skills in Chrome on desktop, you can save a prompt you love from your Gemini in Chrome chat history, or pick one from the built-in Skills library, and rerun it anytime by typing slash ( / ) or clicking plus ( + ). Use a Skill to calculate protein macros on any recipe page or pull side-by-side spec comparisons across open shopping tabs in one click."
+    },
+    {
+      "kind": "paragraph",
+      "text": "7. Search your inbox in plain language and summarize long threads with Gemini in Gmail. Instead of using keywords, ask natural-language questions right in the Gmail search bar to get instant AI Overviews from emails. Or catch up on long threads with AI-generated summaries, available to personal Gmail accounts.",
+      "id": "p8",
+      "zh": "7个用普通语言搜索您的收件箱,并在Gmail中与Gemini一起总结长线程.而不是使用关键词,在 Gmail 搜索栏中询问自然语言问题, 以便从电子邮件中获取即时 AI 概览 。或者追上AI生成的长线摘要,可供个人Gmail账户使用。",
+      "en": "7. Search your inbox in plain language and summarize long threads with Gemini in Gmail. Instead of using keywords, ask natural-language questions right in the Gmail search bar to get instant AI Overviews from emails. Or catch up on long threads with AI-generated summaries, available to personal Gmail accounts."
+    },
+    {
+      "kind": "paragraph",
+      "text": "8. Wrap up calls faster with Quick notes and one-click follow-ups in Google Meet. “Take notes for me” in Google Meet now defaults to concise one-page Quick notes capturing key decisions and next steps (with full transcripts still saved in document tabs). Your post-call screen lets you draft follow-up emails and sync action items to Google Tasks in one click via Workspace Studio.",
+      "id": "p9",
+      "zh": "8. 与《公约》其他条款有关的问题在Google Meet中用快速笔记和一击后续收尾收尾更快的电话.在Google Meet中, “为我请便条”现在默认要简洁的一页快笔记, 收录关键决定和下一步(完整记录稿仍保存在文档标签中)。您的呼叫后屏幕允许您通过 Workspace Studio 一击就向 Google 任务编辑后续电子邮件和同步动作项目 。",
+      "en": "8. Wrap up calls faster with Quick notes and one-click follow-ups in Google Meet. “Take notes for me” in Google Meet now defaults to concise one-page Quick notes capturing key decisions and next steps (with full transcripts still saved in document tabs). Your post-call screen lets you draft follow-up emails and sync action items to Google Tasks in one click via Workspace Studio."
+    },
+    {
+      "kind": "paragraph",
+      "text": "9. Generate longer and more AI video clips with Omni 1.2 in Google Vids. Built with Gemini Omni 1.2 Flash, Google Vids now supports longer, higher-quality AI video clips with precise editing capabilities and 1080p upscaling. From now until January 31, 2027, anyone with a Google Account can generate 6 times more AI videos, jumping from 4 to 25 videos per month.",
+      "id": "p10",
+      "zh": "9. 与《公约》有关的其他事项在Google Vids中以Omni 1.2生成更长和更多的AI视频剪辑.由GeminiOmni 1.2 Flash建造,Google Vids现在支持更长的时间,具有精确编辑能力和1080p升级能力的更高品质的AI视频片段.从现在开始到1月31日2027, (英语).任何拥有谷歌账户的人 都能产生6倍的AI视频,每月从4到25个视频跳跃。",
+      "en": "9. Generate longer and more AI video clips with Omni 1.2 in Google Vids. Built with Gemini Omni 1.2 Flash, Google Vids now supports longer, higher-quality AI video clips with precise editing capabilities and 1080p upscaling. From now until January 31, 2027, anyone with a Google Account can generate 6 times more AI videos, jumping from 4 to 25 videos per month."
+    },
+    {
+      "kind": "paragraph",
+      "text": "10. Keep track of projects, files, and ongoing chats with notebooks in the Gemini app.Click “new notebook” in the Gemini app side panel to create a dedicated space for a class, job search, or trip. Move past chats in, add PDFs and study notes, and set custom instructions so notebooks in Gemini keep your project context in one place alongside web search.",
+      "id": "p11",
+      "zh": "10个跟踪项目,文档,和在Gemini应用侧面面板中用Gemini应用程序中的笔记本进行不断的聊天. Click“新笔记本”为一个班级创造一个专用空间,求职,或旅行时间。移动过去聊天的内容 ,增加PDF和研究说明,并设置自定义指令, Gemini的笔记本 将您的项目环境保存在一个与网络搜索相平行的地方 。",
+      "en": "10. Keep track of projects, files, and ongoing chats with notebooks in the Gemini app.Click “new notebook” in the Gemini app side panel to create a dedicated space for a class, job search, or trip. Move past chats in, add PDFs and study notes, and set custom instructions so notebooks in Gemini keep your project context in one place alongside web search."
+    },
+    {
+      "kind": "paragraph",
+      "text": "11. Bring your chat history and preferences with you when you switch to Gemini. If you’re new to Gemini, you can bring your AI chat history with you so you don’t have to start from scratch. Head to Gemini import settings, copy the built-in preference prompt into your previous AI assistant, and upload your exported ZIP archive so Gemini picks up right where you left off.",
+      "id": "p12",
+      "zh": "11个切换到Gemini时带给你的聊天历史和喜好.如果你是新来的Gemini,这样你就可以不用从头开始。前往双子宫导入设置,将内置首选项复制到您之前的 AI 助手中,并上传您的导出 ZIP 存档, 这样Gemini就可以在您离开的地方取回 。",
+      "en": "11. Bring your chat history and preferences with you when you switch to Gemini. If you’re new to Gemini, you can bring your AI chat history with you so you don’t have to start from scratch. Head to Gemini import settings, copy the built-in preference prompt into your previous AI assistant, and upload your exported ZIP archive so Gemini picks up right where you left off."
+    },
+    {
+      "kind": "paragraph",
+      "text": "12. Get help with anything you can see using Gemini Live. Tap the Live icon in the Gemini app and select the camera, then point your phone at whatever you need help with, like a complex manual or a blinking error code, and ask for step-by-step instructions. You can also share your screen to get help with a confusing app. Gemini can also act on what you show it, like scanning items in a store into a wish list or turning products you’re comparing online into a Google Doc or Sheet. It keeps working after you hang up and notifies you when your doc is ready to review.",
+      "id": "p13",
+      "zh": "12个。利用Gemini直播来帮助你点击Gemini应用程序中的 Live 图标并选择相机,然后把电话指向任何你需要帮助的东西,像复杂的手动或闪烁错误代码,并请求分步指示.也可以共享屏幕,以获得一个混淆的应用程序的帮助.Gemini也可以用你展示的东西来行动例如将商店中的物品扫描成一个愿望列表, 或是将您在线比较的产品转换成谷歌文档或工作表。当你挂断后它继续工作 当你的医生准备好检讨时通知你",
+      "en": "12. Get help with anything you can see using Gemini Live. Tap the Live icon in the Gemini app and select the camera, then point your phone at whatever you need help with, like a complex manual or a blinking error code, and ask for step-by-step instructions. You can also share your screen to get help with a confusing app. Gemini can also act on what you show it, like scanning items in a store into a wish list or turning products you’re comparing online into a Google Doc or Sheet. It keeps working after you hang up and notifies you when your doc is ready to review."
+    },
+    {
+      "kind": "paragraph",
+      "text": "13. Hear a rundown of your day and sort your inbox by voice in Gemini Live. Say “What emails and events do I need to know about today?” in Gemini Live to hear a spoken summary of your most important updates from Gmail and Calendar. You can also search, summarize, star, archive, or delete emails hands-free by asking something like “Are there any urgent emails from the kids’ school today?”",
+      "id": "p14",
+      "zh": "13号.听到你一天的倒数 并排序你的收件箱 通过声音 在Gemini生活。”在Gemini现场(Gemi Live),你也可以搜身, 也可以搜身, 也可以搜身,总结星际之星归档,或删除无手电子邮件, 问“今天学校有没有紧急邮件?",
+      "en": "13. Hear a rundown of your day and sort your inbox by voice in Gemini Live. Say “What emails and events do I need to know about today?” in Gemini Live to hear a spoken summary of your most important updates from Gmail and Calendar. You can also search, summarize, star, archive, or delete emails hands-free by asking something like “Are there any urgent emails from the kids’ school today?”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "14. Create custom widgets right on your Pixel home screen. Say you’d like a widget dedicated to your 2027 goals. If you use a Pixel, you can create one in a few taps. Just touch and hold your Pixel home screen, tap “Widgets,” then “Create,” and describe a personalized widget, like a monthly spending tracker, a trip countdown, or in this case, a 2027 goal tracker that sends milestone reminders and logs your weekly progress.",
+      "id": "p15",
+      "zh": "14个。在您的像素家用屏幕上创建自定义部件 。说您想要一个专为您2027年目标而设的部件。如果你使用一个像素,您可以在几条水龙头中创建一条 。摸摸你的像素家屏,音源“部件”,然后是“创建”,并描述个性化部件,像一个月度支出追踪器,倒计时,或在这种情况下,a 2027进球追踪器,它发送里程碑提醒并记录您的每周进度。",
+      "en": "14. Create custom widgets right on your Pixel home screen. Say you’d like a widget dedicated to your 2027 goals. If you use a Pixel, you can create one in a few taps. Just touch and hold your Pixel home screen, tap “Widgets,” then “Create,” and describe a personalized widget, like a monthly spending tracker, a trip countdown, or in this case, a 2027 goal tracker that sends milestone reminders and logs your weekly progress."
+    },
+    {
+      "kind": "paragraph",
+      "text": "15. Delegate multi-step web tasks with auto browse in Gemini in Chrome. Hand off tedious browser chores (like booking event parking, updating a recurring online order, or organizing vacation logistics) to auto browse in Gemini in Chrome. It asks for your confirmation before completing sensitive steps so you stay in control.",
+      "id": "p16",
+      "zh": "15个。在Chrome使用Gemini自动浏览来代理多步网络任务.处理繁琐的浏览器杂务(如预订活动停车),更新一个反复出现的在线命令,或组织度假后勤),在Chrome的Gemini自动浏览.它要求您在完成敏感步骤前确认 所以你要保持控制",
+      "en": "15. Delegate multi-step web tasks with auto browse in Gemini in Chrome. Hand off tedious browser chores (like booking event parking, updating a recurring online order, or organizing vacation logistics) to auto browse in Gemini in Chrome. It asks for your confirmation before completing sensitive steps so you stay in control."
+    },
+    {
+      "kind": "paragraph",
+      "text": "16. Keep up with your day using the new Gemini agent. Open the Gemini app and select the new “Agent” tab in the left menu to keep quick questions, ongoing plans, and background errands in one continuous conversation. Pull deadlines onto Google Calendar, stage draft replies in Gmail, or wake up to a tailored rundown of key updates from your inbox and calendar. Check live progress anytime in Activity, and confirm important actions with a quick voice or one-tap approval.",
+      "id": "p17",
+      "zh": "16号.继续用新的双子星智能体来完成你的工作打开Gemini应用程序,在左菜单中选择新的“代理”标签,以保持快速提问,现行计划,和背景任务 在一个连续的对话。把最后期限拉到谷歌日历上阶段答复草案,载于Gmail,或从您的收件箱和日历中醒悟到一个针对密钥更新的裁剪。随时检查活动现场进展并且以快速声音或一塔普批准的方式确认重要行动.",
+      "en": "16. Keep up with your day using the new Gemini agent. Open the Gemini app and select the new “Agent” tab in the left menu to keep quick questions, ongoing plans, and background errands in one continuous conversation. Pull deadlines onto Google Calendar, stage draft replies in Gmail, or wake up to a tailored rundown of key updates from your inbox and calendar. Check live progress anytime in Activity, and confirm important actions with a quick voice or one-tap approval."
+    },
+    {
+      "kind": "paragraph",
+      "text": "17. Clean up voice-typed messages automatically with Rambler on Pixel. Available as part of Gemini Intelligence on Pixel 10 and Pixel 11 devices, as well as the new motorola signature 27, Rambler lets you speak naturally while replying to texts or emails, automatically removing filler words like “um” and formatting your thoughts into crisp, ready-to-send (and easier to read) messages.",
+      "id": "p18",
+      "zh": "17号.在像素上用朗布勒自动清理语音类型消息.作为双子智能的一部分 有关像素10和像素11设备,以及新的摩托拉第27号签名,Rambler让你在回答短信或邮件时 自然地说自动删除“um”等填充词,将您的想法格式化为简洁,随时发送(并更容易读取)消息。",
+      "en": "17. Clean up voice-typed messages automatically with Rambler on Pixel. Available as part of Gemini Intelligence on Pixel 10 and Pixel 11 devices, as well as the new motorola signature 27, Rambler lets you speak naturally while replying to texts or emails, automatically removing filler words like “um” and formatting your thoughts into crisp, ready-to-send (and easier to read) messages."
+    },
+    {
+      "kind": "paragraph",
+      "text": "18. Talk through your questions with Search Live. Open the Google app on Android or iOS and tap the Live icon under the Search bar to have a real-time voice conversation. Turn on your camera to show Search what you’re looking at. As you talk, key details like step-by-step instructions or a list of local stores appear on your screen, along with web links.",
+      "id": "p19",
+      "zh": "18岁。和Search Live谈谈你的问题在Android或iOS上打开Google应用程序,并在搜索栏下点击Live图标进行实时语音对话.打开相机显示你所看到的。当你说话时,关键细节,如一步一步的指示 或本地商店列表 出现在您的屏幕上,和网络链接。",
+      "en": "18. Talk through your questions with Search Live. Open the Google app on Android or iOS and tap the Live icon under the Search bar to have a real-time voice conversation. Turn on your camera to show Search what you’re looking at. As you talk, key details like step-by-step instructions or a list of local stores appear on your screen, along with web links."
+    },
+    {
+      "kind": "paragraph",
+      "text": "19. Ask Search to keep you updated on topics you care about. Just tell AI Mode exactly what to look for — hard-to-find tickets once they go on sale, new weekend activities, or price drops — and Search will continuously check across sites, forums, and retailers on your behalf. Once fresh info becomes available, you’ll get an alert in the Google app along with helpful links to the web so you can take the next step.",
+      "id": "p20",
+      "zh": "19 (中文(简体) ).让Search告诉你你关心的话题的最新情况。只要告诉AI Mode 确切的寻找什么——一旦卖掉就很难找到的票,新的周末活动,或价格下降——搜索将不断检查各站点,论坛,和零售商代表你。一旦有了新的信息,在Google的应用软件中,",
+      "en": "19. Ask Search to keep you updated on topics you care about. Just tell AI Mode exactly what to look for — hard-to-find tickets once they go on sale, new weekend activities, or price drops — and Search will continuously check across sites, forums, and retailers on your behalf. Once fresh info becomes available, you’ll get an alert in the Google app along with helpful links to the web so you can take the next step."
+    },
+    {
+      "kind": "paragraph",
+      "text": "20. Build study quizzes, pricing calculators, and polished docs in Gemini Canvas. Use Gemini Canvas as an interactive workspace beside your chat to convert class PDFs into flashcards, turn spreadsheets into pricing calculators or trackers, or highlight copy to tighten tone on the spot. Open a chat in the Gemini app, select Canvas, and ask it to turn your lecture notes into a multiple-choice quiz.",
+      "id": "p21",
+      "zh": "20 (韩语).建立学习测验,定价计算器,并在Gemini画廊里擦亮了文件使用Geminicanvas作为交互工作空间,除了您的聊天,将类 PDF 转换成闪卡,将电子表格变成定价计算器或跟踪器,或突出拷贝 以收紧音调在现场。在Gemini应用程序中打开聊天,选择帆布,并请求它把你的讲座笔记 变成一个多选择的测试。",
+      "en": "20. Build study quizzes, pricing calculators, and polished docs in Gemini Canvas. Use Gemini Canvas as an interactive workspace beside your chat to convert class PDFs into flashcards, turn spreadsheets into pricing calculators or trackers, or highlight copy to tighten tone on the spot. Open a chat in the Gemini app, select Canvas, and ask it to turn your lecture notes into a multiple-choice quiz."
+    },
+    {
+      "kind": "paragraph",
+      "text": "21. Take notes on the go with the audio recorder in Gemini Notebook. You can already use Gemini Notebook to take photos and upload your handwritten notes, worksheets, or other study materials. Now, you can use the audio recorder in the mobile app to capture lectures and record your thoughts on the go. Your notes will live directly alongside your sources, meaning you can chat, cite, and build from them anytime, all while making ongoing edits.",
+      "id": "p22",
+      "zh": "21号.在Gemini笔记本的录音机上做笔记您已经可以使用Gemini笔记本来拍照并上传您的手写笔记,工作单,或其他学习材料。现在,您可以使用移动应用程序中的录音机来获取讲座,并记录您在游戏中的想法.你的笔记会直接和你的线人住在一起意思是说你可以聊天引用,并且从他们那里建造许多房屋,全部进行持续编辑。",
+      "en": "21. Take notes on the go with the audio recorder in Gemini Notebook. You can already use Gemini Notebook to take photos and upload your handwritten notes, worksheets, or other study materials. Now, you can use the audio recorder in the mobile app to capture lectures and record your thoughts on the go. Your notes will live directly alongside your sources, meaning you can chat, cite, and build from them anytime, all while making ongoing edits."
+    },
+    {
+      "kind": "paragraph",
+      "text": "22. Co-create custom slide decks and video overviews in Gemini Notebook. Ask Gemini Notebook to transform your uploaded sources into slides or a narrated video overview, then review and edit the outline and visual style before rendering.",
+      "id": "p23",
+      "zh": "22 (韩语).在GeminiNotebook中共同创建自定义幻灯片甲板和视频综述.要求Gemini笔记本将您上传的源头转换成幻灯片或叙事视频概览,然后在渲染前审查并编辑大纲和视觉样式。",
+      "en": "22. Co-create custom slide decks and video overviews in Gemini Notebook. Ask Gemini Notebook to transform your uploaded sources into slides or a narrated video overview, then review and edit the outline and visual style before rendering."
+    },
+    {
+      "kind": "paragraph",
+      "text": "23. Explore complex concepts with interactive 3D models and simulations in Gemini. Say you want to see how lunar phases work with an animation you can rotate. Ask Gemini to visualize a tricky idea, like a rotating molecule or a physics simulation, as an interactive model right inside your chat.",
+      "id": "p24",
+      "zh": "23号.在Gemini中探索具有交互式3D模型和模拟的复杂概念.说你想看看月球相如何用动画进行工作,你可以旋转.叫Gemini想象一个棘手的想法就像旋转分子或物理模拟,作为您聊天时的交互式模型。",
+      "en": "23. Explore complex concepts with interactive 3D models and simulations in Gemini. Say you want to see how lunar phases work with an animation you can rotate. Ask Gemini to visualize a tricky idea, like a rotating molecule or a physics simulation, as an interactive model right inside your chat."
+    },
+    {
+      "kind": "paragraph",
+      "text": "24. Quiz yourself on any subject in Search. Search can build an interactive practice quiz with explanations for each response, including quizzes for standardized tests like the SAT. Search for something like “create a quiz with the most commonly tested vocab words to help me prep for the SAT.”",
+      "id": "p25",
+      "zh": "24. 联合国调查搜索中的任何主题搜索可以构建一个交互式练习测试,对每个答复进行解释,包括诸如SAT等标准化测试的测验。寻找类似“用最常用的词汇来做一个测验,以帮助我准备SAT。",
+      "en": "24. Quiz yourself on any subject in Search. Search can build an interactive practice quiz with explanations for each response, including quizzes for standardized tests like the SAT. Search for something like “create a quiz with the most commonly tested vocab words to help me prep for the SAT.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "25. Ask about several things in one image with Circle to Search. Circle multiple objects on your Android phone screen and ask one question about all of them, like “what are all these fish, and how do they coexist?”",
+      "id": "p26",
+      "zh": "25号.用 Circle to Search 在一个图像中询问几个问题 。在你的Android手机屏幕上绕过多个物体 问一个关于它们的问题像“这些鱼是什么?”他们是如何共存的?”",
+      "en": "25. Ask about several things in one image with Circle to Search. Circle multiple objects on your Android phone screen and ask one question about all of them, like “what are all these fish, and how do they coexist?”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "26. Learn and practice a new language with Google Translate. Translate can create tailored and interactive listening and speaking practice sessions just for you. Just tap “practice” in the Translate app and set your skill level and goals. And before ordering dinner or chatting abroad, try pronunciation practice in the Google Translate app on Android (available in the U.S. and India in English, Spanish, and Hindi). AI analyzes your speech and gives you instant feedback so you can nail your delivery before starting a real-world conversation.",
+      "id": "p27",
+      "zh": "26. 联合国与Google Translate学习并练习新语言.翻译可以专门为您创建有针对性和互动的听话和演讲练习会.利用翻译软件的“实践”,确定你的技能水平和目标。在订购晚餐或到国外聊天之前尝试在Android上的Google Translateapp中进行发音实践(美国提供).和印度的英语,西班牙语,(原始内容存档于2018-09-25). Industria and Indian).AI分析你的演讲,并给你即时反馈,这样你就可以在开始现实世界的对话前钉住你的交付.",
+      "en": "26. Learn and practice a new language with Google Translate. Translate can create tailored and interactive listening and speaking practice sessions just for you. Just tap “practice” in the Translate app and set your skill level and goals. And before ordering dinner or chatting abroad, try pronunciation practice in the Google Translate app on Android (available in the U.S. and India in English, Spanish, and Hindi). AI analyzes your speech and gives you instant feedback so you can nail your delivery before starting a real-world conversation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "27. Run coding, testing, and multi-agent workflows in Google Antigravity. Use Google Antigravity to build with new Gemini models across its desktop app and command-line interface (CLI). On eligible plans, Remote Agents run independently in cloud virtual machines — you can kick off a refactor or feature build, check progress asynchronously from a mobile or desktop browser, and come back to passed tests and a pull request ready for your review. When a task outgrows a single session, /swarm coordinates parallel agents in isolated workspaces to help keep edits from colliding.",
+      "id": "p28",
+      "zh": "27岁运行编码测试,和Google反重力的多代理工作流程.使用Google Antigravity在其桌面应用和命令行界面(CLI)上用新的Gemini模型构建.关于符合条件的计划,远程代理在云虚拟机中独立运行——你可以踢出一个重构或特性构建,从移动或桌面浏览器同步检查进度 ,然后回来通过测试 和拉动请求 准备你的审查。当一个任务超过一个会话时,/swarm在孤立的工作空间中协调并行代理,以帮助编辑避免碰撞.",
+      "en": "27. Run coding, testing, and multi-agent workflows in Google Antigravity. Use Google Antigravity to build with new Gemini models across its desktop app and command-line interface (CLI). On eligible plans, Remote Agents run independently in cloud virtual machines — you can kick off a refactor or feature build, check progress asynchronously from a mobile or desktop browser, and come back to passed tests and a pull request ready for your review. When a task outgrows a single session, /swarm coordinates parallel agents in isolated workspaces to help keep edits from colliding."
+    },
+    {
+      "kind": "paragraph",
+      "text": "28. Turn a hand-drawn sketch into a working app with Canvas in Gemini. Your drawing can become an interactive web app. Mock up something on paper (maybe a habit tracker, budget tool, or game board), then snap a photo, upload it to the Gemini app, and select Canvas to get a high-quality preview of what your idea could look like. Try a prompt like: “Can you code this app?” You can use Canvas to edit colors or features live, too.",
+      "id": "p29",
+      "zh": "28岁。将手绘的草图变成GeminiCanvas的实用应用.您的绘图可以成为一个互动的网络应用程序 。弄点纸上的东西(可能是习惯追踪器),预算工具,或游戏板,然后拍张照,上传到Gemini应用程序,并选择 Canvas 来获得一个高质量的预览 您的想法可能是什么样子的 。尝试一个提示如下 :您可以使用 Canvas 来实时编辑颜色或特性 。我也一样。",
+      "en": "28. Turn a hand-drawn sketch into a working app with Canvas in Gemini. Your drawing can become an interactive web app. Mock up something on paper (maybe a habit tracker, budget tool, or game board), then snap a photo, upload it to the Gemini app, and select Canvas to get a high-quality preview of what your idea could look like. Try a prompt like: “Can you code this app?” You can use Canvas to edit colors or features live, too."
+    },
+    {
+      "kind": "paragraph",
+      "text": "29. Build web or native Android apps in Google AI Studio. Use Google AI Studio to build with our latest Gemini models and turn your prompts into production-ready applications. Add databases and authentication via a built-in Firebase integration, and for web apps, create multiplayer experiences or connect directly to Google Workspace. You can also build native Android apps with Kotlin and Jetpack Compose and preview them on an Android Emulator running in the browser — no local environment needed. Eligible new builders can deploy web apps to Google Cloud at no cost.",
+      "id": "p30",
+      "zh": "29个在Google AI Studio中构建网络或本地的Android应用程序.使用Google AI Studio与我们最新的Gemini模型一起构建,并将您的提示转化为可制作的应用程序.通过内置的Firebase集成,添加数据库和认证,和网络应用程序,创建多人体验或直接连接到Google工作空间.也可以用 Kotlin 和 Jetpack 编译制作本地的Android 应用程序,并在浏览器运行的Android 模拟器上进行预览——不需要本地环境.符合条件的新建设者可以免费向Google Cloud部署网络应用.",
+      "en": "29. Build web or native Android apps in Google AI Studio. Use Google AI Studio to build with our latest Gemini models and turn your prompts into production-ready applications. Add databases and authentication via a built-in Firebase integration, and for web apps, create multiplayer experiences or connect directly to Google Workspace. You can also build native Android apps with Kotlin and Jetpack Compose and preview them on an Android Emulator running in the browser — no local environment needed. Eligible new builders can deploy web apps to Google Cloud at no cost."
+    },
+    {
+      "kind": "paragraph",
+      "text": "30. Build and explore interactive worlds from text or photos in Project Genie. Prompt Project Genie with short, sensory descriptions, or upload your own photo, and preview and fine-tune your world and character with Nano Banana 3, then explore it in real time from first- or third-person view. As just one example, you can ask Project Genie to create “an underwater scene with lots of coral,” with a goldfish as your character — your own imagination is the limit.",
+      "id": "p31",
+      "zh": "30 号.在Genie项目中从文本或照片中构建并探索交互世界.短短的快速工程精灵,感官描述,或上传自己的照片,并预览和微调你的世界和人物 与纳诺香蕉3,然后从第一人称或第三人称视角实时探索.仅举一个例子:你可以要求Genie项目创造“一个拥有大量珊瑚的水下场景”,以金鱼作为你的性格——你自己的想象力是极限。",
+      "en": "30. Build and explore interactive worlds from text or photos in Project Genie. Prompt Project Genie with short, sensory descriptions, or upload your own photo, and preview and fine-tune your world and character with Nano Banana 3, then explore it in real time from first- or third-person view. As just one example, you can ask Project Genie to create “an underwater scene with lots of coral,” with a goldfish as your character — your own imagination is the limit."
+    },
+    {
+      "kind": "paragraph",
+      "text": "31. Improve coding agents’ performance with Gemini Docs Model Context Protocol (MCP) and Agent Skills. Agents can generate outdated Gemini API code because their training data has a cutoff date. The Gemini Docs MCP server connects your coding agent to live Gemini API documentation (including current SDKs and model information), while Gemini Agent Skills adds best-practice instructions to guide the agent toward current SDK patterns. In our April 2026 evaluations, combining MCP and Skills led to a 96.3% pass rate with 63% fewer tokens per correct answer compared to vanilla prompting. Set up both in the Gemini API docs.",
+      "id": "p32",
+      "zh": "31 (韩语).提高双子体 Docs 模型背景协议(MCP)和代理技能的编码代理性能。智能体可以生成过时的GeminiAPI代码,因为他们的训练数据有截止日期.Gemini Docs MCP服务器将您的编码代理连接到活的GeminiAPI文档(包括当前的SDK和模型信息),而双子星智能体技能则添加了最佳操作指令,以引导智能体了解当前的SDK模式.在我们2026年4月的评价中,结合MCP和技能导致96.3%的通过率,与香草提示相比,每个正确答案的代币减少63%.在Gemini API 文档中设置两个。",
+      "en": "31. Improve coding agents’ performance with Gemini Docs Model Context Protocol (MCP) and Agent Skills. Agents can generate outdated Gemini API code because their training data has a cutoff date. The Gemini Docs MCP server connects your coding agent to live Gemini API documentation (including current SDKs and model information), while Gemini Agent Skills adds best-practice instructions to guide the agent toward current SDK patterns. In our April 2026 evaluations, combining MCP and Skills led to a 96.3% pass rate with 63% fewer tokens per correct answer compared to vanilla prompting. Set up both in the Gemini API docs."
+    },
+    {
+      "kind": "paragraph",
+      "text": "32. Request only the parts of a file you need with Gemini API file slicing controls. With file slicing controls in Google AI Studio and Google Cloud’s Gemini platform, you can pass PDFs, Office and OpenDocument files (docs, slides, and spreadsheets), audio, and video directly to the Gemini API and request only the pages, spreadsheet tabs and cells, media segments, and content layers you need. This keeps context focused on the relevant parts of a file while billing tokens only for the parts Gemini inspects. Native file slicing works across our latest Gemini models.",
+      "id": "p33",
+      "zh": "32. 国家只请求使用双子体 API 文件切换控件的文件部分 。在Google AI Studio和Google Cloud双子星平台上的文件切片控制,你可以通过PDF,办公室和OpenDocument文件(文件,幻灯片,以及电子表格,音频,和视频直接到GeminiAPI 并且只要求网页,电子表格标签和单元格,媒体部分,和您需要的内容层。这使上下文集中在文件的相关部分,而只为Gemini检查的部分计费。我们最新的Gemini模型都有原始文件切片工作.",
+      "en": "32. Request only the parts of a file you need with Gemini API file slicing controls. With file slicing controls in Google AI Studio and Google Cloud’s Gemini platform, you can pass PDFs, Office and OpenDocument files (docs, slides, and spreadsheets), audio, and video directly to the Gemini API and request only the pages, spreadsheet tabs and cells, media segments, and content layers you need. This keeps context focused on the relevant parts of a file while billing tokens only for the parts Gemini inspects. Native file slicing works across our latest Gemini models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "33. Run Gemma 4 open models offline on your own hardware. Released under an Apache 2.0 license, Gemma 4 supports offline code, complex logic, and agentic workflows. E2B and E4B run offline on edge devices like phones and Raspberry Pi, 12B runs locally on laptops with 16 GB of VRAM or unified memory, and quantized 26B MoE and 31B versions run natively on consumer GPUs to power code editors and coding assistants. Get the models from Hugging Face, Kaggle, or Ollama, and train and adapt them using Google Colab, Google Cloud’s Gemini platform, or a gaming GPU.",
+      "id": "p34",
+      "zh": "33. 国家在自己的硬件上运行Gemma 4开放型号下线.依据Apache 2.0许可证获释,Gemma 4支持离线码,复杂的逻辑,和代理工作流程。E2B和E4B在电话和Raspberry Pi等边缘设备上下线,12B在笔记本电脑上运行 16GB的VRAM或统一的内存,并量化了26B MOE和31B版本在消费者GPU上本土运行,为代码编辑和编码助理提供动力.把模特们从哈吉脸拿来卡格尔,或者奥拉玛利用Google Colab训练并改造他们,谷歌云Gemini平台,或游戏GPU。",
+      "en": "33. Run Gemma 4 open models offline on your own hardware. Released under an Apache 2.0 license, Gemma 4 supports offline code, complex logic, and agentic workflows. E2B and E4B run offline on edge devices like phones and Raspberry Pi, 12B runs locally on laptops with 16 GB of VRAM or unified memory, and quantized 26B MoE and 31B versions run natively on consumer GPUs to power code editors and coding assistants. Get the models from Hugging Face, Kaggle, or Ollama, and train and adapt them using Google Colab, Google Cloud’s Gemini platform, or a gaming GPU."
+    },
+    {
+      "kind": "paragraph",
+      "text": "34. Connect Wallet, Drive, and Photos to Personal Intelligence in the Gemini app and Search. When you opt in to connect Google Wallet, Drive, and Photos to the Gemini app or Personal Intelligence in AI Mode, you can get responses that are uniquely relevant to you, like personalized help with your finances or pulling together scattered Drive docs for tax prep.",
+      "id": "p35",
+      "zh": "34. 国家连接钱包,开车以及Gemini应用和搜索中的个人情报照片。当你选择连接Google钱包时开车和AI模式下的Gemini应用程序或个人情报照片,你可以得到与你特别相关的答复,就像个性化的帮助你的财务 或者召集分散的Drive Docs 准备纳税",
+      "en": "34. Connect Wallet, Drive, and Photos to Personal Intelligence in the Gemini app and Search. When you opt in to connect Google Wallet, Drive, and Photos to the Gemini app or Personal Intelligence in AI Mode, you can get responses that are uniquely relevant to you, like personalized help with your finances or pulling together scattered Drive docs for tax prep."
+    },
+    {
+      "kind": "paragraph",
+      "text": "35. Summarize reports and compare tabs without switching windows using Gemini in Chrome. Click the Ask Gemini icon in your Chrome toolbar to open the side panel and break down dense pages, compare products, or clarify jargon right beside the site you’re reading. You can ask Gemini in Chrome to summarize the main steps from a long page of instructions, or to clearly note all the fees and deadlines tied to a return policy.",
+      "id": "p36",
+      "zh": "35. 联合国在Chrome中汇总报告和比较不切换窗口的标签。点击您 Chrome 工具栏中的“ 问双子星” 图标打开侧面板并分解密页,比较产品,或澄清您所读网站旁边的词汇。你可以请在Chrome的Gemini 从一页长的指示中总结主要步骤,或明确指出所有收费和与返还政策有关的最后期限。",
+      "en": "35. Summarize reports and compare tabs without switching windows using Gemini in Chrome. Click the Ask Gemini icon in your Chrome toolbar to open the side panel and break down dense pages, compare products, or clarify jargon right beside the site you’re reading. You can ask Gemini in Chrome to summarize the main steps from a long page of instructions, or to clearly note all the fees and deadlines tied to a return policy."
+    },
+    {
+      "kind": "paragraph",
+      "text": "36. Find subscriptions you forgot about with Gemini in Gmail. Ask Gemini in the Gmail side panel to identify the services that bill you automatically. Try a prompt like: “Find all recurring subscription receipts in my Gmail from the last 6 months. List the service, the monthly cost and the next renewal date.”",
+      "id": "p37",
+      "zh": "36. 国家在Gmail找到你忘了的Gemini的订阅。请 Gmail 侧面板中的Gemini识别您自动计费的服务 。尝试一个提示如下 :“在我的Gmail中找到过去6个月的所有经常性订阅收据。列出服务,每月费用和下一个续约日期。”",
+      "en": "36. Find subscriptions you forgot about with Gemini in Gmail. Ask Gemini in the Gmail side panel to identify the services that bill you automatically. Try a prompt like: “Find all recurring subscription receipts in my Gmail from the last 6 months. List the service, the monthly cost and the next renewal date.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "37. Check vintage finds while thrifting with Google Lens. Vintage shoppers and avid thrifters can use Google Lens to ask questions like: “What decade is this sweater from?” or “Can you tell me more about this designer?” Just tap the Lens icon in the Google app, and snap a photo of a secondhand piece. You can ask about the item, check typical prices, or find styling ideas on the spot.",
+      "id": "p38",
+      "zh": "37. 联合国与 Google Lens 节俭时检查旧版查找 。Vintage的店员和节俭者可以使用Google Lens来问问题,比如:“这件毛衣是哪个十年来的?” 或“你能告诉我更多关于这个设计师的情况吗? ”拍张二手片的照片你可以问关于这个东西,检查典型的价格,或者在现场找到造型上的想法。",
+      "en": "37. Check vintage finds while thrifting with Google Lens. Vintage shoppers and avid thrifters can use Google Lens to ask questions like: “What decade is this sweater from?” or “Can you tell me more about this designer?” Just tap the Lens icon in the Google app, and snap a photo of a secondhand piece. You can ask about the item, check typical prices, or find styling ideas on the spot."
+    },
+    {
+      "kind": "paragraph",
+      "text": "38. Brainstorm personalized gifts on a strict budget in Gemini. Share a quick description of the person, two or three hobbies, and a firm dollar cap so Gemini skips generic lists and pitches specific ideas. Feel free to get specific with a prompt like: “Give me 5 creative gift ideas under $100 for an outdoorsy dad who has everything, and 5 thoughtful gift ideas under $100 for a mom who loves gardening and cozy weekends.”",
+      "id": "p39",
+      "zh": "38. 国家脑暴的个性化礼物 在Gemini的严格预算。分享一个简短的人物描述,两三个爱好者,和坚硬的美元上限 所以Gemini跳过 通用列表和投出具体的想法。可以直接说清楚了,比如:“给我5个100美元以下的创意礼物 给一个拥有一切的户外父亲,为了一个喜欢园艺和舒适周末的妈妈,",
+      "en": "38. Brainstorm personalized gifts on a strict budget in Gemini. Share a quick description of the person, two or three hobbies, and a firm dollar cap so Gemini skips generic lists and pitches specific ideas. Feel free to get specific with a prompt like: “Give me 5 creative gift ideas under $100 for an outdoorsy dad who has everything, and 5 thoughtful gift ideas under $100 for a mom who loves gardening and cozy weekends.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "39. Keep track of wish lists, promo codes, and card perks across stores with Universal Cart. Save items you’re eyeing from different retailers into your Universal Cart on Google to get alerts on price drops and restocks and see merchant promo codes. You can even use Google Wallet to pick the payment card with the best perks before checking out with Google Pay or on the retailer’s site.",
+      "id": "p40",
+      "zh": "39. 联合国追踪愿望清单,宣传代码,和卡片优惠 横跨商店与环球Cart。在Google上保存来自不同零售商的商品,你甚至可以使用Google钱包在用Google Pay或零售商的网站上退房之前,用最好的优惠选择支付卡.",
+      "en": "39. Keep track of wish lists, promo codes, and card perks across stores with Universal Cart. Save items you’re eyeing from different retailers into your Universal Cart on Google to get alerts on price drops and restocks and see merchant promo codes. You can even use Google Wallet to pick the payment card with the best perks before checking out with Google Pay or on the retailer’s site."
+    },
+    {
+      "kind": "paragraph",
+      "text": "40. Compare prices across stores and track deal alerts with Price Insights. Tap any product on Google to check price insights, which compares prices across retailers and shows whether today’s price is low, typical, or high. After that, you can select “Track price.” And you can even ask Google to notify you when the product goes on sale instead of waiting for (and potentially missing) an email notification.",
+      "id": "p41",
+      "zh": "40. 国家卫生局:将店铺之间的价格和轨迹交易警报与Price Insights进行比较.在Google上录制任何产品 以检查价格见解它比较了零售商的价格 并显示今天的价格是否低,典型的,或高处.在那之后,我们...您可以选择“ 追踪价格 ” 。 您甚至可以要求Google 在产品销售时通知您, 而不是等待电子邮件通知( 可能缺失 ) 。",
+      "en": "40. Compare prices across stores and track deal alerts with Price Insights. Tap any product on Google to check price insights, which compares prices across retailers and shows whether today’s price is low, typical, or high. After that, you can select “Track price.” And you can even ask Google to notify you when the product goes on sale instead of waiting for (and potentially missing) an email notification."
+    },
+    {
+      "kind": "paragraph",
+      "text": "41. Keep chatting hands-free with Continued Conversation in Gemini for Home. Turn on Continued Conversation in the Google Home app so Gemini for Home remembers your conversation thread across follow-up questions without repeating “Hey Google.” It will also filter out background chatter, and work for everyone in the house across supported languages. For example, ask “Hey Google, what’s the news today?” and follow up with “Tell me more about the second story.”",
+      "id": "p42",
+      "zh": "41. 国家在Gemini为家的继续对话中保持无手闲聊.在Google Home的应用程序中打开继续对话,这样GeminiHome就能在后续问题中记起你的谈话线索,而不重复“Hey Google ” 。过滤出背景聊天,并且为家里的每个人工作 使用辅助语言。举例来说,问“Hey Google,今天有什么消息? ” 接下来是“告诉我更多关于第二个故事的故事 ” 。",
+      "en": "41. Keep chatting hands-free with Continued Conversation in Gemini for Home. Turn on Continued Conversation in the Google Home app so Gemini for Home remembers your conversation thread across follow-up questions without repeating “Hey Google.” It will also filter out background chatter, and work for everyone in the house across supported languages. For example, ask “Hey Google, what’s the news today?” and follow up with “Tell me more about the second story.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "42. Refresh a room’s decor from a single photo in AI Mode. Open AI Mode in Search, upload a photo of your room, and ask for furniture ideas, paint colors, or layout tweaks that match your space and style. Say something like: “Based on my living room, what kind of couch would you recommend? The wall is 84 inches wide.”",
+      "id": "p43",
+      "zh": "42. 联合国从 AI 模式的单张照片刷新房间的装饰 。在搜索中打开 AI 模式,上传一张你的房间的照片,并询问家具的想法,颜料颜色,或布局与您的空间和样式相匹配的调整。说点什么:“根据我的客厅,你推荐什么样的沙发?隔离墙宽84英寸。”",
+      "en": "42. Refresh a room’s decor from a single photo in AI Mode. Open AI Mode in Search, upload a photo of your room, and ask for furniture ideas, paint colors, or layout tweaks that match your space and style. Say something like: “Based on my living room, what kind of couch would you recommend? The wall is 84 inches wide.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "43. Preview complete outfits with Gemini as your personal stylist. Upload a photo of yourself alongside screenshots of clothing items you’re eyeing in the Gemini app to visualize the full outfit before buying. You can even tweak parts of it, like asking Gemini to show the top in a different color.",
+      "id": "p44",
+      "zh": "43. 东帝汶用Gemini做你的个人造型师上传一张自己的照片,你甚至可以调整它的一部分,就像请Gemini用不同的颜色显示顶部一样.",
+      "en": "43. Preview complete outfits with Gemini as your personal stylist. Upload a photo of yourself alongside screenshots of clothing items you’re eyeing in the Gemini app to visualize the full outfit before buying. You can even tweak parts of it, like asking Gemini to show the top in a different color."
+    },
+    {
+      "kind": "paragraph",
+      "text": "44. Build a digital wardrobe and try on outfits virtually in Google Photos. Let Google Photos automatically catalog clothes from your past pictures into an organized wardrobe collection. Then, you can filter by category (tops, bottoms, jewelry), mix and match pieces onto occasion moodboards, and tap “Try it on” for a virtual preview before getting dressed.",
+      "id": "p45",
+      "zh": "44. 第44条:搭建数码衣柜,并尝试穿戴几乎在Google Photos上的服装.让Google Photos自动从你过去的照片中整理出衣服,礛您可以按类别过滤(顶部,底线,首饰,混合和匹配棋子 在场合的情绪板上,并按下“试穿”在穿好衣服前进行虚拟预览。",
+      "en": "44. Build a digital wardrobe and try on outfits virtually in Google Photos. Let Google Photos automatically catalog clothes from your past pictures into an organized wardrobe collection. Then, you can filter by category (tops, bottoms, jewelry), mix and match pieces onto occasion moodboards, and tap “Try it on” for a virtual preview before getting dressed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "45. Make emergency kitchen swaps and remix leftovers in real time. Mid-recipe with messy hands? Ask Gemini for quick pantry substitutions (broth, eggs, buttermilk) or help turning leftovers into a quick dinner. Try a prompt like: “I have leftover [ingredient 1], [ingredient 2], and [ingredient 3] in the fridge. Give me 3 easy, crowd-pleasing recipes I can make with that combination in under 30 minutes.”",
+      "id": "p46",
+      "zh": "45. 纽约实时进行紧急厨房换餐和重新混合剩菜.手弄脏了的中场赛?问Gemini 快速的食品替代(Broth,鸡蛋,或者帮助把剩菜变成快餐尝试一个提示如下 :我已逝去,[引文2],和冰箱里的[引力3]。给我3个轻松点30分钟内,我就可以用这种组合来制作令人兴奋的食谱。”",
+      "en": "45. Make emergency kitchen swaps and remix leftovers in real time. Mid-recipe with messy hands? Ask Gemini for quick pantry substitutions (broth, eggs, buttermilk) or help turning leftovers into a quick dinner. Try a prompt like: “I have leftover [ingredient 1], [ingredient 2], and [ingredient 3] in the fridge. Give me 3 easy, crowd-pleasing recipes I can make with that combination in under 30 minutes.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "46. Get personalized fitness, sleep, and wellness guidance with Google Health Coach. In the Google Health app, Google Health Coach adapts to your goals, daily routine, equipment, and any injuries. Then it adjusts whenever your plans change. With a Google Health Premium subscription, you can get proactive insights across fitness, sleep, nutrition, and cycle tracking, build flexible weekly workout plans, or tap “Ask Coach” anytime for guidance. Google Health Coach is available across Pixel Watch and Fitbit devices (plus, you can connect third-party devices, as well).",
+      "id": "p47",
+      "zh": "46. 东帝汶获得个性化健身,睡觉健康指导 与谷歌健康教练。在谷歌健康应用中,谷歌健康教练适应你的目标,每日例行公事,设备,和任何伤害。你的计划一旦改变,就会调整有了谷歌的\"健康保费\"订阅,你可以在健身期获得主动的洞察力睡觉营养,和循环跟踪,制定灵活的每周解决计划,或随时抽调“请教练”作为指导。Google健康教练通过像素观察和Fitbit设备(加上,可以连接第三方设备,(见E/CN.4/Sub.2/2000/L.10,第1段)。",
+      "en": "46. Get personalized fitness, sleep, and wellness guidance with Google Health Coach. In the Google Health app, Google Health Coach adapts to your goals, daily routine, equipment, and any injuries. Then it adjusts whenever your plans change. With a Google Health Premium subscription, you can get proactive insights across fitness, sleep, nutrition, and cycle tracking, build flexible weekly workout plans, or tap “Ask Coach” anytime for guidance. Google Health Coach is available across Pixel Watch and Fitbit devices (plus, you can connect third-party devices, as well)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "47. Curate your YouTube feed by mood and find picks with Ask YouTube and Ask Music. Make your YouTube homepage feel like you with custom feeds built around your mood, instant recommendations from Ask YouTube, and new tracks from Ask Music. Ask YouTube can also create curated weekly podcast summaries with its Podcast Lineup.",
+      "id": "p48",
+      "zh": "47. (中文(简体) ).根据心情来查证你的YouTube资讯, 并找到与Ask YouTube和Ask Music的选集。让你的YouTube主页 感觉你与定制的种子 围绕你的心情,来自YouTube的即时建议,和来自Ask Music的新音轨。Ask YouTube也可以使用它的Podcast Lineup创建被整理的每周播客摘要.",
+      "en": "47. Curate your YouTube feed by mood and find picks with Ask YouTube and Ask Music. Make your YouTube homepage feel like you with custom feeds built around your mood, instant recommendations from Ask YouTube, and new tracks from Ask Music. Ask YouTube can also create curated weekly podcast summaries with its Podcast Lineup."
+    },
+    {
+      "kind": "paragraph",
+      "text": "48. Build a custom trip itinerary from a brain dump with Canvas in AI Mode. Open AI Mode in Search, select Canvas from the plus (+) menu, and describe your ideal trip (who’s traveling, budget, pace, pet-friendly stops). You’ll get a draft plan in the Canvas side panel with flights, hotels, and daily stops you can refine with follow-ups. The more details you share, the more specific your itinerary can be. And if you don’t have many, that’s OK, too. AI Mode can build a plan, whether you know exactly what hikes you want to do on a five-day backpacking trip or need suggestions for a girls’ weekend at the coast.",
+      "id": "p49",
+      "zh": "28)}第48页在 AI 模式下用 Canvas 创建自定义的脑垃圾堆行程 。在搜索中打开 AI 模式,从加(+)菜单中选择 Canvas,并描述你的理想之旅,预算,节奏,宠物友好停靠).你会在Canvas的侧面板上拿到一份计划草案,旅馆,每天的停站,你都可以通过跟踪来完善。你分享的细节越多你的行程越具体越好如果你没有那么多钱,这没关系,我也一样。AI Mode可以建立一个计划,您是否确切知道您想在五天背包旅行中进行什么远足,或者是否需要为在海岸的女生周末提供建议。",
+      "en": "48. Build a custom trip itinerary from a brain dump with Canvas in AI Mode. Open AI Mode in Search, select Canvas from the plus (+) menu, and describe your ideal trip (who’s traveling, budget, pace, pet-friendly stops). You’ll get a draft plan in the Canvas side panel with flights, hotels, and daily stops you can refine with follow-ups. The more details you share, the more specific your itinerary can be. And if you don’t have many, that’s OK, too. AI Mode can build a plan, whether you know exactly what hikes you want to do on a five-day backpacking trip or need suggestions for a girls’ weekend at the coast."
+    },
+    {
+      "kind": "paragraph",
+      "text": "49. Get translations and directions in your ear with Intelligent Eyewear. Long-press the touchpad on your frames and say “start live translation” to hear speech translated into your ear in more than 70 languages, powered by Google Translate. You can also set a destination with your voice and get Google Maps walking, biking, or driving directions in your ear.",
+      "id": "p50",
+      "zh": "49. (中文).用智能眼衣在耳朵里翻译和指示将触摸板长按在你的框上,说“开始现场翻译”,以听到用70多种语言翻译成你耳朵的演讲,由Google Translate提供动力.你也可以用你的声音设定一个目的地 并让Google地图步行,自行车,或驾驶方向在你的耳朵。",
+      "en": "49. Get translations and directions in your ear with Intelligent Eyewear. Long-press the touchpad on your frames and say “start live translation” to hear speech translated into your ear in more than 70 languages, powered by Google Translate. You can also set a destination with your voice and get Google Maps walking, biking, or driving directions in your ear."
+    },
+    {
+      "kind": "paragraph",
+      "text": "50. Find airfare bargains with Flight Deals in Google Flights. If your trip dates or destination are flexible, open Flight Deals from the top-left menu in Google Flights and simply describe your ideal getaway. Try something like “week-long trip this winter to a city with great food, nonstop only.” It uses real-time Google Flights data across hundreds of airlines and booking sites to find matching bargains, including destinations you might not have considered.",
+      "id": "p51",
+      "zh": "50. 联合国在Google飞行中找到与飞行交易的机票交易.如果你的旅行日期或目的地灵活,在Google Flights中打开左上方菜单的飞行交易,并简单描述你的理想逃逸.尝试一些类似“今年冬天去一个食物丰满的城市,它使用数百家航空公司和预订站点的实时谷歌航班数据来寻找匹配的议价,包括你可能没有考虑过的目的地。",
+      "en": "50. Find airfare bargains with Flight Deals in Google Flights. If your trip dates or destination are flexible, open Flight Deals from the top-left menu in Google Flights and simply describe your ideal getaway. Try something like “week-long trip this winter to a city with great food, nonstop only.” It uses real-time Google Flights data across hundreds of airlines and booking sites to find matching bargains, including destinations you might not have considered."
+    },
+    {
+      "kind": "paragraph",
+      "text": "51. Get answers to real-world questions with Ask Maps. Powered by Gemini models and fresh information across 300 million places, Ask Maps answers complex on-the-go questions. Ask for what you need within Google Maps conversationally, like: “Is there a public tennis court with lights on that I can play at tonight?” When you’re ready to head out, you’ll get helpful “Know Before You Go” insider tips, weather, and parking details.",
+      "id": "p52",
+      "zh": "51. 国家用 Ask Maps 获取现实世界问题的答案 。由Gemini模型和新鲜信息提供 在3亿个地方,Ask Maps 回答复杂的即时问题 。问在谷歌地图对话中你需要什么喜欢:”当您准备好出发时,你将获得“你走之前知道”的内幕提示,天气,和停车细节。",
+      "en": "51. Get answers to real-world questions with Ask Maps. Powered by Gemini models and fresh information across 300 million places, Ask Maps answers complex on-the-go questions. Ask for what you need within Google Maps conversationally, like: “Is there a public tennis court with lights on that I can play at tonight?” When you’re ready to head out, you’ll get helpful “Know Before You Go” insider tips, weather, and parking details."
+    },
+    {
+      "kind": "paragraph",
+      "text": "52. Search what you’ve saved to your Google Maps Lists in seconds. Instead of scrolling through hundreds of saved pins, use Ask Maps to find saved places on your lists in seconds. Just ask: “Which spots saved in my lists have availability for five people in the next 30 minutes?” Ask Maps looks across your lists and checks live availability so you can pick a place and go.",
+      "id": "p53",
+      "zh": "52. (中文(简体) ).以秒数搜索您保存到的 Google 地图列表 。而不是翻转 数百个保存的针,使用 maps 以秒为单位查找您列表中保存的位置 。只是问:“我名单中保存的哪些斑点可以在未来30分钟内供5个人使用?”开始吧",
+      "en": "52. Search what you’ve saved to your Google Maps Lists in seconds. Instead of scrolling through hundreds of saved pins, use Ask Maps to find saved places on your lists in seconds. Just ask: “Which spots saved in my lists have availability for five people in the next 30 minutes?” Ask Maps looks across your lists and checks live availability so you can pick a place and go."
+    },
+    {
+      "kind": "paragraph",
+      "text": "53. Get hands-free answers on a drive, walk, or bike ride with Gemini in Google Maps navigation. While you’re navigating by car, on foot, or by bike, ask Gemini to find stops along your way, discover what’s nearby, or share your ETA without stopping to type. Say something like “OK Google, what neighborhood am I in?” or “What are top-rated restaurants nearby?”",
+      "id": "p54",
+      "zh": "53. (中文(简体) )在兜风时得到免手的答案,走着走着或者在Google地图导航中与Gemini搭乘自行车.当你乘车航行时步行时,或骑自行车,叫Gemini在你路上找到停车站发现附近有什么东西,或共享您的 ETA 不停止键入 。说一些类似“OK Google,”或“附近哪家顶级餐厅?",
+      "en": "53. Get hands-free answers on a drive, walk, or bike ride with Gemini in Google Maps navigation. While you’re navigating by car, on foot, or by bike, ask Gemini to find stops along your way, discover what’s nearby, or share your ETA without stopping to type. Say something like “OK Google, what neighborhood am I in?” or “What are top-rated restaurants nearby?”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "54. Compare trip styles and keep travel on budget in Gemini. Give the Gemini app a daily or total spending cap for a trip and ask for a side-by-side comparison of the itinerary. Say something like “Create a 5-day camping and national park itinerary in the Southwest for around $350 a day — and give me variations for a solo wellness retreat and for budget backpacking.” This way, you can compare travel options and quickly weigh trade-offs.",
+      "id": "p55",
+      "zh": "54. 国家比较旅行风格,在Gemini保留旅行预算.给Gemini应用程序一个每日或总开支上限用于旅行,并请求对行程进行侧面比较.说“每天在西南创造为期5天的露营和国家公园行程,约350美元,背包 \" 。您可以比较旅行选择,并快速权衡权衡。",
+      "en": "54. Compare trip styles and keep travel on budget in Gemini. Give the Gemini app a daily or total spending cap for a trip and ask for a side-by-side comparison of the itinerary. Say something like “Create a 5-day camping and national park itinerary in the Southwest for around $350 a day — and give me variations for a solo wellness retreat and for budget backpacking.” This way, you can compare travel options and quickly weigh trade-offs."
+    },
+    {
+      "kind": "paragraph",
+      "text": "55. Track flight prices in AI Mode. Describe where and when you want to fly, then ask AI Mode to monitor the price with a prompt like “track these flight prices for me.” You’ll get an email if prices change for your destination and dates.",
+      "id": "p56",
+      "zh": "55. (中文(简体) ).AI Mode的跟踪飞行价格.描述你想飞到哪里和何时,然后请 AI Mode 快速监控价格, 如“ 追踪这些飞行价格给我 ” 。 如果您的目的地和日期价格有变化, 将会收到电子邮件 。",
+      "en": "55. Track flight prices in AI Mode. Describe where and when you want to fly, then ask AI Mode to monitor the price with a prompt like “track these flight prices for me.” You’ll get an email if prices change for your destination and dates."
+    },
+    {
+      "kind": "paragraph",
+      "text": "56. Restyle everyday clips in seconds with Video Remix in Google Photos. Open the Create tab in Google Photos and try Video Remix (powered by Gemini Omni) to apply cinematic relighting, swap out a plain background, or add watercolor, raw sketchbook, and oil painting effects in a few taps.",
+      "id": "p57",
+      "zh": "56. 国家与Google Photos的Video Remix在几秒钟内重排日常剪辑.在Google Photos中打开\"创建\"标签,并尝试Video Remix(由GeminiOmni授权)应用电影重光,交换一个简单的背景,或增加水彩,原始素描本,和油画效果 在几个水龙头。",
+      "en": "56. Restyle everyday clips in seconds with Video Remix in Google Photos. Open the Create tab in Google Photos and try Video Remix (powered by Gemini Omni) to apply cinematic relighting, swap out a plain background, or add watercolor, raw sketchbook, and oil painting effects in a few taps."
+    },
+    {
+      "kind": "paragraph",
+      "text": "57. Turn clips into beat-matched videos with Google Photos. Also in Google Photos’ Create tab, you can tap “video maker” and describe the highlight reel you want. Choose your favorite pictures and clips, apply curated templates, and use smart beat-matching to snap cuts to your chosen soundtrack’s tempo.",
+      "id": "p58",
+      "zh": "57. 第57条:将剪辑转换成与谷歌照片相匹配的节拍视频.在Google Photos的创建标签中,您可以使用“ 视频制作器” 来描述您想要的亮点 。选择你最喜欢的照片和剪辑应用设计好的模板,并使用智能的节拍来截断您所选择的音轨节奏。",
+      "en": "57. Turn clips into beat-matched videos with Google Photos. Also in Google Photos’ Create tab, you can tap “video maker” and describe the highlight reel you want. Choose your favorite pictures and clips, apply curated templates, and use smart beat-matching to snap cuts to your chosen soundtrack’s tempo."
+    },
+    {
+      "kind": "paragraph",
+      "text": "58. Edit photos just by asking. Ask Photos can help you quickly touch up a photo or take on more complex, multi-step edits to perfect your images. Simply describe the edits you want to see, like “make it better,” or “remove the reflections and open my eyes.”",
+      "id": "p59",
+      "zh": "58. 经常预算:仅仅通过询问来编辑照片 。问照片可以帮助你 快速触摸一张照片 或者采取更复杂的,多步骤编辑以完善您的图像。简单描述您想要看到的编辑,譬如说“让它更好,”或“移开反射,睁开我的眼睛。”",
+      "en": "58. Edit photos just by asking. Ask Photos can help you quickly touch up a photo or take on more complex, multi-step edits to perfect your images. Simply describe the edits you want to see, like “make it better,” or “remove the reflections and open my eyes.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "59. Look back on your year with Google Photos Recap. Open your 2026 Recap at the top of the Google Photos app. With Gemini features in Photos turned on, your Recap adds curated stories, playful themes (like the career you unknowingly qualified for), and personalized captions. And you can swap or hide photos and pick a soundtrack to refine your Recap before sharing.",
+      "id": "p60",
+      "zh": "59. 联合国回首你的年头 与谷歌照片回顾。在Google Photos应用软件的顶端打开你的2026 Recap.有了Gemini的功能 在照片打开,你的复述增加了故事的叙述,游戏主题(如你们在不知不觉中有资格从事的职业),和个性化的字幕。你可以交换或隐藏照片,并选择一个音轨,在分享之前完善你的复刻.",
+      "en": "59. Look back on your year with Google Photos Recap. Open your 2026 Recap at the top of the Google Photos app. With Gemini features in Photos turned on, your Recap adds curated stories, playful themes (like the career you unknowingly qualified for), and personalized captions. And you can swap or hide photos and pick a soundtrack to refine your Recap before sharing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "60. Create images that reflect your own life with Nano Banana in the Gemini app. With Personal Intelligence and your Google apps connected, a short prompt can draw on your preferences and your Google Photos library, with no manual uploads. Try a prompt like: “Create a picture of my desert island essentials.”",
+      "id": "p61",
+      "zh": "60. 联合国在Gemini应用中创建反映自己与纳米香蕉的生活的图像.随着个人情报 和你的谷歌应用程序的连接,一个简短的提示可以引用您的喜好和您的 Google Photos 库,没有手动上传。尝试一个提示如下 :“绘制我沙漠岛屿基本内容的图片。”",
+      "en": "60. Create images that reflect your own life with Nano Banana in the Gemini app. With Personal Intelligence and your Google apps connected, a short prompt can draw on your preferences and your Google Photos library, with no manual uploads. Try a prompt like: “Create a picture of my desert island essentials.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "61. Change one part of an image with Nano Banana 3. Pick out a single part of an image, like a jacket, a sign, or a product, and change only that while everything else stays the same. You can also recolor an object with a specific hex code or create stickers on transparent backgrounds.",
+      "id": "p62",
+      "zh": "61. 联合国用Nano Banana 3来改变一个图像的一部分。挑出一个图像的一部分,像一件夹克,一个征兆,或产品,改变一切,而其他一切不变。也可以用特定的十六进制码重新显示对象的颜色,或者在透明背景上创建贴纸.",
+      "en": "61. Change one part of an image with Nano Banana 3. Pick out a single part of an image, like a jacket, a sign, or a product, and change only that while everything else stays the same. You can also recolor an object with a specific hex code or create stickers on transparent backgrounds."
+    },
+    {
+      "kind": "paragraph",
+      "text": "62. Change parental controls just by asking with Ask Family Link. Built into the Google Family Link app, Ask Family Link lets you check on your kids’ digital habits, get tailored guidance, and update your child’s device settings directly in the chat. Ask things like “Lock Alex’s phone for dinner,” “Adjust downtime to 8 p.m.,” or “Grant 30 minutes of bonus screen time.”",
+      "id": "p63",
+      "zh": "62 (韩语).只需使用 Ask Family Link 来更改父控件 。建于Google家庭链接应用程序中,询问家庭链接让你检查孩子的数码习惯,获得有针对性的指导,并直接在聊天中更新您孩子的设备设置。问“锁好Alex的电话吃饭 ” 、 “ 休息时间到晚上8点”或“30分钟的奖金屏幕时间 ” 。",
+      "en": "62. Change parental controls just by asking with Ask Family Link. Built into the Google Family Link app, Ask Family Link lets you check on your kids’ digital habits, get tailored guidance, and update your child’s device settings directly in the chat. Ask things like “Lock Alex’s phone for dinner,” “Adjust downtime to 8 p.m.,” or “Grant 30 minutes of bonus screen time.”"
+    },
+    {
+      "kind": "paragraph",
+      "text": "63. Spot AI-generated or altered media with SynthID Detector. It’s easier than ever to see if something was made or edited using AI. Just upload an image, video, or audio clip to SynthID Detector to check whether it carries a SynthID watermark from Google or partner AI tools.",
+      "id": "p64",
+      "zh": "63. (中文(简体) )Spot AI 与合成ID检测器一起生成或修改的介质.使用人工智能制作或编辑的东西比任何时候都容易。只要上传一个图像,视频,或音频剪辑到合成ID检测器,以检查它是否携带了Google或伙伴AI工具的合成ID水印.",
+      "en": "63. Spot AI-generated or altered media with SynthID Detector. It’s easier than ever to see if something was made or edited using AI. Just upload an image, video, or audio clip to SynthID Detector to check whether it carries a SynthID watermark from Google or partner AI tools."
+    },
+    {
+      "kind": "paragraph",
+      "text": "64. Customize the ads you see — and learn who’s behind them. Click the three-dot menu on any ad on Search, YouTube, or Discover to check an advertiser’s verification details and “How this ad was made,” which may include a disclosure when generative AI was used. You can also visit My Ad Center anytime to set your ad preferences and limit sensitive topics.",
+      "id": "p65",
+      "zh": "64. 欧巴马:并了解背后是谁。点击搜索中任何广告上的三点菜单,(原始内容存档于2017-09-21). YouTube,.或发现检查广告商的核实细节和 \" 如何制作这一广告 \" ,其中可能包括使用基因识别码时的披露。您也可以随时访问我的广告中心, 设定您的广告首选和限制敏感话题 。",
+      "en": "64. Customize the ads you see — and learn who’s behind them. Click the three-dot menu on any ad on Search, YouTube, or Discover to check an advertiser’s verification details and “How this ad was made,” which may include a disclosure when generative AI was used. You can also visit My Ad Center anytime to set your ad preferences and limit sensitive topics."
+    },
+    {
+      "kind": "paragraph",
+      "text": "65. Audit third-party Google Account access and switch to passkeys. It’s never a bad idea to see who can get into your Google Account. Run a two-minute Google Security Checkup to see signed-in devices and remove unused third-party apps connected to your Google Account, and set up passkeys so phishing lookalike sites can’t trick you into handing over a password.",
+      "id": "p66",
+      "zh": "65. 利比里亚审计第三方Google账户接入和切换密码.看看谁能进入你的Google帐户,运行2分钟的Google安全检查,以查看登录的设备,并删除与您的Google账户连接的未使用的第三方应用程序,并设置密码, 这样钓鱼的外观网站无法欺骗你交出密码。",
+      "en": "65. Audit third-party Google Account access and switch to passkeys. It’s never a bad idea to see who can get into your Google Account. Run a two-minute Google Security Checkup to see signed-in devices and remove unused third-party apps connected to your Google Account, and set up passkeys so phishing lookalike sites can’t trick you into handing over a password."
+    },
+    {
+      "kind": "paragraph",
+      "text": "66. Spot modern ad scams and report anything suspicious. Last year, Gemini helped Google block more than 99% of policy-violating ads before anyone saw them, and we strictly prohibit deceptive and impersonation ads. To spot and avoid modern ad scams, watch out for offers that seem too good to be true, double-check web addresses, and use the three-dot menu to report suspicious ads.",
+      "id": "p67",
+      "zh": "66. (中文(简体) ).点点现代广告骗局 并报告任何可疑的。去年,我们...Gemini帮助Google封锁了超过99%的政策维权广告,我们严禁假冒假冒广告为了发现和避免现代广告骗局,当心那些看起来太好不真实的报价双检查网页地址,并使用三点菜单 报告可疑的广告。",
+      "en": "66. Spot modern ad scams and report anything suspicious. Last year, Gemini helped Google block more than 99% of policy-violating ads before anyone saw them, and we strictly prohibit deceptive and impersonation ads. To spot and avoid modern ad scams, watch out for offers that seem too good to be true, double-check web addresses, and use the three-dot menu to report suspicious ads."
+    },
+    {
+      "kind": "paragraph",
+      "text": "67. Let Gemini screen unknown callers conversationally on Pixel 11. When an unfamiliar number rings on Pixel 11, tap to screen it and let Gemini ask callers why they’re reaching out in a natural back-and-forth while showing a live transcript on your screen, so you can jump in or hang up on your terms.",
+      "id": "p68",
+      "zh": "67. 东帝汶让Gemini屏蔽未知的呼叫者在像素11上进行交谈.当一个陌生的号码在像素11上响起,并让Gemini问来电者为什么在屏幕上显示现场记录时,这样你就可以跳进去或挂断你的条件。",
+      "en": "67. Let Gemini screen unknown callers conversationally on Pixel 11. When an unfamiliar number rings on Pixel 11, tap to screen it and let Gemini ask callers why they’re reaching out in a natural back-and-forth while showing a live transcript on your screen, so you can jump in or hang up on your terms."
+    },
+    {
+      "kind": "paragraph",
+      "text": "68. Check whether a text message is a scam with Circle to Search or Lens. If a text looks off, long-press the home button or navigation bar on your Android device to open Circle to Search, then circle the message you’re unsure about. You’ll see an AI Overview with guidance and suggested next steps before you click a link or share personal information. This capability is also available through Lens, via the Google app on Android and iOS devices. Just take a screenshot of the message in question, open Lens in the Google app, and tap the screenshot.",
+      "id": "p69",
+      "zh": "68. (中文).检查一条短信是否是 Circle to Search 或 Lens 的骗局 。如果一个短信被删除,在您的 Android 设备上按下主按钮或导航栏以打开 Circle 搜索,然后将你不确定的信息循环起来。在您点击链接或分享个人信息之前, 您将会看到一个附有指导的AI概览, 并推荐下一步。这种能力也可以通过Lens获得,通过Android和iOS设备上的Google应用.就拿一个截图 有关的信息,在Google应用中打开镜头,把截图拍下来",
+      "en": "68. Check whether a text message is a scam with Circle to Search or Lens. If a text looks off, long-press the home button or navigation bar on your Android device to open Circle to Search, then circle the message you’re unsure about. You’ll see an AI Overview with guidance and suggested next steps before you click a link or share personal information. This capability is also available through Lens, via the Google app on Android and iOS devices. Just take a screenshot of the message in question, open Lens in the Google app, and tap the screenshot."
+    },
+    {
+      "kind": "paragraph",
+      "text": "69. Set screen time limits and downtime right in Android Settings. Android Parental Controls are built into Settings on Android devices that update to Android 17. Protected by a PIN, they let you set daily screen time, schedule downtime that locks the device at night, filter Google Play downloads by content rating, and limit or block specific apps.",
+      "id": "p70",
+      "zh": "69. 利比里亚在 Android 设置中设置屏幕时间限制和停机时间 。Android 家长控制器被构建到Android设备上,更新到Android 17.受PIN保护,他们让你设定每日屏幕时间,晚上锁定设备的故障时间过滤 Google Play 的下载内容评分,并限制或屏蔽特定应用程序。",
+      "en": "69. Set screen time limits and downtime right in Android Settings. Android Parental Controls are built into Settings on Android devices that update to Android 17. Protected by a PIN, they let you set daily screen time, schedule downtime that locks the device at night, filter Google Play downloads by content rating, and limit or block specific apps."
+    },
+    {
+      "kind": "paragraph",
+      "text": "70. Choose someone you trust to help you get back into your Google Account. If you lose your phone or get locked out, Recovery Contacts lets a friend or family member help confirm it’s really you. You can add up to 10 recovery contacts, and they never get access to your account or personal information.",
+      "id": "p71",
+      "zh": "70. 联合国选择你信任的人来帮助你回到你的Google账户.如果你失去你的手机或被锁在外面,康复联系人让朋友或家人帮助确认自己真的是你。最多可以增加10个康复联系人他们永远无法进入你的账户或个人信息。",
+      "en": "70. Choose someone you trust to help you get back into your Google Account. If you lose your phone or get locked out, Recovery Contacts lets a friend or family member help confirm it’s really you. You can add up to 10 recovery contacts, and they never get access to your account or personal information."
+    },
+    {
+      "kind": "paragraph",
+      "text": "There’s more on the way next year. Stay tuned for more product launches, feature updates, and helpful tips to try throughout 2027.",
+      "id": "p72",
+      "zh": "明年还有更多的路要走。注意更多产品发射,特性更新,以及2027年的有用小费",
+      "en": "There’s more on the way next year. Stay tuned for more product launches, feature updates, and helpful tips to try throughout 2027."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "想想这一年的提示价值 在一个地方。我们花了2026年时间 分享更多方法 利用我们最新的Gemini模型,搜索中的 AI 模式,问地图,在Chrome的Gemini,还有更多,这里有70位最有帮助的人读到得到帮助 在你的盘子里,就像制作一个工作网络应用软件,计划一次预算旅行,组织密集的研究,还有很多其他的日常任务",
+      "en": "Consider this a year's worth of tips all in one place. We spent 2026 sharing ways to get more out of our latest Gemini models, AI Mode in Search, Ask Maps, Gemini in Chrome, and more, and here are 70 of the most helpful."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "4个。在 Google 工作表上以可点击的网页引用填充最多 3,000 个电子表格单元格 。",
+      "en": "4. Fill up to 3,000 spreadsheet cells with clickable web citations in Google Sheets."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "6 (韩语).在Chrome将最好的AI提示转换为一击技能。厌倦每页重刻相同的提示吗?在桌面上使用 Chrome 技能,你可以在Chrome聊天史上 从你的Gemini中拯救你爱的快感或从内置技能库中选一个,并随时通过键入斜线( /) 或点击加( + ) 重新运行 。",
+      "en": "6. Turn your best AI prompts into one-click Skills in Chrome."
+    },
+    {
+      "paragraphId": "p32",
+      "zh": "31 (韩语).提高双子体 Docs 模型背景协议(MCP)和代理技能的编码代理性能。智能体可以生成过时的GeminiAPI代码,因为他们的训练数据有截止日期.Gemini Docs MCP服务器将您的编码代理连接到活的GeminiAPI文档(包括当前的SDK和模型信息),而双子星智能体技能则添加了最佳操作指令,以引导智能体了解当前的SDK模式.在我们2026年4月的评价中,结合MCP和技能导致96.3%的通过率,与香草提示相比,每个正确答案的代币减少63%.在Gemini API 文档中设置两个。",
+      "en": "31. Improve coding agents’ performance with Gemini Docs Model Context Protocol (MCP) and Agent Skills."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "c6acff123213eb7f45eaef8139722a987fb10597491a382c68201a9600303691"
+}

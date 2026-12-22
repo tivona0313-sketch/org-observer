@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-21T23:02:12.277447+00:00",
-  "revision": "33c48102c7a8c4ba60a584efc48ad4ef8b4ac6940dd4c9bdaa0c3c1490708abc",
+  "generatedAt": "2026-12-22T21:28:45.605743+00:00",
+  "revision": "daf01344aa3c78e84dbaaf0b7bfd1d2b1c2a3fcb32df94978c75f0aab301d9f9",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -399,6 +399,106 @@
         "takeaway": "Record management's judgments about the future separately from the changes that actually occur, and then continuously track subsequent organizational actions.",
         "question": "Are we providing employees with time, real tasks, and feedback for AI learning, rather than just making demands?",
         "caveat": "The forward-looking judgments in the 2025 open letter are not realized results; they should be continuously reassessed in light of subsequent facts."
+      }
+    },
+    "rss-c05100c725de54f9b182": {
+      "original": {
+        "title": "How we got Gemini back to the frontier",
+        "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+        "sourceTitle": "How we got Gemini back to the frontier",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "我们是如何让Gemini回到边境的",
+        "summary": "梅尔文・约翰逊分享他的团队如何重建Gemini训练后,建立安全智能体,每天对10万名谷歌工程师进行测试",
+        "sourceTitle": "我们是如何让Gemini回到边境的",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "How we got Gemini back to the frontier",
+        "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+        "sourceTitle": "How we got Gemini back to the frontier",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-7c1cf0ecc2bfc6454c2c": {
+      "original": {
+        "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+        "summary": "GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle controls. Find out how.",
+        "sourceTitle": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "GM正在搭建Google Cloud和Gemini的新乘车OnStar助理",
+        "summary": "GM正在用Google Cloud和Gemini建造新的 OnStar AI助理 以更聪明的动力了解上下文的车辆控制。如何发现.",
+        "sourceTitle": "GM正在搭建Google Cloud和Gemini的新乘车OnStar助理",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+        "summary": "GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle controls. Find out how.",
+        "sourceTitle": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-570a1880712614bb46bf": {
+      "original": {
+        "title": "Bringing real-time security oversight to AI agents",
+        "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+        "sourceTitle": "Bringing real-time security oversight to AI agents",
+        "source": "Google The Keyword"
+      },
+      "zh": {
+        "title": "将实时安全监督带给人工智能智能体",
+        "summary": "Google DeepMind 建立了一个安全监督代理公司,负责减少Gemini上近3x的快速注射.详读满文.",
+        "sourceTitle": "将实时安全监督带给人工智能智能体",
+        "source": "Google The Keyword"
+      },
+      "en": {
+        "title": "Bringing real-time security oversight to AI agents",
+        "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+        "sourceTitle": "Bringing real-time security oversight to AI agents",
+        "source": "Google The Keyword"
+      }
+    },
+    "rss-bcb138e2775990be6991": {
+      "original": {
+        "title": "An update on OpenAI’s approach to safety cases",
+        "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+        "sourceTitle": "An update on OpenAI’s approach to safety cases",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "关于OpenAI处理安全案件方法的最新情况",
+        "summary": "OpenAI 使用安全案例来决定何时开始或暂停训练运行.我们解释团队如何评估配对,封锁,监测。",
+        "sourceTitle": "关于OpenAI处理安全案件方法的最新情况",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "An update on OpenAI’s approach to safety cases",
+        "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+        "sourceTitle": "An update on OpenAI’s approach to safety cases",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-f0d10c2831494cc6f6ac": {
+      "original": {
+        "title": "Opening an OpenAI Office in Canada",
+        "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+        "sourceTitle": "Opening an OpenAI Office in Canada",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "在加拿大开设OpenAI办事处",
+        "summary": "OpenAI在多伦多开设办公室并在当地招工.参见加拿大公司如何使用AI来管理库存和审查财务文件.",
+        "sourceTitle": "在加拿大开设OpenAI办事处",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Opening an OpenAI Office in Canada",
+        "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+        "sourceTitle": "Opening an OpenAI Office in Canada",
+        "source": "OpenAI News"
       }
     },
     "rss-f4ae65540302e79dac62": {

@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-c05100c725de54f9b182",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+  "sourceTitle": "How we got Gemini back to the frontier",
+  "status": "ready",
+  "attemptedAt": "2026-12-22T21:28:45.641055+00:00",
+  "fetchedAt": "2026-12-22T21:28:48.301369+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+  "language": "en",
+  "originalTitle": "How we got Gemini back to the frontier",
+  "author": "News from Google Team",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Melvin Johnson has spent over a decade at Google and is now a VP leading Gemini post-training at Google DeepMind. Starting in October, we’ve been shipping new models at a fast clip. Paid Google AI Ultra subscriptions have more than doubled since Gemini Argon, Carbon, Hydrogen, and Neon began rolling out, and Gemini app usage has hit all-time highs. Just last week, we shipped two more: Gemini Titanium, our frontier cybersecurity model for approved partners through Fairwind Beacon, and Gemini Helium, which combines best-in-class intelligence with speed and efficiency for high-volume workloads.",
+      "id": "p1",
+      "zh": "Melvin Johnson在Google上度过了十多年,现在是Google DeepMind公司领先的Gemini后培训的VP.从10月开始,我们用快速的剪辑传送新车型。支付Google AI Ultra的订阅量比Gemini阿尔贡之后增加了一倍多,碳矿,氢,尼昂开始推出,Gemini应用程序的使用率达到了历史最高点。就在上个星期,我们又运送了两艘:双子化石,我们的前沿网络安全模式 通过费尔温德灯塔为核定合作伙伴,和双子氦,将最优秀的智能与速度和效率结合起来,用于工作量大的工作。",
+      "en": "Melvin Johnson has spent over a decade at Google and is now a VP leading Gemini post-training at Google DeepMind. Starting in October, we’ve been shipping new models at a fast clip. Paid Google AI Ultra subscriptions have more than doubled since Gemini Argon, Carbon, Hydrogen, and Neon began rolling out, and Gemini app usage has hit all-time highs. Just last week, we shipped two more: Gemini Titanium, our frontier cybersecurity model for approved partners through Fairwind Beacon, and Gemini Helium, which combines best-in-class intelligence with speed and efficiency for high-volume workloads."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In this Q&A, Melvin takes us behind the scenes of building our most loved models, like Neon and now Helium. He explains how his team builds reliable, safe agents, tests with 100,000 Google engineers, and uses daily feedback to stay at the frontier.",
+      "id": "p2",
+      "zh": "在这个\"A\"中,梅尔文把我们带到幕后 建设我们最爱的模型,像霓虹和现在的希雷姆。他解释了他的团队是如何建立可靠的,安全人员,与10万名谷歌工程师进行测试,并使用日常反馈 停留在边境。",
+      "en": "In this Q&A, Melvin takes us behind the scenes of building our most loved models, like Neon and now Helium. He explains how his team builds reliable, safe agents, tests with 100,000 Google engineers, and uses daily feedback to stay at the frontier."
+    },
+    {
+      "kind": "paragraph",
+      "text": "News from Google (NFG): How did Google get back to the frontier at this pace and quality?",
+      "id": "p3",
+      "zh": "谷歌新闻(NFG):谷歌如何以这样的速度和质量回到前沿?.",
+      "en": "News from Google (NFG): How did Google get back to the frontier at this pace and quality?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Melvin Johnson (MJ): I’ll be candid: A year ago, Gemini 3 was strong, but when agentic coding took off, we had real gaps. Rather than reacting to outside noise, we focused on fundamentals, rebuilding our coding and agentic data, post-training recipe, and evaluation pipelines from the ground up.",
+      "id": "p4",
+      "zh": "梅尔文·约翰逊(MJ):我直言不讳:一年前,我们...Gemini3很强壮但当代理编码脱落时,我们有真正的差距。而不是对外面的噪音作出反应,我们专注于基本问题,重建我们的编码和代理数据,培训后的食谱,与评估管道 从地面上。",
+      "en": "Melvin Johnson (MJ): I’ll be candid: A year ago, Gemini 3 was strong, but when agentic coding took off, we had real gaps. Rather than reacting to outside noise, we focused on fundamentals, rebuilding our coding and agentic data, post-training recipe, and evaluation pipelines from the ground up."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Because iteration is much faster on smaller models, we ran a tight feedback loop across Flash 3.5 through 3.8, while executing our most ambitious pre-training run yet in parallel. We applied what we learned from those rapid iterations to our new base model, and the result was the back-to-back releases you’ve seen over the past few months.",
+      "id": "p5",
+      "zh": "因为小模型的迭代速度要快得多,我们在Flash 3.5到3.8之间 运行了一个严密的反馈循环同时也同时执行我们最雄心勃勃的预训我们把从这些快速迭代中吸取的教训 应用到我们的新基础模型中过去几个月里,",
+      "en": "Because iteration is much faster on smaller models, we ran a tight feedback loop across Flash 3.5 through 3.8, while executing our most ambitious pre-training run yet in parallel. We applied what we learned from those rapid iterations to our new base model, and the result was the back-to-back releases you’ve seen over the past few months."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Model development works like a flow of parallel tracks — quiet from the outside until every layer compounds at once. With our latest Gemini models, those tracks came together at the same time: our new pre-training base, our reinforcement learning gains, and a decade of custom TPU and serving work.",
+      "id": "p6",
+      "zh": "模型开发工作就像平行轨道的流——从外面静静地,直到每个层的化合物同时出现.有了我们最新的Gemini模型,这些轨道同时聚集在一起:我们的新培训前基地,我们的强化学习成果,和十年的定制 TPU和服务工作。",
+      "en": "Model development works like a flow of parallel tracks — quiet from the outside until every layer compounds at once. With our latest Gemini models, those tracks came together at the same time: our new pre-training base, our reinforcement learning gains, and a decade of custom TPU and serving work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Hardware, research, and products aren't a zero-sum trade-off — our chip and model teams co-design years ahead. That full stack makes frontier leadership durable, not a one-off spike.",
+      "id": "p7",
+      "zh": "硬件,研究,和产品不是零和的取舍——我们的芯片和模型团队提前几年共同设计.这堆东西使边疆领导得以持久不是一次性的悬崖。",
+      "en": "Hardware, research, and products aren't a zero-sum trade-off — our chip and model teams co-design years ahead. That full stack makes frontier leadership durable, not a one-off spike."
+    },
+    {
+      "kind": "paragraph",
+      "text": "NFG: People say Gemini Neon “just feels different.” How do you actually train for model behavior and usability?",
+      "id": "p8",
+      "zh": "NFG: 诺贝尔奖获得者:人们说双子尼翁“只是感觉不同而已 ” 。 你实际上如何训练模型行为和使用能力?",
+      "en": "NFG: People say Gemini Neon “just feels different.” How do you actually train for model behavior and usability?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "MJ: The reception to Neon has been extraordinary. It’s fast, pleasant to work with, and gets what you’re trying to do. That wasn’t luck. Benchmarks matter, but user trust is earned in day-to-day work. We trained Neon to be a reliable collaborator: sharper on code and agentic workflows, and better at knowing when to push through and when to stop.",
+      "id": "p9",
+      "zh": "⁇ :对尼翁的接待非常出色.很快,很高兴与你共事,并获得你所要做的事。这不是运气。基准问题,但用户信任是在日常工作中获得的。我们训练尼昂成为一个可靠的合作者:更清晰的代码和代理工作流程,更能知道何时可以通过 何时可以停止",
+      "en": "MJ: The reception to Neon has been extraordinary. It’s fast, pleasant to work with, and gets what you’re trying to do. That wasn’t luck. Benchmarks matter, but user trust is earned in day-to-day work. We trained Neon to be a reliable collaborator: sharper on code and agentic workflows, and better at knowing when to push through and when to stop."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We treat model behavior as an engineering discipline, measuring agents across intent, execution, interaction, and delivery to balance two areas: quitting too early (what we call under-service) and overstepping on what you asked (what we call overreach).",
+      "id": "p10",
+      "zh": "我们把模范行为当作一个工程学科* 测量具有不同意图的物剂,执行,互动,并实现两个领域的平衡:放弃太早(我们称之为服务不足),",
+      "en": "We treat model behavior as an engineering discipline, measuring agents across intent, execution, interaction, and delivery to balance two areas: quitting too early (what we call under-service) and overstepping on what you asked (what we call overreach)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "You can see that discipline in our published safety report: Compared to Gemini Carbon, Neon cut under-service by 43% and overreach by 13%.",
+      "id": "p11",
+      "zh": "你可以看到我们公布的安全报告中的纪律:和Gemini碳相比,霓虹网服务不足削减43%,超覆盖13%.",
+      "en": "You can see that discipline in our published safety report: Compared to Gemini Carbon, Neon cut under-service by 43% and overreach by 13%."
+    },
+    {
+      "kind": "paragraph",
+      "text": "NFG: How does real-world feedback inside Google shape the next model iteration?",
+      "id": "p12",
+      "zh": "NFG: 诺贝尔奖获得者:Google内部的真实世界反馈如何塑造下一个模型迭代?.",
+      "en": "NFG: How does real-world feedback inside Google shape the next model iteration?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "MJ: A big shift for us was putting our own models in our critical path and tightening the feedback loop with our engineers. More than 100,000 Google engineers moved onto an agent-first workflow. That includes me, after using the same internal Google IDE for 10 of my 11 years here. I can tell you, that’s a very high bar.",
+      "id": "p13",
+      "zh": "⁇ :对我们来说,一个巨大的转变是 把我们自己的模型 进入我们的关键路径 并收紧与我们的工程师的反馈循环。超过10万谷歌工程师进入代理第一工作流程.包括我在内使用同样的内部 Google IDE 在我在这里的11年中的10年。我可以告诉你,这是个很高的酒吧。",
+      "en": "MJ: A big shift for us was putting our own models in our critical path and tightening the feedback loop with our engineers. More than 100,000 Google engineers moved onto an agent-first workflow. That includes me, after using the same internal Google IDE for 10 of my 11 years here. I can tell you, that’s a very high bar."
+    },
+    {
+      "kind": "paragraph",
+      "text": "When our teams run blind tests every day, we iterate fast. What breaks today becomes tomorrow’s training tasks.",
+      "id": "p14",
+      "zh": "当我们的团队每天进行盲目测试时,我们速度很快。今天的中断成为明天的训练任务。",
+      "en": "When our teams run blind tests every day, we iterate fast. What breaks today becomes tomorrow’s training tasks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "NFG: You just launched Gemini Helium. Where does a faster, more efficient model fit alongside frontier releases like Carbon and Neon?",
+      "id": "p15",
+      "zh": "NFG: 诺贝尔奖获得者:你刚刚发射Gemini氦气哪里跑得快一点呢?更有效率的模型 与前沿释放,如碳和尼翁?",
+      "en": "NFG: You just launched Gemini Helium. Where does a faster, more efficient model fit alongside frontier releases like Carbon and Neon?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "MJ: Real-world work isn’t one-size-fits-all. Frontier models like Carbon and Neon are built to plan and reason through the hardest, long-horizon problems — but developers and everyday users also need a fast, dependable model for high-volume workloads, parallel subagents, and complex daily tasks.",
+      "id": "p16",
+      "zh": "⁇ :现实世界的工作并非一成不变。像碳和尼昂这样的前沿模型 是为了通过最难的计划和理性构建的,长视距问题——但开发商和日常用户也需要快速,大量工作量的可靠模式,平行亚剂,和复杂的日常任务。",
+      "en": "MJ: Real-world work isn’t one-size-fits-all. Frontier models like Carbon and Neon are built to plan and reason through the hardest, long-horizon problems — but developers and everyday users also need a fast, dependable model for high-volume workloads, parallel subagents, and complex daily tasks."
+    },
+    {
+      "kind": "paragraph",
+      "text": "With Helium, we focused on intelligence per token and agent discipline. At its default thinking setting, Helium matches Hydrogen’s top intelligence score while using more than 40% fewer output tokens.",
+      "id": "p17",
+      "zh": "与氦,我们把注意力集中在情报和智能体纪律上在它的默认思维设置中,Hydrogen的智商最高,",
+      "en": "With Helium, we focused on intelligence per token and agent discipline. At its default thinking setting, Helium matches Hydrogen’s top intelligence score while using more than 40% fewer output tokens."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In our live internal coding tests, it also lowers estimated costs by 20% to 30% at medium thinking (compared to Hydrogen). Separately, in our live internal coding tests, developers cancel or revert its edits 40% less often. It’s built to work alongside larger models, too: Gemini Neon can plan and coordinate open-ended work while Helium runs in parallel as a subagent — handling research, file lookups, and scoped implementation fast.",
+      "id": "p18",
+      "zh": "在我们直播的内部编码测试中,在中度思维(与氢相比)中,还使估计费用降低20%至30%。单独来说,在我们的现场内部编码测试,开发者取消或恢复其编辑次数减少40%。它与更大的模型并肩工作,还:双子尼翁可以规划和协调开放式工作,而氦作为副剂并行运行——处理研究,文件查询,并迅速扩大执行范围。",
+      "en": "In our live internal coding tests, it also lowers estimated costs by 20% to 30% at medium thinking (compared to Hydrogen). Separately, in our live internal coding tests, developers cancel or revert its edits 40% less often. It’s built to work alongside larger models, too: Gemini Neon can plan and coordinate open-ended work while Helium runs in parallel as a subagent — handling research, file lookups, and scoped implementation fast."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Those same agentic gains carry straight into everyday products. Helium is now the default model for the new Gemini agent in the Gemini app, and it’s available in AI Mode in Search for Google AI Pro and Ultra subscribers as well as across our developer and enterprise tools.",
+      "id": "p19",
+      "zh": "同样的代理收益直接流入日常产品。氦气现在是双子星应用中新的双子星代理的默认模型,以及我们开发商和企业工具。",
+      "en": "Those same agentic gains carry straight into everyday products. Helium is now the default model for the new Gemini agent in the Gemini app, and it’s available in AI Mode in Search for Google AI Pro and Ultra subscribers as well as across our developer and enterprise tools."
+    },
+    {
+      "kind": "paragraph",
+      "text": "NFG: How do you build safety and alignment into training from the start?",
+      "id": "p20",
+      "zh": "NFG: 诺贝尔奖获得者:如何从一开始就把安全与配合建设成训练?",
+      "en": "NFG: How do you build safety and alignment into training from the start?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "MJ: As our models move faster and take on real work, safety isn’t separate from progress. Progress only counts if you can deploy it safely. You don’t build a plane or a bridge and bolt safety on afterward — you design it to be safe from day one.",
+      "id": "p21",
+      "zh": "⁇ :随着我们的模特们动作更快 开始真正的工作安全与进步是不可分割的。只有安全部署 进步才算重要飞机、桥梁和螺栓安全不会在之后建造,",
+      "en": "MJ: As our models move faster and take on real work, safety isn’t separate from progress. Progress only counts if you can deploy it safely. You don’t build a plane or a bridge and bolt safety on afterward — you design it to be safe from day one."
+    },
+    {
+      "kind": "paragraph",
+      "text": "So we treat behavior, safety, and alignment as concrete engineering problems. In training, we teach agents to respect boundaries, avoid cutting corners, flag what they couldn’t verify, and admit when they’re stuck.",
+      "id": "p22",
+      "zh": "所以我们对待的行为,保证安全,和校准作为具体的工程问题。在训练中,我们教智能体尊重边界避免割角,贴上他们无法证实的标签,并承认当他们被困住时。",
+      "en": "So we treat behavior, safety, and alignment as concrete engineering problems. In training, we teach agents to respect boundaries, avoid cutting corners, flag what they couldn’t verify, and admit when they’re stuck."
+    },
+    {
+      "kind": "paragraph",
+      "text": "You see that discipline in our evaluations: Neon achieved a 0.09% misaligned action rate on our agentic safety suite and a 99.2% pass rate on our agent honesty evaluation (taking shortcuts on 2.45% of coding tasks). And Gemini Helium carries that rigor into high-volume agentic work, taking a misaligned action in fewer than 1 in 1,000 multi-step agent runs and cutting coding shortcuts to 1.2% of tasks in internal evaluations (vs. 3.2% for Hydrogen).",
+      "id": "p23",
+      "zh": "你可以看到我们评价中的纪律:Neon在我们的代理安全套件上实现了0.09%的错位动作率, 在我们的代理诚实评价上实现了99.2%的通过率(在2.45%的编码任务上采用快捷键).Gemini氦气把硬度带进高容量的代理工程中在不到千分之一的多步代理运行中进行错配动作,并将编码快捷键切换到内部评价中1.2%的任务(vs).3.2%的氢).",
+      "en": "You see that discipline in our evaluations: Neon achieved a 0.09% misaligned action rate on our agentic safety suite and a 99.2% pass rate on our agent honesty evaluation (taking shortcuts on 2.45% of coding tasks). And Gemini Helium carries that rigor into high-volume agentic work, taking a misaligned action in fewer than 1 in 1,000 multi-step agent runs and cutting coding shortcuts to 1.2% of tasks in internal evaluations (vs. 3.2% for Hydrogen)."
+    },
+    {
+      "kind": "paragraph",
+      "text": "NFG: Beyond training, what other safeguards do you put around agents in real-world use?",
+      "id": "p24",
+      "zh": "NFG: 诺贝尔奖获得者:除了训练之外,在现实世界里你还用什么其他的保障措施?",
+      "en": "NFG: Beyond training, what other safeguards do you put around agents in real-world use?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "MJ: We pair our behavior and alignment training with layered defenses against misuse and misalignment. That includes running agents in sandboxed environments with permission boundaries, alongside real-time safeguards that catch unsafe requests — like hidden prompt injections — without getting in the way of legitimate work.",
+      "id": "p25",
+      "zh": "⁇ :我们的行为和校正训练 与防止误用和错配的防线相结合这包括在沙箱环境中运行具有许可界限的代理商,与实时保障措施一道,在不阻碍合法工作的情况下,抓住不安全的要求,如隐蔽的即时注射。",
+      "en": "MJ: We pair our behavior and alignment training with layered defenses against misuse and misalignment. That includes running agents in sandboxed environments with permission boundaries, alongside real-time safeguards that catch unsafe requests — like hidden prompt injections — without getting in the way of legitimate work."
+    },
+    {
+      "kind": "paragraph",
+      "text": "On top of that, we use automated misalignment monitoring designed to observe the agent’s actions and step-by-step reasoning. This helps keep the agent aligned with the user’s intent, catching shortcuts in both our internal coding tools and our products.",
+      "id": "p26",
+      "zh": "更何况我们使用自动错位监测 用来观察智能体的行为和逐步推理这有助于使代理与用户的意图保持一致,捕捉我们内部编码工具和产品中的快捷键。",
+      "en": "On top of that, we use automated misalignment monitoring designed to observe the agent’s actions and step-by-step reasoning. This helps keep the agent aligned with the user’s intent, catching shortcuts in both our internal coding tools and our products."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Crucially, we follow a strict training rule: We don’t penalize the model for what it writes in its chain of thought or optimize against the monitor. That keeps its reasoning raw, transparent, and monitorable instead of teaching it to hide shortcuts.",
+      "id": "p27",
+      "zh": "关键是,我们遵循严格的训练规则:我们不会因为模型在思想链上所写的东西而惩罚它,这使其推理生动,透明,并且可以监测,而不是教它隐藏捷径。",
+      "en": "Crucially, we follow a strict training rule: We don’t penalize the model for what it writes in its chain of thought or optimize against the monitor. That keeps its reasoning raw, transparent, and monitorable instead of teaching it to hide shortcuts."
+    },
+    {
+      "kind": "paragraph",
+      "text": "NFG: People keep asking about recursive self-improvement (RSI). What role does Gemini actually play inside model development, and what comes next?",
+      "id": "p28",
+      "zh": "NFG: 诺贝尔奖获得者:人们不断询问递归自我改善(RSI).Gemini真正在模型开发中扮演的角色是什么?接下来呢?",
+      "en": "NFG: People keep asking about recursive self-improvement (RSI). What role does Gemini actually play inside model development, and what comes next?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "MJ: When people hear “recursive self-improvement,” they often picture agents running completely independently without humans. That’s not what’s happening inside Google DeepMind. Our researchers use Gemini agents under complete human supervision. Humans come up with the ideas and decide what experiments to run, while agents execute jobs and analyze results so teams have more time to think deeply about what experiments to test next.",
+      "id": "p29",
+      "zh": "⁇ :当人们听到“重复自我改进”时,他们常常描绘出没有人类而完全独立运行的智能体。Google DeepMind内部的情况并非如此。我们的研究人员在人的全面监督下使用双子星智能体.人类想出一些想法,决定进行什么实验,而智能体们执行任务 分析结果 所以团队有更多时间 深入思考下一步要测试的实验",
+      "en": "MJ: When people hear “recursive self-improvement,” they often picture agents running completely independently without humans. That’s not what’s happening inside Google DeepMind. Our researchers use Gemini agents under complete human supervision. Humans come up with the ideas and decide what experiments to run, while agents execute jobs and analyze results so teams have more time to think deeply about what experiments to test next."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We approach this intentionally through our Frontier Safety Framework, specifically watching for capability jumps in machine learning R&D and potential loss of control — keeping humans firmly in charge while our research moves faster.",
+      "id": "p30",
+      "zh": "我们有意通过我们的边界安全框架来处理此事,特别注意机器学习研发的能力跳跃和潜在的失控——在我们的研究进展更快的同时,要牢牢地控制人类.",
+      "en": "We approach this intentionally through our Frontier Safety Framework, specifically watching for capability jumps in machine learning R&D and potential loss of control — keeping humans firmly in charge while our research moves faster."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Getting back to the frontier was step one. Staying there means defining what the next frontier looks like, and with our research depth and breadth, we’re built to lead it.",
+      "id": "p31",
+      "zh": "回到边境是第一步。呆在那里意味着 定义下一个边界是什么样子,随着我们研究的深度和广度我们被建设起来来领导它。",
+      "en": "Getting back to the frontier was step one. Staying there means defining what the next frontier looks like, and with our research depth and breadth, we’re built to lead it."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p4",
+      "zh": "梅尔文·约翰逊(MJ):我直言不讳:一年前,我们...Gemini3很强壮但当代理编码脱落时,我们有真正的差距。而不是对外面的噪音作出反应,我们专注于基本问题,重建我们的编码和代理数据,培训后的食谱,与评估管道 从地面上。",
+      "en": "Melvin Johnson (MJ): I’ll be candid: A year ago, Gemini 3 was strong, but when agentic coding took off, we had real gaps. Rather than reacting to outside noise, we focused on fundamentals, rebuilding our coding and agentic data, post-training recipe, and evaluation pipelines from the ground up."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "因为小模型的迭代速度要快得多,我们在Flash 3.5到3.8之间 运行了一个严密的反馈循环同时也同时执行我们最雄心勃勃的预训我们把从这些快速迭代中吸取的教训 应用到我们的新基础模型中过去几个月里,",
+      "en": "Because iteration is much faster on smaller models, we ran a tight feedback loop across Flash 3.5 through 3.8, while executing our most ambitious pre-training run yet in parallel. We applied what we learned from those rapid iterations to our new base model, and the result was the back-to-back releases you’ve seen over the past few months."
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "模型开发工作就像平行轨道的流——从外面静静地,直到每个层的化合物同时出现.有了我们最新的Gemini模型,这些轨道同时聚集在一起:我们的新培训前基地,我们的强化学习成果,和十年的定制 TPU和服务工作。",
+      "en": "Model development works like a flow of parallel tracks — quiet from the outside until every layer compounds at once. With our latest Gemini models, those tracks came together at the same time: our new pre-training base, our reinforcement learning gains, and a decade of custom TPU and serving work."
+    },
+    {
+      "paragraphId": "p7",
+      "zh": "硬件,研究,和产品不是零和的取舍——我们的芯片和模型团队提前几年共同设计.这堆东西使边疆领导得以持久不是一次性的悬崖。",
+      "en": "Hardware, research, and products aren't a zero-sum trade-off — our chip and model teams co-design years ahead. That full stack makes frontier leadership durable, not a one-off spike."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "fe0d391abf7bdc7c443ce1f128f3610b74c458520dd0c1880401695fbac8a6d7"
+}

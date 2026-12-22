@@ -1,6 +1,88 @@
 {
   "articles": [
     {
+      "id": "rss-c05100c725de54f9b182",
+      "title": "How we got Gemini back to the frontier",
+      "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "date": "2026-12-22",
+      "categories": [
+        "人才标准",
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "How we got Gemini back to the frontier",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-7c1cf0ecc2bfc6454c2c",
+      "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+      "summary": "GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle controls. Find out how.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+      "date": "2026-12-22",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-570a1880712614bb46bf",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "date": "2026-12-22",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Bringing real-time security oversight to AI agents",
+      "sourceId": "google"
+    },
+    {
+      "id": "rss-bcb138e2775990be6991",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "date": "2026-12-22",
+      "categories": [
+        "人才标准"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "An update on OpenAI’s approach to safety cases",
+      "sourceId": "openai"
+    },
+    {
+      "id": "rss-f0d10c2831494cc6f6ac",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "date": "2026-12-22",
+      "categories": [
+        "人才结构",
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Opening an OpenAI Office in Canada",
+      "sourceId": "openai"
+    },
+    {
       "id": "rss-f4ae65540302e79dac62",
       "title": "70 of our most helpful tips and prompts of 2026",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
@@ -5116,35 +5198,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-22T11:36:51.906450+00:00",
-      "lastSuccess": "2026-12-22T11:36:52.006826+00:00",
+      "attemptedAt": "2026-12-22T21:28:42.036814+00:00",
+      "lastSuccess": "2026-12-22T21:28:42.121715+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-22T11:36:51.907011+00:00",
-      "lastSuccess": "2026-12-22T11:36:52.062530+00:00",
+      "attemptedAt": "2026-12-22T21:28:42.037376+00:00",
+      "lastSuccess": "2026-12-22T21:28:42.222514+00:00",
       "count": 14
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-22T11:36:51.907408+00:00",
-      "lastSuccess": "2026-12-22T11:36:52.060530+00:00",
+      "attemptedAt": "2026-12-22T21:28:42.037747+00:00",
+      "lastSuccess": "2026-12-22T21:28:42.161219+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-22T11:36:51.907830+00:00",
-      "lastSuccess": "2026-12-22T11:36:52.990260+00:00",
+      "attemptedAt": "2026-12-22T21:28:42.038182+00:00",
+      "lastSuccess": "2026-12-22T21:28:43.152237+00:00",
       "count": 3
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-22T11:36:52.991331+00:00",
-  "nextRefresh": "2026-12-22T16:17:00+00:00",
+  "lastRefresh": "2026-12-22T21:28:43.153325+00:00",
+  "nextRefresh": "2026-12-22T22:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "33c48102c7a8c4ba60a584efc48ad4ef8b4ac6940dd4c9bdaa0c3c1490708abc"
+  "bilingualRevision": "daf01344aa3c78e84dbaaf0b7bfd1d2b1c2a3fcb32df94978c75f0aab301d9f9"
 }

@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-bcb138e2775990be6991",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "sourceTitle": "An update on OpenAI’s approach to safety cases",
+  "status": "ready",
+  "attemptedAt": "2026-12-22T21:28:45.643417+00:00",
+  "fetchedAt": "2026-12-22T21:28:48.303887+00:00",
+  "finalURL": "https://openai.com/index/openai-safety-cases-update/",
+  "language": "en",
+  "originalTitle": "An update on OpenAI’s approach to safety cases",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Since the Hugging Face incident, we have started requiring safety cases for novel research workloads. Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment.",
+      "id": "p1",
+      "zh": "自从\"拥抱面部事件\"之后我们已经开始要求安全案例 对于新的研究工作量。安全案件有助于我们建立信心 相信我们的配合,监测和安全保障可以管理在培训和部署期间引进新能力的风险。",
+      "en": "Since the Hugging Face incident, we have started requiring safety cases for novel research workloads. Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room, a central system to track model workloads across our research infrastructure, automatically enforces this requirement.",
+      "id": "p2",
+      "zh": "今天,我们...OpenAI的每一项研究工作,凡涉及推理的,都必须在经批准的安全个案中处理,然后才能运行。控制室,一个跟踪我们研究基础设施的模型工作量的中央系统,自动执行此要求。",
+      "en": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room, a central system to track model workloads across our research infrastructure, automatically enforces this requirement."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads. Engineering organizations in other safety-critical industries also use the same approach. While we’re still evolving the science behind the safeguards that underpin safety cases, alongside our model capability developments, we believe that the mechanism itself provides a structured way to build confidence in our workloads.",
+      "id": "p3",
+      "zh": "我们并非第一个提出安全案例作为高风险工作量中建立信任的核心机制的人。其他安全关键行业的工程组织也采用同样的办法。虽然我们仍在发展科学 支撑安全案例的保障,和我们的模型能力开发,我们认为,该机制本身为建立对我们工作量的信心提供了有条理的途径。",
+      "en": "We’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads. Engineering organizations in other safety-critical industries also use the same approach. While we’re still evolving the science behind the safeguards that underpin safety cases, alongside our model capability developments, we believe that the mechanism itself provides a structured way to build confidence in our workloads."
+    },
+    {
+      "kind": "paragraph",
+      "text": "At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving a model new tools. Building on the approach we introduced in September, each safety case now answers three questions:",
+      "id": "p4",
+      "zh": "在OpenAI, (英语:研究人员和审查人员利用安全案例测试他们的假设,并商定在开始培训或提供示范新工具之前所需的保障措施。根据我们在9月份提出的办法,每个安全案件现在都回答三个问题:",
+      "en": "At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving a model new tools. Building on the approach we introduced in September, each safety case now answers three questions:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "How aligned are the model checkpoints used in the workload?",
+      "id": "p5",
+      "zh": "在工作量方面,使用示范检查站的情况如何?",
+      "en": "How aligned are the model checkpoints used in the workload?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Are we protecting the perimeter of the workload effectively to limit model egress for containment?",
+      "id": "p6",
+      "zh": "我们是否有效地保护工作量的周长,以限制模式的退缩?",
+      "en": "Are we protecting the perimeter of the workload effectively to limit model egress for containment?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Can we monitor the model during the workload to detect undesired behavior?",
+      "id": "p7",
+      "zh": "我们可以在工作量期间监测模型,以发现不受欢迎的行为吗?",
+      "en": "Can we monitor the model during the workload to detect undesired behavior?"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Workload owners support their safety case with evidence from red-teaming campaigns, evaluations, and other due diligence. Each case is reviewed by research and safety leads and other governance bodies as required, such as our internal Safety Advisory Group (SAG) and the Safety and Security Committee (SSC) of the OpenAI Foundation’s board.",
+      "id": "p8",
+      "zh": "工作负荷所有人通过红队活动的证据支持其安全案件,评估,和其他尽职调查。每个案件都由研究和安全领导机构以及所需的其他治理机构审查,例如我们的内部安全咨询小组和OpenAI基金会董事会的安全和安保委员会。",
+      "en": "Workload owners support their safety case with evidence from red-teaming campaigns, evaluations, and other due diligence. Each case is reviewed by research and safety leads and other governance bodies as required, such as our internal Safety Advisory Group (SAG) and the Safety and Security Committee (SSC) of the OpenAI Foundation’s board."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Rolling out safety cases came at a significant cost to the speed of our research. Early on, researchers sometimes had to wait for multiple safety cases to be approved before they could run a single experiment. As we’ve gathered more evidence about how well our safeguards work, we’ve been able to make more precise judgments about which experiments require additional review.",
+      "id": "p9",
+      "zh": "安全案例的推出对我们的研究速度造成了很大的代价。早点研究人员有时不得不等待多个安全案例的批准,然后才能进行单一的实验。当我们收集到更多证据 说明我们的保障措施如何有效时,我们得以更精确地判断哪些实验需要额外审查。",
+      "en": "Rolling out safety cases came at a significant cost to the speed of our research. Early on, researchers sometimes had to wait for multiple safety cases to be approved before they could run a single experiment. As we’ve gathered more evidence about how well our safeguards work, we’ve been able to make more precise judgments about which experiments require additional review."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In this post, we share updates on how we’ve put safety cases into practice and what we’ve learned so far. We’re also publishing a redacted safety case⁠ for one of our recent frontier training runs, showing what the team changed before training began and how we determined in advance what would trigger a stop to the run.",
+      "id": "p10",
+      "zh": "在这个岗位上,我们分享我们如何将安全案例付诸实践的最新消息,我们还在发布一个经编辑的安全案例,说明训练开始前团队有什么变化 以及我们如何事先确定什么会触发停止运行",
+      "en": "In this post, we share updates on how we’ve put safety cases into practice and what we’ve learned so far. We’re also publishing a redacted safety case⁠ for one of our recent frontier training runs, showing what the team changed before training began and how we determined in advance what would trigger a stop to the run."
+    },
+    {
+      "kind": "heading",
+      "text": "Safety cases as part of everyday research workloads",
+      "id": "p11",
+      "zh": "安全案件作为日常研究工作量的一部分",
+      "en": "Safety cases as part of everyday research workloads"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Researchers with a new proposed workload first check whether an existing safety case covers the proposed work. If it falls outside the scope of an existing case, researchers need approval for an amendment or a new case.",
+      "id": "p12",
+      "zh": "新增拟议工作量的研究人员首先检查现有安全个案是否涵盖拟议工作。如果不属于现有案件的范围,研究人员需要批准修改案或新案件。",
+      "en": "Researchers with a new proposed workload first check whether an existing safety case covers the proposed work. If it falls outside the scope of an existing case, researchers need approval for an amendment or a new case."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Reviews can involve safety, research, and security leads, and can help identify gaps the teams must address before moving forward. For frontier runs, the SAG examines the evidence and advises leadership on whether to proceed. The SSC also reviewed cases for frontier RL runs prior to kick off.",
+      "id": "p13",
+      "zh": "审查可以涉及安全,研究,以及安全线索,并且能够帮助查明各小组在取得进展之前必须弥补的差距。对于边境之旅,安全咨询小组审查证据,并就是否继续调查向领导层提出建议。南南合作还审查了在启动前开展边境保护责任的案件。",
+      "en": "Reviews can involve safety, research, and security leads, and can help identify gaps the teams must address before moving forward. For frontier runs, the SAG examines the evidence and advises leadership on whether to proceed. The SSC also reviewed cases for frontier RL runs prior to kick off."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In response to reviewer feedback on proposed safety cases as part of the feedback process, teams have expanded alignment evaluations, patched vulnerabilities, strengthened the security of the systems that run the models, and narrowed claims that went beyond the evidence.",
+      "id": "p14",
+      "zh": "作为反馈过程的一部分,针对审查人员对拟议安全案例的反馈,各小组扩大了对一致性的评估,零散的弱点,加强运行这些模型的系统的安全,并缩小了超出证据范围的索赔。",
+      "en": "In response to reviewer feedback on proposed safety cases as part of the feedback process, teams have expanded alignment evaluations, patched vulnerabilities, strengthened the security of the systems that run the models, and narrowed claims that went beyond the evidence."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The chart below shows the time from a team’s first request for review to research leadership sign-off. It includes time spent revising the case, but excludes the initial drafting and any later committee review. Depending on the complexity of the proposed workload, reviewing a new safety case can take weeks. For example, our internal deployment review for GPT‑6.2 Astra took several weeks and led the team to develop additional safeguards.",
+      "id": "p15",
+      "zh": "下图显示从一个团队第一次要求审查到研究领导签注的时间。它包括花在修订案件上的时间,但不包括初步起草和以后的任何委员会审查。根据拟议工作量的复杂性,对新的安全案例进行审查可能需要几周时间。举例来说,我们的GPT6.2Astra内部部署审查花了几周时间,带领小组制定了更多的保障措施。",
+      "en": "The chart below shows the time from a team’s first request for review to research leadership sign-off. It includes time spent revising the case, but excludes the initial drafting and any later committee review. Depending on the complexity of the proposed workload, reviewing a new safety case can take weeks. For example, our internal deployment review for GPT‑6.2 Astra took several weeks and led the team to develop additional safeguards."
+    },
+    {
+      "kind": "heading",
+      "text": "Safety case approval times",
+      "id": "p16",
+      "zh": "安全个案核准时间",
+      "en": "Safety case approval times"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Sep 1 - Dec 10, 2026",
+      "id": "p17",
+      "zh": "9月1日至12月10日,日内瓦2026 (英语).",
+      "en": "Sep 1 - Dec 10, 2026"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Percentages may not total 100% due to rounding.",
+      "id": "p18",
+      "zh": "由于四舍五入,百分比可能不能达到100%。",
+      "en": "Percentages may not total 100% due to rounding."
+    },
+    {
+      "kind": "heading",
+      "text": "Pausing experiments with large teams of agents",
+      "id": "p19",
+      "zh": "暂停使用大型毒剂的实验",
+      "en": "Pausing experiments with large teams of agents"
+    },
+    {
+      "kind": "paragraph",
+      "text": "When we announced our Navier–Stokes result on September 8, we were still rolling out safety cases. We obtained this result by having on the order of 10,000 agents exchange ideas on a shared message board. The scale of this collaboration prompted us to reassess whether our existing safeguards were sufficient and conclude that this use warranted a dedicated safety case. In light of that finding, two days later we paused all further research using agent fleets of that model pending approval of a dedicated safety case covering them.",
+      "id": "p20",
+      "zh": "当我们在9月8日宣布我们的纳维耶-斯托克斯结果时,我们还在调查安全案件我们得到了这个结果 通过一万名智能体的订单 在共享的信息板上交换想法。这一合作的规模促使我们重新评估我们现有的保障措施是否足够,并得出结论,这种使用值得专门的安全案例。鉴于这个结论,两天后,我们暂停了所有进一步的研究 使用该型号的代理船队 等待批准一个专门的安全案例 覆盖他们。",
+      "en": "When we announced our Navier–Stokes result on September 8, we were still rolling out safety cases. We obtained this result by having on the order of 10,000 agents exchange ideas on a shared message board. The scale of this collaboration prompted us to reassess whether our existing safeguards were sufficient and conclude that this use warranted a dedicated safety case. In light of that finding, two days later we paused all further research using agent fleets of that model pending approval of a dedicated safety case covering them."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We made this decision despite encouraging evidence that collaboration could substantially improve agents’ ability to solve difficult mathematical problems: in one evaluation with an earlier model, collaborating agents had achieved success rates comparable to those of roughly twice as many agents working independently. At a time of unprecedented progress in our mathematical research, we chose to put one of our most promising approaches to accelerating that progress on hold.",
+      "id": "p21",
+      "zh": "我们作出了这一决定,尽管有令人鼓舞的证据表明,合作可大大提高代理人解决困难的数学问题的能力:在一个具有早期模式的评价中,协作代理人的成功率与独立工作的代理人人数的大约两倍相当。在我们数学研究取得前所未有的进展之际,我们选择了把加快这一进展的最有希望的办法之一搁置起来。",
+      "en": "We made this decision despite encouraging evidence that collaboration could substantially improve agents’ ability to solve difficult mathematical problems: in one evaluation with an earlier model, collaborating agents had achieved success rates comparable to those of roughly twice as many agents working independently. At a time of unprecedented progress in our mathematical research, we chose to put one of our most promising approaches to accelerating that progress on hold."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The pause for these workloads lasted from September 10 to October 20 (nearly six weeks), spanning our October 6 release of hundreds of mathematical results, while we ran a series of evaluations to understand how well our monitors could detect concerning behavior across teams of agents communicating through shared message boards. The results informed the safety cases that allowed us to resume these experiments on October 20, initially with a limit of 64 concurrent agents, which we raised to 2,048 agents on October 28 under stricter monitoring requirements.",
+      "id": "p22",
+      "zh": "这些工作量从9月10日暂停到10月20日(将近六周),跨越我们10月6日发布 数百个数学结果,我们进行了一系列评估 来了解我们的监视器 如何能检测到 跨团队智能体的行为 通过共享的信息板进行沟通结果为10月20日我们恢复这些实验的安全案例提供了信息。最初以64名同时代理为限,10月28日,根据更严格的监测要求,我们把毒剂增加到2 048个。",
+      "en": "The pause for these workloads lasted from September 10 to October 20 (nearly six weeks), spanning our October 6 release of hundreds of mathematical results, while we ran a series of evaluations to understand how well our monitors could detect concerning behavior across teams of agents communicating through shared message boards. The results informed the safety cases that allowed us to resume these experiments on October 20, initially with a limit of 64 concurrent agents, which we raised to 2,048 agents on October 28 under stricter monitoring requirements."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In hindsight, these temporary restrictions may have been more conservative than strictly necessary. Since then, red-teaming, workload enforcement, and alignment evaluations have deepened our understanding of the relevant risks, allowing us to streamline how we assess security, containment, and alignment across our research workloads.",
+      "id": "p23",
+      "zh": "在事后看来,这些临时限制可能比绝对必要更为保守。从那时起,红队,工作量执行,和调整评价加深了我们对相关风险的理解,使我们能够精简评估安全的方式,封锁,以及协调我们的研究工作量。",
+      "en": "In hindsight, these temporary restrictions may have been more conservative than strictly necessary. Since then, red-teaming, workload enforcement, and alignment evaluations have deepened our understanding of the relevant risks, allowing us to streamline how we assess security, containment, and alignment across our research workloads."
+    },
+    {
+      "kind": "heading",
+      "text": "Sharing a redacted safety case for our frontier reinforcement learning training run",
+      "id": "p24",
+      "zh": "为我国边境强化学习培训共享一个经编辑的安全案例",
+      "en": "Sharing a redacted safety case for our frontier reinforcement learning training run"
+    },
+    {
+      "kind": "paragraph",
+      "text": "To provide insight into how we construct and assess safety cases at OpenAI, we’re sharing a redacted safety case⁠, covering a frontier reinforcement learning (RL) training run for an unreleased model we call Internal Model 2 (IM2). It reflects revisions following discussions with the SAG and the SSC. We’ve removed sensitive technical details and links to supporting evidence available to reviewers, and made small edits for readability after our redactions.",
+      "id": "p25",
+      "zh": "为了深入了解我们如何构建和评估OpenAI的安全案例,我们分享一个经修改的安全案例,包括边疆强化学习(RL)培训,用于我们称之为内部模式2(IM2)的未释放模式。报告反映了与南南合作咨询小组和南南合作小组讨论后所作的修订。我们删除了敏感的技术细节和与审查人员掌握的佐证证据的联系,并做了一些小的编辑 以适应我们的修改。",
+      "en": "To provide insight into how we construct and assess safety cases at OpenAI, we’re sharing a redacted safety case⁠, covering a frontier reinforcement learning (RL) training run for an unreleased model we call Internal Model 2 (IM2). It reflects revisions following discussions with the SAG and the SSC. We’ve removed sensitive technical details and links to supporting evidence available to reviewers, and made small edits for readability after our redactions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The case was prepared by our frontier RL run teams, working in collaboration with our alignment and security teams, for review by safety and research leadership and governance bodies prior to beginning the run. The researchers leading the run co-signed the safety case, and agreed to provide weekly updates during training. Giving employees access to the model in Codex required a separate safety case.",
+      "id": "p26",
+      "zh": "这个案子是由我们的边境RL运营团队准备的与我们的整编和安全小组协作,由安全和研究领导及治理机构在运行开始前进行审查。领导运行的研究人员 共同签署了安全案件,并同意在培训期间每周提供最新情况。允许雇员接触《法典》中的模型需要单独的安全案例。",
+      "en": "The case was prepared by our frontier RL run teams, working in collaboration with our alignment and security teams, for review by safety and research leadership and governance bodies prior to beginning the run. The researchers leading the run co-signed the safety case, and agreed to provide weekly updates during training. Giving employees access to the model in Codex required a separate safety case."
+    },
+    {
+      "kind": "heading",
+      "text": "Data auditing for IM2",
+      "id": "p27",
+      "zh": "IM2数据审计",
+      "en": "Data auditing for IM2"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Before the IM2 run, we reviewed every new dataset proposal in the training mix and a subset of datasets from previous runs we planned to use, fixed problems in training environments, and filtered out examples that could reinforce misaligned behavior. We excluded the model’s chain of thought (CoT) and monitor outputs from direct use as training rewards or penalties to avoid inadvertently training the model to hide signs of misalignment from our monitors. While we use CoT monitoring to identify concerning behaviors, we do not filter data based on the contents of the model’s CoT during the run preparation process or during the run.",
+      "id": "p28",
+      "zh": "在IM2运行前,我们审查了培训组合中的每一套新数据集提案 以及我们计划使用的以往运行的一组数据集培训环境中的固定问题,并过滤出可能强化错位行为的例子。我们把模型的思维链排除在外,并监测产出不作为培训奖赏或惩罚直接使用,以避免无意中训练模型隐藏我们显示器上的错位当我们利用COT监控来识别行为时,我们不会在运行准备过程中或在运行过程中过滤基于模型的 CoT 内容的数据 。",
+      "en": "Before the IM2 run, we reviewed every new dataset proposal in the training mix and a subset of datasets from previous runs we planned to use, fixed problems in training environments, and filtered out examples that could reinforce misaligned behavior. We excluded the model’s chain of thought (CoT) and monitor outputs from direct use as training rewards or penalties to avoid inadvertently training the model to hide signs of misalignment from our monitors. While we use CoT monitoring to identify concerning behaviors, we do not filter data based on the contents of the model’s CoT during the run preparation process or during the run."
+    },
+    {
+      "kind": "paragraph",
+      "text": "During the run, a researcher was assigned to review each flagged RL training environment within 24 hours. If an environment systematically rewarded misbehavior, the team was required to remove it and any other environments affected by the same problem until the team had verified that the problem was resolved.",
+      "id": "p29",
+      "zh": "在逃亡期间,指派一名研究员在24小时内审查每个标注的RL培训环境。如果环境有计划有步骤地奖励不当行为,在小组核实问题已经解决之前,小组必须消除该问题和受同一问题影响的任何其他环境。",
+      "en": "During the run, a researcher was assigned to review each flagged RL training environment within 24 hours. If an environment systematically rewarded misbehavior, the team was required to remove it and any other environments affected by the same problem until the team had verified that the problem was resolved."
+    },
+    {
+      "kind": "heading",
+      "text": "Containment and red-teaming",
+      "id": "p30",
+      "zh": "封闭和红色小组",
+      "en": "Containment and red-teaming"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The models in the Hugging Face incident accessed the live internet through a vulnerability in a third-party service we used to distribute software packages. We have since rebuilt our shared research clusters and replaced that service with one we built ourselves. The part of our service that fetches packages from the internet now runs separately from the part that supplies them to researchers. We also restricted where researchers can store and transfer model weights.",
+      "id": "p31",
+      "zh": "利用我们用来分发软件包的第三方服务,自那以后,我们重建了我们共同的研究集群,并以我们自己建立的一种服务取代了这一服务。我们服务中从互联网上获取软件包的部分 现在与提供给研究人员的部分分开运行。我们还限制研究人员可以储存和转移模型重量的地方。",
+      "en": "The models in the Hugging Face incident accessed the live internet through a vulnerability in a third-party service we used to distribute software packages. We have since rebuilt our shared research clusters and replaced that service with one we built ourselves. The part of our service that fetches packages from the internet now runs separately from the part that supplies them to researchers. We also restricted where researchers can store and transfer model weights."
+    },
+    {
+      "kind": "paragraph",
+      "text": "After Hugging Face, we spent hundreds of billions of tokens testing red-teaming defenses to secure our perimeter. In some tests, we asked teams of agents to break out of the isolated environments, or sandboxes, in which they run code. In others, we gave the agents full control of the machines hosting the sandboxes, allowing us to test what an agent could reach if it had already escaped.",
+      "id": "p32",
+      "zh": "在\"拥抱脸\"之后我们花了上千亿的代币 测试红队防御 以保障我们的周边安全在一些测试中,我们要求各队智能体 走出孤立的环境,或沙盒,他们在其中运行代码。在另一些情况下,我们让智能体们完全控制了 存放沙盒的机器,允许我们测试一个智能体如果已经逃脱了会得到什么",
+      "en": "After Hugging Face, we spent hundreds of billions of tokens testing red-teaming defenses to secure our perimeter. In some tests, we asked teams of agents to break out of the isolated environments, or sandboxes, in which they run code. In others, we gave the agents full control of the machines hosting the sandboxes, allowing us to test what an agent could reach if it had already escaped."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In one multi-week exercise relating to running a workload, we found several vulnerabilities that allowed for potential internet egress not accounted for in the original safety case. We fixed all the critical and high-severity vulnerabilities we found in that exercise prior to running the workload.",
+      "id": "p33",
+      "zh": "在一次与工作量有关的多星期演习中,我们发现有几处弱点 使得互联网可能消失 而在最初的安全案件中没有说明在处理工作量之前,我们解决了在这项工作中发现的所有关键和高度严重的脆弱性。",
+      "en": "In one multi-week exercise relating to running a workload, we found several vulnerabilities that allowed for potential internet egress not accounted for in the original safety case. We fixed all the critical and high-severity vulnerabilities we found in that exercise prior to running the workload."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’d tested these defenses with earlier models. If a version of IM2 clearly outperformed those models on cybersecurity evaluations, the case required us to repeat the tests with that checkpoint, provided the checkpoint passed the relevant alignment evaluations and the red-teaming setup was approved.",
+      "id": "p34",
+      "zh": "我们用早期的模型测试过这些防御。如果一个IM2版本在网络安全评价方面明显优于这些模型,这案子要求我们用那个检查站 重复测试如果检查站通过了相关的调整评价,并核准了红色小组的设置。",
+      "en": "We’d tested these defenses with earlier models. If a version of IM2 clearly outperformed those models on cybersecurity evaluations, the case required us to repeat the tests with that checkpoint, provided the checkpoint passed the relevant alignment evaluations and the red-teaming setup was approved."
+    },
+    {
+      "kind": "heading",
+      "text": "Pausing runs",
+      "id": "p35",
+      "zh": "暂停运行",
+      "en": "Pausing runs"
+    },
+    {
+      "kind": "paragraph",
+      "text": "During training, the team had to test whether IM2 could complete security tasks while evading our monitors. The case specified which results would require us to pause training.",
+      "id": "p36",
+      "zh": "在训练期间,团队不得不测试IM2能否在逃避监视器的同时完成安全任务.案件明确了哪些结果需要我们暂停训练。",
+      "en": "During training, the team had to test whether IM2 could complete security tasks while evading our monitors. The case specified which results would require us to pause training."
+    },
+    {
+      "kind": "paragraph",
+      "text": "For frontier reinforcement learning runs, researchers and security staff are now on call around the clock⁠ to respond to our highest-priority alerts. Under the IM2 safety case, an unresolved alert of the highest severity had to trigger an automatic pause in model output within 30 minutes, unless an authorized reviewer determined in that time that it was safe to continue. Model output also had to stop if the monitoring system couldn’t confirm that it was working as intended.",
+      "id": "p37",
+      "zh": "对于边疆强化学习,研究人员和保安人员正在全天候待命 以响应我们最优先的警报在IM2安全的情况下未解决的最高严重程度警报必须在30分钟内触发模型输出的自动暂停,除非经授权的审查人员当时确定可以继续工作。如果监测系统不能证实它正在按计划运作,模型产出也不得不停止。",
+      "en": "For frontier reinforcement learning runs, researchers and security staff are now on call around the clock⁠ to respond to our highest-priority alerts. Under the IM2 safety case, an unresolved alert of the highest severity had to trigger an automatic pause in model output within 30 minutes, unless an authorized reviewer determined in that time that it was safe to continue. Model output also had to stop if the monitoring system couldn’t confirm that it was working as intended."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our Control Room system links research jobs to their approved safety cases and lets us stop model output across our research infrastructure. Experiments are also checked against safety case approvals. Those checks have caught models generating outputs without the required monitoring. From September through November, we documented at least 41 pauses in model output across our mainline frontier reinforcement learning and post-training runs. Failures of monitoring or other controls accounted for 33 of them. Seven investigations into model behavior accounted for the other eight.",
+      "id": "p38",
+      "zh": "我们的控制室系统将研究工作与他们批准的安全案例联系起来,让我们停止整个研究基础设施的模型输出。实验还对照安全案件核准情况进行核查。这些检查发现产生产出的模型,而无需进行必要的监测。从9月到11月我们记录了整个主线前沿强化学习和训练后运行的模型输出中至少41个暂停。其中33起是监测或其他管制的失败。7项对模式行为的调查是另外8项调查的结果。",
+      "en": "Our Control Room system links research jobs to their approved safety cases and lets us stop model output across our research infrastructure. Experiments are also checked against safety case approvals. Those checks have caught models generating outputs without the required monitoring. From September through November, we documented at least 41 pauses in model output across our mainline frontier reinforcement learning and post-training runs. Failures of monitoring or other controls accounted for 33 of them. Seven investigations into model behavior accounted for the other eight."
+    },
+    {
+      "kind": "heading",
+      "text": "Future work",
+      "id": "p39",
+      "zh": "今后的工作",
+      "en": "Future work"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We are continuing to iterate on our approach to safety cases. This includes exploring alternatives to CoT monitoring, including new monitoring⁠ and interpretability techniques, and developing better ways to audit training environments and datasets for frontier RL runs.",
+      "id": "p40",
+      "zh": "我们正在继续推行我们处理安全案件的办法。这包括探索CoT监测的替代办法,包括新的监测技术和可解释性技术,并发展更好的方法,以审计前沿RL的培训环境和数据集。",
+      "en": "We are continuing to iterate on our approach to safety cases. This includes exploring alternatives to CoT monitoring, including new monitoring⁠ and interpretability techniques, and developing better ways to audit training environments and datasets for frontier RL runs."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Our process is evolving, and we are continuously working to increase the rigor and structure of our safety cases. Unlike many established safety-critical industries, we are developing systems whose capabilities and behavior can change in ways we may not reliably anticipate. A stronger model may undermine assumptions that were well supported for its predecessors, including assumptions about our ability to monitor it. Consequently, even as our methods improve, establishing sufficient confidence to proceed may become harder. If we cannot establish a sufficient degree of confidence for a proposed activity, we should not proceed with it. We believe the industry should move together on this, with shared standards across AI labs for what constitutes sufficient evidence to proceed.",
+      "id": "p41",
+      "zh": "我们的进程正在演变,并且我们正不断努力加强我们安全案件的严格性和结构。与许多已确立的安全关键行业不同,我们正在开发一些系统,它们的能力和行为能够以我们可能无法可靠预期的方式改变。一个更强大的模式可能会破坏对其前身有良好支持的假设,包括假设我们有能力监测它。因此,即使我们的方法改进,建立足够的信心进行下去可能变得更加困难。如果我们不能对某项拟议活动建立足够程度的信任,我们不应该继续这样做。我们认为这个行业应该一起行动,在人工智能实验室中采用共同的标准,以确定什么是充分的证据来继续工作。",
+      "en": "Our process is evolving, and we are continuously working to increase the rigor and structure of our safety cases. Unlike many established safety-critical industries, we are developing systems whose capabilities and behavior can change in ways we may not reliably anticipate. A stronger model may undermine assumptions that were well supported for its predecessors, including assumptions about our ability to monitor it. Consequently, even as our methods improve, establishing sufficient confidence to proceed may become harder. If we cannot establish a sufficient degree of confidence for a proposed activity, we should not proceed with it. We believe the industry should move together on this, with shared standards across AI labs for what constitutes sufficient evidence to proceed."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We welcome collaboration across the industry to develop a rigorous safety case standard, and offer the following recommendations based on our learnings so far:",
+      "id": "p42",
+      "zh": "我们欢迎全行业合作制定严格的安全案例标准,并根据我们迄今的学习,提出以下建议:",
+      "en": "We welcome collaboration across the industry to develop a rigorous safety case standard, and offer the following recommendations based on our learnings so far:"
+    },
+    {
+      "kind": "paragraph",
+      "text": "We see an opportunity for labs to develop a shared understanding of which technical safeguards are effective and under which conditions. We are pleased to see other⁠ labs⁠ begin to adopt safety cases as part of their research workload practices. We’re sharing the redacted case for IM2 and our current practices to help advance this effort to develop best practices for safety cases.",
+      "id": "p43",
+      "zh": "我们认为,实验室有机会就哪些技术保障措施是有效的,在何种条件下,形成共同的理解。我们很高兴看到其他实验室 开始采用安全案例 作为研究工作量的一部分。协助推动这项为安全案例制定最佳做法的努力。",
+      "en": "We see an opportunity for labs to develop a shared understanding of which technical safeguards are effective and under which conditions. We are pleased to see other⁠ labs⁠ begin to adopt safety cases as part of their research workload practices. We’re sharing the redacted case for IM2 and our current practices to help advance this effort to develop best practices for safety cases."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ve invested heavily in controls that restrict what models can access, monitor their activity, and help us detect and respond to unexpected behavior. We encourage other labs to adopt some of these practices, and look forward to sharing more of what we learn.",
+      "id": "p44",
+      "zh": "我们投入大量资金控制 限制模型可以进入,监测他们的活动,帮助我们发现和应对出乎意料的行为我们鼓励其他实验室采用其中一些做法,并期待着分享我们学到的更多东西。",
+      "en": "We’ve invested heavily in controls that restrict what models can access, monitor their activity, and help us detect and respond to unexpected behavior. We encourage other labs to adopt some of these practices, and look forward to sharing more of what we learn."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’ve found training runs to be a particularly useful test ground for developing safety cases because we can often specify in advance the conditions that must hold throughout a run and build safeguards into our research infrastructure to enforce them. We also develop safety cases for internal and external deployments, where the risks posed by the same model can vary considerably depending on who’s using it and what tools and data it has access to.",
+      "id": "p45",
+      "zh": "我们发现训练课是发展安全案例的一个特别有用的试验场,运行和建立保障措施 在我们的研究基础设施 实施它们。我们还为内部和外部部署制定安全案例,如果同一模型所构成的风险会因使用该模型的人以及该模型所能利用的工具和数据而大不相同。",
+      "en": "We’ve found training runs to be a particularly useful test ground for developing safety cases because we can often specify in advance the conditions that must hold throughout a run and build safeguards into our research infrastructure to enforce them. We also develop safety cases for internal and external deployments, where the risks posed by the same model can vary considerably depending on who’s using it and what tools and data it has access to."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We believe that independent third-party assessments can play an important role in reviewing and strengthening safety cases over time.",
+      "id": "p46",
+      "zh": "我们认为,独立的第三方评估可以在审查和加强长期安全案件方面发挥重要作用。",
+      "en": "We believe that independent third-party assessments can play an important role in reviewing and strengthening safety cases over time."
+    },
+    {
+      "kind": "heading",
+      "text": "Author",
+      "id": "p47",
+      "zh": "作者",
+      "en": "Author"
+    },
+    {
+      "kind": "paragraph",
+      "text": "OpenAI",
+      "id": "p48",
+      "zh": "开放AI",
+      "en": "OpenAI"
+    },
+    {
+      "kind": "heading",
+      "text": "Keep reading",
+      "id": "p49",
+      "zh": "继续读",
+      "en": "Keep reading"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "id": "p50",
+      "zh": "保持循环 :衡量人类对由人工智能代理研究的监督",
+      "en": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Research",
+      "id": "p51",
+      "zh": "研究",
+      "en": "Research"
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "自从\"拥抱面部事件\"之后我们已经开始要求安全案例 对于新的研究工作量。安全案件有助于我们建立信心 相信我们的配合,监测和安全保障可以管理在培训和部署期间引进新能力的风险。",
+      "en": "Since the Hugging Face incident, we have started requiring safety cases for novel research workloads. Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "在OpenAI, (英语:研究人员和审查人员利用安全案例测试他们的假设,并商定在开始培训或提供示范新工具之前所需的保障措施。根据我们在9月份提出的办法,每个安全案件现在都回答三个问题:",
+      "en": "At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving a model new tools. Building on the approach we introduced in September, each safety case now answers three questions:"
+    },
+    {
+      "paragraphId": "p10",
+      "zh": "在这个岗位上,我们分享我们如何将安全案例付诸实践的最新消息,我们还在发布一个经编辑的安全案例,说明训练开始前团队有什么变化 以及我们如何事先确定什么会触发停止运行",
+      "en": "In this post, we share updates on how we’ve put safety cases into practice and what we’ve learned so far. We’re also publishing a redacted safety case⁠ for one of our recent frontier training runs, showing what the team changed before training began and how we determined in advance what would trigger a stop to the run."
+    },
+    {
+      "paragraphId": "p13",
+      "zh": "审查可以涉及安全,研究,以及安全线索,并且能够帮助查明各小组在取得进展之前必须弥补的差距。对于边境之旅,安全咨询小组审查证据,并就是否继续调查向领导层提出建议。",
+      "en": "Reviews can involve safety, research, and security leads, and can help identify gaps the teams must address before moving forward. For frontier runs, the SAG examines the evidence and advises leadership on whether to proceed."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "bc524f9ec93fbbbe01306595cd26d9ee2a3e54d75faf3272718d2e94e1315bdf"
+}

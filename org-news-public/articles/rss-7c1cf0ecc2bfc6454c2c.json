@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-7c1cf0ecc2bfc6454c2c",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+  "sourceTitle": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+  "status": "ready",
+  "attemptedAt": "2026-12-22T21:28:45.642318+00:00",
+  "fetchedAt": "2026-12-22T21:28:48.542198+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+  "language": "en",
+  "originalTitle": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Google Cloud and General Motors have teamed up to bring a new conversational assistant into the car.",
+      "id": "p1",
+      "zh": "Google Cloud和General Motors已经组成团队,将一个新的对话助理带入汽车.",
+      "en": "Google Cloud and General Motors have teamed up to bring a new conversational assistant into the car."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Built with Google Cloud’s Automotive agent in Gemini for customer experience (GCX), GM’s new OnStar AI Assistant uses Gemini frontier models to bring natural conversation to its customers and connect vehicle context with broad world knowledge.",
+      "id": "p2",
+      "zh": "由Google Cloud在Gemini的汽车代理公司(Google Cloud)为客户体验而建造(GCX),GM的新OnStar AI助理使用Gemini前沿模型,将自然对话带给客户,并将车辆背景与广泛的世界知识联系起来.",
+      "en": "Built with Google Cloud’s Automotive agent in Gemini for customer experience (GCX), GM’s new OnStar AI Assistant uses Gemini frontier models to bring natural conversation to its customers and connect vehicle context with broad world knowledge."
+    },
+    {
+      "kind": "paragraph",
+      "text": "OnStar AI Assistant delivers intuitive, context-aware dialogue and deep world knowledge right from the driver's seat. GM’s vehicle engineering and software teams integrated the assistant with vehicle systems so it can do more than answer questions. Drivers can effortlessly control climate and vehicle settings, discover new destinations, and manage entertainment designed to keep their hands on the wheel and eyes on the road.",
+      "id": "p3",
+      "zh": "在Star AI助理 提供直观,了解背景的对话和深入世界的知识 直接从驾驶座。GM的车辆工程和软件团队将助理与车辆系统整合,使其能做更多的工作,而不是回答问题.司机可以不遗余力地控制气候和车辆设置,发现新的目的地,并管理娱乐 设计让他们的手在车轮上,眼睛在路上。",
+      "en": "OnStar AI Assistant delivers intuitive, context-aware dialogue and deep world knowledge right from the driver's seat. GM’s vehicle engineering and software teams integrated the assistant with vehicle systems so it can do more than answer questions. Drivers can effortlessly control climate and vehicle settings, discover new destinations, and manage entertainment designed to keep their hands on the wheel and eyes on the road."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Because it’s built on hybrid AI architecture, conversations can continue whether the vehicle is online or traveling through connectivity dead zones. Additionally, prebuilt and pre-integrated agents within GCX enable GM to bring new capabilities to market for customers quickly.",
+      "id": "p4",
+      "zh": "因为它建立在混合人工智能架构上,无论是车辆在线还是通过连接死区行驶,都可以继续交谈.再说,在GCX中预先建造和预先整合的代理使全球机制能够迅速为客户带来新的市场能力。",
+      "en": "Because it’s built on hybrid AI architecture, conversations can continue whether the vehicle is online or traveling through connectivity dead zones. Additionally, prebuilt and pre-integrated agents within GCX enable GM to bring new capabilities to market for customers quickly."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant, with more to come across GM’s fleet of vehicles in 2027.",
+      "id": "p5",
+      "zh": "2027 Cadillac LYRIQ将是第一辆以Gemini驱动的OnStar AI助理为特色的汽车,在2027年时,",
+      "en": "The 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant, with more to come across GM’s fleet of vehicles in 2027."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "Google Cloud和General Motors已经组成团队,将一个新的对话助理带入汽车.",
+      "en": "Google Cloud and General Motors have teamed up to bring a new conversational assistant into the car."
+    },
+    {
+      "paragraphId": "p2",
+      "zh": "由Google Cloud在Gemini的汽车代理公司(Google Cloud)为客户体验而建造(GCX),GM的新OnStar AI助理使用Gemini前沿模型,将自然对话带给客户,并将车辆背景与广泛的世界知识联系起来.",
+      "en": "Built with Google Cloud’s Automotive agent in Gemini for customer experience (GCX), GM’s new OnStar AI Assistant uses Gemini frontier models to bring natural conversation to its customers and connect vehicle context with broad world knowledge."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "在Star AI助理 提供直观,了解背景的对话和深入世界的知识 直接从驾驶座。GM的车辆工程和软件团队将助理与车辆系统整合,使其能做更多的工作,而不是回答问题.司机可以不遗余力地控制气候和车辆设置,发现新的目的地,并管理娱乐 设计让他们的手在车轮上,眼睛在路上。",
+      "en": "OnStar AI Assistant delivers intuitive, context-aware dialogue and deep world knowledge right from the driver's seat. GM’s vehicle engineering and software teams integrated the assistant with vehicle systems so it can do more than answer questions."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "2027 Cadillac LYRIQ将是第一辆以Gemini驱动的OnStar AI助理为特色的汽车,在2027年时,",
+      "en": "The 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant, with more to come across GM’s fleet of vehicles in 2027."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "589f10b6e251cc4f479328f36ae7dded6deadeade3f9b9d2656b0e9ade8e38b5"
+}

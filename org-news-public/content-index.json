@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T11:37:06.341536+00:00",
+  "updatedAt": "2026-12-22T21:29:01.402867+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,40 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-c05100c725de54f9b182": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "sourceTitle": "How we got Gemini back to the frontier",
+      "contentHash": "fe0d391abf7bdc7c443ce1f128f3610b74c458520dd0c1880401695fbac8a6d7",
+      "fetchedAt": "2026-12-22T21:28:48.301369+00:00"
+    },
+    "rss-7c1cf0ecc2bfc6454c2c": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+      "sourceTitle": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+      "contentHash": "589f10b6e251cc4f479328f36ae7dded6deadeade3f9b9d2656b0e9ade8e38b5",
+      "fetchedAt": "2026-12-22T21:28:48.542198+00:00"
+    },
+    "rss-570a1880712614bb46bf": {
+      "status": "unavailable",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "sourceTitle": "Bringing real-time security oversight to AI agents",
+      "error": "insufficient_body"
+    },
+    "rss-bcb138e2775990be6991": {
+      "status": "ready",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "sourceTitle": "An update on OpenAI’s approach to safety cases",
+      "contentHash": "bc524f9ec93fbbbe01306595cd26d9ee2a3e54d75faf3272718d2e94e1315bdf",
+      "fetchedAt": "2026-12-22T21:28:48.303887+00:00"
+    },
+    "rss-f0d10c2831494cc6f6ac": {
+      "status": "ready",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "sourceTitle": "Opening an OpenAI Office in Canada",
+      "contentHash": "176cd9091eaf71c9b32a289d212f908c3d703e7d93816df225090c476a938275",
+      "fetchedAt": "2026-12-22T21:28:50.485628+00:00"
     },
     "rss-f4ae65540302e79dac62": {
       "status": "ready",

@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "id": "rss-31eccb208f1af2a8d7ad",
+      "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+      "summary": "How we partnered with Japan’s creative community to explore generative AI, while building responsibly and respecting creators.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+      "date": "2026-12-23",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "How we’re partnering with Japan’s creative community to build AI responsibly",
+      "sourceId": "google"
+    },
+    {
       "id": "rss-c05100c725de54f9b182",
       "title": "How we got Gemini back to the frontier",
       "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
@@ -5198,35 +5214,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-23T02:20:38.746170+00:00",
-      "lastSuccess": "2026-12-23T02:20:38.942349+00:00",
+      "attemptedAt": "2026-12-23T11:29:01.449252+00:00",
+      "lastSuccess": "2026-12-23T11:29:01.558597+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-23T02:20:38.746993+00:00",
-      "lastSuccess": "2026-12-23T02:20:38.945014+00:00",
+      "attemptedAt": "2026-12-23T11:29:01.449947+00:00",
+      "lastSuccess": "2026-12-23T11:29:01.888165+00:00",
       "count": 14
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-23T02:20:38.747524+00:00",
-      "lastSuccess": "2026-12-23T02:20:38.927578+00:00",
+      "attemptedAt": "2026-12-23T11:29:01.450322+00:00",
+      "lastSuccess": "2026-12-23T11:29:01.609552+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-23T02:20:38.748127+00:00",
-      "lastSuccess": "2026-12-23T02:20:39.903377+00:00",
+      "attemptedAt": "2026-12-23T11:29:01.450805+00:00",
+      "lastSuccess": "2026-12-23T11:29:02.730078+00:00",
       "count": 3
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-23T02:20:39.904770+00:00",
-  "nextRefresh": "2026-12-23T04:17:00+00:00",
+  "lastRefresh": "2026-12-23T11:29:02.731105+00:00",
+  "nextRefresh": "2026-12-23T16:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "daf01344aa3c78e84dbaaf0b7bfd1d2b1c2a3fcb32df94978c75f0aab301d9f9"
+  "bilingualRevision": "c1c69a9f30356bf326290ebe513ef239da9bac9f4ecf45e8e3796fe4b7302225"
 }

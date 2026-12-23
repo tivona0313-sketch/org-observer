@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T02:21:22.907156+00:00",
+  "updatedAt": "2026-12-23T11:29:12.713618+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,13 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-31eccb208f1af2a8d7ad": {
+      "status": "ready",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+      "sourceTitle": "How we’re partnering with Japan’s creative community to build AI responsibly",
+      "contentHash": "d239d7f87446cbf0941d2f570a2e5402294105d35d28a498f402e6293a732374",
+      "fetchedAt": "2026-12-23T11:29:07.242108+00:00"
     },
     "rss-c05100c725de54f9b182": {
       "status": "ready",

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-31eccb208f1af2a8d7ad",
+  "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+  "sourceTitle": "How we’re partnering with Japan’s creative community to build AI responsibly",
+  "status": "ready",
+  "attemptedAt": "2026-12-23T11:29:04.358314+00:00",
+  "fetchedAt": "2026-12-23T11:29:07.242108+00:00",
+  "finalURL": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+  "language": "en",
+  "originalTitle": "How we’re partnering with Japan’s creative community to build AI responsibly",
+  "author": "Shinji Okuyama",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "Throughout 2026, we worked closely with partners across Japan to give creators new ways to express themselves and bring new art, video, and gaming experiences to their audiences. Here’s a look at our work with Japan’s creative community to explore generative AI, while building it responsibly.",
+      "id": "p1",
+      "zh": "整个2026年,我们与日本各地的合作伙伴密切合作 给创造者新的表达方式 带来新的艺术视频,和游戏体验给他们的观众。以下是我们与日本创意界合作探索基因AI的情况,并负责地建造它。",
+      "en": "Throughout 2026, we worked closely with partners across Japan to give creators new ways to express themselves and bring new art, video, and gaming experiences to their audiences. Here’s a look at our work with Japan’s creative community to explore generative AI, while building it responsibly."
+    },
+    {
+      "kind": "heading",
+      "text": "Collaborating with creators across Japan",
+      "id": "p2",
+      "zh": "与日本各地的创作者合作",
+      "en": "Collaborating with creators across Japan"
+    },
+    {
+      "kind": "list",
+      "text": "Advancing professional visual storytelling (TBS: Tokyo Broadcasting System): TBS uses our generative media AI, including Veo, in its drama and film series VIVANT. Seeing production teams use AI to try new workflows and visual approaches shows what the future of production can look like.",
+      "id": "p3",
+      "zh": "推进专业视觉故事讲解(TBS:东京广播系统:TBS使用我们的基因媒体AI,包括Veo在内,在它的戏剧和电影系列VIVANT。看到制作团队使用AI来尝试新的工作流程,视觉方法可以显示制作的未来会是什么样子.",
+      "en": "Advancing professional visual storytelling (TBS: Tokyo Broadcasting System): TBS uses our generative media AI, including Veo, in its drama and film series VIVANT. Seeing production teams use AI to try new workflows and visual approaches shows what the future of production can look like."
+    },
+    {
+      "kind": "list",
+      "text": "Co-creating with the next generation of artists (Tokyo University of the Arts): We partnered with Tokyo University of the Arts on “Create with AI,” a program that brings AI in as a partner at every stage from ideation to creation. Using Gemini, Veo, and our music generation model Lyria, the students’ work went beyond efficiency, using AI as a tool for free expression and interaction.",
+      "id": "p4",
+      "zh": "与下一代艺术家共同创作(东京艺术大学):我们与东京艺术大学合作开展“与AI一起创造”计划,该计划将AI作为伙伴从思想到创作的每一个阶段。利用Gemini维奥和我们的音乐一代模特Lyria,学生的工作超越了效率,将AI作为自由表达和互动的工具.",
+      "en": "Co-creating with the next generation of artists (Tokyo University of the Arts): We partnered with Tokyo University of the Arts on “Create with AI,” a program that brings AI in as a partner at every stage from ideation to creation. Using Gemini, Veo, and our music generation model Lyria, the students’ work went beyond efficiency, using AI as a tool for free expression and interaction."
+    },
+    {
+      "kind": "list",
+      "text": "Building new experiences with Japanese IP (Square Enix): In gaming, we partnered with Square Enix to bring generative AI-powered experiences, like “Gemini Quest”, to life. These initiatives show how using generative AI while preserving long-cherished character designs and world-building can deepen content experiences and help grow and energize fan communities.",
+      "id": "p5",
+      "zh": "与日本IP(Square Enix)建立新经验:在游戏中,我们和Square Enix合作 带来了基因化的AI动力经验,如“Gemini Quest”,给生命。这些倡议表明,在保留长篇奇幻人物设计和世界建设的同时,使用基因AI如何能深化内容体验,帮助成长和激发粉丝的活力.社区。",
+      "en": "Building new experiences with Japanese IP (Square Enix): In gaming, we partnered with Square Enix to bring generative AI-powered experiences, like “Gemini Quest”, to life. These initiatives show how using generative AI while preserving long-cherished character designs and world-building can deepen content experiences and help grow and energize fan communities."
+    },
+    {
+      "kind": "list",
+      "text": "Bringing traditional art to life (Fukuda Art Museum): Together with the Fukuda Art Museum in Kyoto, we launched “Moving Paintings,” a project that uses our video generation model, Veo, to bring motion to classic masterpieces — bringing contemporary interpretations into traditional art.",
+      "id": "p6",
+      "zh": "将传统艺术带入生命(福田艺术博物馆):与京都的福田艺术馆,我们推出了“移动绘画”, 这个项目使用我们的视频生成模型,维奥将当代解释带入传统艺术中。",
+      "en": "Bringing traditional art to life (Fukuda Art Museum): Together with the Fukuda Art Museum in Kyoto, we launched “Moving Paintings,” a project that uses our video generation model, Veo, to bring motion to classic masterpieces — bringing contemporary interpretations into traditional art."
+    },
+    {
+      "kind": "heading",
+      "text": "Respecting creators and building AI responsibly",
+      "id": "p7",
+      "zh": "尊重创造者和负责任地建设大赦国际",
+      "en": "Respecting creators and building AI responsibly"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Building AI responsibly requires a deep respect for creators and their works, and Google is strongly committed to developing AI in a way that reflects this. As we work with partners to realize the promise of AI while safeguarding creators’ legitimate rights, we continue to focus on practical ways to foster transparency and trust in generative AI. For example, we have expanded the verification capabilities of our digital watermarking technology, SynthID, including allowing users to check within the Gemini app whether an image, video, or audio file was generated or edited with AI. Alongside technical measures, we also remain committed to continually enhancing how we support our AI development teams with clear policies and ongoing education around intellectual property.",
+      "id": "p8",
+      "zh": "以负责任的态度建设AI需要深深尊重创造者及其作品,Google坚决致力于以反映这一点的方式开发AI.当我们与合作伙伴合作实现AI的承诺,同时保障创造者的合法权利时,我们继续侧重于促进透明度的切实办法和对基因AI的信任。举例来说,我们扩大了我国数字水印技术的核查能力,合成器,包括允许用户在Gemini应用程序内检查图像是否,视频,或音频文件是用AI生成或编辑的。除技术措施外,我们还继续承诺不断加强我们如何以明确的政策和围绕知识产权的持续教育支持我们的大赦国际发展团队。",
+      "en": "Building AI responsibly requires a deep respect for creators and their works, and Google is strongly committed to developing AI in a way that reflects this. As we work with partners to realize the promise of AI while safeguarding creators’ legitimate rights, we continue to focus on practical ways to foster transparency and trust in generative AI. For example, we have expanded the verification capabilities of our digital watermarking technology, SynthID, including allowing users to check within the Gemini app whether an image, video, or audio file was generated or edited with AI. Alongside technical measures, we also remain committed to continually enhancing how we support our AI development teams with clear policies and ongoing education around intellectual property."
+    },
+    {
+      "kind": "heading",
+      "text": "Moving forward together with creators",
+      "id": "p9",
+      "zh": "与创造者一起前进",
+      "en": "Moving forward together with creators"
+    },
+    {
+      "kind": "paragraph",
+      "text": "In 2027 and beyond, we’ll keep talking closely with partners as we build new creative tools. We’ll also keep working on sustainable frameworks that support creators and share value across the industry.",
+      "id": "p10",
+      "zh": "2027年及以后,我们将继续与合作伙伴密切交谈,支持创造者和分享整个行业价值的可持续框架。",
+      "en": "In 2027 and beyond, we’ll keep talking closely with partners as we build new creative tools. We’ll also keep working on sustainable frameworks that support creators and share value across the industry."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We are committed to supporting people, partners, and creators in Japan. Together, we’ll keep building technology that expands creative expression.",
+      "id": "p11",
+      "zh": "我们承诺支持人民,合作伙伴,和日本的创造者。一起来,我们将继续建设能扩大创意表达的技术。",
+      "en": "We are committed to supporting people, partners, and creators in Japan. Together, we’ll keep building technology that expands creative expression."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "整个2026年,我们与日本各地的合作伙伴密切合作 给创造者新的表达方式 带来新的艺术视频,和游戏体验给他们的观众。以下是我们与日本创意界合作探索基因AI的情况,并负责地建造它。",
+      "en": "Throughout 2026, we worked closely with partners across Japan to give creators new ways to express themselves and bring new art, video, and gaming experiences to their audiences. Here’s a look at our work with Japan’s creative community to explore generative AI, while building it responsibly."
+    },
+    {
+      "paragraphId": "p5",
+      "zh": "与日本IP(Square Enix)建立新经验:在游戏中,我们和Square Enix合作 带来了基因化的AI动力经验,如“Gemini Quest”,给生命。这些倡议表明,在保留长篇奇幻人物设计和世界建设的同时,使用基因AI如何能深化内容体验,帮助成长和激发粉丝的活力.社区。",
+      "en": "Building new experiences with Japanese IP (Square Enix): In gaming, we partnered with Square Enix to bring generative AI-powered experiences, like “Gemini Quest”, to life. These initiatives show how using generative AI while preserving long-cherished character designs and world-building can deepen content experiences and help grow and energize fan communities."
+    },
+    {
+      "paragraphId": "p8",
+      "zh": "以负责任的态度建设AI需要深深尊重创造者及其作品,Google坚决致力于以反映这一点的方式开发AI.当我们与合作伙伴合作实现AI的承诺,同时保障创造者的合法权利时,我们继续侧重于促进透明度的切实办法和对基因AI的信任。举例来说,我们扩大了我国数字水印技术的核查能力,合成器,包括允许用户在Gemini应用程序内检查图像是否,视频,或音频文件是用AI生成或编辑的。",
+      "en": "Building AI responsibly requires a deep respect for creators and their works, and Google is strongly committed to developing AI in a way that reflects this. As we work with partners to realize the promise of AI while safeguarding creators’ legitimate rights, we continue to focus on practical ways to foster transparency and trust in generative AI."
+    },
+    {
+      "paragraphId": "p10",
+      "zh": "2027年及以后,我们将继续与合作伙伴密切交谈,支持创造者和分享整个行业价值的可持续框架。",
+      "en": "In 2027 and beyond, we’ll keep talking closely with partners as we build new creative tools. We’ll also keep working on sustainable frameworks that support creators and share value across the industry."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "d239d7f87446cbf0941d2f570a2e5402294105d35d28a498f402e6293a732374"
+}

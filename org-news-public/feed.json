@@ -17,6 +17,22 @@
       "sourceId": "google"
     },
     {
+      "id": "rss-7c825765ca7384c2b9af",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/animating-worlds",
+      "date": "2026-12-23",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "Animating worlds",
+      "sourceId": "openai"
+    },
+    {
       "id": "rss-c05100c725de54f9b182",
       "title": "How we got Gemini back to the frontier",
       "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
@@ -5214,35 +5230,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-23T11:29:01.449252+00:00",
-      "lastSuccess": "2026-12-23T11:29:01.558597+00:00",
+      "attemptedAt": "2026-12-23T21:19:58.729405+00:00",
+      "lastSuccess": "2026-12-23T21:19:58.821832+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-23T11:29:01.449947+00:00",
-      "lastSuccess": "2026-12-23T11:29:01.888165+00:00",
+      "attemptedAt": "2026-12-23T21:19:58.729993+00:00",
+      "lastSuccess": "2026-12-23T21:19:58.871864+00:00",
       "count": 14
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-23T11:29:01.450322+00:00",
-      "lastSuccess": "2026-12-23T11:29:01.609552+00:00",
+      "attemptedAt": "2026-12-23T21:19:58.730527+00:00",
+      "lastSuccess": "2026-12-23T21:19:58.816543+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-23T11:29:01.450805+00:00",
-      "lastSuccess": "2026-12-23T11:29:02.730078+00:00",
+      "attemptedAt": "2026-12-23T21:19:58.731284+00:00",
+      "lastSuccess": "2026-12-23T21:19:59.959250+00:00",
       "count": 3
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-23T11:29:02.731105+00:00",
-  "nextRefresh": "2026-12-23T16:17:00+00:00",
+  "lastRefresh": "2026-12-23T21:19:59.960214+00:00",
+  "nextRefresh": "2026-12-23T22:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "c1c69a9f30356bf326290ebe513ef239da9bac9f4ecf45e8e3796fe4b7302225"
+  "bilingualRevision": "ae3de0a663f401a7b06062055c32f4dd4afe1635a5ae8a5dc388891c8acd2def"
 }

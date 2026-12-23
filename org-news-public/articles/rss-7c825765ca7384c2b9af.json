@@ -1,0 +1,538 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-7c825765ca7384c2b9af",
+  "url": "https://openai.com/index/animating-worlds",
+  "sourceTitle": "Animating worlds",
+  "status": "ready",
+  "attemptedAt": "2026-12-23T21:20:01.714693+00:00",
+  "fetchedAt": "2026-12-23T21:20:05.021979+00:00",
+  "finalURL": "https://openai.com/index/animating-worlds/",
+  "language": "en",
+  "originalTitle": "Animating worlds",
+  "author": "",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "What you are about to see was created by humans using one of our Voyager models.",
+      "id": "p1",
+      "zh": "你即将看到的是人类利用我们的Voyager模型 创造出来的。",
+      "en": "What you are about to see was created by humans using one of our Voyager models."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Scroll to continue",
+      "id": "p2",
+      "zh": "滚动继续",
+      "en": "Scroll to continue"
+    },
+    {
+      "kind": "paragraph",
+      "text": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "id": "p3",
+      "zh": "更深入地预览艺术家如何使用AI来创作和完善完全可编辑的动画.",
+      "en": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character’s smile.",
+      "id": "p4",
+      "zh": "我们分享一个更深入的预览, 说明艺术家如何使用我们最先进的模型来帮助他们制作完全可编辑的动画。建造更聪明的模型最让我们兴奋的一件事 就是帮助更多的人造出美丽的东西。编码和工具使用方面的进展使得这些模型能够构建和激活整个世界,从场景的照明到角色笑容的时机,",
+      "en": "We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character’s smile."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Through OpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to these most advanced AI capabilities.",
+      "id": "p5",
+      "zh": "通过OpenAI Voyager ,我们让某些公司和研究组织 更早获得这些最先进的AI能力。",
+      "en": "Through OpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to these most advanced AI capabilities."
+    },
+    {
+      "kind": "paragraph",
+      "text": "One of the first models in the program is GPT‑Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animated film. Because artists can edit each of these elements independently, they can revisit their creative decisions throughout production, experiment with different directions, and preserve the details of a scene they want to keep.",
+      "id": "p6",
+      "zh": "计划中最早的模型之一是GPT ⁇ Ada,一个可以写代码和使用专业的3D工具来创建字符的模型,环境,和组成动画片的摄像头运动.因为艺术家可以独立编辑每个元素,他们可以在制作过程中重新审视自己的创造性决定,不同方向的实验,并保存他们想要保存的场景的细节.",
+      "en": "One of the first models in the program is GPT‑Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animated film. Because artists can edit each of these elements independently, they can revisit their creative decisions throughout production, experiment with different directions, and preserve the details of a scene they want to keep."
+    },
+    {
+      "kind": "heading",
+      "text": "Animation studies",
+      "id": "p7",
+      "zh": "动画研究",
+      "en": "Animation studies"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The opening film and the following studies offer a first look at how artists can use our models for animation. Each study explores a different aspect of the creative process, from building detailed environments and animating characters to experimenting with composition, lighting, and camera movement.",
+      "id": "p8",
+      "zh": "开场电影和以下研究为艺术家们提供了如何利用我们的模型进行动画的第一视角.每项研究都探索了创作过程的不同方面,从建立详细的环境和动画人物到实验成份,照明,和摄像机移动。",
+      "en": "The opening film and the following studies offer a first look at how artists can use our models for animation. Each study explores a different aspect of the creative process, from building detailed environments and animating characters to experimenting with composition, lighting, and camera movement."
+    },
+    {
+      "kind": "heading",
+      "text": "From code to screen",
+      "id": "p9",
+      "zh": "从代码到屏幕",
+      "en": "From code to screen"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Building an animated world requires reasoning about how objects move, how light interacts with different materials, and how changes in one part of a scene affect everything around it. Our models can use code to simulate these interactions.",
+      "id": "p10",
+      "zh": "建立一个动画世界需要推理 物体是如何移动的,光如何与不同的材料相互作用,以及一个场景的一部分的变化 如何影响它周围的一切。我们的模型可以使用代码来模拟这些相互作用.",
+      "en": "Building an animated world requires reasoning about how objects move, how light interacts with different materials, and how changes in one part of a scene affect everything around it. Our models can use code to simulate these interactions."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The same underlying 3D world can be adapted for other creative projects. In game development⁠, for example, we’ve used GPT‑Ada to turn the world of an animated film into a playable game, giving players the freedom to explore environments and interact with characters beyond the original story.",
+      "id": "p11",
+      "zh": "同样的基础3D世界可以适应其他创造性项目.在游戏开发中 QQ举例来说,我们用GPT'Ada把动画电影的世界变成一个可玩游戏,给予玩家探索环境的自由,并与超越原故事的人物互动.",
+      "en": "The same underlying 3D world can be adapted for other creative projects. In game development⁠, for example, we’ve used GPT‑Ada to turn the world of an animated film into a playable game, giving players the freedom to explore environments and interact with characters beyond the original story."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Loading…",
+      "id": "p12",
+      "zh": "正在装入...",
+      "en": "Loading…"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Example direction",
+      "id": "p13",
+      "zh": "示例方向",
+      "en": "Example direction"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Carry a red scarf from a market stall to a mountain goat’s horns.",
+      "id": "p14",
+      "zh": "从市场摊位到山羊的角,",
+      "en": "Carry a red scarf from a market stall to a mountain goat’s horns."
+    },
+    {
+      "kind": "list",
+      "text": "26def draw(s,times): 27 p,q = map(cloth,times) 28 n,m = normals(p),normals(q) 29 s.mesh(p,TRI,mat,end=q,normal=n,normal_end=m,uv=UV)",
+      "id": "p15",
+      "zh": "26def 绘图(s, times) :27 p,q = 地图(布衣,时间) 28 n,m = 正常人(p), 正常人(q) 29 s.mesh(p,TRI,mat,end=q,正常人=n,正常人=m,uv=UV).",
+      "en": "26def draw(s,times): 27 p,q = map(cloth,times) 28 n,m = normals(p),normals(q) 29 s.mesh(p,TRI,mat,end=q,normal=n,normal_end=m,uv=UV)"
+    },
+    {
+      "kind": "list",
+      "text": "208def eye(t): 210 at = _boom(t) 211 az, el = np.radians(_head(t)) 215 focal = _zoom(t) / 36.",
+      "id": "p16",
+      "zh": "208def 眼( t) :210 at = _boom(t) 211 az,,(p.el=np.radians (_head(t)) 215 焦距=_zoom(t) / 36.",
+      "en": "208def eye(t): 210 at = _boom(t) 211 az, el = np.radians(_head(t)) 215 focal = _zoom(t) / 36."
+    },
+    {
+      "kind": "list",
+      "text": "9def scarf(s): 10 color, feature = ikat.swatch()",
+      "id": "p17",
+      "zh": "9def围巾(s) :10 个颜色,特性 = ikat.swatch ()",
+      "en": "9def scarf(s): 10 color, feature = ikat.swatch()"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑Ada choreographed the forces acting on the scarf, and the physics simulation worked out how the fabric would respond throughout its journey. Even the moment it catches on the goat’s horns happens within that same continuous simulation.",
+      "id": "p18",
+      "zh": "GPT ⁇ Ada编舞 部队在围巾上行动,物理模拟研究了 织物如何在旅途中反应甚至当它捕捉到山羊的角时,也在同一连续模拟中发生。",
+      "en": "GPT‑Ada choreographed the forces acting on the scarf, and the physics simulation worked out how the fabric would respond throughout its journey. Even the moment it catches on the goat’s horns happens within that same continuous simulation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Loading…",
+      "id": "p19",
+      "zh": "正在装入...",
+      "en": "Loading…"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Example direction",
+      "id": "p20",
+      "zh": "示例方向",
+      "en": "Example direction"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Follow a handrail down to a city beneath the ice.",
+      "id": "p21",
+      "zh": "跟着扶手到冰下的一个城市",
+      "en": "Follow a handrail down to a city beneath the ice."
+    },
+    {
+      "kind": "list",
+      "text": "440barrier(r,in); 441barrier(r,out);",
+      "id": "p22",
+      "zh": "440障碍(r, in);441障碍(r,out);",
+      "en": "440barrier(r,in); 441barrier(r,out);"
+    },
+    {
+      "kind": "list",
+      "text": "395Station kit(s); 396kit.build(Build(a),portSign(s)); 397a.finish(s).place(s,translate({-17,14,268})*rotateZ(8*deg));",
+      "id": "p23",
+      "zh": "395个标准包;396kit.build(建造(a),港口标志);397a.finish.place(s).place(s, translate({-17,14,268})*rotateZ(8*deg));",
+      "en": "395Station kit(s); 396kit.build(Build(a),portSign(s)); 397a.finish(s).place(s,translate({-17,14,268})*rotateZ(8*deg));"
+    },
+    {
+      "kind": "list",
+      "text": "196lens = zoom_at(t) * breathing 200return Camera(track(t), rotation, 201 lens=lens, aperture=lens/5., inv_focus=focus)",
+      "id": "p24",
+      "zh": "196LNS = 缩放_at(t) *呼吸200回镜头(track(t),),旋转,201个镜头=双镜头,孔径=伦斯/5.,inv_焦点=焦点)",
+      "en": "196lens = zoom_at(t) * breathing 200return Camera(track(t), rotation, 201 lens=lens, aperture=lens/5., inv_focus=focus)"
+    },
+    {
+      "kind": "list",
+      "text": "15return scene.add(Material{ 16 .inside=Medium::ice, .shader=Shader::wall 17});",
+      "id": "p25",
+      "zh": "15 return scene.ad (Matrial{ 16 inside=中度: ice, ), (中文(简体) )..shader=shader:: wall 17});",
+      "en": "15return scene.add(Material{ 16 .inside=Medium::ice, .shader=Shader::wall 17});"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑Ada simulated underwater currents across 9 million grid cells to calculate how bubbles move through the lift’s wake. It also traced how light bends and reflects at both surfaces of a glass window.",
+      "id": "p26",
+      "zh": "GPT ⁇ Ada模拟了900万个网格细胞的水下电流,这也追溯了光线在玻璃窗两面的弯曲和反射方式.",
+      "en": "GPT‑Ada simulated underwater currents across 9 million grid cells to calculate how bubbles move through the lift’s wake. It also traced how light bends and reflects at both surfaces of a glass window."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Loading…",
+      "id": "p27",
+      "zh": "正在装入...",
+      "en": "Loading…"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Example direction",
+      "id": "p28",
+      "zh": "示例方向",
+      "en": "Example direction"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Start with a drop of dew and pull back to reveal a city in the clouds.",
+      "id": "p29",
+      "zh": "起一滴露,拉回,揭出云中一城.",
+      "en": "Start with a drop of dew and pull back to reveal a city in the clouds."
+    },
+    {
+      "kind": "list",
+      "text": "27hem.tailor(leaf,mark) 28v = Varnish(leaf,mark) 29p,rel,n,tris = blade.mesh(leaf)",
+      "id": "p30",
+      "zh": "27hem.tailor(叶,马克) 28v = Varnish(叶,马克) 29p,rel,n,tris = left.mesh(叶)",
+      "en": "27hem.tailor(leaf,mark) 28v = Varnish(leaf,mark) 29p,rel,n,tris = blade.mesh(leaf)"
+    },
+    {
+      "kind": "list",
+      "text": "117def camera(t): 119 D = focus(t) 123 return Camera.lens(position(t), basis, mm=mm, focus=1/D, fstop=mm/aperture)",
+      "id": "p31",
+      "zh": "117def 相机( t) :119 D = 焦点(t) 123 返回相机.lens(位置(t),基础,毫米=毫米,焦点=1/D,fstop=mm/aperture) (中文(简体) ).",
+      "en": "117def camera(t): 119 D = focus(t) 123 return Camera.lens(position(t), basis, mm=mm, focus=1/D, fstop=mm/aperture)"
+    },
+    {
+      "kind": "list",
+      "text": "202M = poise.matrix(poise.times) 203for i,s in enumerate(take): 204 s.place(B,f'meniscus{i}',M,poise.times)",
+      "id": "p32",
+      "zh": "202M = poise.matrix(poise.times) 203 for i, as in listle( take) 中:204 s. place (B, f'meniscus{i}', M, poise. times) (中文(简体) ).",
+      "en": "202M = poise.matrix(poise.times) 203for i,s in enumerate(take): 204 s.place(B,f'meniscus{i}',M,poise.times)"
+    },
+    {
+      "kind": "paragraph",
+      "text": "To capture the moment a raindrop breaks free, the model simulated gravity and surface tension at a resolution of 0.14 millimeters, even accounting for how the wind impacts the leaf’s bend.",
+      "id": "p33",
+      "zh": "为了抓住雨滴流出的时刻模型在0.14毫米的分辨率下模拟重力和表面张力,甚至说明风如何影响叶子的弯曲。",
+      "en": "To capture the moment a raindrop breaks free, the model simulated gravity and surface tension at a resolution of 0.14 millimeters, even accounting for how the wind impacts the leaf’s bend."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Loading…",
+      "id": "p34",
+      "zh": "正在装入...",
+      "en": "Loading…"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Example direction",
+      "id": "p35",
+      "zh": "示例方向",
+      "en": "Example direction"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Give two birds a place to nest inside a rusting machine.",
+      "id": "p36",
+      "zh": "给两只鸟在生锈机内筑巢的地方.",
+      "en": "Give two birds a place to nest inside a rusting machine."
+    },
+    {
+      "kind": "list",
+      "text": "80# The cassette. Hard plane underneath to mount to 84case = g.plate(body, .171, .019, rounding=.038,pitch=.060)",
+      "id": "p37",
+      "zh": "80# 磁带。硬盘下方可以挂载到84 case = g.plate(body, body,171, (韩语).019 (韩语).四舍五入=.038,pitch=.060 (韩语).",
+      "en": "80# The cassette. Hard plane underneath to mount to 84case = g.plate(body, .171, .019, rounding=.038,pitch=.060)"
+    },
+    {
+      "kind": "list",
+      "text": "128foot.add(g.lathe(shoulder,rounding=.0008,segments=38), 'ore') 129foot.bolts([[0,0,.039]], .026, \"zinc\")",
+      "id": "p38",
+      "zh": "128英尺 add(g.lathe(肩,圆形=.0008,segments=38)),'ore') 129英尺.bolts([[0,0,039]]),026 (中文(简体) ).\" ⁇ \").",
+      "en": "128foot.add(g.lathe(shoulder,rounding=.0008,segments=38), 'ore') 129foot.bolts([[0,0,.039]], .026, \"zinc\")"
+    },
+    {
+      "kind": "list",
+      "text": "23Bolt = np.array([-.61755, -.89157, .5585]) 84def _center(h, x, y): 85 return Bolt + np.array([x, y, -h])*.001",
+      "id": "p39",
+      "zh": "23Bolt = np.array([-61755]),中国大陆名人.- 89157号,5585]) 84def_center (h, (英语).××,(××)y: (中文(简体) ).85 返回 Bolt + np.array([x,哟,(h) *.001",
+      "en": "23Bolt = np.array([-.61755, -.89157, .5585]) 84def _center(h, x, y): 85 return Bolt + np.array([x, y, -h])*.001"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑Ada was able to visualize the nesting material across four types of simulated fibers, each with its own stiffness and air resistance.",
+      "id": "p40",
+      "zh": "GPT ⁇ Ada能够通过四种类型的模拟纤维来直观地看到筑巢材料,每一个都有自己的坚韧和空气阻力。",
+      "en": "GPT‑Ada was able to visualize the nesting material across four types of simulated fibers, each with its own stiffness and air resistance."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Loading…",
+      "id": "p41",
+      "zh": "正在装入...",
+      "en": "Loading…"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Example direction",
+      "id": "p42",
+      "zh": "示例方向",
+      "en": "Example direction"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Send a space station falling through Jupiter’s clouds.",
+      "id": "p43",
+      "zh": "派出太空站从木星云中坠落.",
+      "en": "Send a space station falling through Jupiter’s clouds."
+    },
+    {
+      "kind": "list",
+      "text": "35b = Builder(stock) 36b.install(wheel.ring) 37self.hoop = b.group()",
+      "id": "p44",
+      "zh": "35b = 构建器(库存) 36b.install(轮.ring) 37self.hoop = b.group()",
+      "en": "35b = Builder(stock) 36b.install(wheel.ring) 37self.hoop = b.group()"
+    },
+    {
+      "kind": "list",
+      "text": "39b = Builder(stock) 40b.install(hub.rotor) 41self.spokes = bend.spokes(b.group())",
+      "id": "p45",
+      "zh": "39b = 建设者(库存) 40b.install(hub.rotor) 41self.speaks = 弯曲.speaks(b.group ())",
+      "en": "39b = Builder(stock) 40b.install(hub.rotor) 41self.spokes = bend.spokes(b.group())"
+    },
+    {
+      "kind": "list",
+      "text": "68self.chassis.add(g,t0,t1) 69for i in range(3): 70 g.place(self.sails.wing(i,t0,t1))",
+      "id": "p46",
+      "zh": "68self.cassis.add(g,t0,t1) 69 for i in range(3):70 g. place( self.sails. wing( i, t0, t1)) (中文(简体) ).",
+      "en": "68self.chassis.add(g,t0,t1) 69for i in range(3): 70 g.place(self.sails.wing(i,t0,t1))"
+    },
+    {
+      "kind": "list",
+      "text": "80self.station = station.Station() 82self.planet = atmos.create(device,quality.bake,palette.air,palette.pigments)",
+      "id": "p47",
+      "zh": "80self.station站 = station () 82self.planet = atmos.create(device, quality.bake,palette.air,palette.pigments) 互联网档案馆的存檔,存档日期2013-03-02.",
+      "en": "80self.station = station.Station() 82self.planet = atmos.create(device,quality.bake,palette.air,palette.pigments)"
+    },
+    {
+      "kind": "paragraph",
+      "text": "GPT‑Ada calculated more than 12 million simulated light paths to render how the lightning illuminated the clouds. The model also calculated the sail’s speed and spin at the instant it broke loose, simulating how it would tumble.",
+      "id": "p48",
+      "zh": "GPT ⁇ Ada计算出超过1200万条模拟光线路径,以渲染闪电如何照亮云.该模型还计算了帆的速度 并在它松动的瞬间旋转,模拟它会如何翻转。",
+      "en": "GPT‑Ada calculated more than 12 million simulated light paths to render how the lightning illuminated the clouds. The model also calculated the sail’s speed and spin at the instant it broke loose, simulating how it would tumble."
+    },
+    {
+      "kind": "heading",
+      "text": "Making a scene your own",
+      "id": "p49",
+      "zh": "做你自己的场景",
+      "en": "Making a scene your own"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Artists can go back and forth with GPT‑Ada as a scene takes shape, input their visual designs, describing what they have in mind, reviewing the results, and refining individual details through follow-up prompts.",
+      "id": "p50",
+      "zh": "艺术家可以和GPT ⁇ Ada一起来去去 随着场景的成形,输入他们的视觉设计,你应当叙述他们的心事,审查了结果,并通过后续提示完善个人细节。",
+      "en": "Artists can go back and forth with GPT‑Ada as a scene takes shape, input their visual designs, describing what they have in mind, reviewing the results, and refining individual details through follow-up prompts."
+    },
+    {
+      "kind": "paragraph",
+      "text": "In one animation, we asked GPT‑Ada to imagine the world from a dinosaur’s point of view. From there, we explored changes to the lighting, weather, camera angles, and even the dinosaur’s appearance. Artists can keep refining the same scene through conversation or take over and edit it by hand.",
+      "id": "p51",
+      "zh": "在一部动画中,我们要求GPT'Ada从恐龙的角度来想象这个世界。从那里,我们探索了灯光的改变,天气,摄像机角度,甚至恐龙的外表艺术家可以通过对话不断精炼同一场景,或者接管并手动编辑.",
+      "en": "In one animation, we asked GPT‑Ada to imagine the world from a dinosaur’s point of view. From there, we explored changes to the lighting, weather, camera angles, and even the dinosaur’s appearance. Artists can keep refining the same scene through conversation or take over and edit it by hand."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The Carry",
+      "id": "p52",
+      "zh": "载体",
+      "en": "The Carry"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Salt approaches Bell as the landscape changes. Salt becomes a Triceratops, grows a single curved horn and finally appears as a machine.",
+      "id": "p53",
+      "zh": "随着地貌的变化,盐接近贝尔.盐会变成三胞胎长出一个单一的弯角,最后作为机器出现.",
+      "en": "Salt approaches Bell as the landscape changes. Salt becomes a Triceratops, grows a single curved horn and finally appears as a machine."
+    },
+    {
+      "kind": "list",
+      "text": "Light the valley at sunset.",
+      "id": "p54",
+      "zh": "日落时点山谷.",
+      "en": "Light the valley at sunset."
+    },
+    {
+      "kind": "list",
+      "text": "Fill the valley with trees.",
+      "id": "p55",
+      "zh": "以树灌谷.",
+      "en": "Fill the valley with trees."
+    },
+    {
+      "kind": "list",
+      "text": "Bring in a rainstorm.",
+      "id": "p56",
+      "zh": "带来暴风雨。",
+      "en": "Bring in a rainstorm."
+    },
+    {
+      "kind": "list",
+      "text": "Sweep red dust across the dunes.",
+      "id": "p57",
+      "zh": "扫红尘过沙丘.",
+      "en": "Sweep red dust across the dunes."
+    },
+    {
+      "kind": "list",
+      "text": "Add snow and a feathered crest.",
+      "id": "p58",
+      "zh": "加入雪和羽毛状的峰顶.",
+      "en": "Add snow and a feathered crest."
+    },
+    {
+      "kind": "list",
+      "text": "Add copper spines to the crest.",
+      "id": "p59",
+      "zh": "将铜脊加于 ⁇ 峰.",
+      "en": "Add copper spines to the crest."
+    },
+    {
+      "kind": "list",
+      "text": "Give the dinosaur three horns.",
+      "id": "p60",
+      "zh": "赐恐龙三角.",
+      "en": "Give the dinosaur three horns."
+    },
+    {
+      "kind": "list",
+      "text": "Give it a curved horn and a frill.",
+      "id": "p61",
+      "zh": "给它一个弯曲的角和一个螺旋.",
+      "en": "Give it a curved horn and a frill."
+    },
+    {
+      "kind": "list",
+      "text": "Paint the markings blue.",
+      "id": "p62",
+      "zh": "把标记涂成蓝色",
+      "en": "Paint the markings blue."
+    },
+    {
+      "kind": "list",
+      "text": "Zoom in on the eye.",
+      "id": "p63",
+      "zh": "放大眼界.",
+      "en": "Zoom in on the eye."
+    },
+    {
+      "kind": "list",
+      "text": "Make the dinosaur mechanical.",
+      "id": "p64",
+      "zh": "让恐龙机械化",
+      "en": "Make the dinosaur mechanical."
+    },
+    {
+      "kind": "heading",
+      "text": "Sound on",
+      "id": "p65",
+      "zh": "声音",
+      "en": "Sound on"
+    },
+    {
+      "kind": "paragraph",
+      "text": "The same ability to reason about what’s happening in a scene extends to sound, helping match sound effects to the action on screen, down to the timing and physics of each movement. Artists can use prompts to experiment with different sounds, then fine-tune individual details by hand.",
+      "id": "p66",
+      "zh": "对现场发生的事情有同样的理性能力 也延伸到声音,帮助将声音效果与屏幕上的动作匹配,每一次运动的时间和物理艺术家可以使用提示 实验不同的声音,然后用手细化个人细节。",
+      "en": "The same ability to reason about what’s happening in a scene extends to sound, helping match sound effects to the action on screen, down to the timing and physics of each movement. Artists can use prompts to experiment with different sounds, then fine-tune individual details by hand."
+    },
+    {
+      "kind": "heading",
+      "text": "The Manta Express",
+      "id": "p67",
+      "zh": "曼塔快车",
+      "en": "The Manta Express"
+    },
+    {
+      "kind": "heading",
+      "text": "Looking ahead",
+      "id": "p68",
+      "zh": "展望未来",
+      "en": "Looking ahead"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Animators have helped shape this research from the beginning, showing us where our models are useful and where they fall short.",
+      "id": "p69",
+      "zh": "动画师从一开始就帮助塑造了这种研究,告诉我们我们的模型在哪里有用 在哪里它们不足。",
+      "en": "Animators have helped shape this research from the beginning, showing us where our models are useful and where they fall short."
+    },
+    {
+      "kind": "paragraph",
+      "text": "As we continue this research, we want to understand how these capabilities can help individual artists and small teams take on projects that were previously beyond their reach, and give artists more freedom to experiment throughout production.",
+      "id": "p70",
+      "zh": "当我们继续研究时,我们想知道这些能力如何能够帮助艺术家个人和小团队承担他们以前无法完成的项目,并给予艺术家更多的自由 在整个制作过程中进行实验。",
+      "en": "As we continue this research, we want to understand how these capabilities can help individual artists and small teams take on projects that were previously beyond their reach, and give artists more freedom to experiment throughout production."
+    },
+    {
+      "kind": "paragraph",
+      "text": "We’re continuing that work with partners interested in exploring and shaping these capabilities with us through OpenAI Voyager⁠. If you’re interested in exploring how our latest models could support your work in animation and film, we’d love to hear from you⁠.",
+      "id": "p71",
+      "zh": "我们继续透过OpenAI Voyager 与有兴趣探索和塑造这些能力的合作伙伴合作。如果你有兴趣探索我们的最新模型 如何支持你的工作 在动画和电影,我们很想听到你的声音。",
+      "en": "We’re continuing that work with partners interested in exploring and shaping these capabilities with us through OpenAI Voyager⁠. If you’re interested in exploring how our latest models could support your work in animation and film, we’d love to hear from you⁠."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p4",
+      "zh": "我们分享一个更深入的预览, 说明艺术家如何使用我们最先进的模型来帮助他们制作完全可编辑的动画。建造更聪明的模型最让我们兴奋的一件事 就是帮助更多的人造出美丽的东西。",
+      "en": "We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful."
+    },
+    {
+      "paragraphId": "p6",
+      "zh": "计划中最早的模型之一是GPT ⁇ Ada,一个可以写代码和使用专业的3D工具来创建字符的模型,环境,和组成动画片的摄像头运动.因为艺术家可以独立编辑每个元素,他们可以在制作过程中重新审视自己的创造性决定,不同方向的实验,并保存他们想要保存的场景的细节.",
+      "en": "One of the first models in the program is GPT‑Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animated film. Because artists can edit each of these elements independently, they can revisit their creative decisions throughout production, experiment with different directions, and preserve the details of a scene they want to keep."
+    },
+    {
+      "paragraphId": "p11",
+      "zh": "同样的基础3D世界可以适应其他创造性项目.在游戏开发中 QQ举例来说,我们用GPT'Ada把动画电影的世界变成一个可玩游戏,给予玩家探索环境的自由,并与超越原故事的人物互动.",
+      "en": "The same underlying 3D world can be adapted for other creative projects. In game development⁠, for example, we’ve used GPT‑Ada to turn the world of an animated film into a playable game, giving players the freedom to explore environments and interact with characters beyond the original story."
+    },
+    {
+      "paragraphId": "p15",
+      "zh": "26def 绘图(s, times) :27 p,q = 地图(布衣,时间) 28 n,m = 正常人(p), 正常人(q) 29 s.mesh(p,TRI,mat,end=q,正常人=n,正常人=m,uv=UV).",
+      "en": "26def draw(s,times): 27 p,q = map(cloth,times) 28 n,m = normals(p),normals(q) 29 s.mesh(p,TRI,mat,end=q,normal=n,normal_end=m,uv=UV)"
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "3f7f72840f96544352dea716c6de0bc02b8831ca3656e002adf726b35f629117"
+}

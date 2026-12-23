@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T11:29:12.713618+00:00",
+  "updatedAt": "2026-12-23T21:20:17.215539+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -71,6 +71,13 @@
       "sourceTitle": "How we’re partnering with Japan’s creative community to build AI responsibly",
       "contentHash": "d239d7f87446cbf0941d2f570a2e5402294105d35d28a498f402e6293a732374",
       "fetchedAt": "2026-12-23T11:29:07.242108+00:00"
+    },
+    "rss-7c825765ca7384c2b9af": {
+      "status": "ready",
+      "url": "https://openai.com/index/animating-worlds",
+      "sourceTitle": "Animating worlds",
+      "contentHash": "3f7f72840f96544352dea716c6de0bc02b8831ca3656e002adf726b35f629117",
+      "fetchedAt": "2026-12-23T21:20:05.021979+00:00"
     },
     "rss-c05100c725de54f9b182": {
       "status": "ready",

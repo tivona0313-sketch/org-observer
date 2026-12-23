@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-23T11:29:04.312168+00:00",
-  "revision": "c1c69a9f30356bf326290ebe513ef239da9bac9f4ecf45e8e3796fe4b7302225",
+  "generatedAt": "2026-12-23T21:20:01.625879+00:00",
+  "revision": "ae3de0a663f401a7b06062055c32f4dd4afe1635a5ae8a5dc388891c8acd2def",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -419,6 +419,26 @@
         "summary": "How we partnered with Japan’s creative community to explore generative AI, while building responsibly and respecting creators.",
         "sourceTitle": "How we’re partnering with Japan’s creative community to build AI responsibly",
         "source": "Google The Keyword"
+      }
+    },
+    "rss-7c825765ca7384c2b9af": {
+      "original": {
+        "title": "Animating worlds",
+        "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "sourceTitle": "Animating worlds",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "动画世界",
+        "summary": "更深入地预览艺术家如何使用AI来创作和完善完全可编辑的动画.",
+        "sourceTitle": "动画世界",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "Animating worlds",
+        "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "sourceTitle": "Animating worlds",
+        "source": "OpenAI News"
       }
     },
     "rss-c05100c725de54f9b182": {

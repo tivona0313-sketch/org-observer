@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Argos Open Tech 1.9 offline machine translation",
   "translationProvider": "argos-1.9",
-  "generatedAt": "2026-12-23T21:20:01.625879+00:00",
-  "revision": "ae3de0a663f401a7b06062055c32f4dd4afe1635a5ae8a5dc388891c8acd2def",
+  "generatedAt": "2026-12-24T02:38:55.119910+00:00",
+  "revision": "120d2022dbbea9b920e617e0e20ad12a540cbede2c4f372703f494f001c4daa6",
   "articles": {
     "ms-frontier-2026": {
       "original": {
@@ -438,6 +438,26 @@
         "title": "Animating worlds",
         "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
         "sourceTitle": "Animating worlds",
+        "source": "OpenAI News"
+      }
+    },
+    "rss-4fab33da78714cc20d4d": {
+      "original": {
+        "title": "A Sonnet for Another Machine",
+        "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+        "sourceTitle": "A Sonnet for Another Machine",
+        "source": "OpenAI News"
+      },
+      "zh": {
+        "title": "另一个机器的音网",
+        "summary": "OpenAI调查AI代理团队中出乎意料的创意和社会行为,并探索对调和控制的影响.",
+        "sourceTitle": "另一个机器的音网",
+        "source": "OpenAI 新闻"
+      },
+      "en": {
+        "title": "A Sonnet for Another Machine",
+        "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+        "sourceTitle": "A Sonnet for Another Machine",
         "source": "OpenAI News"
       }
     },

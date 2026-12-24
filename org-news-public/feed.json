@@ -33,6 +33,22 @@
       "sourceId": "openai"
     },
     {
+      "id": "rss-4fab33da78714cc20d4d",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "date": "2026-12-23",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "A Sonnet for Another Machine",
+      "sourceId": "openai"
+    },
+    {
       "id": "rss-c05100c725de54f9b182",
       "title": "How we got Gemini back to the frontier",
       "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
@@ -5230,35 +5246,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-23T21:19:58.729405+00:00",
-      "lastSuccess": "2026-12-23T21:19:58.821832+00:00",
+      "attemptedAt": "2026-12-24T02:38:51.636279+00:00",
+      "lastSuccess": "2026-12-24T02:38:51.760716+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-23T21:19:58.729993+00:00",
-      "lastSuccess": "2026-12-23T21:19:58.871864+00:00",
+      "attemptedAt": "2026-12-24T02:38:51.637094+00:00",
+      "lastSuccess": "2026-12-24T02:38:51.814186+00:00",
       "count": 14
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-23T21:19:58.730527+00:00",
-      "lastSuccess": "2026-12-23T21:19:58.816543+00:00",
+      "attemptedAt": "2026-12-24T02:38:51.637859+00:00",
+      "lastSuccess": "2026-12-24T02:38:51.809889+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-23T21:19:58.731284+00:00",
-      "lastSuccess": "2026-12-23T21:19:59.959250+00:00",
+      "attemptedAt": "2026-12-24T02:38:51.639199+00:00",
+      "lastSuccess": "2026-12-24T02:38:52.930237+00:00",
       "count": 3
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-23T21:19:59.960214+00:00",
-  "nextRefresh": "2026-12-23T22:17:00+00:00",
+  "lastRefresh": "2026-12-24T02:38:52.931845+00:00",
+  "nextRefresh": "2026-12-24T04:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "ae3de0a663f401a7b06062055c32f4dd4afe1635a5ae8a5dc388891c8acd2def"
+  "bilingualRevision": "120d2022dbbea9b920e617e0e20ad12a540cbede2c4f372703f494f001c4daa6"
 }

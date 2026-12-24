@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T21:20:17.215539+00:00",
+  "updatedAt": "2026-12-24T02:39:32.694569+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -78,6 +78,12 @@
       "sourceTitle": "Animating worlds",
       "contentHash": "3f7f72840f96544352dea716c6de0bc02b8831ca3656e002adf726b35f629117",
       "fetchedAt": "2026-12-23T21:20:05.021979+00:00"
+    },
+    "rss-4fab33da78714cc20d4d": {
+      "status": "translation_pending",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "sourceTitle": "A Sonnet for Another Machine",
+      "error": "translation_output_limit"
     },
     "rss-c05100c725de54f9b182": {
       "status": "ready",

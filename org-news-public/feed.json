@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "id": "rss-2962f1a0774c099d51eb",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "company": "Google",
+      "source": "Google The Keyword",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "date": "2026-12-28",
+      "categories": [
+        "技术创新"
+      ],
+      "type": "官方订阅",
+      "live": true,
+      "sourceTitle": "6 ways to stick to your 2027 resolutions with Search",
+      "sourceId": "google"
+    },
+    {
       "id": "rss-31eccb208f1af2a8d7ad",
       "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
       "summary": "How we partnered with Japan’s creative community to explore generative AI, while building responsibly and respecting creators.",
@@ -5246,35 +5262,35 @@
     {
       "id": "microsoft",
       "status": "ok",
-      "attemptedAt": "2026-12-28T13:06:49.168422+00:00",
-      "lastSuccess": "2026-12-28T13:06:49.298076+00:00",
+      "attemptedAt": "2026-12-29T00:38:12.295188+00:00",
+      "lastSuccess": "2026-12-29T00:38:12.405217+00:00",
       "count": 7
     },
     {
       "id": "google",
       "status": "ok",
-      "attemptedAt": "2026-12-28T13:06:49.168867+00:00",
-      "lastSuccess": "2026-12-28T13:06:49.463538+00:00",
+      "attemptedAt": "2026-12-29T00:38:12.295851+00:00",
+      "lastSuccess": "2026-12-29T00:38:12.493322+00:00",
       "count": 14
     },
     {
       "id": "openai",
       "status": "ok",
-      "attemptedAt": "2026-12-28T13:06:49.169180+00:00",
-      "lastSuccess": "2026-12-28T13:06:49.375630+00:00",
+      "attemptedAt": "2026-12-29T00:38:12.296206+00:00",
+      "lastSuccess": "2026-12-29T00:38:12.446196+00:00",
       "count": 50
     },
     {
       "id": "meta",
       "status": "ok",
-      "attemptedAt": "2026-12-28T13:06:49.169466+00:00",
-      "lastSuccess": "2026-12-28T13:06:50.260570+00:00",
+      "attemptedAt": "2026-12-29T00:38:12.296634+00:00",
+      "lastSuccess": "2026-12-29T00:38:13.387876+00:00",
       "count": 3
     }
   ],
   "refreshing": false,
-  "lastRefresh": "2026-12-28T13:06:50.261356+00:00",
-  "nextRefresh": "2026-12-28T16:17:00+00:00",
+  "lastRefresh": "2026-12-29T00:38:13.389089+00:00",
+  "nextRefresh": "2026-12-29T04:17:00+00:00",
   "deploymentMode": "github-actions",
-  "bilingualRevision": "120d2022dbbea9b920e617e0e20ad12a540cbede2c4f372703f494f001c4daa6"
+  "bilingualRevision": "acb6868aeee83858b462141ae8ed431fb7b745d228588c89f58b13218c9d05af"
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T12:33:10.438365+00:00",
+  "updatedAt": "2026-12-29T22:14:07.146121+00:00",
   "articles": {
     "ms-frontier-2026": {
       "status": "ready",
@@ -64,6 +64,20 @@
       "sourceTitle": "Andy Jassy 谈生成式 AI：岗位组合将变化，员工应主动学习与实验",
       "contentHash": "54a557b9db82c58e149ecc8814c8aeaf7c46c4da96dbad043cc7f42cf8c09097",
       "fetchedAt": "2026-11-05T11:28:22.252323+00:00"
+    },
+    "rss-cfa353ab78cfbcc42a22": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "sourceTitle": "60 of our biggest announcements in 2026",
+      "contentHash": "4f6a8baac301296e0b19b246aad199601ff91c8f708e4f39771cb6b5e3f28cc3",
+      "fetchedAt": "2026-12-29T22:13:41.338964+00:00"
+    },
+    "rss-e69ef195ac7c92080dfb": {
+      "status": "ready",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "sourceTitle": "The latest AI news we announced in December 2026",
+      "contentHash": "b99a17893d911e4be1021f2bf2f1badb1df05457ebe0e6b834a5c4c40f181bbe",
+      "fetchedAt": "2026-12-29T22:13:41.024400+00:00"
     },
     "rss-2962f1a0774c099d51eb": {
       "status": "ready",

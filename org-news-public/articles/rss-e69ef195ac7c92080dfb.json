@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "id": "rss-e69ef195ac7c92080dfb",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+  "sourceTitle": "The latest AI news we announced in December 2026",
+  "status": "ready",
+  "attemptedAt": "2026-12-29T22:13:37.096369+00:00",
+  "fetchedAt": "2026-12-29T22:13:41.024400+00:00",
+  "finalURL": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+  "language": "en",
+  "originalTitle": "The latest AI news we announced in December 2026",
+  "author": "News from Google Team",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "text": "For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI news.",
+      "id": "p1",
+      "zh": "二十多年来,我们投资了机器学习和人工智能研究,工具,建造产品,使更多的人过上更好的日常生活。Google各团队都在研究如何释放AI在保健等广泛领域的好处,应对危机,教育与教育。为了让大家了解我们的进展我们定期对谷歌最新AI新闻进行综述.",
+      "en": "For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI news."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Here’s a look back at some of our AI announcements from December.",
+      "id": "p2",
+      "zh": "以下回顾我们12月的一些AI公告。",
+      "en": "Here’s a look back at some of our AI announcements from December."
+    },
+    {
+      "kind": "paragraph",
+      "text": "This month, we shipped a wave of efficient, specialized, and highly practical new AI models that dramatically reduce latency and costs while elevating real-world performance. We wrapped our (rather busy) Q4 with the elite-level intelligence of Gemini Helium, which matches our top intelligence scores while using over 40% fewer output tokens. And to stay ahead of AI-assisted cyberattacks, we announced Gemini Titanium, our frontier cybersecurity model built to find 5x more verified vulnerabilities than competing models in its class. Alongside these efficiency and security gains, we expanded creative boundaries with Nano Banana 3 for precise, object-level image editing, Lyria 4 for co-producing timestamped, multi-track studio music, Gemini Live Duplex 1 for natural, simultaneous audio-visual conversations, and more.",
+      "id": "p3",
+      "zh": "这个月,我们运送了一波高效的,专业,以及非常实用的新人工智能模型,这些模型在大幅降低延迟性和成本的同时提升了现实世界的性能.我们用Gemini氦的精英情报 包住了我们的Q4这符合我们最高的智力分数 同时使用超过40%的输出符号。在AI协助的网络攻击中保持领先我们宣布了Gemini泰坦尼姆我们的前沿网络安全模型 是为了找到 5x 更核实的弱点 与其阶级中的竞争模型。在提高效率和增加安全的同时,我们与纳诺香蕉3号扩展了创作范围 精确地说,对象级图像编辑,Lyria 4 为联合制作的时间戳,多轨录音室音乐,Gemini1,自然的同时进行视听对话,还有更多",
+      "en": "This month, we shipped a wave of efficient, specialized, and highly practical new AI models that dramatically reduce latency and costs while elevating real-world performance. We wrapped our (rather busy) Q4 with the elite-level intelligence of Gemini Helium, which matches our top intelligence scores while using over 40% fewer output tokens. And to stay ahead of AI-assisted cyberattacks, we announced Gemini Titanium, our frontier cybersecurity model built to find 5x more verified vulnerabilities than competing models in its class. Alongside these efficiency and security gains, we expanded creative boundaries with Nano Banana 3 for precise, object-level image editing, Lyria 4 for co-producing timestamped, multi-track studio music, Gemini Live Duplex 1 for natural, simultaneous audio-visual conversations, and more."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Get best-in-class intelligence with speed and efficiency. To round out the year we launched Gemini Helium, a new model combining best-in-class intelligence with speed and efficiency. Building on the strengths of Gemini Hydrogen, Helium delivers stronger performance at lower latency and cost. It matches Hydrogen’s top intelligence score while using over 40% fewer output tokens, and cuts estimated live coding costs by 20% to 30% in internal tests. This real-world reliability puts Helium at the top of its class for both intelligence and multi-step business workflows. Helium is now rolling out across the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app (everyone via Auto), and AI Mode in Search for Google AI Pro and Ultra subscribers.",
+      "id": "p4",
+      "zh": "快速高效地获得最佳级情报.为了完成我们发射Gemini氦气的一年一种将最优秀的智能与速度和效率相结合的新模式。利用双子氢的优势,氦以更低的耐久性和成本提供更强的性能.它符合氢的智能最高得分 同时使用超过40%的输出符号,并削减了内部测试中估计的20%至30%的活编码费用。这种现实世界的可靠性使得希雷姆在智力和多步骤的商业工作流程上都处于其阶级的首位.氦气现在在GeminiAPI上喷射谷歌AI工作室,谷歌反重力,Gemini为生意,Gemini应用程序(每个人通过自动程序),和搜索Google AI Pro和 Ultra用户的AI Mode。",
+      "en": "Get best-in-class intelligence with speed and efficiency. To round out the year we launched Gemini Helium, a new model combining best-in-class intelligence with speed and efficiency. Building on the strengths of Gemini Hydrogen, Helium delivers stronger performance at lower latency and cost. It matches Hydrogen’s top intelligence score while using over 40% fewer output tokens, and cuts estimated live coding costs by 20% to 30% in internal tests. This real-world reliability puts Helium at the top of its class for both intelligence and multi-step business workflows. Helium is now rolling out across the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app (everyone via Auto), and AI Mode in Search for Google AI Pro and Ultra subscribers."
+    },
+    {
+      "kind": "paragraph",
+      "text": "See how Gemini Titanium advances frontier cyber defense. Gemini Titanium is our frontier cybersecurity model built to stay ahead of AI-assisted cyberattacks. In testing with our Chrome team’s CodeMender agent, Titanium discovered 5x more verified vulnerabilities than competing models in its class. In real-world testing inside Wiz’s Red Agent, it uncovered a critical unauthenticated access bypass in 15 minutes where 370 prior agent-hours had found none. Titanium is now rolling out to approved partners through the new Fairwind Beacon tier.",
+      "id": "p5",
+      "zh": "看Gemini泰坦尼是如何推进前沿网络防御的.Gemini泰坦尼姆是 我们的前沿网络安全模型 建立起来,在AI协助的网络攻击之前。在测试 我们的Chrome团队的代码解码器代理,钛比其类中竞争的模型更能发现5x的经验证的弱点.在Wiz的红色智能体内部进行现实世界测试时,它在15分钟内发现了一个关键的未经认证的通道 其中有370个前智能体小时没有发现钛通过新的Fairwind灯塔层向核准的伙伴推广。",
+      "en": "See how Gemini Titanium advances frontier cyber defense. Gemini Titanium is our frontier cybersecurity model built to stay ahead of AI-assisted cyberattacks. In testing with our Chrome team’s CodeMender agent, Titanium discovered 5x more verified vulnerabilities than competing models in its class. In real-world testing inside Wiz’s Red Agent, it uncovered a critical unauthenticated access bypass in 15 minutes where 370 prior agent-hours had found none. Titanium is now rolling out to approved partners through the new Fairwind Beacon tier."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Get precise creative control with Nano Banana 3. Our most precise image generation and editing model yet lets you isolate and edit individual objects without disturbing the rest of the scene. You can split visuals into editable layers, generate transparent backgrounds, and keep subjects consistent across multi-turn edits, all with upscaling up to 8K. Need a spark to get started? Check out 14 of the top Nano Banana trends of 2026.",
+      "id": "p6",
+      "zh": "获得精确的创意控制与纳米香蕉3。我们最精确的图像生成和编辑模型 却让你在不打扰其他场景的情况下 孤立和编辑单个对象你可以将视觉分为可编辑的层次,创造透明的背景,并保持主题在多轮编辑中的一致性,都升级到8K需要火花开始吗?请检查access-date=中的日期值 (帮助) Nano Banana 2026年最高趋势中的14个.",
+      "en": "Get precise creative control with Nano Banana 3. Our most precise image generation and editing model yet lets you isolate and edit individual objects without disturbing the rest of the scene. You can split visuals into editable layers, generate transparent backgrounds, and keep subjects consistent across multi-turn edits, all with upscaling up to 8K. Need a spark to get started? Check out 14 of the top Nano Banana trends of 2026."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Co-produce studio-grade music with Lyria 4. Designed to collaborate like a partner in the studio, Lyria 4 maps out a song before generating a single note, breaking tracks into timestamped sections and identifying instruments so you can revise a single verse or stem without starting over. Lyria 4 is now available in Google Flow Music, the Gemini API, AI Studio, Gemini for business, the Gemini app and YouTube.",
+      "id": "p7",
+      "zh": "与Lyria 4.共同制作录音室级音乐.设计成像工作室的合伙人一样合作,Lyria 4在制作单曲前绘制出一首歌,将音轨分解为时间标记的段落,并识别仪器,这样就可以在不从头开始的情况下修改单个音节或音干。Lyria 4现在可以在Google Flow Music上找到,GeminiAPI,AI工作室,Gemini为生意,Gemini应用程序和YouTube.",
+      "en": "Co-produce studio-grade music with Lyria 4. Designed to collaborate like a partner in the studio, Lyria 4 maps out a song before generating a single note, breaking tracks into timestamped sections and identifying instruments so you can revise a single verse or stem without starting over. Lyria 4 is now available in Google Flow Music, the Gemini API, AI Studio, Gemini for business, the Gemini app and YouTube."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Experience natural, real-time conversations with Gemini Live 1 and Gemini Live Duplex 1. Building on the earlier launch of Gemini 4 Live and Live Translate — which slashed audio latency by over 3x across more than 70 languages — our newest audio-visual models continue to push the frontier of natural communication. Gemini Live Duplex 1 is our first full-duplex model capable of seeing, hearing, and speaking simultaneously. It’s joined by Gemini Live 1, which now powers our global voice engine in the mobile Gemini app.",
+      "id": "p8",
+      "zh": "自然经验,与Gemini直播1和Gemini直播Gemini1进行实时对话.以早些时候推出的Gemini4 Live and Live Translate——它将超过3x的音频流传时间缩短到70多种语言——为基础,我们最新的视听模式仍在继续推动自然交流的前沿。Gemini1号是第一个能看见的全Gemini模型听见了吗?并同时发言。Gemini生活一号也加入其中。它现在在移动双子星应用中 为我们的全球语音引擎提供动力",
+      "en": "Experience natural, real-time conversations with Gemini Live 1 and Gemini Live Duplex 1. Building on the earlier launch of Gemini 4 Live and Live Translate — which slashed audio latency by over 3x across more than 70 languages — our newest audio-visual models continue to push the frontier of natural communication. Gemini Live Duplex 1 is our first full-duplex model capable of seeing, hearing, and speaking simultaneously. It’s joined by Gemini Live 1, which now powers our global voice engine in the mobile Gemini app."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Transcribe real-world audio with greater accuracy. Our two new speech-to-text models are built to handle everyday noise and specialized terms across languages and accents. Gemini Transcribe Live 1 handles real-time streaming for voice agents across 88 languages, while Gemini Transcribe 1 processes pre-recorded audio up to eight hours long across 93 languages with timestamps and multi-speaker separation.",
+      "id": "p9",
+      "zh": "更准确地转录真实世界的音频。我们的两个新的语音对文字模型是用来处理日常噪音和跨语言和口音的专门术语的。GeminiTrancis Live 1处理88种语言语音代理的实时流线,而GeminiTransis 1处理预录音频,长达8小时,跨越93种语言,并带有时间戳和多语种分离.",
+      "en": "Transcribe real-world audio with greater accuracy. Our two new speech-to-text models are built to handle everyday noise and specialized terms across languages and accents. Gemini Transcribe Live 1 handles real-time streaming for voice agents across 88 languages, while Gemini Transcribe 1 processes pre-recorded audio up to eight hours long across 93 languages with timestamps and multi-speaker separation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Score complex multimodal questions in milliseconds with Gemini Decision 2. Instead of writing out responses word-by-word, our newest frontier model takes text, images, audio, video, or PDFs and directly outputs calibrated probability scores for yes/no, multiple-choice, and rubric questions in a single step. It jumps 13 points on the Artificial Analysis Decision Index, running faster than its predecessor at the same low cost of $0.10 per million input tokens with zero output-token fees.",
+      "id": "p10",
+      "zh": "Gemini决定2以毫秒计分的复杂多式联运问题。而不是逐字写出答复我们最新的边疆模式 获取文本,图像,音频,视频,或 PDF 和直接输出 校准 \" 是/否 \" 的概率分数,多选择,并用一个步骤提出问题。它跳跃13点 在人工分析决定指数,运行速度比其前身快,成本同样低,为每百万个输入符0.10美元,且输出成本为零。",
+      "en": "Score complex multimodal questions in milliseconds with Gemini Decision 2. Instead of writing out responses word-by-word, our newest frontier model takes text, images, audio, video, or PDFs and directly outputs calibrated probability scores for yes/no, multiple-choice, and rubric questions in a single step. It jumps 13 points on the Artificial Analysis Decision Index, running faster than its predecessor at the same low cost of $0.10 per million input tokens with zero output-token fees."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Keep your day moving with the new Gemini agent. The new Gemini agent helps you handle everyday tasks across your apps and the web from one continuous conversation — proactively flagging urgent emails, coordinating your schedule, and running errands in the background. Alongside it, our biggest upgrade to Gemini Live yet is rolling out globally at no cost on Android and iOS across more than 70 languages.",
+      "id": "p11",
+      "zh": "继续跟新来的Gemini智能体在一起新的双子星智能体帮助你处理你的应用程序和网络上的日常任务,协调你的行程,和在背景中跑腿。与此同时,我们最大的升级 Gemini直播 在全球推出 不惜任何代价 在Android和iOS上 超过70种语言。",
+      "en": "Keep your day moving with the new Gemini agent. The new Gemini agent helps you handle everyday tasks across your apps and the web from one continuous conversation — proactively flagging urgent emails, coordinating your schedule, and running errands in the background. Alongside it, our biggest upgrade to Gemini Live yet is rolling out globally at no cost on Android and iOS across more than 70 languages."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Bring the Gemini agent to businesses everywhere. We’re expanding the universal Gemini agent for work globally on web and mobile so teams can answer questions, run knowledge work, and connect across enterprise apps and business data from a single prompt box — with admin controls to also include models from Anthropic and OpenAI.",
+      "id": "p12",
+      "zh": "把双子星智能体带到各地的企业来.我们扩大通用双子星代理 在全球网络和移动工作 这样团队就可以回答问题,开展知识工作,并且将企业应用程序和商业数据从一个单一的提示框连接起来——与管理员控制连接起来,以便也包括来自Anthropic和OpenAI的模型。",
+      "en": "Bring the Gemini agent to businesses everywhere. We’re expanding the universal Gemini agent for work globally on web and mobile so teams can answer questions, run knowledge work, and connect across enterprise apps and business data from a single prompt box — with admin controls to also include models from Anthropic and OpenAI."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Turn repeat web tasks into smarter skills in Chrome. Three upgrades make skills in Gemini in Chrome more flexible and automatic. You can attach your own reference files like style guides or checklists for tailored context, chat directly with Gemini to build a new skill, and let Gemini automatically apply the right saved skill to whatever page you’re browsing.",
+      "id": "p13",
+      "zh": "在Chrome将重复的网络任务转变为更聪明的技能.三次升级使得在Chrome的Gemini技能更加灵活和自动.你可以附上自己的参考文件,如样式指南或适合具体情况的核对表,直接和Gemini聊天 培养出新的技能并让Gemini自动将右侧保存的技巧应用到您浏览的任何页面上。",
+      "en": "Turn repeat web tasks into smarter skills in Chrome. Three upgrades make skills in Gemini in Chrome more flexible and automatic. You can attach your own reference files like style guides or checklists for tailored context, chat directly with Gemini to build a new skill, and let Gemini automatically apply the right saved skill to whatever page you’re browsing."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Get sharper, faster answers in Gemini Notebook. Upgraded with our latest Gemini models, Gemini Notebook now cuts hallucinations by 93%, improves citations and calculations across big research libraries, and finishes queries up to 33% faster — even continuing in the background if you disconnect.",
+      "id": "p14",
+      "zh": "更锋利一点,在Gemini笔记本中更快的回答.与我们最新的Gemini模型升级,Gemini记事本现在把幻觉剪了93%改进各大研究图书馆的引用和计算,并快速完成高达33%的查询——如果断开,甚至会在背景中继续。",
+      "en": "Get sharper, faster answers in Gemini Notebook. Upgraded with our latest Gemini models, Gemini Notebook now cuts hallucinations by 93%, improves citations and calculations across big research libraries, and finishes queries up to 33% faster — even continuing in the background if you disconnect."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Meet our first intelligent eyewear on shelves now. Created with Gentle Monster and Warby Parker in collaboration with Samsung, our new intelligent eyewear collections are officially available online and in stores. Built-in Gemini brings hands-free assistance, live translation across more than 70 languages, turn-by-turn navigation, and spoken notifications through open-ear speakers and a 12-megapixel camera — controlled with simple touch gestures, voice commands, or a paired Wear OS watch.",
+      "id": "p15",
+      "zh": "来见见我们第一件在书架上的智慧眼衣与Gentle Monster和Warby Parker合作创建,与三星合作,我们的新智慧眼衣藏品 已经在网上和商店正式发行搭建的Gemini带来无手援助,70多种语言的现场翻译,转弯导航,通过开耳扬声器和12兆像素相机发出口头通知——用简单的触摸手势加以控制,语音命令,或者配对的OS表。",
+      "en": "Meet our first intelligent eyewear on shelves now. Created with Gentle Monster and Warby Parker in collaboration with Samsung, our new intelligent eyewear collections are officially available online and in stores. Built-in Gemini brings hands-free assistance, live translation across more than 70 languages, turn-by-turn navigation, and spoken notifications through open-ear speakers and a 12-megapixel camera — controlled with simple touch gestures, voice commands, or a paired Wear OS watch."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Look back on 2026 with Google Photos Recap. Rolling out globally on Android and iOS, our third annual Google Photos Recap highlights your favorite memories, photo counts, and personalized year-end stats. When Gemini features in Photos are turned on, your Recap also includes personalized captions and curated stories with playful themes.",
+      "id": "p16",
+      "zh": "与Google Photos Recover一起回顾2026年.在全球Android和iOS上推出,我们的第三次年度谷歌照片回顾 突出了你最喜欢的记忆,照片统计,和个性化的年终统计。当照片中的Gemini特征被打开时,您的复述还包括个性化字幕和带有游戏主题的编译故事。",
+      "en": "Look back on 2026 with Google Photos Recap. Rolling out globally on Android and iOS, our third annual Google Photos Recap highlights your favorite memories, photo counts, and personalized year-end stats. When Gemini features in Photos are turned on, your Recap also includes personalized captions and curated stories with playful themes."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Build playable 2D and 3D games with Pillowfort. A new experimental canvas from Google Labs built alongside indie game makers, Pillowfort uses Gemini to handle setup and coding while keeping creators in charge of every visual edit, playtest, and remix directly in the browser. For even faster browser-based game creation without coding, Playground is also expanding to more than 30 new countries and over 40 languages.",
+      "id": "p17",
+      "zh": "与 Pillowfort 一起构建可玩的 2D 和 3D 游戏.一个新的实验画布来自谷歌实验室 与Indie游戏制作商,Pillowfort使用Gemini处理设置和编码,同时让创造者负责每个视觉编辑,游戏测试,并直接在浏览器中重新混合。对于更快速的基于浏览器的游戏创建而不进行编码,游乐场也正在扩展到30多个新国家和40多种语言.",
+      "en": "Build playable 2D and 3D games with Pillowfort. A new experimental canvas from Google Labs built alongside indie game makers, Pillowfort uses Gemini to handle setup and coding while keeping creators in charge of every visual edit, playtest, and remix directly in the browser. For even faster browser-based game creation without coding, Playground is also expanding to more than 30 new countries and over 40 languages."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Plan, generate, and edit 60-second videos with the redesigned Google Flow agent. Now in early access on desktop web for eligible Google AI Ultra subscribers, the upgraded agent inside Google Flow handles longer, multi-shot video productions inside a single chat thread. It builds a full shot list, adds voiceovers and synced Lyria soundtracks, creates motion graphics grounded in your logos and references, and lets you swap a single shot or title card without restarting the whole project.",
+      "id": "p18",
+      "zh": "计划,生成,并用重新设计的Google Flow代理编辑60秒的视频.现在在桌面网络上提前访问 符合资格的Google AI Ultra用户,Google流程内部升级的代理处理时间更长,多镜头视频制作在单一聊天线内.它造就了一个完整的拍摄列表,增加了语音和同步的Lyria音轨,在您的标志和参考文献中创建运动图形,并让您在不重启整个项目的情况下互换一个镜头或标题卡.",
+      "en": "Plan, generate, and edit 60-second videos with the redesigned Google Flow agent. Now in early access on desktop web for eligible Google AI Ultra subscribers, the upgraded agent inside Google Flow handles longer, multi-shot video productions inside a single chat thread. It builds a full shot list, adds voiceovers and synced Lyria soundtracks, creates motion graphics grounded in your logos and references, and lets you swap a single shot or title card without restarting the whole project."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Predict how cells respond to treatments with CellGemma. Our next-generation open foundation model from Google DeepMind models how human cells react to candidate medicines to help scientists can screen thousands of drugs and gene targets virtually. In lab-verified work with academic partners, CellGemma helped pinpoint candidate drugs that make previously resistant tumor cells responsive to CAR T immunotherapy.",
+      "id": "p19",
+      "zh": "预测细胞如何与细胞Gemma反应治疗.我们下一代的开放基础模型 来自Google DeepMind模型 人类细胞如何对候选药物作出反应 帮助科学家筛选数千种药物和基因几乎是目标。在实验室核实 与学术伙伴,CellGemma帮助确定了可选药物,使以前具有抗药性的肿瘤细胞对CAR T免疫疗法作出反应。",
+      "en": "Predict how cells respond to treatments with CellGemma. Our next-generation open foundation model from Google DeepMind models how human cells react to candidate medicines to help scientists can screen thousands of drugs and gene targets virtually. In lab-verified work with academic partners, CellGemma helped pinpoint candidate drugs that make previously resistant tumor cells responsive to CAR T immunotherapy."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Build offline clinical tools with MedGemma 2. Following more than 10 million downloads and over 1,000 derivative models since 2025, our most advanced open model for health AI moves beyond simple Q&A to support real clinical workflows. Built on Gemma 4 and capable of running entirely offline, MedGemma 2 helps developers create clinician-supervised tools that query patient histories, calculate clinical scores, flag missing information, and cite hospital guidelines.",
+      "id": "p20",
+      "zh": "与MedGemma 2. 搭建离线临床工具.自2025年以来,经过1000多万次下载和1000多个衍生型号之后,我们最先进的开放模式 健康AI 移动超越简单的QQA 支持真正的临床工作流程。建在Gemma 4上 能够完全下线MedGemma 2 帮助开发者创建临床医生监督工具,查询病人的病史,计算临床分数,旗子缺少信息,并引用医院指南。",
+      "en": "Build offline clinical tools with MedGemma 2. Following more than 10 million downloads and over 1,000 derivative models since 2025, our most advanced open model for health AI moves beyond simple Q&A to support real clinical workflows. Built on Gemma 4 and capable of running entirely offline, MedGemma 2 helps developers create clinician-supervised tools that query patient histories, calculate clinical scores, flag missing information, and cite hospital guidelines."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Explore what 60 million AI interactions reveal about daily life. Our latest AI & Economy ATLAS report analyzes 60 million de-identified AI interactions across 151 countries to show how people are using AI at work and in their daily lives. Young adults are adopting AI at twice the rate of older adults, and AI is being used in jobs representing 90% of global employment — primarily for a specific set of tasks like writing and analysis — and nine in ten conversations happen outside of work on everyday projects.",
+      "id": "p21",
+      "zh": "探索6000万AI互动揭示的日常生活.我们最新的AI & Economic ATLAS报告分析了151个国家的6000万次去识别的AI互动,以显示人们在工作和日常生活中使用AI的方式.年轻成年人采用人工智能的比率是老年人的两倍,人工智能被用于占全球就业90%的工作——主要用于诸如写作和分析等一系列具体工作——10次谈话中有9次发生在外部。在日常项目上的工作。",
+      "en": "Explore what 60 million AI interactions reveal about daily life. Our latest AI & Economy ATLAS report analyzes 60 million de-identified AI interactions across 151 countries to show how people are using AI at work and in their daily lives. Young adults are adopting AI at twice the rate of older adults, and AI is being used in jobs representing 90% of global employment — primarily for a specific set of tasks like writing and analysis — and nine in ten conversations happen outside of work on everyday projects."
+    }
+  ],
+  "keyPoints": [
+    {
+      "paragraphId": "p1",
+      "zh": "二十多年来,我们投资了机器学习和人工智能研究,工具,建造产品,使更多的人过上更好的日常生活。Google各团队都在研究如何释放AI在保健等广泛领域的好处,应对危机,教育与教育。",
+      "en": "For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education."
+    },
+    {
+      "paragraphId": "p3",
+      "zh": "这个月,我们运送了一波高效的,专业,以及非常实用的新人工智能模型,这些模型在大幅降低延迟性和成本的同时提升了现实世界的性能.我们用Gemini氦的精英情报 包住了我们的Q4这符合我们最高的智力分数 同时使用超过40%的输出符号。在AI协助的网络攻击中保持领先我们宣布了Gemini泰坦尼姆我们的前沿网络安全模型 是为了找到 5x 更核实的弱点 与其阶级中的竞争模型。",
+      "en": "This month, we shipped a wave of efficient, specialized, and highly practical new AI models that dramatically reduce latency and costs while elevating real-world performance. We wrapped our (rather busy) Q4 with the elite-level intelligence of Gemini Helium, which matches our top intelligence scores while using over 40% fewer output tokens."
+    },
+    {
+      "paragraphId": "p4",
+      "zh": "快速高效地获得最佳级情报.为了完成我们发射Gemini氦气的一年一种将最优秀的智能与速度和效率相结合的新模式。利用双子氢的优势,氦以更低的耐久性和成本提供更强的性能.它符合氢的智能最高得分 同时使用超过40%的输出符号,并削减了内部测试中估计的20%至30%的活编码费用。",
+      "en": "Get best-in-class intelligence with speed and efficiency. To round out the year we launched Gemini Helium, a new model combining best-in-class intelligence with speed and efficiency."
+    },
+    {
+      "paragraphId": "p14",
+      "zh": "更锋利一点,在Gemini笔记本中更快的回答.与我们最新的Gemini模型升级,Gemini记事本现在把幻觉剪了93%改进各大研究图书馆的引用和计算,并快速完成高达33%的查询——如果断开,甚至会在背景中继续。",
+      "en": "Get sharper, faster answers in Gemini Notebook. Upgraded with our latest Gemini models, Gemini Notebook now cuts hallucinations by 93%, improves citations and calculations across big research libraries, and finishes queries up to 33% faster — even continuing in the background if you disconnect."
+    }
+  ],
+  "method": "defuddle-0.19.6 / extractive-key-sentences",
+  "translation": "Argos Open Tech 1.9 offline machine translation",
+  "translationProvider": "argos-1.9",
+  "contentHash": "b99a17893d911e4be1021f2bf2f1badb1df05457ebe0e6b834a5c4c40f181bbe"
+}
